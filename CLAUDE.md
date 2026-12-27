@@ -197,6 +197,6 @@ the district sites, S. R. Balasubrahmanyam's books on the Chola temples at wisdo
 - Map data © OpenStreetMap contributors and Overture Maps Foundation, under the Open Database License. The files made
   from it (`data/map.json`, `data/*-plan.json`) are offered under the same licence. Coastline: Natural Earth, public domain.
   Heights of the hills: SRTM, NASA, public domain.
-- Fonts: Anek Tamil and Tiro Tamil, SIL Open Font License (`fonts/OFL.txt`).
+- Fonts: Baloo Thambi 2 and Tiro Tamil, SIL Open Font License (`fonts/OFL.txt`).
 - Photos from Wikimedia Commons: photographer, licence and link are in each `img` record and shown under the photo.
 - `photos/nataraja.webp` (object 39328) and `photos/sambandar.jpg` (object 75960): The Metropolitan Museum of Art, public domain.

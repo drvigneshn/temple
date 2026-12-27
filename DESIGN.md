@@ -59,7 +59,7 @@ Seven steps, in rem, so that the reader's own text size counts. `--t3` (17 px) i
 | `--t6` 28 to 40 px | section headings |
 | `--t7` 32 to 52 px | the name of the page |
 
-- Anek Tamil for both scripts. Tiro Tamil only for verse.
+- Baloo Thambi 2 for both scripts, chosen by the owner from ten. Tiro Tamil only for verse.
 - Tamil is set at 97% with taller lines (`html[lang=ta]`), so that both languages look the same size.
 - A temple's name never breaks inside a word, and a long one steps down until it takes three lines. `fitted()` measures
   it, `.nm` sets the size: 24 px at the least on a phone of 360 px.
@@ -113,8 +113,9 @@ One breakpoint, **740 px**: below it one column, from it two, so that the smalle
 
 **Places.** Today is where the app opens. Every place keeps its own scroll position; pressed again, it goes to its top.
 "Back" on a temple's page names the place it goes to.
-- **Today:** first what this is: the name, a small map with a dot for every temple (it opens the map), two sentences, the
-  count. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
+- **Today:** first what this is: the name, two sentences, a small map with a lamp for every temple (it opens the map), the
+  count. This page is night on every phone, whatever its setting: tokens under `[data-at=today]`, with lamp yellow in the
+  place of red. The other pages follow the setting of the phone, because long stories are read out of doors. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
   one that began last; of those that begin together, the greater one, then the one of the better-known temple; on other
   days the next one). Then where from, five temples (the open ones within 50 km first), the next four festivals, a story
   that changes every day, and at the bottom what the app is and who made it.

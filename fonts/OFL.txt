@@ -1,3 +1,4 @@
+Baloo Thambi 2: Copyright 2019 The Baloo 2 Project Authors (https://github.com/EkType/Baloo2)
 Anek Tamil: Copyright 2021 The Anek Project Authors (https://github.com/EkType/Anek)
 Tiro Tamil: Copyright 2020 The Indigo Project Authors (https://github.com/TiroTypeworks/Indigo)
 

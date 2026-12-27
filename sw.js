@@ -1,5 +1,5 @@
 // Offline copy of the guide. Change the number whenever any file changes, so installed phones pick up the update.
-const CACHE = 'kovil-v1.16.0';
+const CACHE = 'kovil-v1.17.0';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png',
   'data/temples.json', 'data/map.json', 'data/chidambaram.json', 'data/govindaraja.json', 'data/thillai-kali.json',
@@ -30,7 +30,7 @@ const FILES = [
   'data/avudaiyarkoil-plan.json', 'data/kudumiyanmalai-plan.json', 'data/rameswaram-plan.json',
   'data/uthirakosamangai-plan.json', 'data/thirupullani-plan.json', 'data/devipattinam-plan.json',
   'data/kothandaramar-plan.json',
-  'fonts/anek-tamil-la.woff2', 'fonts/anek-tamil-ta.woff2', 'fonts/tiro-tamil-la.woff2', 'fonts/tiro-tamil-ta.woff2',
+  'fonts/baloo-thambi-la.woff2', 'fonts/baloo-thambi-ta.woff2', 'fonts/tiro-tamil-la.woff2', 'fonts/tiro-tamil-ta.woff2',
   'photos/nataraja.webp', 'photos/g-tank.webp', 'photos/g-night.webp', 'photos/g-roof.webp', 'photos/g-dancers.webp',
   'photos/g-mangrove.webp', 'photos/g-north.webp', 'photos/g-morning.webp', 'photos/g-elephant.webp',
   'photos/sambandar.jpg',

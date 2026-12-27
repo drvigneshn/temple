@@ -11,5 +11,5 @@ how it should look.
 ## Credits
 - Map data © OpenStreetMap contributors and Overture Maps Foundation, Open Database License. `data/map.json` and
   `data/*-plan.json` are offered under the same licence. Coastline: Natural Earth. Heights: SRTM, NASA.
-- Fonts: Anek Tamil and Tiro Tamil, SIL Open Font License (`fonts/OFL.txt`).
+- Fonts: Baloo Thambi 2 and Tiro Tamil, SIL Open Font License (`fonts/OFL.txt`).
 - Photos: photographer, licence and link stand under each photo in the app.

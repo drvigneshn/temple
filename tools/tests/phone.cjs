@@ -18,7 +18,7 @@ let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FA
     await c.setOffline(true);
     await p.goto(U + '#chidambaram'); await p.reload(); await p.waitForSelector('#page h1');
     ok(await p.evaluate(() => document.querySelector('.hero img').decode().then(() => true).catch(() => false)), 'photo offline');
-    ok(await p.evaluate(() => document.fonts.ready.then(() => document.fonts.check('16px "Anek Tamil"', 'கோயில்'))), 'Tamil font offline');
+    ok(await p.evaluate(() => document.fonts.ready.then(() => document.fonts.check('16px "Baloo Thambi"', 'கோயில்'))), 'Tamil font offline');
     await p.evaluate(() => { location.hash = 'madurai'; }); await p.waitForTimeout(400); ok((await p.locator('#page h1').innerText()).includes('Madurai'), 'another temple offline');
     await p.evaluate(h => { location.hash = h; }, bare.id); await p.waitForSelector('#pmap .pin').catch(() => 0); ok(await p.locator('#pmap .pin').count() > 3, 'map offline');
   }

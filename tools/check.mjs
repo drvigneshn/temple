@@ -109,7 +109,7 @@ for (const t of list.temples.filter(t => t.guide)) {
 ok(JSON.stringify(Object.entries(list.ties).sort()) === JSON.stringify(Object.entries(ties).sort()), `temples.json: "ties" should be ${JSON.stringify(ties)}`);
 // the large photo of a short entry is kept once it has been seen; the small ones are kept from the start
 list.temples.forEach(t => t.img && files.push(`photos/s/${t.id}.webp`));
-readdirSync(D + 'fonts').filter(f => f.endsWith('.woff2')).forEach(f => files.push('fonts/' + f));
+readdirSync(D + 'fonts').filter(f => f.endsWith('.woff2') && readFileSync(D + 'index.html', 'utf8').includes(f)).forEach(f => files.push('fonts/' + f));
 for (const f of files) ok(sw.includes(`'${f}'`), `sw.js: add ${f} to FILES, or it will not open offline`);
 for (const [, f] of sw.match(/FILES = \[([^\]]*)\]/)[1].matchAll(/'([\w./-]+\.\w+)'/g)) ok(existsSync(D + f), `sw.js lists ${f}, which is not there`);
 
