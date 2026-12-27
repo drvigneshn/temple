@@ -5,6 +5,8 @@ const U = process.env.KOVIL, D = __dirname + '/../../data/';
 const T = JSON.parse(fs.readFileSync(D + 'temples.json', 'utf8')), G = JSON.parse(fs.readFileSync(D + 'chidambaram.json', 'utf8'));
 let bad = 0, n = 0;
 const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
+// so few temples are still short entries that two full ones play short ones here
+for (const t of T.temples) if (['suchindram', 'kanyakumari'].includes(t.id)) { delete t.guide; t.src ??= T.temples.find(q => q.src).src; for (const e of T.events) if (e.t === t.id) delete e.r; }
 // the smallest guide allowed: no bronze, curtain, walk, plan, verse, stories, trips or checks
 const SHORT = T.temples.filter(t => !t.guide), L = SHORT.find(t => T.ties[t.id]?.includes('chidambaram')), M = SHORT.findLast(t => t !== L), ME = [M.m[0], M.m[1], 250, 1, M.id];
 // S: another short entry, which the second guide names in a story; L: a short entry that the guide of Chidambaram names, and what it says there
