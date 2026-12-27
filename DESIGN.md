@@ -113,10 +113,11 @@ One breakpoint, **740 px**: below it one column, from it two, so that the smalle
 
 **Places.** Today is where the app opens. Every place keeps its own scroll position; pressed again, it goes to its top.
 "Back" on a temple's page names the place it goes to.
-- **Today:** the festival of the day on turmeric (of several, the one that began last; of those that begin together, the
-  greater one, then the one of the better-known temple; on other days the next one), the date with the day's planet and its
-  temple, where from, five temples (the open ones within 50 km first), the next four festivals, a story that changes every
-  day.
+- **Today:** first what this is: the name, a small map with a dot for every temple (it opens the map), two sentences, the
+  count. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
+  one that began last; of those that begin together, the greater one, then the one of the better-known temple; on other
+  days the next one). Then where from, five temples (the open ones within 50 km first), the next four festivals, a story
+  that changes every day, and at the bottom what the app is and who made it.
 - **Map:** on a phone it fills the screen between the title and the bar, and one finger moves it. A circuit brings a card
   with its name, its list and its route. A temple that is tapped brings its own card in the same spot.
 - **List:** how many are open, search, where from and which month, the circuits, then the list. While something is typed
