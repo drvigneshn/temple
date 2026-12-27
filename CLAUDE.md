@@ -12,7 +12,8 @@ Srikalahasti). The other 6, in the far south and at Perur, are short entries.
 here is public: no passwords or private details. The app began in the folder `kovil/` of `drvigneshn/cbc`. This is its
 home now; do not change that old copy.
 
-Plain HTML, CSS and JavaScript. No build step, no libraries, no accounts, no tracking.
+Plain HTML, CSS and JavaScript. No build step, no libraries, no accounts. The only thing sent
+anywhere is one anonymous visit per opening, to the owner's GoatCounter (`visits` in `index.html`), from the live address only.
 
 **Read `DESIGN.md` before changing anything a person sees.**
 
@@ -114,8 +115,8 @@ Every temple has them, the full guides too: `"o": {"h": [[who, address, hours, m
 - `hours` is `06:00-12:30 16:00-21:00` in 24 hours. `more` is only for days or seasons that differ:
   `{"d": {"4": "06:00-21:00"}}` for weekdays (0 Sunday to 6 Saturday), `{"s": ["12-16", "01-14", "05:00-12:30 16:00-20:30"]}`
   for a season from one day to another.
-- The app compares the sources by itself. It says **open** only in the hours that all of them give, and "may be closed"
-  in the hours that only some give. It shows every source with its own hours, and whether it is official.
+- The app compares the sources by itself. It gives as the temple's hours those that all of them give, and draws the hours
+  that only some give paler. It never says "open now" or "closed": the owner does not want it. It shows every source with its own hours, and whether it is official.
 - `tel` is the temple office's landline from an official page. `x` is a short note `[en, ta]`, only if needed.
   `vary` is `[from, to]`, dates between which the hours change daily (Srirangam). **Renew those dates every year.**
   `on` is the day on which this temple's hours were read, if that was not the day in `hours.checked`.

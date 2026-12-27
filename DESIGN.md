@@ -24,12 +24,12 @@ at phone, tablet and desktop widths, in both languages. Each one names the page 
 | **Say what helps the person act.** Do not explain how the app works. | The first page explained what a full guide is |
 | **One place, one question.** Today says what to do now, the map says where, the list says which, the diary says where I have been. On a phone each has the whole screen. | The first page on a phone held all three: the first temple of the list began at 852 px, below the screen |
 | **What the thumb needs stands at the bottom.** On a phone the bar there holds the places of the app, and on a temple's page what to do there: the way, a call, the diary. | Directions and Call scrolled away with the top of `#srirangam`, and stood near the top, where one hand does not reach |
-| **Read it where you need it.** A full guide has three parts: what helps at home, what helps on the spot, and what is good to read any time. One of them is open. | On a phone `#chidambaram` was 21 screens long, with the plan of the temple on the tenth |
+| **Read on without a press.** A full guide has three parts, one after the other: what helps at home, what helps on the spot, and what is good to read any time. Their names stay in sight and lead to each. | They were three pages behind three names, and the owner found that readers would not press them |
 | **What a person writes is theirs.** It stays on the device, and the app says so in plain words. A press that would lose it asks to be repeated. | The diary: one careless Escape would have thrown away a page of notes |
 | **Two columns as soon as they fit.** | The full guide on a tablet held upright was the phone's page, stretched: the plan alone was 990 px tall |
 | **Say how sure we are.** Where sources differ, show the part they share and offer the rest. | Opening hours: for 49 of the 61 temples the sources differ |
 | **Not everyone can stand out.** On the map of the whole state only Chidambaram is drawn large. The other full guides are from five times closer, or inside a circuit where at most half of the temples have one. | `#map` with 16 full guides: their large towers were one red lump in the corner, and their names lay on it |
-| **The answer fits the first screen.** Name, open or not, the way there, then the rest. The photo takes the height that this leaves. | On a small phone in Tamil "open or not" lay below the first screen for 54 of the 58 temples |
+| **The answer fits the first screen.** Name, the temple hours, the way there, then the rest. The photo takes the height that this leaves. | On a small phone in Tamil "open or not" lay below the first screen for 54 of the 58 temples |
 
 ## Colour
 Tokens at the top of `index.html`; dark values beside them. Use the token, not the value.
@@ -39,11 +39,10 @@ Tokens at the top of `index.html`; dark values beside them. Use the token, not t
 | `--wall` red, `--white` | the temple wall: title bar, the main button, the chosen chip, the big festival dates |
 | `--gold` with `--ongold` | turmeric: the full guide, a festival, a puja, a stop with a temple, the place you are looking at on a map |
 | `--link` teal | anything that takes you somewhere |
-| `--leaf` green | open. Nothing else is green |
 | `--sea`, `--water` | water on maps and plans, the temple tank |
 | `--soft` | a quiet ground: every other section, a chip, a list picture that is missing |
 
-Never by colour alone. Open is a full dot, closed a ring, uncertain a half dot. The chosen chip also says so to a screen
+Never by colour alone. The chosen chip also says so to a screen
 reader.
 
 ## Type
@@ -55,7 +54,7 @@ Seven steps, in rem, so that the reader's own text size counts. `--t3` (17 px) i
 | `--t2` 15 px | the second line of a list row, notes, labels |
 | `--t3` 17 px | text, names in a list |
 | `--t4` 19 px | the first sentence of a page |
-| `--t5` 24 px | open or closed, headings inside a section |
+| `--t5` 24 px | "Temple hours", headings inside a section |
 | `--t6` 28 to 40 px | section headings |
 | `--t7` 32 to 52 px | the name of the page |
 
@@ -98,7 +97,7 @@ One of each. Before adding a look, use one of these.
 | `.bar.do`, `.btns.wide` | what to do at a temple: on a phone in the bar, from 740 px under the name. The main one is a `.btn`, the others are `.tab`, a drawing over a word |
 | `.row` in `.list` | one temple, everywhere the same. `.row` alone is a temple; the loading rows are `.skr` |
 | `.facts` | name and value, one to a line. With `.week` the names are the days of the week, and today carries a `.tag` |
-| `.state`, `.inw`, `.day`, `.why` | the hours: open or not, the hours in words, the day drawn, the sources |
+| `.state`, `.inw`, `.day`, `.why` | the hours: in words, the day drawn, the sources. Never "open now" or "closed": a temple is not a shop, the owner says |
 | `.shot` | a photo with its credit |
 | `.ref` | the number of a source |
 | `.sheet` | the one form of the app: from the bottom on a phone, in the middle from 740 px. Save and Cancel stay in reach |
@@ -114,10 +113,10 @@ One breakpoint, **740 px**: below it one column, from it two, so that the smalle
 **Places.** Today is where the app opens. Every place keeps its own scroll position; pressed again, it goes to its top.
 "Back" on a temple's page names the place it goes to.
 - **Today:** first what this is: the name, two sentences, a small map with a lamp for every temple (it opens the map), the
-  count. This page is night on every phone, whatever its setting: tokens under `[data-at=today]`, with lamp yellow in the
-  place of red. The other pages follow the setting of the phone, because long stories are read out of doors. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
+  count. The top is turmeric and only the map is night, in light and in dark. The rest is bright.
+  Dark mode is a choice, the moon in the title bar; the setting of the phone is not followed. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
   one that began last; of those that begin together, the greater one, then the one of the better-known temple; on other
-  days the next one). Then where from, five temples (the open ones within 50 km first), the next four festivals, a story
+  days the next one). Then where from, five temples (the nearest, or the best known), the next four festivals, a story
   that changes every day, and at the bottom what the app is and who made it.
 - **Map:** on a phone it fills the screen between the title and the bar, and one finger moves it. A circuit brings a card
   with its name, its list and its route. A temple that is tapped brings its own card in the same spot.
@@ -131,19 +130,20 @@ One breakpoint, **740 px**: below it one column, from it two, so that the smalle
 **A temple's page.** On a phone the way back stands in the title bar, in place of the app's name, and the actions stand in
 the bar at the bottom. From 740 px both stand with the name of the temple.
 
-**Short page.** Phone: photo, name, open or not, the day, one sentence, facts, what it belongs to, sources, nearby. From
+**Short page.** Phone: photo, name, the hours, the day, one sentence, facts, what it belongs to, sources, nearby. From
 740 px the photo and the facts take the right half. No photo: the map stands in its place.
 
-**Full guide.** The picture, then the turmeric with the name, open or not, what it is. Then the three parts, which stay in
+**Full guide.** The picture, then the turmeric with the name, the hours, what it is. Then the three parts, which stay in
 sight:
 - **Before you go:** at a glance, when to go, getting there, trips from here.
 - **At the temple:** the walk, what makes it special, and what belongs to one temple alone: the bronze that is read by
   touch, the curtain.
 - **Stories:** the verse, legend and history, connected temples, "Is it true?", the sources.
 
-A part opens at its top, or where it was left; pressed again, it goes to its top. "Back" leaves the guide, however many
-parts were opened. The jumps to the sections of a part scroll away on a phone; from 740 px they stand beside the parts, and
-the one in view is marked, and none while the reader is above the first. White and tint take turns; red, turmeric and black grounds are for the verse, the bronze and the
+The three follow one another on one page, so that scrolling alone leads through all of it. "At the temple" and "Stories"
+begin with their name on red. A press on a name goes there; the name of the part being read is marked. "Back" leaves the
+guide. The jumps to the sections stand at the top of each part on a phone; from 740 px they stand beside the parts, and
+the one in view is marked. White and tint take turns; red, turmeric and black grounds are for the verse, the bronze and the
 curtain, or the drawing that stands in its place, only. The bronze of Chidambaram rises behind the name without a frame; other guides show a photo there.
 
 A guide shows only what it has: no plan, no verse, no drawing is ever hinted at. A walk without a plan is a numbered

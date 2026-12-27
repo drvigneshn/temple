@@ -1,7 +1,7 @@
 # Kovil Thunai (கோயில் துணை)
 
-A free Tamil and English guide to the temples of Tamil Nadu: map, opening hours, festival dates, stories, routes and
-numbered sources. It works offline, and has no accounts and no tracking.
+A free Tamil and English guide to the temples of Tamil Nadu: map, temple hours, festival dates, stories, routes and
+numbered sources. It works offline, and has no accounts; visits are counted without cookies.
 
 **https://temple.pediaos.com**
 

@@ -42,7 +42,7 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
     await p.addStyleTag({ content: ':root,html[lang=ta]{font-size:200%!important}' }); await p.evaluate(() => { document.querySelectorAll('details').forEach(d => { d.open = true; }); return document.fonts.ready; }); await p.waitForTimeout(200);
     const wide = await p.evaluate(() => [document.documentElement.scrollWidth - innerWidth, [...document.querySelectorAll('main *')].filter(e => !e.closest('svg,.scroll,[hidden]') && e.getBoundingClientRect().right > innerWidth + 1).slice(0, 3).map(e => (e.className || e.tagName) + ' ' + e.textContent.trim().slice(0, 20))]);
     ok(await z() > a * 1.9, `${u || 'today'} text does not grow with the reader's size`); ok(wide[0] <= 0 && !wide[1].length, `${u || 'today'} ${w} ${l}: too wide with double text: ${wide}`);
-    const on = await p.evaluate(() => [...document.querySelectorAll('.day .nw b')].filter(e => e.getClientRects().length).map(e => { let q = e.closest('.day'); while (q && !q.previousElementSibling) q = q.parentElement; const a = q.previousElementSibling; return Math.round(e.getBoundingClientRect().top - a.getBoundingClientRect().bottom); })); ok(on.length === (u in PLACE || /-(at|tales)$/.test(u) ? 0 : 1) && on.every(d => d >= 0), `${u} ${w} ${l}: "Now" lies on what stands above it, ${on}`);
+    await p.evaluate(() => scrollTo(0, 0)); await p.waitForTimeout(80); // the names of the parts stay in sight, over what scrolls below them
     const [over, cut] = await p.evaluate(clash); ok(!over.length, `${u || 'today'} ${w} ${l}: one thing lies on another with double text: ${over.slice(0, 4)}`); ok(w < 390 || !cut.length, `${u || 'today'} ${w} ${l}: words cut in two with double text: ${cut.slice(0, 6)}`);
     await p.context().close(); } }));
 
@@ -89,13 +89,13 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
         bad.push(...await p.evaluate(() => [...document.querySelectorAll('main,#do')].flatMap(e => { const W = document.createTreeWalker(e, NodeFilter.SHOW_TEXT), o = []; for (let t; t = W.nextNode();) if (!t.parentElement.closest('svg,script,style') && t.parentElement.offsetParent) o.push(...broken(t)); return o; }))); }
       ok(!bad.length, `320 ${l} ${i}: cut words ${bad.slice(0, 4)}`); await p.context().close(); } })); }
 
-  // the answer is on the first screen of a small phone (360 x 640 is what a browser leaves of one), for every temple, in both languages, open or closed
+  // the answer is on the first screen of a small phone (360 x 640 is what a browser leaves of one), for every temple, in both languages
   if (part === 'first') await Promise.all(['2026-12-26T10:00', '2027-02-10T15:30', '2027-02-10T23:00'].flatMap(at => ['en', 'ta'].map(async (l, L) => {
     const p = await mk({ w: 360, h: 640, l }); await p.clock.setFixedTime(new Date(at + ':00+05:30')); await p.goto(U + '#list'); await p.waitForSelector('#rows .row'); await p.evaluate(() => document.fonts.ready); const low = [], long = [], order = [], way = [];
     for (const t of T.temples) { await p.evaluate(h => { location.hash = h; }, t.id); await p.waitForFunction(x => document.querySelector('#page h1')?.textContent.replace('\u00a0', ' ') === x, t.n[L]);
       const k = await p.evaluate(() => { const q = s => document.querySelector('#page ' + s).getBoundingClientRect(), h = document.querySelector('#page h1'); return { y: q('.state').bottom + scrollY, rows: Math.round(q('h1').height / parseFloat(getComputedStyle(h).lineHeight)), o: ['h1', '.state', '.lead'].map(s => q(s).top), bar: document.querySelector('#do').getBoundingClientRect().top, way: decodeURIComponent(document.querySelector('#do .btn').href) }; });
       if (!k.way.includes('destination=' + (t.guide ? JSON.parse(fs.readFileSync(`${__dirname}/../../data/${t.id}.json`, 'utf8')).gate : t.ll).join(',')) || k.bar < 560 || k.bar > 580) way.push(t.id); if (k.y > k.bar) low.push(`${t.id} ${Math.round(k.y)}`); if (k.rows > 3) long.push(`${t.id} ${k.rows}`); if (k.o.some((y, i) => i && y <= k.o[i - 1])) order.push(t.id); }
-    ok(!low.length, `${at} ${l}: open or not is below the first screen: ${low}`); ok(!long.length, `${l}: a name of more than three lines: ${long}`); ok(!order.length, `${l}: name, open or not, what it is: not in this order on ${order}`); ok(!way.length, `${l}: the way there is not under the thumb on ${way}`); await p.context().close();
+    ok(!low.length, `${at} ${l}: the hours are below the first screen: ${low}`); ok(!long.length, `${l}: a name of more than three lines: ${long}`); ok(!order.length, `${l}: name, hours, what it is: not in this order on ${order}`); ok(!way.length, `${l}: the way there is not under the thumb on ${way}`); await p.context().close();
   })));
 
   if (part === 'states') {

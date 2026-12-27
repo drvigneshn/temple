@@ -9,12 +9,13 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
 (async () => {
   const b = await chromium.launch();
   const mk = async (o = {}) => {
-    const c = await b.newContext({ viewport: { width: o.w || 390, height: o.h || 844 }, colorScheme: o.dark ? 'dark' : 'light', reducedMotion: o.motion ? 'no-preference' : 'reduce', timezoneId: o.tz || 'America/New_York', hasTouch: !!o.touch });
+    const c = await b.newContext({ viewport: { width: o.w || 390, height: o.h || 844 }, reducedMotion: o.motion ? 'no-preference' : 'reduce', timezoneId: o.tz || 'America/New_York', hasTouch: !!o.touch });
     await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
     const p = await c.newPage(); p.setDefaultTimeout(4000);
     p.on('pageerror', e => ok(false, 'page error ' + e.message));
     p.on('console', m => { if (m.type() === 'error') ok(false, 'console ' + m.text()); });
     await p.addInitScript(l => { if (!localStorage.getItem('kt-lang')) localStorage.setItem('kt-lang', l); }, o.l || 'en');
+    if (o.dark) await p.addInitScript(() => localStorage.setItem('kt-theme', 'dark'));
     if (o.at) await p.clock.install({ time: new Date(o.at) });
     return p;
   };
@@ -121,11 +122,11 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
     const one = async (t, w) => {
       const G = JSON.parse(fs.readFileSync(D + t.id + '.json', 'utf8')), p = await mk({ w, h: 800, l }), tag = `${t.id} ${w}`; await p.goto(U + '#' + t.id); await p.waitForSelector('.parts'); await p.waitForTimeout(200);
       for (const k in PARTS) {
-        const want = PARTS[k].filter(s => !HAS[s] || G[HAS[s]]); await p.click(`.parts [data-k=${k}]`); await p.waitForTimeout(80); await p.evaluate(() => document.querySelectorAll('.part:not([hidden]) details').forEach(d => { d.open = true; }));
-        ok((await p.$$eval('.part:not([hidden]) .sec', e => e.map(q => q.id.slice(2)))).join() === want.join() && await p.locator('.part:not([hidden])').count() === 1 && await p.getAttribute(`.parts [data-k=${k}]`, 'aria-current') === 'true', `${tag} ${k}: its sections, and only this part`);
-        const j = want.filter(s => s !== 'verse'); ok((await p.$$eval('.jump:not([hidden]) a', e => e.map(a => a.dataset.s))).join() === (want.length > 2 ? j.join() : ''), `${tag} ${k}: its jumps`);
+        const want = PARTS[k].filter(s => !HAS[s] || G[HAS[s]]); await p.click(`.parts [data-k=${k}]`); await p.waitForTimeout(80); await p.evaluate(() => document.querySelectorAll('.part details').forEach(d => { d.open = true; }));
+        ok((await p.$$eval(`.part[data-part=${k}] .sec`, e => e.map(q => q.id.slice(2)))).join() === want.join() && await p.locator('.parts [aria-current]').getAttribute('data-k') === k, `${tag} ${k}: its sections, and its name is marked`);
+        const j = want.filter(s => s !== 'verse'); ok((await p.$$eval(w < 740 ? `.part[data-part=${k}] .jump a` : '.secnav .jump:not([hidden]) a', e => e.map(a => a.dataset.s))).join() === (want.length > 2 ? j.join() : ''), `${tag} ${k}: its jumps`);
         ok([`#${t.id}-${k}`, k === 'before' && '#' + t.id].includes(await p.evaluate(() => location.hash)), `${tag} ${k}: its address`); const o = await over(p); ok(!o.length, `${tag} ${k} overflow ${o}`); const v = (await p.locator('#page').innerText()).match(/.{0,30}(undefined|null|NaN|\[object).{0,20}/); ok(!v, `${tag} ${k} blank value ${v}`);
-        const g = await p.$$eval('.part:not([hidden]) .sec', e => e.map(q => getComputedStyle(q).backgroundColor)); ok(g.every((c, i) => !i || c !== g[i - 1]), `${tag} ${k}: two sections in a row on the same ground ${g}`);
+        const g = await p.$$eval(`.part[data-part=${k}] .sec`, e => e.map(q => getComputedStyle(q).backgroundColor)); ok(g.every((c, i) => !i || c !== g[i - 1]), `${tag} ${k}: two sections in a row on the same ground ${g}`);
       }
       if (w !== 360) return p.context().close();
       ok(await p.locator('.refs li').count() === Object.keys(G.refs).length, tag + ' every source is listed');
@@ -156,17 +157,17 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
       for (const h of await p.$$eval('#page a[href]', e => e.map(a => a.getAttribute('href')))) if (h.startsWith('#')) ok(h === '#list' || ids.includes(h.slice(1)) || new RegExp(`^#${t.id}-[a-z]+$`).test(h) || /^#circuit-/.test(h), `${tag} link ${h}`); else ok(/^(https:\/\/|tel:)/.test(h), `${tag} link ${h}`);
       for (const s of Object.values(PARTS).flat().filter(s => !HAS[s] || G[HAS[s]])) { await p.evaluate(h => { location.hash = h; }, `${t.id}-${s}`); await p.waitForTimeout(60); const y = await p.evaluate(s => { const e = document.querySelector('#s-' + s), r = e.getBoundingClientRect(); return [r.top, r.height, scrollY + innerHeight >= document.documentElement.scrollHeight - 2]; }, s); ok(y[1] > 0 && (y[0] > -2 && y[0] < 70 || y[2]), `${tag} jump to ${s} ${y}`); }
       // the language switch keeps the part and the place
-      const y0 = await p.evaluate(() => { document.querySelectorAll('details').forEach(d => { d.open = false; }); scrollTo(0, 900); return scrollY; }); await p.evaluate(() => document.querySelector('#lang').click()); await p.waitForTimeout(250); ok(await p.getAttribute('html', 'lang') === (L ? 'en' : 'ta') && await p.locator('.part:not([hidden])').getAttribute('data-part') === 'tales' && Math.abs(await p.evaluate(() => scrollY) - y0) < 120, `${tag} the language switch stays on the part and the place: ${await p.locator('.part:not([hidden])').getAttribute('data-part')} ${y0} ${await p.evaluate(() => scrollY)}`);
+      const y0 = await p.evaluate(() => { document.querySelectorAll('details').forEach(d => { d.open = false; }); const e = document.querySelector('#s-stories') || document.querySelector('#s-sources'); scrollTo(0, scrollY + e.getBoundingClientRect().top - 100); return Math.round(e.getBoundingClientRect().top); }); await p.evaluate(() => document.querySelector('#lang').click()); await p.waitForTimeout(250); ok(await p.getAttribute('html', 'lang') === (L ? 'en' : 'ta') && await p.locator('.parts [aria-current]').getAttribute('data-k') === 'tales', `${tag} the language switch stays in the part`); { const y1 = await p.evaluate(() => Math.round((document.querySelector('#s-stories') || document.querySelector('#s-sources')).getBoundingClientRect().top)); ok(Math.abs(y1 - y0) < 60, `${tag} and at the place: ${y0} ${y1}`); }
       await p.context().close();
     };
     await Promise.all([0, 1, 2].map(async () => { while (Q.length) { const [t, w] = Q.shift(); await one(t, w).catch(e => ok(false, `${t.id} ${w} ${e.message.slice(0, 300)}`)); } }));
-    if (share === 1) { // a part keeps its place; pressed again it goes to its top; "back" leaves the guide, however many parts were opened
+    if (share === 1) { // one long page: scrolling alone leads through all three parts, each name leads to its part, "back" leaves the guide
       const p = await mk({ l }); await p.goto(U + '#list'); await p.waitForSelector('#rows .row'); await p.evaluate(() => { location.hash = 'chidambaram'; }); await p.waitForSelector('.parts'); await p.waitForTimeout(100);
-      const Y = () => p.evaluate(() => Math.round(scrollY)), to = async k => { await p.evaluate(k => document.querySelector(`.parts [data-k=${k}]`).click(), k); await p.waitForTimeout(80); }, down = async y => { await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(80); }, top = await p.evaluate(() => Math.round(document.querySelector('.hero').getBoundingClientRect().bottom + scrollY));
-      await down(200); await to('at'); ok(await Y() === 200, 'a part chosen from the top moves nothing'); await down(2500); await to('tales'); ok(Math.abs(await Y() - top) < 3, `a new part opens at its top ${await Y()} ${top}`); await down(top + 600); await to('at'); ok(Math.abs(await Y() - 2500) < 3, `and is found where it was left ${await Y()}`); await to('at'); ok(Math.abs(await Y() - top) < 3, 'pressed again, its top'); const b = await p.evaluate(() => document.querySelector('.parts').getBoundingClientRect().top); ok(Math.abs(b) < 1, 'the parts stay in sight ' + b);
+      const met = []; for (let y = 0, H = await p.evaluate(() => document.documentElement.scrollHeight); y < H; y += 700) { await p.evaluate(y => scrollTo(0, y), y); await p.waitForTimeout(30); const k = await p.locator('.parts [aria-current]').getAttribute('data-k'); if (met.at(-1) !== k) met.push(k); } ok(met.join() === 'before,at,tales', 'scrolled from top to bottom: ' + met);
+      for (const k of ['at', 'tales', 'before']) { await p.click(`.parts [data-k=${k}]`); await p.waitForTimeout(100); const r = await p.evaluate(k => { const n = document.querySelector('.parts').getBoundingClientRect(); return [n.top, document.querySelector(`.part[data-part=${k}]`).getBoundingClientRect().top - n.bottom]; }, k); ok(Math.abs(r[0]) < 1 && Math.abs(r[1]) < 3, `${k} begins under the names, which stay in sight ${r}`); }
       await p.goBack(); await p.waitForSelector('#rows .row', { state: 'visible' }); ok(await p.evaluate(() => location.hash) === '#list', 'one step back leaves the guide'); await p.context().close();
     }
-    if (share === 1) for (const [at, want] of [['2026-12-28T02:00:00Z', L ? 'இப்போது திறந்துள்ளது, நண்பகல் 12 மணி வரை' : 'Open now, until 12 noon'], ['2026-12-28T08:00:00Z', L ? 'இப்போது மூடியுள்ளது, மாலை 5 மணிக்குத் திறக்கும்' : 'Closed now, opens at 5 pm'], ['2026-12-28T12:00:00Z', L ? 'இரவு 10 மணி வரை' : 'Open now, until 10 pm'], ['2026-12-28T17:00:00Z', L ? 'நாளை காலை 6 மணிக்குத் திறக்கும்' : 'Closed now, opens tomorrow at 6 am'], ['2026-12-27T23:00:00Z', L ? 'இப்போது மூடியுள்ளது, காலை 6 மணிக்குத் திறக்கும்' : 'Closed now, opens at 6 am'], ['2026-12-24T02:00:00Z', L ? 'திருவிழா' : 'Festival today']]) {
+    if (share === 1) for (const [at, want] of [['2026-12-28T02:00:00Z', L ? 'கோயில் நேரம்' : 'Temple hours'], ['2026-12-28T12:00:00Z', L ? 'தினமும்' : 'Every day'], ['2026-12-24T02:00:00Z', L ? 'திருவிழா' : 'Festival today']]) {
       const q = await mk({ l, at }); await q.goto(U + '#chidambaram'); await q.waitForSelector('.hero .state'); const t = (await q.locator('.hero .hrs').innerText()).replace(/\u00a0/g, ' '); ok(t.includes(want), `${at} -> ${t}`); await q.context().close();
     }
   }

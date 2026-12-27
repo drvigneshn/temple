@@ -30,7 +30,7 @@ const T2 = JSON.parse(JSON.stringify(T)); (T2.ties[S.id] ??= []).push(M.id); Obj
       const p = await mk({ two: 1, w }); await p.goto(U + '#list'); await p.waitForSelector('#rows .row');
       ok((await p.$$eval('#rows .row:has(.tag)', e => e.map(x => x.dataset.id))).join() === T2.temples.filter(t => t.guide).map(t => t.id).join(), 'the list marks every full guide');
       await go(p, M.id); await p.waitForSelector('.parts'); ok((await p.locator('.why summary').innerText()).trim() === 'From one source, an official one', 'one source, and an official one');
-      const secs = []; for (const k of ['tales', 'at', 'before']) { await p.evaluate(k => document.querySelector(`.parts [data-k=${k}]`).click(), k); secs.push(await p.$$eval('.part:not([hidden]) .sec', e => e.map(a => a.id.slice(2)).join())); } ok(secs.join(' | ') === 'stories,sources | special | glance,when,reach', 'only the sections it has: ' + secs.join(' | '));
+      const secs = []; for (const k of ['tales', 'at', 'before']) { await p.evaluate(k => document.querySelector(`.parts [data-k=${k}]`).click(), k); secs.push(await p.$$eval(`.part[data-part=${k}] .sec`, e => e.map(a => a.id.slice(2)).join())); } ok(secs.join(' | ') === 'stories,sources | special | glance,when,reach', 'only the sections it has: ' + secs.join(' | '));
       ok(await p.locator('#s-secret,#s-walk,.verse,#s-linked,#s-trips,#s-checks,#town,.dot,#act').count() === 0, 'nothing of Chidambaram is drawn');
       ok(await p.locator('.refs li').count() === 2, 'its own sources');
       ok(await p.locator('.rail .me').innerText() === M.m[0] && await p.locator('.rail a[href="#chidambaram"]').count() === 1, 'its own stop on the line');
