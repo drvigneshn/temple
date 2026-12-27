@@ -7,9 +7,10 @@ Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirup
 temple), of Chennai and Kanchipuram, and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani,
 Srikalahasti). The other 6, in the far south and at Perur, are short entries.
 
-This folder is a complete website. It has **nothing to do with Code Blue Companion**: do not bump that app's
-version for changes here, and do not publish this folder on cbc.pediaos.com. That app's offline worker covers the
-whole site and would get in the way. Its proper home is its own repository, as was done for the ER app.
+**Live at https://temple.pediaos.com**, by GitHub Pages from the `main` branch, root folder: a push to `main` goes live.
+`CNAME` holds the address (at Hostinger: CNAME `temple` to `drvigneshn.github.io`), and `.nojekyll` must stay. Every file
+here is public: no passwords or private details. The app began in the folder `kovil/` of `drvigneshn/cbc`. This is its
+home now; do not change that old copy.
 
 Plain HTML, CSS and JavaScript. No build step, no libraries, no accounts, no tracking.
 
