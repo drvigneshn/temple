@@ -1,8 +1,9 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 74 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
-Tiruchirappalli, of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti, Avudaiyarkoil,
+It grows area by area. All 80 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
+Tiruchirappalli, of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
+Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam; Avudaiyarkoil,
 Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirupullani, Devipattinam, the Kothandaramar
 temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari) and the nine Nava Tirupati below Tirunelveli, of Perur by Coimbatore, of Chennai (four)
 and Kanchipuram (five), and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). A new temple may start as
@@ -56,14 +57,16 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   (the four small temples of Chidambaram use `"plan": "chidambaram"`). Leave it out if the map data has no building there.
 - `walk` with a plan is the walk drawn on it. Without one it is a numbered list: use it for the order of worship that
   the temple's custom gives (Vadalur, Melakadambur, Thirunallar, Devipattinam), or for what to look for on the way in
-  (Thiruvalangadu, Srikalahasti, Avudaiyarkoil, Kudumiyanmalai, Thirupullani, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam, Alwarthirunagari). A stop of a drawn walk
+  (Thiruvalangadu, Srikalahasti, Avudaiyarkoil, Kudumiyanmalai, Thirupullani, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam, Alwarthirunagari,
+  Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam). A stop of a drawn walk
   that is no building has no `b`: a hall on the steps of Palani, the garden of Srivilliputhur.
 - `rahas` is one story that changes when a button is pressed: the curtain, or a drawing named in `k` and kept in
   `SCENE` in `index.html` (`seven`, `moon`, `nandi`, `water`, `girl`, `flood`, `sea`, `fire`, `dance`, `steps`, `air`,
   `athi`, `legs`, `leaf`, `doors`, `fruit`, `hills`, `modak`, `parrot`, `rope`, `ragas`, `tail`, `emerald`, `grass`,
-  `tide`, `crown`, `paddy`, `press`, `mango`, `mirror`, `rooster`, `toad`, `mind`, `chosen`, `hut`, `turn`, `thief`, `tamarind`). One in a guide at the most, and only where the temple is known for it. `dance`, `legs` and `emerald`
+  `tide`, `crown`, `paddy`, `press`, `mango`, `mirror`, `rooster`, `toad`, `mind`, `chosen`, `hut`, `turn`, `thief`, `tamarind`,
+  `peahill`, `shout`, `vine`, `venom`). One in a guide at the most, and only where the temple is known for it. `dance`, `legs` and `emerald`
   share the dancer in `SIVA`, `mango` and `rooster` the bird in `COCK`, `press` and `thief` the Vishnu in `VISHNU`, `mind` and `thief` the king in
-  `KNEEL`. Athi Varadar, Rama, that Vishnu and the boy of `tamarind` wear no
+  `KNEEL`. Athi Varadar, Rama, that Vishnu, the boy of `tamarind` and the Ramanuja of `shout` wear no
   mark on the forehead there: the two schools differ on it.
   The drawing of the air shows lamps, not the sanctum, and behind the doors of Azhagar Kovil are steps and lamps, for
   there is no image. The king at the music stone of Kudumiyanmalai is nobody's portrait: the stone does not name him.
@@ -96,9 +99,11 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   a `floor` of its own when it shows the temple with fewer buildings than the plan, and `hill`: outlines of the ground above
   one height after another, the lowest first, taken from the heights that NASA measured (SRTM). A `-plan.json` with `town` and
   no `b` is a town map without a plan of the temple (Thiruvalangadu, Tiruttani, Srikalahasti, Pillaiyarpatti, Avudaiyarkoil,
-  Kudumiyanmalai, Thirupullani, Devipattinam, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam). It can be as wide as an island: that of the Kothandaramar
+  Kudumiyanmalai, Thirupullani, Devipattinam, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam,
+  Kundrakudi, Piranmalai, Thirumayam). It can be as wide as an island: that of the Kothandaramar
   temple is 27 km wide, the sea is one of its `ponds`, and the bar is 5 km. That of Srivaikuntam shows all
-  nine Nava Tirupati and serves the nine guides (`"plan": "srivaikuntam"`).
+  nine Nava Tirupati and serves the nine guides (`"plan": "srivaikuntam"`);
+  that of Kundrakudi serves Vairavanpatti, Thiruppathur and Thirukoshtiyur too.
 - A plan can have a `hill` too, and `ways`: `[["path"|"rail"|"rope", d], ...]`, the other ways up (Palani). The lines of a plan
   wider than 480 m grow with it, and one wider than 700 m has a bar of 200 m. On a plan narrower than 130 m (Kailasanathar,
   Vaikunta Perumal) they shrink, and the bar is 20 m. A `town` without `roads` takes those of the plan.
@@ -175,13 +180,14 @@ A story has `g` legend or history, and `k`: `trad` tradition, `rec` on record, `
 
 ## Still to do
 - The Wikipedia articles, for the guides and for every short entry, were opened and read in full between 24 and 28 December
-  2026. So was every other page the 73 newer guides rest on, except those of the HR&CE Department and the few that a guide
+  2026. So was every other page the 79 newer guides rest on, except those of the HR&CE Department and the few that a guide
   names in its `srcnote`. The guide to Chidambaram itself is older: its other sources were read through web search
   summaries. Open them and correct the texts.
 - Opening hours: the HR&CE Department's site refuses automated visits, so its hours were read through web search. Open
-  each page and compare. Twenty-two temples have no official source yet: thillai-kali, ilamaiyakkinar, thirunaraiyur,
+  each page and compare. Twenty-seven temples have no official source yet: thillai-kali, ilamaiyakkinar, thirunaraiyur,
   melakadambur, srimushnam, sirkazhi, thiruppunkur, keezhaperumpallam, suriyanar, kanjanur, avudaiyarkoil, kudumiyanmalai,
-  devipattinam, kothandaramar, and all the Nava Tirupati but alwarthirunagari.
+  devipattinam, kothandaramar, vairavanpatti, thiruppathur, thirukoshtiyur, piranmalai, thirumayam, and all the
+  Nava Tirupati but alwarthirunagari.
   A call to the temple office settles them.
 - The videos were chosen by title and channel, not watched.
 - The Tamil needs a native reader's proofreading.
@@ -191,13 +197,13 @@ A story has `g` legend or history, and `k`: `trad` tradition, `rec` on record, `
   the first tip there.
 - Perur: the new car should run on 19 March 2027. Ask the temple too whether phones may be carried in again, switched off.
 - Passenger trains came back to the Peralam – Karaikal line in 2026. Ask which of them stop at Thirunallar.
-- Twenty-one temples have no photo in the list. For govindaraja, ilamaiyakkinar, anantheeswaran, thiruvalangadu and
+- Twenty-seven temples have no photo in the list. For govindaraja, ilamaiyakkinar, anantheeswaran, thiruvalangadu and
   kudumiyanmalai no good free one was found; for thirupullani, devipattinam, kothandaramar, kailasanathar, vaikuntaperumal,
-  vadapalani, thiruvanmiyur and the nine Nava Tirupati none could be fetched (see Photos). The owner's own would do.
+  vadapalani, thiruvanmiyur, the nine Nava Tirupati and the six round Pillaiyarpatti none could be fetched (see Photos). The owner's own would do.
 
 ## Next areas, in this order
 Krishnapuram, Tenkasi, Ilanji, Uvari, Thiruvadavur, Thirupunavasal,
-Kundrakudi, Marudamalai, Avinashi, Thirumuruganpoondi, Thirukoshtiyur, Thirumayam, Uppur and Sethukarai are only named in
+Marudamalai, Avinashi, Thirumuruganpoondi, Uppur and Sethukarai are only named in
 trips so far.
 Good temples of Chennai and Kanchipuram that the app does not have yet: Kumarakottam, Ulagalantha Perumal, Thiruvekka;
 Thiruvottiyur, Thirupporur, Thiruvidanthai, Thiruninravur.
