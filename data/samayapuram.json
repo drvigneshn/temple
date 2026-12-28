@@ -23,7 +23,7 @@
 {"t": ["What people bring her", "என்ன கொண்டு வருகிறார்கள்"], "x": ["Raw salt and neem leaves, and little lamps of rice flour.", "கல் உப்பு, வேப்பிலை, மாவிளக்கு."], "r": ["wp"]},
 {"t": ["Phone off, no pictures", "கைபேசி அணைந்தே இருக்கட்டும்"], "x": ["Since October 2026 you may carry your phone in, but switched off. Photographs, videos and selfies are forbidden.", "2026 அக்டோபர் முதல், அணைத்து வைத்த கைபேசியை உள்ளே கொண்டு செல்லலாம். படம், வீடியோ, செல்ஃபி எடுக்கத் தடை."], "r": ["dtp"]}
 ],
-"festlead":["First the flowers, then the great car. On the day of the car alone 700,000 people come.", "முதலில் பூச்சொரிதல், பின் சித்திரைத் தேர். தேர் நாளில் மட்டும் ஏழு இலட்சம் பேர்."],
+"festlead":["First the flowers, then the great car. On the day of the car alone 700,000 people come.", "முதலில் பூச்சொரிதல், பின் சித்திரைத் தேர். தேர் நாளில் மட்டும் ஏழு லட்சம் பேர்."],
 "festr":["dm", "dtf"],
 "year":[
 {"k": ["January – February", "தை"], "v": ["Thai Poosam, eleven days", "தைப்பூசம், பதினொரு நாள்"], "r": ["dm"]},
@@ -31,7 +31,7 @@
 {"k": ["April – May", "சித்திரை"], "v": ["The great car, on the first Tuesday", "முதல் செவ்வாயன்று தேர்"], "r": ["dm"]},
 {"k": ["May", "வைகாசி"], "v": ["Pancha Prakaram, on the first day of the month", "மாதத்தின் முதல் நாள் பஞ்சப் பிராகாரம்"], "r": ["dm"]},
 {"k": ["July – August", "ஆடி"], "v": ["Every Friday, and above all the last", "எல்லா வெள்ளிகளும்; கடைசி வெள்ளி மிகச் சிறப்பு"], "r": ["wt"]},
-{"k": ["Through the year", "ஆண்டு முழுதும்"], "v": ["She rides out in a golden car on both New Year’s Days, at Pongal, on Vijayadasami and at Deepavali.", "இரு புத்தாண்டு நாட்கள், பொங்கல், விஜயதசமி, தீபாவளியன்று தங்க ரதத்தில் வருகிறார்."], "r": ["dm"]}
+{"k": ["Through the year", "ஆண்டு முழுதும்"], "v": ["She rides out in a golden car on both New Year’s Days, at Pongal, on Vijayadasami and at Deepavali.", "இரு புத்தாண்டுகள், பொங்கல், விஜயதசமி, தீபாவளி நாட்களில் தங்க ரதத்தில் வருகிறார்."], "r": ["dm"]}
 ],
 "festnote":["The dates were worked out for this guide from the Tamil calendar. The temple announces the final programme.", "இந்தத் தேதிகள் தமிழ் நாட்காட்டி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
 "srcnote":["{n} sources, in the order they appear. The pages of the HR&CE, Sharmis Passions and India Rail Info were read through web search. Every other page was opened and read on 25 or 26 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். அறநிலையத் துறை, Sharmis Passions, India Rail Info பக்கங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 25, 26-இல் திறந்து படித்தோம்."],
@@ -53,7 +53,7 @@
 {"id": "tale", "n": ["Tied by its stories", "கதையால் இணைந்தவை"], "p": [["srirangam", "Her image set out from there.", "அம்மன் சிலை புறப்பட்ட இடம்.", "9.9"], ["thiruvanaikaval", "Four shrines there were built by the king who had his capital here.", "இங்கே தலைநகர் கொண்ட மன்னர் நான்கு சந்நிதிகள் கட்டிய இடம்.", "9.1"]], "r": ["wt", "wpj", "osm"]}
 ],
 "trips":[
-{"n": ["The goddess, the Lord, the water", "அம்மன், பெருமாள், நீர்த் தலம்"], "km": 12, "mode": "driving", "x": ["One morning, one way. Samayapuram opens at 5:30, and Srirangam opens its doors again at 9. Be at Thiruvanaikaval by 11, for the noon puja.", "ஒரே காலை, ஒரு வழி. சமயபுரம் 5:30-க்குத் திறக்கும்; திருவரங்கத்தில் 9 மணிக்கு மீண்டும் நடை திறக்கும். உச்சிக்கால பூஜைக்கு 11 மணிக்குள் திருவானைக்காவல் சேருங்கள்."], "r": ["hs", "hr", "hj", "osm"], "s": [["samayapuram", 0], ["srirangam", 10], ["thiruvanaikaval", 2]]},
+{"n": ["The goddess, the Lord, the water", "அம்மன், பெருமாள், நீர்த் தலம்"], "km": 12, "mode": "driving", "x": ["One morning, one way. Samayapuram opens at 5:30, and Srirangam opens its doors again at 9. Be at Thiruvanaikaval by 11, for the noon puja.", "ஒரே காலை, ஒரு வழி. சமயபுரம் 5:30-க்குத் திறக்கும்; திருவரங்கத்தில் 9 மணிக்கு மீண்டும் நடை திறக்கும். உச்சிக்காலப் பூஜைக்கு 11 மணிக்குள் திருவானைக்காவல் சேருங்கள்."], "r": ["hs", "hr", "hj", "osm"], "s": [["samayapuram", 0], ["srirangam", 10], ["thiruvanaikaval", 2]]},
 {"n": ["To her mother’s house", "அம்மனின் தாய்வீடு வரை"], "km": 4, "mode": "driving", "x": ["First the granite temple of Bhojeeswarar, then Adi Mariamman, and back.", "முதலில் கருங்கல் போஜீஸ்வரர் கோயில், பின் ஆதி மாரியம்மன்; அங்கிருந்து திரும்பலாம்."], "r": ["osm", "dm"], "s": [["samayapuram", 0], [["Bhojeeswarar temple", "போஜீஸ்வரர் கோயில்", 10.92281, 78.73914], 0.9], [["Adi Mariamman, Kannanur", "ஆதி மாரியம்மன், கண்ணனூர்", 10.92661, 78.74467], 1.4], ["samayapuram", 1.7]]},
 {"n": ["The white rock", "திருவெள்ளறை, வெண்பாறைக் கோயில்"], "km": 21, "mode": "driving", "x": ["Vishnu on a white rock 50 feet high, in a temple built like a fort. In the south of its great court are stone rooms that answer when you call. Outside is a tank shaped like a swastika, made in the year 800.", "50 அடி உயர வெண்பாறை மேல், கோட்டை போல் கட்டிய பெருமாள் கோயில். பெரிய பிராகாரத்தின் தெற்கே குரல் கொடுத்தால் எதிரொலிக்கும் கல் அறைகள். வெளியே, 800-ஆம் ஆண்டில் அமைத்த ஸ்வஸ்திக வடிவக் குளம்."], "r": ["dv", "iv", "osm"], "s": [["samayapuram", 0], [["Pundarikakshan temple, Thiruvellarai", "புண்டரீகாட்சன் கோயில், திருவெள்ளறை", 10.9558, 78.67], 10.5], ["samayapuram", 10.5]]}
 ],

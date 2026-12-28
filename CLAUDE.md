@@ -164,6 +164,9 @@ A story has `g` legend or history, and `k`: `trad` tradition, `rec` on record, `
 - On disputes over who runs a temple, give only what a court ordered and when. Take no side.
 - **Crisp**: one to three short sentences an item. Both languages must carry the same facts.
 - Quote a Tamil text only after checking it against a reliable edition.
+- One Tamil spelling for one word, everywhere but in verses and in titles of other people's pages: சந்நிதி, பூஜை (but பூசாரி),
+  பழனி, வடபழனி, பிராகாரம், ராஜகோபுரம், மகா சிவராத்திரி, குடமுழுக்கு, லட்சுமி, முக்தி, இராமர், இராவணன், இராமேஸ்வரம்,
+  இராசராசர், இராசேந்திரர், இராமானுசர், விஜயநகர, மராட்டியர், அர்த்தசாமம். No doubled letter after மற்ற. ஓர் before a vowel.
 - Timings, trains and dates go stale. Update `checked`, and say in `srcnote` how the sources were read.
 - Follow the temple's own rules on photography. The sanctum and the Rahasyam are never shown, and no recognisable
   person is the subject of a photo.

@@ -2,7 +2,7 @@
 "id":"keezhaperumpallam",
 "checked":"2026-12-25",
 "gate":[11.13501, 79.83555],
-"lead":["Ketu has the head of a snake and the body of a man. In other temples he is one of nine. Here he has a shrine to himself, and folds his hands to Shiva.", "பாம்புத் தலை, மனித உடல்: அவர்தான் கேது. மற்றக் கோயில்களில் ஒன்பது பேரில் ஒருவர். இங்கே அவருக்குத் தனிச் சன்னதி; சிவனை நோக்கிக் கைகூப்பி வணங்குகிறார்."],
+"lead":["Ketu has the head of a snake and the body of a man. In other temples he is one of nine. Here he has a shrine to himself, and folds his hands to Shiva.", "பாம்புத் தலை, மனித உடல்: அவர்தான் கேது. மற்ற கோயில்களில் ஒன்பது பேரில் ஒருவர். இங்கே அவருக்குத் தனிச் சந்நிதி; சிவனை நோக்கிக் கைகூப்பி வணங்குகிறார்."],
 "facts":[
 {"k": ["Main deity", "மூலவர்"], "v": ["Naganathar, Shiva under the snake’s name", "நாகநாதர்; நாகத்தின் பெயர் தாங்கிய சிவன்"], "r": ["dm"]},
 {"k": ["Goddess", "அம்மன்"], "v": ["Soundaranayaki", "சௌந்தரநாயகி"], "r": ["dm"]},
@@ -15,7 +15,7 @@
 ],
 "tips":[
 {"t": ["Share the rice here", "சாதத்தை இங்கேயே பகிருங்கள்"], "x": ["Ketu’s offering is rice with horse gram, salt and pepper, cooked at the temple. Give it out before you leave: it must not be taken home.", "கேதுவின் நிவேதனம் கொள்ளுப்பொடி, உப்பு, மிளகு கலந்த சாதம்; கோயிலிலேயே செய்து தருகிறார்கள். அங்கேயே பகிர்ந்துவிட வேண்டும், வீட்டுக்கு எடுத்துச் செல்லக் கூடாது."], "r": ["dm"]},
-{"t": ["Rahu kalam and Yamagandam", "ராகு காலமும் எமகண்டமும்"], "x": ["Ketu’s special bath and puja are held in these two spells of the day. Saturday, Monday and your own birth star are the favoured days.", "கேதுவுக்குச் சிறப்பு அபிஷேகமும் பூசையும் இந்த நேரங்களில்தான். சனி, திங்கள், உங்கள் ஜன்ம நட்சத்திர நாள் விசேஷம்."], "r": ["dm"]},
+{"t": ["Rahu kalam and Yamagandam", "ராகு காலமும் எமகண்டமும்"], "x": ["Ketu’s special bath and puja are held in these two spells of the day. Saturday, Monday and your own birth star are the favoured days.", "கேதுவுக்குச் சிறப்பு அபிஷேகமும் பூஜையும் இந்த நேரங்களில்தான். சனி, திங்கள், உங்கள் ஜன்ம நட்சத்திர நாள் விசேஷம்."], "r": ["dm"]},
 {"t": ["Shiva first", "முதலில் சிவன்"], "x": ["Those who come because of their horoscope go to Naganathar first, and only then to Ketu, with red oleander and seven lamps.", "ஜாதகத்துக்காக வருபவர்கள் முதலில் நாகநாதரை வணங்குவர். பிறகே கேது; அவருக்குச் செவ்வரளி மலரும் ஏழு தீபமும்."], "r": ["dm"]}
 ],
 "festlead":["Ketu goes out in procession only at the Vasuki festival, and when he changes sign.", "வாசுகி உற்சவத்தின்போதும் கேதுப் பெயர்ச்சியின்போதும் மட்டுமே வீதியுலா வருவார் கேது."],
@@ -29,7 +29,7 @@
 "srcnote":["{n} sources, in the order they appear. Each page was opened and read on 24 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 24 அன்று திறந்து படித்தோம்."],
 "special":[
 {"t": ["Nothing to fear", "பயப்பட வேண்டாம்"], "x": ["Ketu is on a lion seat, his palms joined. He is called the giver of wisdom, and people say that no one need be afraid of him here.", "சிம்ம பீடத்தில், இரு கை கூப்பிய கோலம். ஞானம் தருபவர் என்பர்; இங்கே அவரைக் கண்டு யாரும் பயப்பட வேண்டியதில்லை."], "r": ["dm"]},
-{"t": ["Two Suns", "இரண்டு சூரியன்"], "x": ["There is no group of nine planets here. Near Ketu are Saturn and two Suns: one has his special puja from Thai to Aani, the other from Aadi to Margazhi.", "நவக்கிரகச் சன்னதி இங்கே இல்லை. கேதுவின் அருகே சனியும் இரண்டு சூரியன்களும்: தை முதல் ஆனி வரை ஒருவருக்கு விசேஷ பூசை, ஆடி முதல் மார்கழி வரை மற்றவருக்கு."], "r": ["dm"]},
+{"t": ["Two Suns", "இரண்டு சூரியன்"], "x": ["There is no group of nine planets here. Near Ketu are Saturn and two Suns: one has his special puja from Thai to Aani, the other from Aadi to Margazhi.", "நவக்கிரகச் சந்நிதி இங்கே இல்லை. கேதுவின் அருகே சனியும் இரண்டு சூரியன்களும்: தை முதல் ஆனி வரை ஒருவருக்கு விசேஷ பூஜை, ஆடி முதல் மார்கழி வரை மற்றவருக்கு."], "r": ["dm"]},
 {"t": ["One grain, seven dishes", "ஒரே தானியம், ஏழு உணவு"], "x": ["Seven is Ketu’s number. When he changes sign, horse gram goes into the fire in seven ways: whole, powdered, and as rice, pongal, vadai, payasam and balls.", "கேதுவின் எண் ஏழு. பெயர்ச்சி நாளில் கொள்ளை ஏழு விதமாக ஹோமத்தில் இடுவர்: தானியம், பாயசம், சூரணம், வடை, சாதம், பொங்கல், உருண்டை."], "r": ["dm"]},
 {"t": ["A baby’s first rice", "குழந்தையின் முதல் சோறு"], "x": ["The temple is known for Annaprasanam, the rite in which a baby is given rice for the first time.", "குழந்தைக்கு முதன்முதலில் சோறு ஊட்டும் அன்னப்பிராசனச் சடங்குக்குப் பெயர் பெற்ற கோயில்."], "r": ["wp"]}
 ],
