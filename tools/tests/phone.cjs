@@ -1,7 +1,7 @@
 // Offline, fingers on a phone, and inside a frame. Run by tools/test.cjs
 const { chromium } = require('playwright');
 const U = process.env.KOVIL; const part = process.argv[2];
-const bare = JSON.parse(require('fs').readFileSync(__dirname + '/../../data/temples.json', 'utf8')).temples.find(t => !t.guide); // still a short entry
+const LIST = require('./bare.cjs')(JSON.parse(require('fs').readFileSync(__dirname + '/../../data/temples.json', 'utf8'))), bare = LIST.temples.find(t => !t.guide); // a short entry
 let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
 (async () => {
   const b = await chromium.launch();
@@ -20,7 +20,7 @@ let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FA
     ok(await p.evaluate(() => document.querySelector('.hero img').decode().then(() => true).catch(() => false)), 'photo offline');
     ok(await p.evaluate(() => document.fonts.ready.then(() => document.fonts.check('16px "Baloo Thambi"', 'கோயில்'))), 'Tamil font offline');
     await p.evaluate(() => { location.hash = 'madurai'; }); await p.waitForTimeout(400); ok((await p.locator('#page h1').innerText()).includes('Madurai'), 'another temple offline');
-    await p.evaluate(h => { location.hash = h; }, bare.id); await p.waitForSelector('#pmap .pin').catch(() => 0); ok(await p.locator('#pmap .pin').count() > 3, 'map offline');
+    await p.evaluate(() => { location.hash = 'map'; }); await p.waitForSelector('#smap .pin').catch(() => 0); ok(await p.locator('#smap .pin').count() > 3, 'map offline');
   }
 
   if (part === 'touch') {
@@ -41,7 +41,7 @@ let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FA
     ok(await p.evaluate(() => document.documentElement.scrollHeight - innerHeight) <= 0, 'the map place fits the screen: ' + await p.evaluate(() => document.documentElement.scrollHeight - innerHeight));
     await p.tap('#smap [data-z="0"]'); await p.waitForTimeout(700);
     // beside a list, on a tablet, one finger over the map at full view scrolls the page: up if it can, else down
-    if (bare) { const c2 = await b.newContext({ viewport: { width: 820, height: 1100 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' }); await c2.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort()); const q = await c2.newPage(); await q.goto(U + '#' + bare.id); await q.waitForSelector('#pmap .pin'); await q.locator('#pmap').scrollIntoViewIfNeeded(); await q.waitForTimeout(200); const s2 = await c2.newCDPSession(q), r = await q.evaluate(() => { const r = document.querySelector('#pmap').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, scrollY]; });
+    { const c2 = await b.newContext({ viewport: { width: 820, height: 1100 }, hasTouch: true, isMobile: true, reducedMotion: 'reduce' }); await c2.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort()); await c2.route('**/data/temples.json', r => r.fulfill({ json: LIST })); const q = await c2.newPage(); await q.goto(U + '#' + bare.id); await q.waitForSelector('#pmap .pin'); await q.locator('#pmap').scrollIntoViewIfNeeded(); await q.waitForTimeout(200); const s2 = await c2.newCDPSession(q), r = await q.evaluate(() => { const r = document.querySelector('#pmap').getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2, scrollY]; });
       const t2 = async (type, pts) => { await s2.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], id) => ({ x, y, id })) }); await q.waitForTimeout(20); }; const way = r[2] > 100 ? 1 : -1; await t2('touchStart', [[r[0], r[1]]]); for (let i = 1; i <= 14; i++) await t2('touchMove', [[r[0], r[1] + way * i * 16]]); await t2('touchEnd', []); await q.waitForTimeout(500);
       ok((r[2] - await q.evaluate(() => scrollY)) * way > 80, 'the page scrolls over a map that stands beside a list ' + r[2] + ' -> ' + await q.evaluate(() => scrollY)); await c2.close(); }
     const pt = await p.evaluate(() => { const t = [...document.querySelectorAll('#smap .lbl')].find(e => e.textContent.includes('Rameswaram')).getBoundingClientRect(); return [t.left - 6, t.top + t.height / 2]; });

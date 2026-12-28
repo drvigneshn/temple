@@ -1,5 +1,5 @@
 // Offline copy of the guide. Change the number whenever any file changes, so installed phones pick up the update.
-const CACHE = 'kovil-v1.19.0';
+const CACHE = 'kovil-v1.20.0';
 const FILES = [
   './', 'index.html', 'manifest.webmanifest', 'icon.svg', 'icon-192.png',
   'data/temples.json', 'data/map.json', 'data/chidambaram.json', 'data/govindaraja.json', 'data/thillai-kali.json',
@@ -16,7 +16,7 @@ const FILES = [
   'data/pazhamudircholai.json', 'data/palani.json', 'data/pillaiyarpatti.json', 'data/srivilliputhur.json',
   'data/avudaiyarkoil.json', 'data/kudumiyanmalai.json', 'data/rameswaram.json', 'data/uthirakosamangai.json',
   'data/thirupullani.json', 'data/devipattinam.json', 'data/kothandaramar.json', 'data/nellaiappar.json',
-  'data/courtallam.json', 'data/tiruchendur.json', 'data/suchindram.json', 'data/kanyakumari.json',
+  'data/courtallam.json', 'data/tiruchendur.json', 'data/suchindram.json', 'data/kanyakumari.json', 'data/perur.json',
   'data/chidambaram-plan.json', 'data/srimushnam-plan.json', 'data/vadalur-plan.json', 'data/sirkazhi-plan.json',
   'data/vaitheeswaran-plan.json', 'data/thiruvenkadu-plan.json', 'data/thirukkadaiyur-plan.json',
   'data/thirunallar-plan.json', 'data/gangaikonda-plan.json', 'data/suriyanar-plan.json',
@@ -32,7 +32,7 @@ const FILES = [
   'data/rameswaram-plan.json', 'data/uthirakosamangai-plan.json', 'data/thirupullani-plan.json',
   'data/devipattinam-plan.json', 'data/kothandaramar-plan.json', 'data/nellaiappar-plan.json',
   'data/courtallam-plan.json', 'data/tiruchendur-plan.json', 'data/suchindram-plan.json',
-  'data/kanyakumari-plan.json',
+  'data/kanyakumari-plan.json', 'data/perur-plan.json',
   'fonts/baloo-thambi-la.woff2', 'fonts/baloo-thambi-ta.woff2', 'fonts/tiro-tamil-la.woff2', 'fonts/tiro-tamil-ta.woff2',
   'photos/nataraja.webp', 'photos/g-tank.webp', 'photos/g-night.webp', 'photos/g-roof.webp', 'photos/g-dancers.webp',
   'photos/g-mangrove.webp', 'photos/g-north.webp', 'photos/g-morning.webp', 'photos/g-elephant.webp',

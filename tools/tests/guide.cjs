@@ -2,7 +2,7 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 const U = process.env.KOVIL, D = __dirname + '/../../data/';
-const T = JSON.parse(fs.readFileSync(D + 'temples.json', 'utf8'));
+const T = JSON.parse(fs.readFileSync(D + 'temples.json', 'utf8')), B = require('./bare.cjs')(T); // B has at least one short entry
 const part = process.argv[2], [share, of] = (process.argv[3] || '1/1').split('/').map(Number); // guide-en 1/2: every other guide page
 let bad = 0, n = 0;
 const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
@@ -11,6 +11,7 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
   const mk = async (o = {}) => {
     const c = await b.newContext({ viewport: { width: o.w || 390, height: o.h || 844 }, reducedMotion: o.motion ? 'no-preference' : 'reduce', timezoneId: o.tz || 'America/New_York', hasTouch: !!o.touch });
     await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
+    if (o.short) await c.route('**/data/temples.json', r => r.fulfill({ json: B }));
     const p = await c.newPage(); p.setDefaultTimeout(4000);
     p.on('pageerror', e => ok(false, 'page error ' + e.message));
     p.on('console', m => { if (m.type() === 'error') ok(false, 'console ' + m.text()); });
@@ -94,9 +95,9 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
 
   if (part.startsWith('pages')) {
     const l = part.slice(-2);
-    const p = await mk({ w: 360, h: 740, l });
+    const p = await mk({ w: 360, h: 740, l, short: 1 });
     await p.goto(U + '#list'); await p.waitForSelector('#rows .row');
-    for (const t of T.temples) {
+    for (const t of B.temples) {
       if (t.guide) continue;
       await p.evaluate(h => { location.hash = h; }, t.id);
       await p.waitForFunction(x => document.querySelector('#page h1')?.textContent.replace('\u00a0', ' ') === x, l === 'ta' ? t.n[1] : t.n[0], { timeout: 4000 }).catch(() => ok(false, t.id + ' did not open'));
@@ -109,7 +110,7 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
     for (const u of ['today', 'map', 'list']) { await p.evaluate(u => { location.hash = u; }, u); await p.waitForTimeout(350); const o = await over(p); ok(!o.length, u + ' overflow ' + o); }
     // the narrowest phones: long Tamil names must wrap, not run off the side
     await p.setViewportSize({ width: 320, height: 640 });
-    for (const h of ['today', 'map', 'list', 'chidambaram', ...T.temples.filter(t => !t.guide).sort((a, b) => Math.max(...b.n[1].split(' ').map(x => x.length)) - Math.max(...a.n[1].split(' ').map(x => x.length))).slice(0, 5).map(t => t.id)]) {
+    for (const h of ['today', 'map', 'list', 'chidambaram', ...B.temples.filter(t => !t.guide).sort((a, b) => Math.max(...b.n[1].split(' ').map(x => x.length)) - Math.max(...a.n[1].split(' ').map(x => x.length))).slice(0, 5).map(t => t.id)]) {
       await p.evaluate(h => { location.hash = h; }, h); await p.waitForTimeout(350);
       const x = await p.evaluate(() => document.querySelector('#main').scrollWidth - innerWidth); ok(x <= 0, `${h} is ${x} px too wide at 320`);
     }

@@ -1,11 +1,12 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. 60 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
+It grows area by area. All 61 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
 Tiruchirappalli, of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti, Avudaiyarkoil,
 Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirupullani, Devipattinam, the Kothandaramar
-temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari), of Chennai and Kanchipuram,
-and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). Perur alone is a short entry.
+temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari), of Perur by Coimbatore, of Chennai and
+Kanchipuram, and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). A new temple may start as
+a short entry: `tools/tests/bare.cjs` keeps that page tested.
 
 **Live at https://temple.pediaos.com**, by GitHub Pages from the `main` branch, root folder: a push to `main` goes live.
 `CNAME` holds the address (at Hostinger: CNAME `temple` to `drvigneshn.github.io`), and `.nojekyll` must stay. Every file
@@ -55,12 +56,12 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   (the four small temples of Chidambaram use `"plan": "chidambaram"`). Leave it out if the map data has no building there.
 - `walk` with a plan is the walk drawn on it. Without one it is a numbered list: use it for the order of worship that
   the temple's custom gives (Vadalur, Melakadambur, Thirunallar, Devipattinam), or for what to look for on the way in
-  (Thiruvalangadu, Srikalahasti, Avudaiyarkoil, Kudumiyanmalai, Thirupullani, Kothandaramar, the five of the far south). A stop of a drawn walk
+  (Thiruvalangadu, Srikalahasti, Avudaiyarkoil, Kudumiyanmalai, Thirupullani, Kothandaramar, the five of the far south, Perur). A stop of a drawn walk
   that is no building has no `b`: a hall on the steps of Palani, the garden of Srivilliputhur.
 - `rahas` is one story that changes when a button is pressed: the curtain, or a drawing named in `k` and kept in
   `SCENE` in `index.html` (`seven`, `moon`, `nandi`, `water`, `girl`, `flood`, `sea`, `fire`, `dance`, `steps`, `air`,
   `athi`, `legs`, `leaf`, `doors`, `fruit`, `hills`, `modak`, `parrot`, `rope`, `ragas`, `tail`, `emerald`, `grass`,
-  `tide`, `crown`, `paddy`, `press`, `mango`, `mirror`, `rooster`). One in a guide at the most, and only where the temple is known for it. `dance`, `legs` and `emerald`
+  `tide`, `crown`, `paddy`, `press`, `mango`, `mirror`, `rooster`, `toad`). One in a guide at the most, and only where the temple is known for it. `dance`, `legs` and `emerald`
   share the dancer in `SIVA`, `mango` and `rooster` the bird in `COCK`. Athi Varadar, Rama and the Vishnu of `press` wear no
   mark on the forehead there: the two schools differ on it.
   The drawing of the air shows lamps, not the sanctum, and behind the doors of Azhagar Kovil are steps and lamps, for
@@ -94,7 +95,7 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   a `floor` of its own when it shows the temple with fewer buildings than the plan, and `hill`: outlines of the ground above
   one height after another, the lowest first, taken from the heights that NASA measured (SRTM). A `-plan.json` with `town` and
   no `b` is a town map without a plan of the temple (Thiruvalangadu, Tiruttani, Srikalahasti, Pillaiyarpatti, Avudaiyarkoil,
-  Kudumiyanmalai, Thirupullani, Devipattinam, Kothandaramar, the five of the far south). It can be as wide as an island: that of the Kothandaramar
+  Kudumiyanmalai, Thirupullani, Devipattinam, Kothandaramar, the five of the far south, Perur). It can be as wide as an island: that of the Kothandaramar
   temple is 27 km wide, the sea is one of its `ponds`, and the bar is 5 km.
 - A plan can have a `hill` too, and `ways`: `[["path"|"rail"|"rope", d], ...]`, the other ways up (Palani). The lines of a plan
   wider than 480 m grow with it, and one wider than 700 m has a bar of 200 m. A `town` without `roads` takes those of the plan.
@@ -167,8 +168,8 @@ A story has `g` legend or history, and `k`: `trad` tradition, `rec` on record, `
   person is the subject of a photo.
 
 ## Still to do
-- The Wikipedia articles, for the guides and for every short entry, were opened and read in full between 24 and 27 December
-  2026. So was every other page the 59 newer guides rest on, except those of the HR&CE Department and the few that a guide
+- The Wikipedia articles, for the guides and for every short entry, were opened and read in full between 24 and 28 December
+  2026. So was every other page the 60 newer guides rest on, except those of the HR&CE Department and the few that a guide
   names in its `srcnote`. The guide to Chidambaram itself is older: its other sources were read through web search
   summaries. Open them and correct the texts.
 - Opening hours: the HR&CE Department's site refuses automated visits, so its hours were read through web search. Open
@@ -182,14 +183,16 @@ A story has `g` legend or history, and `k`: `trad` tradition, `rec` on record, `
   dates when they are announced.
 - The Chitra Sabha of Courtallam was shut for repairs in the reports of 2026. Look for word that it has opened, then change
   the first tip there.
+- Perur: the new car should run on 19 March 2027. Ask the temple too whether phones may be carried in again, switched off.
 - Passenger trains came back to the Peralam – Karaikal line in 2026. Ask which of them stop at Thirunallar.
 - Eight temples have no photo in the list. For govindaraja, ilamaiyakkinar, anantheeswaran, thiruvalangadu and
   kudumiyanmalai no good free one was found; for thirupullani, devipattinam and kothandaramar none could be fetched (see
   Photos). The owner's own would do.
 
 ## Next areas, in this order
-Perur by Coimbatore. Krishnapuram, Srivaikuntam and the other eight of the Nava Tirupati, Tenkasi, Ilanji, Uvari, Thiruvadavur,
-Thirupunavasal, Kundrakudi, Thirukoshtiyur, Thirumayam, Uppur and Sethukarai are only named in trips so far.
+Krishnapuram, Srivaikuntam and the other eight of the Nava Tirupati, Tenkasi, Ilanji, Uvari, Thiruvadavur, Thirupunavasal,
+Kundrakudi, Marudamalai, Avinashi, Thirumuruganpoondi, Thirukoshtiyur, Thirumayam, Uppur and Sethukarai are only named in
+trips so far.
 Good temples of Chennai and Kanchipuram that the app does not have yet: Kailasanathar, Vaikunta Perumal, Kumarakottam,
 Ulagalantha Perumal; Vadapalani, Marundeeswarar at Thiruvanmiyur, Thiruvottiyur.
 

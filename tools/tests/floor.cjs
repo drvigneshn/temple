@@ -1,8 +1,8 @@
 // What must hold on every page: nothing jumps while loading, text can be doubled, the focus is never lost, and every state has a way on. Run by tools/test.cjs
 const { chromium } = require('playwright');
 const fs = require('fs');
-const U = process.env.KOVIL, part = process.argv[2], T = JSON.parse(fs.readFileSync(__dirname + '/../../data/temples.json', 'utf8')), G = JSON.parse(fs.readFileSync(__dirname + '/../../data/chidambaram.json', 'utf8'));
-// a temple that is still a short entry, in a circuit drawn as one line; none is left once every temple has its guide
+const U = process.env.KOVIL, part = process.argv[2], T = require('./bare.cjs')(JSON.parse(fs.readFileSync(__dirname + '/../../data/temples.json', 'utf8'))), G = JSON.parse(fs.readFileSync(__dirname + '/../../data/chidambaram.json', 'utf8'));
+// a temple that is still a short entry, in a circuit drawn as one line, if there is one
 const bare = T.temples.filter(t => !t.guide).map(t => t.id), RING = T.circuits.find(c => c.path?.length > 1 && c.st.some(s => bare.includes(s[0]))), SHORT = RING?.st.map(s => s[0]).find(i => bare.includes(i));
 let bad = 0, n = 0;
 const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
@@ -11,7 +11,8 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
   const mk = async (o = {}) => {
     const c = await b.newContext({ viewport: { width: o.w || 390, height: o.h || 844 }, reducedMotion: 'reduce', hasTouch: !!o.touch });
     await c.route(/^https?:\/\/(?!127\.0\.0\.1)/, r => r.abort());
-    if (o.slow) await c.route(/\/(data|fonts|photos)\//, async r => { await new Promise(f => setTimeout(f, o.slow)); r.continue().catch(() => {}); });
+    await c.route('**/data/temples.json', r => r.fulfill({ json: T }).catch(() => {}));
+    if (o.slow) await c.route(/\/(data|fonts|photos)\//, async r => { await new Promise(f => setTimeout(f, o.slow)); r.fallback().catch(() => {}); });
     const p = await c.newPage(); p.setDefaultTimeout(5000); p.on('pageerror', e => ok(false, 'page error ' + e.message));
     await p.addInitScript(l => localStorage.setItem('kt-lang', l), o.l || 'en'); await p.addInitScript(require('./book.cjs')); if (o.init) await p.addInitScript(o.init); return p;
   };
