@@ -1160,9 +1160,9 @@ const PART={
   <h3 class="up">${w('gm')}</h3><div class="btns"><a class="btn" href="${esc(gmap(gate))}"${OUT}>${w('car')}</a><a class="btn line" href="${esc(gmap(gate,'transit'))}"${OUT}>${w('transit')}</a><a class="btn line" href="${esc(gmap(gate,'walking'))}"${OUT}>${w('foot')}</a></div>`,
  trips:(t,G)=>`<h2>${w('trips')}</h2><div class="trips scroll">${G.trips.map(r=>trip(t,r)).join('')}</div>`,
  acts:(t,G)=>`<div class="h"><h2>${X(G.acts.t)}</h2><p>${cite(G.acts.x,G.acts.r)}</p></div>
-  <div class="pic${G.photo.stone?' lit':''}"><img src="${esc(G.photo.src)}" width="${G.photo.w}" height="${G.photo.h}" alt="${X(G.photo.alt)}">${G.acts.p.map((p,i)=>`<button class="dot" type="button" data-a="${i}" style="left:${p.at[0]}%;top:${p.at[1]}%" aria-label="${X(p.n)}: ${X(p.a)}"><i></i></button>`).join('')}</div>
+  <div class="pic${aPic(G).stone?' lit':''}"><img src="${esc(aPic(G).src)}" width="${aPic(G).w}" height="${aPic(G).h}" alt="${X(aPic(G).alt)}">${G.acts.p.map((p,i)=>`<button class="dot" type="button" data-a="${i}" style="left:${p.at[0]}%;top:${p.at[1]}%" aria-label="${X(p.n)}: ${X(p.a)}"><i></i></button>`).join('')}</div>
   <div class="a"><div class="chips">${G.acts.p.map((p,i)=>`<button class="chip" type="button" data-a="${i}">${X(p.a)}</button>`).join('')}</div>
-  <div class="act" id="act" aria-live="polite"></div><p class="cap">${cite(G.photo.cap,G.photo.r)}</p></div>`,
+  <div class="act" id="act" aria-live="polite"></div><p class="cap">${cite(aPic(G).cap,aPic(G).r)}</p></div>`,
  special:(t,G)=>`<h2>${w('special')}</h2>${blocks(G.special)}`,
  secret:(t,G)=>`<div class="two"><div><h2>${X(G.rahas.t)}</h2><p>${cite(G.rahas.x,G.rahas.r)}</p>
   <div class="btns"><button class="btn" type="button" id="cu" aria-pressed="false">${X(G.rahas.b)}</button></div><p class="small note">${X(G.rahas.n)}</p></div>
@@ -1180,13 +1180,14 @@ const PART={
   ${G.more.length?`<h3 class="up">${w('more')}</h3>${media(G.more)}`:''}`}
 };
 // what a section needs once it is on the page
+const aPic=G=>G.acts?.pic||G.photo;
 const START={acts,secret:theCurtain,walk:()=>GUIDE.walk.path&&theWalk(),linked:theLinks,reach:t=>PLAN?.town&&theTown(t)};
-function fullPage(t,sec){const G=GUIDE,face=G.photo||t.img,pic=G.acts?`<img src="${esc(G.photo.src)}" width="${G.photo.w}" height="${G.photo.h}" alt="${X(G.photo.alt)}"${G.photo.y?` style="--y:${G.photo.y}%"`:''}>`:face?shot(face,1):'<div class="map" id="pmap"></div>';NUM={};
+function fullPage(t,sec){const G=GUIDE,face=G.photo||t.img,own=G.photo&&G.acts&&!G.acts.pic,pic=own?`<img src="${esc(G.photo.src)}" width="${G.photo.w}" height="${G.photo.h}" alt="${X(G.photo.alt)}"${G.photo.y?` style="--y:${G.photo.y}%"`:''}>`:face?shot(face,1):'<div class="map" id="pmap"></div>';NUM={};
  // the numbers follow the order in which the sources first appear, part after part
  const R=G.reach,r=A=>(A||[]).map(f=>f.r);
- [...r(G.facts),G.pujar,...r(G.tips),G.festr,...r(ahead(t)),...r(G.year),R.rail.r,R.rail.tr,R.bus?.r,R.car.r,R.air?.r,...r(G.trips),G.walk?.r,...r(G.walk?.s),...r(G.special),G.acts?.r,G.photo?.r,G.rahas?.r,G.verse?.r,...r(G.stories),...r(G.links),...r(G.checks)].forEach(number);
+ [...r(G.facts),G.pujar,...r(G.tips),G.festr,...r(ahead(t)),...r(G.year),R.rail.r,R.rail.tr,R.bus?.r,R.car.r,R.air?.r,...r(G.trips),G.walk?.r,...r(G.walk?.s),...r(G.special),G.acts?.r,aPic(G)?.r,G.rahas?.r,G.verse?.r,...r(G.stories),...r(G.links),...r(G.checks)].forEach(number);
  document.title=x(t.n)+' | Kovil Thunai';actBar(t,G.gate);
- $('#page').innerHTML=`<div class="hero gold${G.photo?.stone?' rock':G.acts?' cut':''}"><div class="view">${pic}</div>
+ $('#page').innerHTML=`<div class="hero gold${G.photo?.stone?' rock':own?' cut':''}"><div class="view">${pic}</div>
   <div class="txt">${backTo()}${nameOf(t)}<p class="alt">${other(t.n)}</p>
    <div class="hrs">${hrsLine(t)}${festNow(t)||''}${beenHere(t)}</div>${under(t,G.gate)}<p class="lead">${X(G.lead)}</p></div></div>
  <nav class="secnav" aria-label="${esc(x(t.n))}"><div class="parts">${Object.keys(PARTS).map(k=>`<a href="#${t.id}-${k}" data-k="${k}">${w(k)}</a>`).join('')}</div><div class="jump scroll"></div></nav>
@@ -1196,21 +1197,21 @@ function fullPage(t,sec){const G=GUIDE,face=G.photo||t.img,pic=G.acts?`<img src=
  if(!face)nearMap(t);Object.keys(PARTS).forEach(k=>part(t,k));spy(t);edges($('#page'));keepPhotos(G)}
 const jumps=(t,k)=>{const S=inPart(k);return S.length>2?S.filter(s=>s!=='verse').map(s=>`<a class="chip" href="#${t.id}-${s}" data-s="${s}">${X(s==='acts'?GUIDE.acts.t:GUIDE[HAS[s]]?.nav||NAV[s]||W[s])}</a>`).join(''):''};
 function part(t,k){let n=0;const S=inPart(k),j=jumps(t,k);
- $(`.part[data-part=${k}]`).innerHTML=(k==='before'?'':`<p class="pt">${w(k)}</p>`)+(j?`<div class="jump scroll">${j}</div>`:'')+S.map(s=>{const g=GUIDE.photo?.stone&&{acts:'dark read',secret:'gold'}[s]||GROUND[s];n=g?0:n+1;return`<section class="sec ${g||(n%2?'':'tint')}" id="s-${s}"><div class="wrap">${PART[s](t,GUIDE)}</div></section>`}).join('');S.forEach(s=>START[s]?.(t))}
+ $(`.part[data-part=${k}]`).innerHTML=(k==='before'?'':`<p class="pt">${w(k)}</p>`)+(j?`<div class="jump scroll">${j}</div>`:'')+S.map(s=>{const g=aPic(GUIDE)?.stone&&{acts:'dark read',secret:'gold'}[s]||GROUND[s];n=g?0:n+1;return`<section class="sec ${g||(n%2?'':'tint')}" id="s-${s}"><div class="wrap">${PART[s](t,GUIDE)}</div></section>`}).join('');S.forEach(s=>START[s]?.(t))}
 // the beginning of a part, under the names of the parts, which stay
 const barH=()=>(wide.matches?$('.secnav'):$('.parts')).offsetHeight;
 const toPart=(k,quick)=>scrollTo({top:Math.round(scrollY+$(`.part[data-part=${k}]`).getBoundingClientRect().top-barH()),behavior:quick||still.matches?'auto':'smooth'});
 
-// The carving of Thirumayam: slopes, height and shade lie in the four quarters of `stone` (made by tools/relief), and the lamp is worked out here. Without WebGL the still picture stays.
-const STONE=`precision highp float;uniform sampler2D t;uniform vec2 l,s;uniform float f;varying vec2 v;
+// The carvings: slopes, height and shade lie in the four quarters of `stone` (made by tools/relief), `deep` is the lowest point, the range and the size of the drawing, and the lamp is worked out here. Without WebGL the still picture stays.
+const STONE=`precision highp float;uniform sampler2D t;uniform vec2 l,s;uniform float f;uniform vec4 d;varying vec2 v;
 vec4 c(vec2 p,vec2 o){return texture2D(t,(clamp(p,vec2(.002),vec2(.998))+o)*.5);}
-float h(vec2 p){return c(p,vec2(0.,1.)).r*117.2-13.4;}
-void main(){vec2 p=v;float z=h(p),a=c(p,vec2(1.,1.)).r*1.5;vec2 g=vec2(c(p,vec2(0.)).r,c(p,vec2(1.,0.)).r)*2.-1.;vec3 n=vec3(g,sqrt(max(.02,1.-dot(g,g)))),L=vec3((l-p)*vec2(1200.,900.),165.-z);
+float h(vec2 p){return c(p,vec2(0.,1.)).r*d.y+d.x;}
+void main(){vec2 p=v;float z=h(p),a=c(p,vec2(1.,1.)).r*1.5;vec2 g=vec2(c(p,vec2(0.)).r,c(p,vec2(1.,0.)).r)*2.-1.;vec3 n=vec3(g,sqrt(max(.02,1.-dot(g,g)))),L=vec3((l-p)*d.zw,d.x+d.y+62.-z);
 float D=length(L);L/=D;float w=1.,j=fract(sin(dot(gl_FragCoord.xy,vec2(12.9898,78.233)))*43758.5453);
-for(int i=0;i<18;i++){float d=(float(i)+.4+j)*4.6;w=min(w,clamp(1.-(h(p+L.xy*d/vec2(1200.,900.))-z-L.z*d)/(3.+d*.14),0.,1.));}
+for(int i=0;i<18;i++){float e=(float(i)+.4+j)*4.6;w=min(w,clamp(1.-(h(p+L.xy*e/d.zw)-z-L.z*e)/(3.+e*.14),0.,1.));}
 vec3 k=vec3(1.,.53,.2),H=normalize(L+vec3(0.,0.,1.));float q=1./(1.+D*D/57600.)*f;
 vec3 I=k*(max(dot(n,L),0.)*w*q*2.9*a+pow(max(dot(n,H),0.),22.)*w*q*.3)+a*vec3(.028,.025,.036)*(.4+.6*n.z);
-vec2 e=(p-l)*vec2(1200.,900.);e.y+=6.;float b=exp(-dot(e,e)/900.);float m=smoothstep(1.,.3,length(vec2(e.x/(6.+min(e.y,0.)*.22),e.y/(e.y<0.?20.:7.))));
+vec2 e=(p-l)*d.zw;e.y+=6.;float b=exp(-dot(e,e)/900.);float m=smoothstep(1.,.3,length(vec2(e.x/(6.+min(e.y,0.)*.22),e.y/(e.y<0.?20.:7.))));
 I+=k*b*.5*f+vec3(1.,.8,.42)*m*2.2*s.x;gl_FragColor=vec4(pow(1.-exp(-I*1.1),vec3(1./1.75)),1.);}`;
 function lamp(box,P,hand){const c=document.createElement('canvas'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;c.className='lamp';c.setAttribute('aria-hidden','true');const g=c.getContext('webgl',{alpha:false,antialias:false});if(!g)return;
  const im=new Image;let at=[.47,.43],to=[...at],free=true,seen=false,run=0,last=0,ok=false;if(P.y)c.style.setProperty('--y',P.y+'%');
@@ -1218,15 +1219,15 @@ function lamp(box,P,hand){const c=document.createElement('canvas'),still=matchMe
    if(now-last>30||still){last=now;if(free&&!still)to=[.5+.36*Math.sin(now/3400),.42+.16*Math.sin(now/2300)];const e=still?1:free?.05:.16;at=at.map((v,i)=>v+(to[i]-v)*e);
     g.uniform2f(U[0],...at);g.uniform1f(U[1],still?1:1+.05*Math.sin(now/90)*Math.sin(now/237)+.03*Math.sin(now/410));g.uniform2f(U[2],hand?1:.55,0);g.drawArrays(g.TRIANGLES,0,3);c.classList.add('on')}
    if(!still)wake()},wake=()=>{run||=requestAnimationFrame(paint)};
- im.onload=()=>{const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);g.attachShader(pr,o)},pr=g.createProgram();sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,1.-a.y);gl_Position=vec4(a*2.-1.,0.,1.);}');sh(g.FRAGMENT_SHADER,STONE);g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS)||g.getParameter(g.MAX_TEXTURE_SIZE)<2000)return;
+ im.onload=()=>{const sh=(k,s)=>{const o=g.createShader(k);g.shaderSource(o,s);g.compileShader(o);g.attachShader(pr,o)},pr=g.createProgram();sh(g.VERTEX_SHADER,'attribute vec2 a;varying vec2 v;void main(){v=vec2(a.x,1.-a.y);gl_Position=vec4(a*2.-1.,0.,1.);}');sh(g.FRAGMENT_SHADER,STONE);g.linkProgram(pr);if(!g.getProgramParameter(pr,g.LINK_STATUS)||g.getParameter(g.MAX_TEXTURE_SIZE)<Math.max(im.width,im.height))return;
   g.useProgram(pr);g.bindBuffer(g.ARRAY_BUFFER,g.createBuffer());g.bufferData(g.ARRAY_BUFFER,new Float32Array([0,0,2,0,0,2]),g.STATIC_DRAW);const a=g.getAttribLocation(pr,'a');g.enableVertexAttribArray(a);g.vertexAttribPointer(a,2,g.FLOAT,false,0,0);
   g.pixelStorei(g.UNPACK_COLORSPACE_CONVERSION_WEBGL,g.NONE);g.bindTexture(g.TEXTURE_2D,g.createTexture());g.texImage2D(g.TEXTURE_2D,0,g.LUMINANCE,g.LUMINANCE,g.UNSIGNED_BYTE,im);for(const[k,v]of[[g.TEXTURE_WRAP_S,g.CLAMP_TO_EDGE],[g.TEXTURE_WRAP_T,g.CLAMP_TO_EDGE],[g.TEXTURE_MIN_FILTER,g.LINEAR],[g.TEXTURE_MAG_FILTER,g.LINEAR]])g.texParameteri(g.TEXTURE_2D,k,v);
-  const W=Math.min(1000,Math.round(box.clientWidth*Math.min(2,devicePixelRatio||1)))||800;c.width=W;c.height=Math.round(W*P.h/P.w);g.viewport(0,0,c.width,c.height);U.push(g.getUniformLocation(pr,'l'),g.getUniformLocation(pr,'f'),g.getUniformLocation(pr,'s'));ok=true;wake()};im.src=P.stone;
+  const W=Math.min(1000,Math.round(box.clientWidth*Math.min(2,devicePixelRatio||1)))||800;c.width=W;c.height=Math.round(W*P.h/P.w);g.viewport(0,0,c.width,c.height);g.uniform4f(g.getUniformLocation(pr,'d'),...P.deep);U.push(g.getUniformLocation(pr,'l'),g.getUniformLocation(pr,'f'),g.getUniformLocation(pr,'s'));ok=true;wake()};im.src=P.stone;
  box.querySelector('img').after(c);new IntersectionObserver(e=>{seen=e.pop().isIntersecting;if(seen)wake()}).observe(box);document.addEventListener('visibilitychange',wake);
  const move=(x,y)=>{free=false;to=[Math.min(.98,Math.max(.02,x)),Math.min(.98,Math.max(.03,y))];wake()};
  if(hand)for(const k of['pointermove','pointerdown'])box.addEventListener(k,e=>{const b=box.getBoundingClientRect();move((e.clientX-b.left)/b.width,(e.clientY-b.top)/b.height-(e.pointerType==='touch'?.09:0))});
  return p=>move(p[0]/100,p[1]/100)}
-function acts(){const P=GUIDE.acts.p,set=i=>{$$('#page [data-a]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.a===i));$('#act').innerHTML=`<h3>${X(P[i].a)}: ${X(P[i].n)}</h3><p>${X(P[i].x)}</p>`;go?.(P[i].at)},go=GUIDE.photo.stone&&lamp($('#s-acts .pic'),GUIDE.photo,1);$('#s-acts').onclick=e=>{const b=e.target.closest('[data-a]');b&&set(+b.dataset.a)};set(0)}
+function acts(){const P=GUIDE.acts.p,set=i=>{$$('#page [data-a]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.a===i));$('#act').innerHTML=`<h3>${X(P[i].a)}: ${X(P[i].n)}</h3><p>${X(P[i].x)}</p>`;go?.(P[i].at)},go=aPic(GUIDE).stone&&lamp($('#s-acts .pic'),aPic(GUIDE),1);$('#s-acts').onclick=e=>{const b=e.target.closest('[data-a]');b&&set(+b.dataset.a)};set(0)}
 function curtain(){const leaf=(a,b,r)=>`<g transform="translate(${a} ${b}) rotate(${r}) scale(.62)"><ellipse rx="3.800" ry="9" cy="9"/><ellipse rx="3.400" ry="8" transform="rotate(62) translate(0 8)"/><ellipse rx="3.400" ry="8" transform="rotate(-62) translate(0 8)"/></g>`;let v='';
  for(let i=0;i<8;i++){const a=109+i*26,n=12-Math.abs(i-3.500)*1.200|0;v+=`<path d="M${a} 60V${64+n*14}" stroke="#d99a08" stroke-width="1.200"/>`;for(let j=0;j<n;j++)v+=leaf(a,64+j*14,(j%2?1:-1)*24)}
  const fold=(s,c,d)=>Array.from({length:7},(_,i)=>`<rect x="${s+i*15.500}" y="56" width="16" height="206" fill="${i%2?c:d}"/>`).join('');
