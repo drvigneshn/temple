@@ -57,7 +57,7 @@
 ],
 "links":[
 {"id": "padai", "n": ["Six houses of Murugan", "அறுபடை வீடு"], "c": "padai"},
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pazhamudircholai", "Avvai went to fetch him home. On the way a boy in a jamun tree teased her.", "அவரைத் தேடிப் போன ஔவையை நாவல் மரத்துச் சிறுவன் ஒருவன் சீண்டினான்.", ""], ["tiruvannamalai", "Where Arunagirinathar left his body and became the parrot on the staff.", "அருணகிரிநாதர் உடலை விட்டுக் கிளியான ஊர்.", ""], ["pillaiyarpatti", "The elder brother, who got the fruit.", "பழம் பெற்ற அண்ணன்.", ""]], "r": ["dm", "tb"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pazhamudircholai", "Avvai went to fetch him home. On the way a boy in a jamun tree teased her.", "அவரைத் தேடிப் போன ஔவையை நாவல் மரத்துச் சிறுவன் ஒருவன் சீண்டினான்.", ""], ["tiruvannamalai", "Where Arunagirinathar left his body and became the parrot on the staff.", "அருணகிரிநாதர் உடலை விட்டுக் கிளியான ஊர்.", ""], ["pillaiyarpatti", "The elder brother, who got the fruit.", "பழம் பெற்ற அண்ணன்.", ""], ["vadapalani", "The northern Palani, begun with a picture bought at the foot of this hill.", "இங்கே மலையடிவாரத்தில் கிடைத்த ஒரு படத்தில் தொடங்கிய வடபழநி.", ""]], "r": ["dm", "tb", "va"]},
 {"id": "near", "n": ["Nearest", "அருகே"], "p": [["perur", "Shiva’s dance in the Kongu country.", "கொங்கு நாட்டில் சிவனின் நடனம்.", "104"], ["madurai", "Meenakshi’s city.", "மீனாட்சியின் நகரம்.", "110"], ["thiruparankundram", "The first of his six homes.", "முதல் படைவீடு.", "111"]], "r": ["osm"]}
 ],
 "trips":[
@@ -70,6 +70,7 @@
 {"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/பழனி_தண்டாயுதபாணி_சுவாமி_கோயில்"}
 ],
 "refs":{
+"va": ["Vadapalani Andavar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vadapalani_Andavar_Temple", "ency"],
 "dm": ["Dandayudhapani Temple and Avinankudi, Palani, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=18", "press"],
 "wp": ["Dhandayuthapani Swamy Temple, Wikipedia", "https://en.wikipedia.org/wiki/Dhandayuthapani_Swamy_Temple", "ency"],
 "wt": ["Dandayudhapani Temple, Palani, Tamil Wikipedia", "https://ta.wikipedia.org/wiki/பழனி_தண்டாயுதபாணி_சுவாமி_கோயில்", "ency"],

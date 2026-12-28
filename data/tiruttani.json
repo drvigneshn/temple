@@ -60,7 +60,7 @@
 ],
 "links":[
 {"id": "padai", "n": ["Six houses of Murugan", "அறுபடை வீடு"], "c": "padai"},
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["swamimalai", "There Murugan taught his father the meaning of Om. The book of Tiruttani says it was here, and that Shiva laughed aloud for joy.", "ஓம் என்பதன் பொருளைத் தந்தைக்குச் சொன்ன தலம். அது இங்கேதான் என்கிறது திருத்தணிகைப் புராணம்; கேட்ட சிவன் மகிழ்ந்து ஆர்ப்பரித்தாராம்.", ""], ["tiruvannamalai", "Arunagirinathar came from there, and came late. ‘What wrong did I do,’ he asked, ‘that my head never bowed at your feet till now?’", "அங்கிருந்து அருணகிரிநாதர் வந்தார்; தாமதமாக. ‘உன் தாள் சூடாத தலையைப் படைத்தானே பிரம்மன்; நான் செய்த குற்றம் என்ன?’ என்று கேட்டார்.", ""], ["vadalur", "Ramalinga Adigal longed for this hill: ‘Shall I not reach it? Shall I not see my lord’s beauty?’", "‘தணிகை மலையைச் சாரேனோ? சாமி அழகைப் பாரேனோ?’ என்று ஏங்கியவர் இராமலிங்க அடிகள்.", ""]], "r": ["pmt", "tb"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["swamimalai", "There Murugan taught his father the meaning of Om. The book of Tiruttani says it was here, and that Shiva laughed aloud for joy.", "ஓம் என்பதன் பொருளைத் தந்தைக்குச் சொன்ன தலம். அது இங்கேதான் என்கிறது திருத்தணிகைப் புராணம்; கேட்ட சிவன் மகிழ்ந்து ஆர்ப்பரித்தாராம்.", ""], ["tiruvannamalai", "Arunagirinathar came from there, and came late. ‘What wrong did I do,’ he asked, ‘that my head never bowed at your feet till now?’", "அங்கிருந்து அருணகிரிநாதர் வந்தார்; தாமதமாக. ‘உன் தாள் சூடாத தலையைப் படைத்தானே பிரம்மன்; நான் செய்த குற்றம் என்ன?’ என்று கேட்டார்.", ""], ["vadalur", "Ramalinga Adigal longed for this hill: ‘Shall I not reach it? Shall I not see my lord’s beauty?’", "‘தணிகை மலையைச் சாரேனோ? சாமி அழகைப் பாரேனோ?’ என்று ஏங்கியவர் இராமலிங்க அடிகள்.", ""], ["vadapalani", "Its founder came here with a pain that would not leave him, and went home without it.", "அதைத் தொடங்கியவர் தீராத வயிற்றுவலியோடு இங்கே வந்தார்; வலியின்றித் திரும்பினார்.", ""]], "r": ["pmt", "tb", "va"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvalangadu", "The hall of rubies, where Shiva out-danced Kali.", "காளியை வென்று சிவன் ஆடிய இரத்தின சபை.", "25"], ["ekambareswarar", "Earth, among the five elements.", "பஞ்சபூதங்களில் நிலம்.", "41"], ["kamakshi", "The one goddess of all Kanchi.", "காஞ்சிக்கெல்லாம் ஒரே அம்பாள்.", "42"], ["srikalahasti", "Air, and the hunter Kannappar.", "காற்றுத் தலம்; வேடர் கண்ணப்பர்.", "75"]], "r": ["osm"]}
 ],
 "trips":[
@@ -74,6 +74,7 @@
 {"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருத்தணி_சுப்பிரமணிய_சுவாமி_கோயில்"}
 ],
 "refs":{
+"va": ["Vadapalani Andavar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vadapalani_Andavar_Temple", "ency"],
 "dm": ["Subramaniya Swamy Temple, Tiruttani, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=765", "press"],
 "pmt": ["V. S. Chengalvaraya Pillai, The Tiruttani Puranam in Short (1922), Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0400_02.html", "book"],
 "wt": ["Subramaniya Swamy temple, Tiruttani, Tamil Wikipedia", "https://ta.wikipedia.org/wiki/திருத்தணி_சுப்பிரமணிய_சுவாமி_கோயில்", "ency"],

@@ -174,7 +174,7 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
   }
 
   if (part === 'a11y') {
-    const J = [0, 1].flatMap(dark => ['en', 'ta'].flatMap(l => ['', '#list', '#map', '#diary', '#chidambaram', '#chidambaram-at', '#chidambaram-tales', '#thirunallar', '#thirunallar-at', '#thirukkadaiyur-at', '#thanjavur'].map(u => [dark, l, u])));
+    const J = [0, 1].flatMap(dark => ['en', 'ta'].flatMap(l => ['', '#list', '#map', '#diary', '#chidambaram', '#chidambaram-at', '#chidambaram-tales', '#thirunallar', '#thirunallar-at', '#thirukkadaiyur-at', '#thanjavur', '#vadapalani'].map(u => [dark, l, u])));
     await Promise.all([0, 1, 2, 3, 4].map(async () => { while (J.length) {
       const [dark, l, u] = J.shift(), p = await mk({ dark, l, w: 390 }); if (u === '#diary') await p.addInitScript(require('./book.cjs')); await p.goto(U + u); await p.waitForSelector({ '': '#near .row', '#list': '#rows .row', '#map': '#smap .pin', '#diary': '#book li' }[u] || '#page h1'); await p.waitForTimeout(300);
       const look = () => p.evaluate(() => {
@@ -194,6 +194,8 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
         for (const e of document.querySelectorAll('a,button,input,select,textarea,summary')) {
           if (e.closest('[hidden]')) continue; const r = e.getBoundingClientRect(); if (!r.width) continue;
           const inline = e.tagName === 'A' && getComputedStyle(e).display === 'inline'; if (r.height < 40 && !inline && !e.matches('.ref,.skip,.vh')) out.small.push((e.className || e.tagName) + ' ' + Math.round(r.height));
+          // a button that is only a drawing has no text to measure: its colour must stand off from what is behind it
+          if (e.matches('button') && e.querySelector('svg') && !e.textContent.trim()) { const a = lum(rgb(getComputedStyle(e).color)), c = lum(bg(e)), q = (Math.max(a, c) + .05) / (Math.min(a, c) + .05); if (q < 3) out.con.push('drawing ' + (e.getAttribute('aria-label') || e.className) + ' ' + q.toFixed(2)); }
           if (!(e.textContent.trim() || e.getAttribute('aria-label') || e.labels?.length || e.querySelector('img')?.alt)) out.noname.push(e.outerHTML.slice(0, 60));
         }
         out.h1 = document.querySelectorAll('h1').length; const ids = [...document.querySelectorAll('[id]')].map(e => e.id); out.dup = ids.filter((x, i) => ids.indexOf(x) !== i); return out;

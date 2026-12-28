@@ -50,7 +50,7 @@
 ],
 "links":[
 {"id": "ramanuja", "n": ["Ramanuja’s road", "இராமானுசர் நடந்த வழி"], "p": [["varadharaja", "As a young man he carried water for this god every day.", "இளமையில் தினமும் இப்பெருமாளுக்குத் தீர்த்தம் சுமந்தார்.", "73"], ["srirangam", "He set the great temple in order, and is seated there still.", "பெரிய கோயிலை நெறிப்படுத்தினார்; இன்றும் அங்கே வீற்றிருக்கிறார்.", ""]], "r": ["dms", "dmr", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kapaleeshwarar", "Shiva of Mylapore, and the goddess who was a peahen.", "மயிலைக் கபாலி; மயிலாக வந்த அம்பிகை.", "2.9"], ["mahabalipuram", "The Pallava temple at the edge of the sea.", "கடலோரத்தில் பல்லவர் கற்கோயில்.", "53"]], "r": ["osm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kapaleeshwarar", "Shiva of Mylapore, and the goddess who was a peahen.", "மயிலைக் கபாலி; மயிலாக வந்த அம்பிகை.", "2.9"], ["vadapalani", "Murugan, who came as a picture from Palani.", "பழநியிலிருந்து படமாக வந்த முருகன்.", "7.4"], ["thiruvanmiyur", "Shiva the physician, looking west.", "மேற்கே பார்க்கும் வைத்தியநாதர், மருந்தீசர்.", "9.3"], ["mahabalipuram", "The Pallava temple at the edge of the sea.", "கடலோரத்தில் பல்லவர் கற்கோயில்.", "53"]], "r": ["osm"]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
 ],
 "trips":[
