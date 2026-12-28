@@ -1,0 +1,70 @@
+{
+"id":"thirukkolur",
+"checked":"2026-12-28",
+"plan":"srivaikuntam",
+"gate":[8.59675, 77.9584],
+"lead":["Kubera, the god of wealth, lost everything he had. His nine treasures came to Vishnu here, and Vishnu lay down beside them to keep them safe. He is still lying there, with a measure under his head, for he measured it all out again when he gave it back. His name is Vaithamanidhi: the great treasure laid by.", "செல்வத்தின் அதிபதியான குபேரனே எல்லாவற்றையும் இழந்தான். அவனை விட்டுப் போன நவநிதிகள் இங்கே பெருமாளிடம் வந்தன. அவற்றைக் காக்கப் பக்கத்திலேயே படுத்துக்கொண்டார்; இன்றும் அதே கோலம். தலைக்கு மரக்கால்: திருப்பித் தரும்போது அளந்து கொடுத்தாராம். பெயரே வைத்தமாநிதி."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Vaithamanidhi Perumal, lying down, his treasure under the right shoulder", "வைத்தமாநிதிப் பெருமாள், பள்ளிகொண்ட கோலம்; வலது தோளின் கீழ் நவநிதி"], "r": ["dm"]},
+{"k": ["Festival image", "உற்சவர்"], "v": ["Nikshepavithan, he who holds the deposit", "நிக்ஷேபவித்தன், வைப்பு நிதியைக் காப்பவர்"], "r": ["dm"]},
+{"k": ["Goddesses", "தாயார்"], "v": ["Kumudavalli and Kolurvalli", "குமுதவல்லி, கோளூர்வல்லி"], "r": ["dm"]},
+{"k": ["Planet", "கிரகம்"], "v": ["Mars. Vishnu himself is the planet here, as in all the nine; there is no shrine for the nine planets.", "செவ்வாய். ஒன்பது கோயில்களிலும் போல இங்கும் கிரகமாக இருப்பவர் பெருமாளே; நவக்கிரகச் சந்நிதி இல்லை."], "r": ["dm"]},
+{"k": ["Water", "தீர்த்தம்"], "v": ["The Thamirabarani and Kubera theertham", "தாமிரபரணி, குபேர தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Born here", "பிறந்தவர்"], "v": ["Madhurakavi Alvar", "மதுரகவியாழ்வார்"], "r": ["th"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Nammalvar: one of the 108 Divya Desams", "நம்மாழ்வார்; 108 திவ்ய தேசங்களில் ஒன்று"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Come before noon", "நண்பகலுக்கு முன் வாருங்கள்"], "x": ["It is shut from noon to five. Alwarthirunagari and Thenthirupperai keep the same hours, and all three are close together.", "நண்பகல் முதல் மாலை ஐந்து வரை நடை சாத்தியிருக்கும். அருகிலுள்ள ஆழ்வார்திருநகரியும் தென்திருப்பேரையும் இப்படியே."], "r": ["dm"]},
+{"t": ["An empty purse will do", "காலிப் பர்ஸும் போதும்"], "x": ["On Kubera’s day people lay money on the measure by his head, have it blessed and take it home again. The belief is that it will grow.", "குபேரன் நிதி பெற்ற நாளில், பெருமாளின் தலைமாட்டில் உள்ள மரக்காலில் பணத்தை வைத்து வணங்கித் திரும்ப எடுத்துச் செல்கிறார்கள். வீட்டில் வைத்தால் செல்வம் பெருகும் என்பது நம்பிக்கை."], "r": ["nk"]}
+],
+"festlead":["The big festival is in Avani, twelve days of it. On the fifth evening the god rides Garuda and Madhurakavi, whose town this is, goes with him on a swan. In Masi there is a day of its own for Kubera: the day he got his treasure back.", "ஆவணியில் பன்னிரண்டு நாள் பெருவிழா. ஐந்தாம் நாள் மாலை பெருமாள் கருட வாகனத்தில்; இவ்வூர்ப் பிள்ளையான மதுரகவி அன்ன வாகனத்தில். மாசியில் குபேரனுக்கென்றே ஒரு நாள்: இழந்த நிதியைத் திரும்பப் பெற்ற நாள்."],
+"festr":["ng", "nc", "nk"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Punarpusam: Kubera gets his treasure back", "புனர்பூசம்: குபேரன் நிதி பெற்ற நாள்"], "r": ["nk"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The night of the nine Garudas, at Alwarthirunagari. This god goes there too.", "ஆழ்வார்திருநகரியில் ஒன்பது கருட சேவை; இந்தப் பெருமாளும் அங்கே எழுந்தருள்கிறார்."], "r": ["n23"]},
+{"k": ["August – September", "ஆவணி"], "v": ["The twelve-day festival, with Garuda and the car", "பன்னிரண்டு நாள் பெருவிழா; கருட சேவை, தேர்"], "r": ["ng", "nc"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia article and the Maalaimalar page on the temple and the pages on the woman of Thirukkolur were read through web search. Every other page was opened and read between 26 and 28 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். கோயிலைப் பற்றிய விக்கிப்பீடியா கட்டுரையையும் மாலைமலர் பக்கத்தையும் திருக்கோளூர்ப் பெண்பிள்ளையைப் பற்றிய பக்கங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 26 முதல் 28 வரை திறந்து படித்தோம்."],
+"special":[
+{"t": ["He is still looking", "இன்னும் தேடுகிறார்"], "x": ["One hand is raised before his face. The old way to find a buried treasure was to rub black paste on the palm and look into it. So, they say, he is looking to see where else some may lie.", "ஒரு கையை முகத்துக்கு நேரே நீட்டிப் பார்த்துக்கொண்டிருக்கிறார். புதையல் எங்கே என்று அறிய உள்ளங்கையில் மை தடவிப் பார்ப்பது பழைய வழக்கம். வேறு எங்கெல்லாம் நிதி இருக்கிறது என்று பார்க்கிறாராம்!"], "r": ["mm"]},
+{"t": ["A town worth walking into", "புகத்தக்க ஊர்"], "x": ["‘Food, water, betel: all of it is Krishna to her,’ sang Nammalvar of a girl in love who has left home. Where can she have gone? Where else but to Thirukkolur, the town that girls go into. Centuries later Ramanuja came here and met a woman going out.", "‘உண்ணும் சோறும் பருகும் நீரும் தின்னும் வெற்றிலையும் எல்லாம் கண்ணன்’ என்றிருந்த மகள் வீட்டை விட்டுப் போய்விட்டாள். எங்கே போயிருப்பாள்? ‘அவள் புகும் ஊர் திருக்கோளூரே’ என்று பாடினார் நம்மாழ்வார். பல நூற்றாண்டுகள் கழித்து வந்த இராமானுசரோ, ஊரைவிட்டு வெளியேறும் ஒரு பெண்ணைக் கண்டார்."], "r": ["pm", "ac"]}
+],
+"verse":{"ta": "உண்ணும் சோறு பருகும் நீர் தின்னும் வெற்றிலையும் எல்லாம்\nகண்ணன் எம் பெருமான் என்று என்றே கண்கள் நீர் மல்கி\nமண்ணினுள் அவன் சீர் வளம் மிக்கவன் ஊர் வினவி\nதிண்ணம் என் இளமான் புகும் ஊர் திருக்கோளூரே.", "en": "‘The rice I eat, the water I drink, the betel I chew: all is my lord Krishna,’ she says and says again, and her eyes fill. She asks the way to his town, rich in his glory on this earth. I am sure of it: the place my young doe will go into is Thirukkolur.", "by": ["Nammalvar, Tiruvaymoli 6.7.1, in the voice of a mother. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 6.7.1; ஒரு தாய் சொல்வதாக."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Kubera’s treasure", "குபேரனின் நவநிதி"], "x": ["Kubera went to pay his respects to Shiva and let his eyes rest on Parvati. She cursed him, and his nine treasures left him and went to Vishnu here. He came after them, prayed, and got them back.", "சிவனை வணங்கப் போன குபேரன், பார்வதியைத் தகாத கண்ணால் பார்த்தான். அவள் சாபத்தால் நவநிதிகளும் அவனை விட்டு இங்கே பெருமாளிடம் வந்துவிட்டன. பின்தொடர்ந்து வந்த குபேரன், பெருமாளை வேண்டி அவற்றைத் திரும்பப் பெற்றான்."], "r": ["dm", "we"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The woman who was leaving", "ஊரைவிட்டுப் போன பெண்"], "x": ["Ramanuja was walking into Thirukkolur when a curd-seller came out with her bundle. ‘Every woman wants to go into this town,’ he said, thinking of the hymn. ‘Why are you leaving it?’ She answered: ‘Did I go to fetch him for Kamsa, like Akrura? Did I give up my house to him, like Vidura? Did I leave my body for him, like the sage’s wife?’ So she went on, eighty-one times, each a story in a line, each something she had not done. ‘What does it matter if a rabbit leaves its droppings in the field or on the bank?’ Ramanuja bowed to her. He went back with her to her house, and ate there.", "திருக்கோளூருக்குள் நுழைந்த இராமானுசர், மூட்டையோடு வெளியேறும் தயிர் விற்கும் பெண் ஒருவரைக் கண்டார். ‘எல்லோரும் புக விரும்பும் ஊராயிற்றே; நீ ஏன் போகிறாய்?’ என்று கேட்டார். அவர் சொன்னார்: ‘அழைத்து வருகிறேன் என்றேனோ அக்ரூரரைப் போலே? அகமொழித்து விட்டேனோ விதுரரைப் போலே? தேகத்தை விட்டேனோ ரிஷிபத்தினியைப் போலே?’ இப்படியே எண்பத்தொரு வாக்கியங்கள்; ஒவ்வொன்றும் ஒரு கதை, ஒவ்வொன்றும் தாம் செய்யாதது. ‘முயல் புழுக்கை வரப்பில் கிடந்தால் என்ன, வயலில் கிடந்தால் என்ன?’ என்றார். இராமானுசர் வணங்கினார். அவரோடு அவர் வீட்டுக்கே போய் உணவு உண்டார்."], "r": ["ac", "dh"], "go": []}
+],
+"links":[
+{"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
+{"id": "tale", "n": ["Madhurakavi walked home", "ஊர் திரும்பிய மதுரகவி"], "p": [["alwarthirunagari", "Here he found the boy in the tamarind tree.", "புளியமரப் பொந்தில் தம் குருவைக் கண்ட இடம்.", ""]]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thenthirupperai", "The earrings from the river.", "ஆற்றில் கிடைத்த குண்டலங்கள்.", "3.9"], ["tiruchendur", "Murugan by the sea.", "கடற்கரையில் முருகன்.", "26"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["South of the river, and on to the sea", "தென்கரை வழியாகக் கடல் வரை"], "km": 30, "mode": "driving", "x": ["Three of the nine in a morning, all shut at noon. Then the road to Tiruchendur, where the temple is open all day.", "ஒரே காலையில் மூன்று கோயில்கள்; மூன்றும் நண்பகலில் சாத்தப்படும். பிறகு திருச்செந்தூர் சாலை; அங்கே நாள் முழுதும் திறந்திருக்கும்."], "r": ["osm", "dm"], "s": [["alwarthirunagari", 0], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["tiruchendur", 22.8]]},
+{"n": ["All nine in a day, by the clock", "ஒன்பதும் ஒரே நாளில், நேரம் பார்த்து"], "km": 38, "mode": "driving", "x": ["Begin at seven. The first five shut from noon to five; the other four are open again from one or two o’clock till evening.", "காலை ஏழு மணிக்குத் தொடங்குங்கள். முதல் ஐந்து கோயில்கள் நண்பகல் முதல் மாலை ஐந்து வரை சாத்தியிருக்கும்; மற்ற நான்கும் ஒன்று அல்லது இரண்டு மணிக்கே மீண்டும் திறக்கும்."], "r": ["osm", "dm", "wpt"], "s": [["srivaikuntam", 0], ["alwarthirunagari", 5.4], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["perungulam", 9.9], ["aravindalochanar", 5.5], ["devarpiran", 0.3], ["pulingudi", 7.3], ["natham", 1.2], ["srivaikuntam", 1.8]]}
+],
+"reach":{"rail": {"x": ["Alwar Tirunagari (AWT), 2.5 km, on the line from Tirunelveli to Tiruchendur", "ஆழ்வார்திருநகரி (AWT), 2.5 கி.மீ.; திருநெல்வேலி – திருச்செந்தூர் பாதையில்"], "r": ["osm"]}, "bus": {"x": ["The bus stand at Srivaikuntam is about 8 km away. By bus from village to village the nine take more than a day; for one day, hire a car.", "ஸ்ரீவைகுண்டம் பேருந்து நிலையம் சுமார் 8 கி.மீ. ஊர் ஊராகப் பேருந்தில் போனால் ஒன்பதையும் ஒரே நாளில் பார்ப்பது கடினம்; கார் எடுத்துக்கொள்வது நல்லது."], "r": ["osm", "dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchendur", "திருச்செந்தூர்", 26, "Tiruchendur, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 33, "Tirunelveli, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 37, "Thoothukudi, Tamil Nadu"], ["Tenkasi", "தென்காசி", 86, "Tenkasi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 87, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 172, "Madurai, Tamil Nadu"], ["Chennai", "சென்னை", 619, "Chennai, Tamil Nadu"]]}, "air": {"x": ["Thoothukudi airport is about 24 km by road.", "தூத்துக்குடி விமான நிலையம் சாலை வழி சுமார் 24 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to the temple, in Tamil", "கோயில் தரிசனம்"], "u": "https://www.youtube.com/watch?v=CdAzlM6FgWg"},
+{"k": "watch", "t": ["What the woman said, explained", "திருக்கோளூர் பெண்பிள்ளை இரகசியம், விளக்கம்"], "u": "https://www.youtube.com/watch?v=7c-g2DMNDTM"},
+{"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருக்கோளூர்_வைத்தமாநிதி_பெருமாள்_கோயில்"}
+],
+"refs":{
+"dm": ["Vaithamanidhi Perumal Temple, Thirukkolur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=133", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 6.7, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0517_02.html", "book"],
+"th": ["T. M. Bhaskara Thondaiman, Vengadam to Kumari, vol. 4: Nammalvar of Alwarthirunagari, Tamil Wikisource", "https://ta.wikisource.org/wiki/வேங்கடம்_முதல்_குமரி_வரை_4/026-032", "book"],
+"mm": ["Vaithamanidhi Perumal Temple, Thirukkolur, Maalaimalar", "https://www.maalaimalar.com/spirituality/temples/tamil-news-thirukkolur-vaithamanidhi-perumal-temple-562574", "press"],
+"nk": ["The day Vishnu gave Kubera his treasure, Dinamalar, March 2023", "https://temple.dinamalar.com/news_detail.php?id=132912", "news"],
+"ng": ["Garuda evening at Thirukkolur, Dinamalar, September 2024", "https://temple.dinamalar.com/news_detail.php?id=146371", "news"],
+"nc": ["The car festival of Thirukkolur, Dinamalar, September 2024", "https://temple.dinamalar.com/news_detail.php?id=146477", "news"],
+"n23": ["Nine Garudas at Alwarthirunagari, Dinamalar, May 2023", "https://temple.dinamalar.com/news_detail.php?id=135702", "news"],
+"we": ["Vaithamanidhi Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vaithamanidhi_Perumal_Temple", "ency"],
+"ac": ["Thirukkoluramma varthaigal, acharya.org", "https://acharya.org/v/ThirukkolurammalVarththaigal/ThirukkolurammalVarththaigal-00.html", "inst"],
+"dh": ["The Thirukkolur Penpillai Rahasyam, Dhinasari", "https://dhinasari.com/spiritual-section/spiritual-articles/251507-sriramanuja-jayanthi-special.html", "press"],
+"wpt": ["Nava Tirupati, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Tirupati", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/8.59675/77.95789", "map"]
+}
+}

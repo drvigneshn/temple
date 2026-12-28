@@ -1,0 +1,61 @@
+{
+"id":"aravindalochanar",
+"checked":"2026-12-28",
+"plan":"srivaikuntam",
+"gate":[8.61203, 77.97266],
+"lead":["A sage used to go down every day to a lotus pond by the river. One day he felt that somebody was walking behind him, and looked round. It was Vishnu. ‘Stay here,’ said the sage. So he is here as Aravindalochanar, he of the lotus eyes, in the northern of the twin temples. The god who goes out has the same name in Tamil: Senthamaraikannan, the one with eyes like red lotuses.", "ஆற்றங்கரைத் தாமரைக் குளத்துக்குத் தினமும் போய் வந்தார் ஒரு முனிவர். ஒருநாள், யாரோ பின்னால் வருவதுபோல் தோன்றியது. திரும்பிப் பார்த்தால் பெருமாள்! ‘இங்கேயே இருக்க வேண்டும்’ என்றார் முனிவர். அப்படித் தங்கியவர் அரவிந்தலோசனர், தாமரைக் கண்ணர். இரட்டைக் கோயில்களில் வடக்கே இருப்பது இது. உற்சவரின் பெயரும் அதுவே, தூய தமிழில்: செந்தாமரைக்கண்ணன்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Aravindalochanar, the lotus-eyed", "அரவிந்தலோசனர்"], "r": ["dm"]},
+{"k": ["Festival image", "உற்சவர்"], "v": ["Senthamaraikannan", "செந்தாமரைக்கண்ணன்"], "r": ["dm"]},
+{"k": ["Goddess", "தாயார்"], "v": ["Karunthadankanni, she of the wide dark eyes", "கருந்தடங்கண்ணி, அகன்ற கரிய கண்கள் கொண்டவள்"], "r": ["dm"]},
+{"k": ["Planet", "கிரகம்"], "v": ["Ketu, one of the two shadow planets. Rahu has the other temple.", "கேது, நிழல் கிரகங்களில் ஒன்று. இராகுவுக்கு மற்றொரு கோயில்."], "r": ["dm"]},
+{"k": ["Water", "தீர்த்தம்"], "v": ["The Thamirabarani and Varuna theertham", "தாமிரபரணி, வருண தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Nammalvar, eleven verses. The two temples count as one of the 108 Divya Desams.", "நம்மாழ்வார், பதினொரு பாசுரம். இரு கோயில்களும் சேர்ந்து 108 திவ்ய தேசங்களில் ஒன்று."], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Ask when the priest comes", "அர்ச்சகர் வரும் நேரம் கேளுங்கள்"], "x": ["The temple stands alone among trees. Telephone before you set out, or you may have come for a locked door.", "மரங்களுக்கு நடுவே தனித்து நிற்கும் கோயில். புறப்படும் முன் தொலைபேசியில் கேளுங்கள்; பூட்டிய கதவைப் பார்த்துத் திரும்ப வேண்டாம்."], "r": ["dm"]},
+{"t": ["Come when the others are shut", "மற்றவை சாத்தியிருக்கும்போது வாருங்கள்"], "x": ["It is open again from one or two, long before the bigger temples. The afternoon is the time for the twins.", "பெரிய கோயில்களுக்கு முன்பே, மதியம் ஒன்று அல்லது இரண்டு மணிக்கு நடை திறக்கும். பிற்பகலுக்கு ஏற்றவை இந்த இரட்டைக் கோயில்கள்."], "r": ["dm"]}
+],
+"festlead":["It is a quiet place for most of the year. In Masi Nammalvar comes here in his palanquin. In Vaikasi the lotus-eyed one goes to him, to Alwarthirunagari, on Garuda, together with his twin.", "ஆண்டில் பெரும்பாலான நாட்கள் அமைதியான இடம். மாசியில் நம்மாழ்வார் பல்லக்கில் இங்கே வருகிறார். வைகாசியில் இவர் அவரிடம் போகிறார்: ஆழ்வார்திருநகரியில், இரட்டையரோடு கருட சேவை."],
+"festr":["ms", "n23"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Nammalvar comes in his palanquin, on the day after Visakam", "விசாகத்துக்கு மறுநாள், நம்மாழ்வார் பல்லக்கில் வருகை"], "r": ["ms"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The night of the nine Garudas, at Alwarthirunagari", "ஆழ்வார்திருநகரியில் ஒன்பது கருட சேவை"], "r": ["n23"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia article on the twin temples, a page on the Ashvins and the news of the Masi festival were read through web search. Every other page was opened and read between 26 and 28 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். இரட்டைத் திருப்பதியைப் பற்றிய விக்கிப்பீடியா கட்டுரை, அஸ்வினி தேவர்களைப் பற்றிய ஒரு பக்கம், மாசித் திருவிழாச் செய்தி ஆகியவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 26 முதல் 28 வரை திறந்து படித்தோம்."],
+"special":[
+{"t": ["Three names in one verse", "ஒரே பாசுரத்தில் மூன்று பெயர்கள்"], "x": ["The place, the goddess and the god are all in the verse below: Tholaivillimangalam, the girl of the wide dark eyes, Aravindalochana.", "ஊர், தாயார், பெருமாள்: மூன்று பெயரும் கீழே உள்ள ஒரே பாசுரத்தில். தொலைவில்லிமங்கலம், கருந்தடங்கண்ணி, அரவிந்தலோசனன்."], "r": ["pm", "dm"]},
+{"t": ["The doctors of the gods", "தேவர்களின் மருத்துவர்கள்"], "x": ["The twin Ashvins, physicians to the gods, got no share when offerings were made. Brahma sent them here. They bathed in the tank and prayed to this twin of the twins, and since then they have had their share. It is told of a tank called Ashvini theertham.", "தேவர்களின் மருத்துவர்கள் அஸ்வினி இரட்டையர். யாகங்களில் அவர்களுக்கு மட்டும் பங்கு இல்லை. பிரம்மா அவர்களை இங்கே அனுப்பினார். குளத்தில் நீராடி, இந்த இரட்டைக் கோயிலில் வேண்டினார்கள்; பங்கும் கிடைத்தது. அந்தக் குளத்துக்கு அஸ்வினி தீர்த்தம் என்று பெயர்."], "r": ["ma"]}
+],
+"verse":{"ta": "திருந்து வேதமும் வேள்வியும்\nதிரு மா மகளிரும் தாம் மலிந்து\nஇருந்து வாழ் பொருநல் வடகரை\nவண் தொலைவில்லிமங்கலம்\nகருந் தடம் கண்ணி கைதொழுத அந் நாள்\nதொடங்கி இந் நாள்தொறும்\nஇருந்து இருந்து அரவிந்தலோசன\nஎன்று என்றே நைந்து இரங்குமே.", "en": "On the north bank of the Porunal is Tholaivillimangalam, where the Vedas and the fires and good fortune itself live in plenty. Since the day this girl of the wide dark eyes folded her hands to it, she sits, and sits, and says ‘Aravindalochana!’, day after day, and melts away.", "by": ["Nammalvar, Tiruvaymoli 6.5.8. Porunal is the Thamirabarani. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 6.5.8. பொருநல் என்பது தாமிரபரணி."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Somebody is walking behind you", "பின்னால் யாரோ வருகிறார்"], "x": ["It was the sage Suprabha who had ploughed up the balance and the bow, a little to the south. He stayed on to pray, and brought lotuses from the pond every day. The Lord liked the flowers so well that he came along to see where they grew. That was where the sage turned round and saw him.", "சற்றுத் தெற்கே துலையும் வில்லும் கண்டெடுத்த அதே சுப்ரபர்தான். தவத்தைத் தொடர்ந்தவர், தினமும் குளத்திலிருந்து தாமரை பறித்து வந்தார். அந்தப் பூக்கள் எங்கே மலர்கின்றன என்று பார்க்க, ஒருநாள் பெருமாளே பின்தொடர்ந்து வந்தார். முனிவர் திரும்பிப் பார்த்த இடம் இது."], "r": ["we"], "go": ["devarpiran"]}
+],
+"links":[
+{"id": "twin", "n": ["Its twin", "இரட்டையில் மற்றொன்று"], "p": [["devarpiran", "Rahu’s temple, where the story begins.", "இராகுவின் கோயில்; கதை தொடங்கும் இடம்.", "0.3"]], "r": ["osm"]},
+{"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
+{"id": "tale", "n": ["Ketu elsewhere", "கேதுவின் மற்ற கோயில்"], "p": [["keezhaperumpallam", "In the Cauvery country Ketu has a shrine of his own.", "காவிரிக் கரையில் கேதுவுக்குத் தனிச் சந்நிதி.", ""]]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["The road of Nammalvar’s palanquin", "நம்மாழ்வார் பல்லக்கில் வரும் வழி"], "km": 5, "mode": "driving", "x": ["Once a year, in Masi, he is carried from his own town to the twin temples across the river. By road it is a short drive.", "மாசியில் ஒரு நாள், தம் ஊரிலிருந்து ஆற்றைக் கடந்து இரட்டைத் திருப்பதிக்குப் பல்லக்கில் வருகிறார். சாலை வழியே சிறிது தூரம்தான்."], "r": ["osm", "ms"], "s": [["alwarthirunagari", 0], ["devarpiran", 5.1], ["aravindalochanar", 0.3]]},
+{"n": ["All nine in a day, by the clock", "ஒன்பதும் ஒரே நாளில், நேரம் பார்த்து"], "km": 38, "mode": "driving", "x": ["Begin at seven. The first five shut from noon to five; the other four are open again from one or two o’clock till evening.", "காலை ஏழு மணிக்குத் தொடங்குங்கள். முதல் ஐந்து கோயில்கள் நண்பகல் முதல் மாலை ஐந்து வரை சாத்தியிருக்கும்; மற்ற நான்கும் ஒன்று அல்லது இரண்டு மணிக்கே மீண்டும் திறக்கும்."], "r": ["osm", "dm", "wpt"], "s": [["srivaikuntam", 0], ["alwarthirunagari", 5.4], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["perungulam", 9.9], ["aravindalochanar", 5.5], ["devarpiran", 0.3], ["pulingudi", 7.3], ["natham", 1.2], ["srivaikuntam", 1.8]]}
+],
+"reach":{"rail": {"x": ["Alwar Tirunagari (AWT), 5 km, on the line from Tirunelveli to Tiruchendur", "ஆழ்வார்திருநகரி (AWT), 5 கி.மீ.; திருநெல்வேலி – திருச்செந்தூர் பாதையில்"], "r": ["osm"]}, "bus": {"x": ["The bus stand at Srivaikuntam is about 8 km away. By bus from village to village the nine take more than a day; for one day, hire a car.", "ஸ்ரீவைகுண்டம் பேருந்து நிலையம் சுமார் 8 கி.மீ. ஊர் ஊராகப் பேருந்தில் போனால் ஒன்பதையும் ஒரே நாளில் பார்ப்பது கடினம்; கார் எடுத்துக்கொள்வது நல்லது."], "r": ["osm", "dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchendur", "திருச்செந்தூர்", 27, "Tiruchendur, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 33, "Thoothukudi, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 35, "Tirunelveli, Tamil Nadu"], ["Tenkasi", "தென்காசி", 88, "Tenkasi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 93, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 169, "Madurai, Tamil Nadu"], ["Chennai", "சென்னை", 616, "Chennai, Tamil Nadu"]]}, "air": {"x": ["Thoothukudi airport is about 21 km by road.", "தூத்துக்குடி விமான நிலையம் சாலை வழி சுமார் 21 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The nine temples, in Tamil", "ஒன்பது கோயில்களும்"], "u": "https://www.youtube.com/watch?v=lni85QDa8Vo"},
+{"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருத்துலைவில்லி_மங்கலம்"},
+{"k": "read", "t": ["The nine temples on Tamil Wikipedia", "ஒன்பது கோயில்களும், தமிழ் விக்கிப்பீடியா"], "u": "https://ta.wikipedia.org/wiki/நவதிருப்பதி"}
+],
+"refs":{
+"dm": ["Aravindalochanar Temple, Irattai Tirupati, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=920", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 6.5, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0517_01.html", "book"],
+"ms": ["The Masi festival of Alwarthirunagari closes at Irattai Tirupati, Daily Thanthi, 2026", "https://www.dailythanthi.com/devotional/alwarthirunagari-adinathar-alwar-temple-masi-festival-sathumurai-at-irattai-tirupati", "news"],
+"n23": ["Nine Garudas at Alwarthirunagari, Dinamalar, May 2023", "https://temple.dinamalar.com/news_detail.php?id=135702", "news"],
+"ma": ["Irattai Thiruppathy, MyAdhyatm", "https://myadhyatm.com/irattai-thiruppathy/", "blog"],
+"we": ["Irattai Thiruppathy, Wikipedia", "https://en.wikipedia.org/wiki/Irattai_Thiruppathy", "ency"],
+"wpt": ["Nava Tirupati, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Tirupati", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/8.61203/77.97222", "map"]
+}
+}

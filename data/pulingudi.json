@@ -1,0 +1,68 @@
+{
+"id":"pulingudi",
+"checked":"2026-12-28",
+"plan":"srivaikuntam",
+"gate":[8.6397, 77.93312],
+"lead":["Vishnu is asleep here, on his serpent, with a rice measure for a pillow. A lotus stalk grows from his navel, leaves him, climbs the wall and ends in the flower Brahma sits on. He is so long that you see his feet from outside, through a window. ‘How much longer will you lie there?’ Nammalvar asked him. ‘Your body will ache. Get up!’", "மரக்காலைத் தலைக்கு வைத்துப் பள்ளிகொண்டிருக்கிறார் பெருமாள். நாபியிலிருந்து ஒரு தாமரைக்கொடி தனியே கிளம்பி, சுவரில் ஏறி, பிரம்மா அமர்ந்த மலரோடு சேர்கிறது. பாதங்களைப் பார்க்க வெளியே வந்து, ஜன்னல் வழியாகப் பார்க்க வேண்டும். ‘எத்தனை காலம்தான் இப்படியே கிடப்பாய்? உடம்பு நோகாதா? எழுந்து உட்கார்!’ என்று கேட்டார் நம்மாழ்வார்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Bhumipalakar, guardian of the earth, lying down, with his face to the east", "பூமிபாலகர், பள்ளிகொண்ட கோலம்; கிழக்கு நோக்கிய திருமுகம்"], "r": ["dm"]},
+{"k": ["Festival image", "உற்சவர்"], "v": ["Kaichinavendan, the king of burning anger. The name is from Nammalvar’s hymn.", "காய்சினவேந்தன்; நம்மாழ்வார் பாசுரத்திலேயே உள்ள பெயர்"], "r": ["dm", "pm"]},
+{"k": ["Goddesses", "தாயார்"], "v": ["Malarmagal and Nilamagal, who are Lakshmi and the Earth, and Pulingudivalli", "மலர்மகள், நிலமகள், புளிங்குடிவல்லி"], "r": ["dm"]},
+{"k": ["Planet", "கிரகம்"], "v": ["Mercury. Vishnu himself is the planet here, as in all the nine; there is no shrine for the nine planets.", "புதன். ஒன்பது கோயில்களிலும் போல இங்கும் கிரகமாக இருப்பவர் பெருமாளே; நவக்கிரகச் சந்நிதி இல்லை."], "r": ["dm"]},
+{"k": ["Water", "தீர்த்தம்"], "v": ["Varuna theertham and Niruthi theertham", "வருண தீர்த்தம், நிருதி தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Nammalvar: a whole hymn. One of the 108 Divya Desams.", "நம்மாழ்வார், ஒரு முழுத் திருமொழி; 108 திவ்ய தேசங்களில் ஒன்று"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Do not miss his feet", "பாதங்களை மறக்க வேண்டாம்"], "x": ["From inside you see his face. For the feet go out and round, to the window in the outer court.", "உள்ளே முகத் தரிசனம். பாதத்துக்கு வெளிப்பிராகாரத்தில் உள்ள ஜன்னலுக்கு வர வேண்டும்."], "r": ["dm"]},
+{"t": ["Leave it for the afternoon", "பிற்பகலுக்கு வைத்துக்கொள்ளுங்கள்"], "x": ["It opens again at one, when Srivaikuntam and the temples south of the river are still shut. Natham, 1.2 km on, does the same.", "இது ஒரு மணிக்கே மீண்டும் திறக்கும். ஸ்ரீவைகுண்டமும் தென்கரைக் கோயில்களும் அப்போது சாத்தியிருக்கும். 1.2 கி.மீ. தள்ளியுள்ள நத்தமும் அப்படியே."], "r": ["dm", "wpt", "osm"]}
+],
+"festlead":["His festival is in Panguni, eleven days with the car on the ninth. On the fifth evening his neighbours Kallapiran and Emmidar Kadivan come over, and the three ride out on Garuda. After the car comes the float, and then the bath in the river.", "பங்குனியில் பதினொரு நாள் திருவிழா; ஒன்பதாம் நாள் தேர். ஐந்தாம் நாள் மாலை அண்டைப் பெருமாள்களான கள்ளபிரானும் எம்இடர்கடிவானும் வர, மூவருக்கும் கருட சேவை. தேருக்குப் பின் தெப்பம்; கடைசியில் ஆற்றில் தீர்த்தவாரி."],
+"festr":["n15", "dt"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The eleven-day festival, with the three Garudas", "பதினொரு நாள் திருவிழா; மூன்று கருட சேவை"], "r": ["n15", "dt"]},
+{"k": ["April – May", "சித்திரை"], "v": ["The evening of the four Garudas, at Srivaikuntam", "ஸ்ரீவைகுண்டத்தில் நான்கு கருட சேவை"], "r": ["dms"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The night of the nine Garudas, at Alwarthirunagari. This god goes there too.", "ஆழ்வார்திருநகரியில் ஒன்பது கருட சேவை; இந்தப் பெருமாளும் அங்கே எழுந்தருள்கிறார்."], "r": ["n23"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["No date is given here for the festival in Panguni: the temple announces it.", "பங்குனித் திருவிழாவின் தேதியை இங்கே தரவில்லை; கோயில் அறிவிக்கும்."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia article on the temple and the news of the festival of 2026 were read through web search. Every other page was opened and read between 26 and 28 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். கோயிலைப் பற்றிய விக்கிப்பீடியா கட்டுரையையும் 2026 விழாச் செய்தியையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 26 முதல் 28 வரை திறந்து படித்தோம்."],
+"special":[
+{"t": ["The measure under his head", "தலைக்கு மரக்கால்"], "x": ["A marakkal is the wooden vessel with which paddy was measured out. This is a country of rice, and its god sleeps on the measure.", "மரக்கால் என்பது நெல் அளக்கும் பாத்திரம். வயல் சூழ்ந்த இந்த ஊரில், அதையே தலையணையாக வைத்துத் தூங்குகிறார் பெருமாள்."], "r": ["dm"]},
+{"t": ["The stalk that leaves him", "தனியே ஏறும் தாமரைக்கொடி"], "x": ["In most temples Brahma’s lotus stands straight up from the sleeping god. Here the stalk goes off by itself, up the wall, to the Brahma who is there.", "பொதுவாகப் பிரம்மாவின் தாமரை நாபியிலேயே நேராக நிற்கும். இங்கே கொடி தனியாகக் கிளம்பி, சுவரிலுள்ள பிரம்மாவின் மலரைப் போய்ச் சேர்கிறது."], "r": ["dm"]},
+{"t": ["How far is it to Kurukur?", "குருகூருக்கு எவ்வளவு தூரம்?"], "x": ["Ramanuja was on his way to Nammalvar’s town and asked the priest’s little girl here. ‘As far as a call carries,’ she said, and quoted the last verse of the hymn to this temple, where the poet asks God to call him or to come. Ramanuja bowed to her.", "நம்மாழ்வாரின் ஊருக்குப் போகும் வழியில் இங்கே விளையாடிக்கொண்டிருந்த அர்ச்சகரின் மகளிடம் வழி கேட்டார் இராமானுசர். ‘கூப்பிடு தூரம்தான்’ என்றவள், ‘கூவுதல் வருதல் செய்திடாய்’ என்ற இத்தலத்துப் பாசுரத்தையே சொன்னாள். அந்தச் சிறுமியை வணங்கினாராம் இராமானுசர்."], "r": ["tha", "pm"]}
+],
+"verse":{"ta": "கிடந்த நாள் கிடந்தாய் எத்தனை காலம்\nகிடத்தி உன் திருஉடம்பு அசைய\nதொடர்ந்து குற்றேவல்செய்து தொல் அடிமை\nவழி வரும் தொண்டரோர்க்கு அருளி\nதடம் கொள் தாமரைக் கண் விழித்து நீ எழுந்து உன்\nதாமரை மங்கையும் நீயும்\nஇடம் கொள் மூவுலகும் தொழ இருந்தருளாய்\nதிருப்புளிங்குடிக் கிடந்தானே.", "en": "You have lain there and lain there. How much longer? Your body will ache. We are the servants of those who served you, father and son; be kind to us. Open your wide lotus eyes, get up, and sit with your lady of the lotus while the three worlds bow, you who lie at Pulingudi.", "by": ["Nammalvar, Tiruvaymoli 9.2.3. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 9.2.3."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["When the Earth went away", "பூமித்தாய் கோபித்துக்கொண்டாள்"], "x": ["Vishnu had come down to the earth and did not visit the Earth herself. He was always with Lakshmi. She was hurt, and went to live in the world below. Then nothing grew any more. The gods begged him, and he went down after her, and took Lakshmi with him to make peace. Since she came back he is the guardian of the earth.", "பூமிக்கு வந்த பெருமாள், பூமிதேவியைப் பார்க்கவே வரவில்லை; எப்போதும் ஸ்ரீதேவியோடுதான். மனம் நொந்த பூமிதேவி பாதாளத்துக்குப் போய்விட்டாள். உலகம் வாடியது. தேவர்கள் கெஞ்சவே, ஸ்ரீதேவியையும் அழைத்துக்கொண்டு கீழே போய்ச் சமாதானம் செய்தார். அவளைத் திரும்ப அழைத்து வந்ததால் பூமிபாலகர், பூமியைக் காப்பவர்."], "r": ["we"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The learned man who became a demon", "அசுரனான அந்தணர்"], "x": ["A learned Brahmin, Yagnasarma, was cursed by the sons of the sage Vasishta and wandered about as a demon. It was here that the Lord set him free.", "வசிஷ்டரின் பிள்ளைகளால் சபிக்கப்பட்டு, அரக்கனாக அலைந்தார் யக்ஞசர்மா என்ற அந்தணர். பெருமாள் அவருக்கு விடுதலை தந்தது இங்கே."], "r": ["dm", "we"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Indra’s sin", "இந்திரனின் பாவம்"], "x": ["Indra had a death on his conscience, that of a Brahmin, and it would not let him go. Here it did.", "ஓர் அந்தணரைக் கொன்ற பாவம் இந்திரனை விடாமல் துரத்தியது. அது நீங்கியது இங்கே என்பர்."], "r": ["dm"], "go": []}
+],
+"links":[
+{"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
+{"id": "tale", "n": ["Others who sleep", "பள்ளிகொண்ட பெருமாள்கள்"], "p": [["srirangam", "The greatest of them all.", "எல்லோருக்கும் பெரியவர்.", ""], ["thirukkolur", "He too has a measure for a pillow, and Kubera’s treasure beside him.", "இவரும் மரக்காலில் தலைவைத்தவர்; பக்கத்தில் குபேரனின் நிதி.", ""]]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["natham", "Seated, on the seat of victory.", "வெற்றி ஆசனத்தில் அமர்ந்தவர்.", "1.2"], ["srivaikuntam", "Standing before a king, as a thief.", "திருடன் உருவில் அரசர் முன் நின்றவர்.", "2.8"]], "r": ["osm"]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["One verse, three temples", "ஒரே பாசுரம், மூன்று கோயில்கள்"], "km": 3, "mode": "driving", "x": ["He lies at Pulingudi, sits at Varagunamangai and stands at Vaikuntam, in the order of the hymn. The first two are open in the afternoon; Srivaikuntam opens again at five.", "புளிங்குடியில் கிடந்து, வரகுணமங்கையில் இருந்து, வைகுந்தத்தில் நின்று: பாசுரத்தின் வரிசையிலேயே. முதல் இரண்டும் பிற்பகலில் திறந்திருக்கும்; ஸ்ரீவைகுண்டம் மாலை ஐந்துக்கு."], "r": ["osm", "pm", "dm"], "s": [["pulingudi", 0], ["natham", 1.2], ["srivaikuntam", 1.8]]},
+{"n": ["All nine in a day, by the clock", "ஒன்பதும் ஒரே நாளில், நேரம் பார்த்து"], "km": 38, "mode": "driving", "x": ["Begin at seven. The first five shut from noon to five; the other four are open again from one or two o’clock till evening.", "காலை ஏழு மணிக்குத் தொடங்குங்கள். முதல் ஐந்து கோயில்கள் நண்பகல் முதல் மாலை ஐந்து வரை சாத்தியிருக்கும்; மற்ற நான்கும் ஒன்று அல்லது இரண்டு மணிக்கே மீண்டும் திறக்கும்."], "r": ["osm", "dm", "wpt"], "s": [["srivaikuntam", 0], ["alwarthirunagari", 5.4], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["perungulam", 9.9], ["aravindalochanar", 5.5], ["devarpiran", 0.3], ["pulingudi", 7.3], ["natham", 1.2], ["srivaikuntam", 1.8]]}
+],
+"reach":{"rail": {"x": ["Srivaikuntam (SVV), 4.2 km, on the line from Tirunelveli to Tiruchendur", "ஸ்ரீவைகுண்டம் (SVV), 4.2 கி.மீ.; திருநெல்வேலி – திருச்செந்தூர் பாதையில்"], "r": ["osm"]}, "bus": {"x": ["The bus stand at Srivaikuntam is about 3 km away. By bus from village to village the nine take more than a day; for one day, hire a car.", "ஸ்ரீவைகுண்டம் பேருந்து நிலையம் சுமார் 3 கி.மீ. ஊர் ஊராகப் பேருந்தில் போனால் ஒன்பதையும் ஒரே நாளில் பார்ப்பது கடினம்; கார் எடுத்துக்கொள்வது நல்லது."], "r": ["osm", "dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tirunelveli", "திருநெல்வேலி", 30, "Tirunelveli, Tamil Nadu"], ["Tiruchendur", "திருச்செந்தூர்", 33, "Tiruchendur, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 34, "Thoothukudi, Tamil Nadu"], ["Tenkasi", "தென்காசி", 82, "Tenkasi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 89, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 168, "Madurai, Tamil Nadu"], ["Chennai", "சென்னை", 615, "Chennai, Tamil Nadu"]]}, "air": {"x": ["Thoothukudi airport is about 20 km by road.", "தூத்துக்குடி விமான நிலையம் சாலை வழி சுமார் 20 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The nine temples, in Tamil", "ஒன்பது கோயில்களும்"], "u": "https://www.youtube.com/watch?v=lni85QDa8Vo"},
+{"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருப்புளிங்குடி"},
+{"k": "read", "t": ["The nine temples on Tamil Wikipedia", "ஒன்பது கோயில்களும், தமிழ் விக்கிப்பீடியா"], "u": "https://ta.wikipedia.org/wiki/நவதிருப்பதி"}
+],
+"refs":{
+"dm": ["Bhumipalakar Temple, Thiruppulingudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=575", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 9.2, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0517_02.html", "book"],
+"tha": ["T. M. Bhaskara Thondaiman, Vengadam to Kumari, vol. 4: Nammalvar of Alwarthirunagari, Tamil Wikisource", "https://ta.wikisource.org/wiki/வேங்கடம்_முதல்_குமரி_வரை_4/026-032", "book"],
+"n15": ["The Panguni festival of Thiruppulingudi begins, Dinamalar, March 2023", "https://temple.dinamalar.com/news_detail.php?id=133249", "news"],
+"dt": ["Three Garudas at Thiruppulingudi, Daily Thanthi, 2026", "https://www.dailythanthi.com/devotional/three-garuda-seva-at-thiruppulingudi-kaisini-vendhar-perumal-temple", "news"],
+"dms": ["Vaikuntanathar Temple, Srivaikuntam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=910", "press"],
+"n23": ["Nine Garudas at Alwarthirunagari, Dinamalar, May 2023", "https://temple.dinamalar.com/news_detail.php?id=135702", "news"],
+"we": ["Thirupuliyangudi Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Thirupuliyangudi_Perumal_Temple", "ency"],
+"wpt": ["Nava Tirupati, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Tirupati", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/8.63974/77.93275", "map"]
+}
+}

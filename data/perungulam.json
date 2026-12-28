@@ -1,0 +1,68 @@
+{
+"id":"perungulam",
+"checked":"2026-12-28",
+"plan":"srivaikuntam",
+"gate":[8.6418, 77.99435],
+"lead":["A demon carried off a Brahmin’s wife. Vishnu fetched her home from the Himalayas, threw the demon to the ground and danced on him. The god who goes out in the processions here is that dancer: Mayakkuthan, who dances and deceives. Garuda, who waits outside in every other temple, stands beside him. The village is named after its big tank, Perungulam. In the hymn it is Kulandai.", "ஓர் அந்தணரின் மனைவியைத் தூக்கிச் சென்றான் ஓர் அசுரன். இமயம் வரை போய் அவளை மீட்டு வந்த பெருமாள், அசுரனைக் கீழே தள்ளி அவன்மேல் நடனமாடினார். உற்சவர் அந்தக் கூத்தரேதான்: மாயக்கூத்தர். மற்ற ஊர்களில் எதிரே கைகூப்பி நிற்கும் கருடன், இங்கே அவர் பக்கத்திலேயே நிற்கிறார். பெரிய குளத்தால் ஊருக்குப் பெருங்குளம் என்று பெயர்; பாசுரத்தில் குளந்தை."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Srinivasan, also Venkatavanan, standing, facing east", "ஸ்ரீநிவாசன், வேங்கடவாணன்; கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["Festival image", "உற்சவர்"], "v": ["Mayakkuthan, with Garuda at his side", "மாயக்கூத்தர், அருகிலேயே கருடன்"], "r": ["dm"]},
+{"k": ["Goddesses", "தாயார்"], "v": ["Alarmelmangai and Kulandaivalli. Kamalavathi, who was born here, rests on his chest.", "அலர்மேல்மங்கை, குளந்தைவல்லி. இவ்வூரில் பிறந்த கமலாவதி அவர் மார்பில் இருக்கிறாள்."], "r": ["mm"]},
+{"k": ["Planet", "கிரகம்"], "v": ["Saturn. As in all the nine, it is Vishnu whom people worship as the planet.", "சனி. ஒன்பது கோயில்களிலும் போல, கிரகமாக வணங்கப்படுபவர் பெருமாளே."], "r": ["dm"]},
+{"k": ["Water", "தீர்த்தம்"], "v": ["Perungulam, the big tank", "பெருங்குளம்"], "r": ["mm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Nammalvar: one of the 108 Divya Desams", "நம்மாழ்வார்; 108 திவ்ய தேசங்களில் ஒன்று"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["The farthest of the nine", "ஒன்பதில் தள்ளி இருப்பது"], "x": ["It lies about 10 km east of Srivaikuntam and is shut from noon to five. If the day runs late, this is the one you will miss. Be here by eleven.", "ஸ்ரீவைகுண்டத்துக்குக் கிழக்கே சுமார் 10 கி.மீ.; நண்பகல் முதல் மாலை ஐந்து வரை நடை சாத்தியிருக்கும். நேரம் தவறினால் விட்டுப்போவது இதுவாகத்தான் இருக்கும். பதினொரு மணிக்குள் வந்துவிடுங்கள்."], "r": ["osm", "dm"]},
+{"t": ["A thank-you for the drain", "மடைக்கு ஒரு நன்றி"], "x": ["Where the washing water of the temple kitchen runs out, look for Kazhunir Thottiyan. Many families who come from this village hold him as their own family god.", "மடைப்பள்ளியின் கழுநீர் வெளியேறும் இடத்தில் கழுநீர்த் தொட்டியான் என்ற காவல் தெய்வம். இவ்வூரிலிருந்து வெளியூர் போன பல குடும்பங்களுக்கு அவரே குலதெய்வம்."], "r": ["mm"]}
+],
+"festlead":["His festival is in Panguni. It begins on the star Thiruvonam and goes on for eleven days. One evening he rides out on Garuda with both his consorts. In Vaikasi he joins the nine at Alwarthirunagari.", "திருவிழா பங்குனியில்: திருவோண நட்சத்திரத்தில் தொடங்கிப் பதினொரு நாள். ஒரு மாலை இரு தேவியரோடு கருட சேவை. வைகாசியில் ஆழ்வார்திருநகரிக்குப் போய் ஒன்பதின்மரில் ஒருவராக எழுந்தருள்கிறார்."],
+"festr":["dt", "ml", "n23"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The eleven-day festival, from Thiruvonam", "பதினொரு நாள் திருவிழா, திருவோணம் முதல்"], "r": ["dt", "ml"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The night of the nine Garudas, at Alwarthirunagari. This god goes there too.", "ஆழ்வார்திருநகரியில் ஒன்பது கருட சேவை; இந்தப் பெருமாளும் அங்கே எழுந்தருள்கிறார்."], "r": ["n23"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["No date is given here for the festival in Panguni: the temple announces it.", "பங்குனித் திருவிழாவின் தேதியை இங்கே தரவில்லை; கோயில் அறிவிக்கும்."],
+"srcnote":["{n} sources, in the order they appear. The Maalaimalar and Oneindia pages on the temple and the news of its festival were read through web search. Every other page was opened and read between 26 and 28 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். கோயிலைப் பற்றிய மாலைமலர், ஒன்இந்தியா பக்கங்களையும் விழாச் செய்திகளையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 26 முதல் 28 வரை திறந்து படித்தோம்."],
+"special":[
+{"t": ["Why Garuda has come inside", "கருடன் உள்ளே வந்த கதை"], "x": ["Garuda carried the Lord to the Himalayas and back, and was proud of it. Then he was ashamed of his pride and fell at the Lord’s feet. He has been allowed to stay there.", "இமயம் வரை பெருமாளைச் சுமந்து சென்று திரும்பியதில் கருடனுக்குப் பெருமை. பிறகு அந்தக் கர்வத்துக்காக வருந்தி, காலடியில் விழுந்து சரணடைந்தார். அங்கேயே இருக்க அனுமதி கிடைத்தது."], "r": ["on", "dm"]},
+{"t": ["The dancing bird", "ஆடும் பறவை"], "x": ["‘The Trickster Dancer who has raised the dancing bird on his banner,’ Nammalvar calls him. The god dances, and so does the bird.", "‘ஆடல் பறவை உயர்த்த மாயக்கூத்தன்’ என்று பாடினார் நம்மாழ்வார். கூத்தாடும் பெருமாளின் கொடியில் பறவையும் ஆடுகிறது."], "r": ["pm"]}
+],
+"verse":{"ta": "கூடச் சென்றேன் இனி என் கொடுக்கேன்?\nகோல்வளை நெஞ்சத் தொடக்கம் எல்லாம்\nபாடு அற்று ஒழிய இழந்து வைகல்\nபல்வளையார்முன் பரிசு அழிந்தேன்\nமாடக் கொடி மதிள் தென் குளந்தை\nவண் குடபால் நின்ற மாயக் கூத்தன்\nஆடல் பறவை உயர்த்த வெல் போர்\nஆழிவலவனை ஆதரித்தே.", "en": "I went to be with him. What have I left to give? My bangles, my heart, all is lost, and every day I am put to shame before women whose arms are full: and only for love of the Trickster Dancer, who stands on the west side of fair Kulandai with its walls and flags, the master of the wheel, with the dancing bird on his banner.", "by": ["Nammalvar, Tiruvaymoli 8.2.4, in the voice of a girl. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 8.2.4; ஒரு பெண் சொல்வதாக."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The dance on the demon", "அசுரன்மேல் ஒரு நடனம்"], "x": ["Vedasaran’s wife, Kumudavalli, had disappeared. The demon Achmasaran had her in the Himalayas with hundreds of other women. Vishnu went there, set them all free, brought her home, and killed the demon with a dance. Vedasaran asked to see that dance. So he saw it, and it is as a dancer that the god stayed.", "வேதசாரனின் மனைவி குமுதவல்லியைக் காணவில்லை. நூற்றுக்கணக்கான பெண்களோடு அவளையும் இமயத்தில் சிறைவைத்திருந்தான் அச்மசாரன் என்ற அசுரன். பெருமாள் அங்கே சென்று எல்லோரையும் விடுவித்தார்; அசுரனை வீழ்த்தி அவன்மேல் ஆடினார். ‘அந்த நடனத்தை நானும் பார்க்க வேண்டும்’ என்று கேட்டார் வேதசாரன். அவருக்காக ஆடிக் காட்டியவர், கூத்தராகவே இங்கே தங்கிவிட்டார்."], "r": ["on", "dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The girl who would marry only him", "அவரையே மணப்பேன் என்ற பெண்"], "x": ["Kamalavathi was Vedasaran’s daughter. She wanted no husband but Vishnu, and prayed until he came and married her. A girl’s penance gave the place its other name, Balika Vanam, the girl’s wood.", "வேதசாரனின் மகள் கமலாவதி. பெருமாளைத் தவிர வேறு யாரையும் மணக்க மாட்டேன் என்று தவம் இருந்தாள். அவரே வந்து மணம் செய்துகொண்டார். ஒரு சிறுமி தவம் செய்த காடு என்பதால் பாலிகை வனம் என்றும் பெயர்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“None of the nine temples has a shrine for the nine planets.”", "“ஒன்பது கோயில்களில் எதிலும் நவக்கிரகச் சந்நிதி இல்லை.”"], "v": ["Mostly true; here the sources differ", "பெரும்பாலும் சரி; இங்கே மட்டும் கருத்து வேறுபாடு"], "k": "mid", "x": ["Dinamalar says none has one, because Vishnu himself is the planet. Maalaimalar says that this one has. If you have been here, tell us.", "பெருமாளே கிரகமாக இருப்பதால் எதிலும் இல்லை என்கிறது தினமலர். பெருங்குளத்தில் மட்டும் உண்டு என்கிறது மாலைமலர். நேரில் பார்த்திருந்தால் சொல்லுங்கள்."], "r": ["dm", "mm"]}
+],
+"links":[
+{"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
+{"id": "tale", "n": ["Others who dance", "ஆடும் தெய்வங்கள்"], "p": [["chidambaram", "Shiva, who dances for the whole world.", "உலகுக்காகவே ஆடும் சிவன்.", ""]]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["aravindalochanar", "The lotus-eyed twin, open in the afternoon.", "தாமரைக் கண்ணர்; பிற்பகலிலும் திறந்திருக்கும்.", "5.5"], ["tiruchendur", "Murugan by the sea.", "கடற்கரையில் முருகன்.", "26"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The dancer, the pearls, the twins", "கூத்தர், முத்துமாலை, இரட்டையர்"], "km": 10, "mode": "driving", "x": ["From Perungulam to the well-loved Amman of Kurangani, who has pearls in her name, and on to the twin temples, which are open again from one or two.", "பெருங்குளத்திலிருந்து, பெயரிலேயே முத்து மாலை அணிந்த குரங்கணி அம்மனிடம்; பிறகு இரட்டைத் திருப்பதி. அங்கே மதியம் ஒன்று அல்லது இரண்டு மணிக்கே நடை திறக்கும்."], "r": ["osm", "dmt"], "s": [["perungulam", 0], [["Muthumalai Amman, Kurangani", "முத்துமாலை அம்மன், குரங்கணி", 8.62246, 78.01512], 4.5], ["aravindalochanar", 5.6], ["devarpiran", 0.3]]},
+{"n": ["All nine in a day, by the clock", "ஒன்பதும் ஒரே நாளில், நேரம் பார்த்து"], "km": 38, "mode": "driving", "x": ["Begin at seven. The first five shut from noon to five; the other four are open again from one or two o’clock till evening.", "காலை ஏழு மணிக்குத் தொடங்குங்கள். முதல் ஐந்து கோயில்கள் நண்பகல் முதல் மாலை ஐந்து வரை சாத்தியிருக்கும்; மற்ற நான்கும் ஒன்று அல்லது இரண்டு மணிக்கே மீண்டும் திறக்கும்."], "r": ["osm", "dm", "wpt"], "s": [["srivaikuntam", 0], ["alwarthirunagari", 5.4], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["perungulam", 9.9], ["aravindalochanar", 5.5], ["devarpiran", 0.3], ["pulingudi", 7.3], ["natham", 1.2], ["srivaikuntam", 1.8]]}
+],
+"reach":{"rail": {"x": ["Alwar Tirunagari (AWT), 10.2 km, on the line from Tirunelveli to Tiruchendur", "ஆழ்வார்திருநகரி (AWT), 10.2 கி.மீ.; திருநெல்வேலி – திருச்செந்தூர் பாதையில்"], "r": ["osm"]}, "bus": {"x": ["The bus stand at Srivaikuntam is about 11 km away. By bus from village to village the nine take more than a day; for one day, hire a car.", "ஸ்ரீவைகுண்டம் பேருந்து நிலையம் சுமார் 11 கி.மீ. ஊர் ஊராகப் பேருந்தில் போனால் ஒன்பதையும் ஒரே நாளில் பார்ப்பது கடினம்; கார் எடுத்துக்கொள்வது நல்லது."], "r": ["osm", "dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchendur", "திருச்செந்தூர்", 26, "Tiruchendur, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 28, "Thoothukudi, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 37, "Tirunelveli, Tamil Nadu"], ["Tenkasi", "தென்காசி", 90, "Tenkasi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 97, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 164, "Madurai, Tamil Nadu"], ["Chennai", "சென்னை", 611, "Chennai, Tamil Nadu"]]}, "air": {"x": ["Thoothukudi airport is about 16 km by road.", "தூத்துக்குடி விமான நிலையம் சாலை வழி சுமார் 16 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The nine temples, in Tamil", "ஒன்பது கோயில்களும்"], "u": "https://www.youtube.com/watch?v=lni85QDa8Vo"},
+{"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருக்குளந்தை"},
+{"k": "read", "t": ["The nine temples on Tamil Wikipedia", "ஒன்பது கோயில்களும், தமிழ் விக்கிப்பீடியா"], "u": "https://ta.wikipedia.org/wiki/நவதிருப்பதி"}
+],
+"refs":{
+"dm": ["Venkatavanan Temple, Perungulam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=573", "press"],
+"mm": ["Mayakkuthan Temple, Thirukkulandai, Maalaimalar", "https://www.maalaimalar.com/devotional/temples/mayakoothan-thiru-kulanthai-temple-577249", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 8.2, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0517_02.html", "book"],
+"dt": ["Garuda evening at Perungulam, Daily Thanthi, 2025", "https://www.dailythanthi.com/devotional/garuda-seva-at-perungulam-mayakoothar-permual-temple-1150399", "news"],
+"ml": ["The flag goes up at Perungulam, Maalaimalar, 2023", "https://www.maalaimalar.com/news/district/flag-hoisting-of-perungulam-mayakkutha-perumal-temple-585208", "news"],
+"n23": ["Nine Garudas at Alwarthirunagari, Dinamalar, May 2023", "https://temple.dinamalar.com/news_detail.php?id=135702", "news"],
+"on": ["The temple of Mayakkuthan, Oneindia Tamil", "https://tamil.oneindia.com/astrology/news/sri-mayakoothan-permual-temple-tirukulandhai-219544.html", "press"],
+"dmt": ["Srinivasan Temple, Irattai Tirupati, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=921", "press"],
+"wpt": ["Nava Tirupati, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Tirupati", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/8.6418/77.99393", "map"]
+}
+}

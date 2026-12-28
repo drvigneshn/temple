@@ -1,0 +1,67 @@
+{
+"id":"thenthirupperai",
+"checked":"2026-12-28",
+"plan":"srivaikuntam",
+"gate":[8.60312, 77.98645],
+"lead":["The Earth bathed in the Thamirabarani, and when she came up there were two earrings in her hands, shaped like fish. She put them in Vishnu’s ears. Since then he has the longest name on this river, Makara Nedunkuzhaikathar: he of the long fish earrings. In front of him Garuda does not stand in line, as he does everywhere. The Lord asked him to move over a little. He wanted to watch the children play.", "தாமிரபரணியில் மூழ்கி எழுந்த பூமிதேவியின் கைகளில் இரண்டு குண்டலங்கள்; மீன் வடிவம். அவற்றைப் பெருமாளின் காதுகளில் அணிவித்தாள். அன்றிலிருந்து மகரநெடுங்குழைக்காதர், நீண்ட மகர குண்டலம் அணிந்த காதர். எதிரே கருடன் வழக்கம்போல நேராக நிற்கவில்லை. ‘சற்று விலகி இரு; குழந்தைகள் விளையாடுவதைப் பார்க்க வேண்டும்’ என்றாராம் பெருமாள்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Makara Nedunkuzhaikathar, seated, facing east", "மகரநெடுங்குழைக்காதர், வீற்றிருந்த கோலம்; கிழக்கு நோக்கி"], "r": ["dm", "we"]},
+{"k": ["Festival image", "உற்சவர்"], "v": ["Nigaril Mugilvannan, he of the colour of a cloud without equal", "நிகரில் முகில்வண்ணன்"], "r": ["dm"]},
+{"k": ["Goddesses", "தாயார்"], "v": ["Kuzhaikkadhuvalli and Thirupperai Nachiyar", "குழைக்காதுவல்லி, திருப்பேரை நாச்சியார்"], "r": ["dm"]},
+{"k": ["Planet", "கிரகம்"], "v": ["Venus. Vishnu himself is the planet here, as in all the nine; there is no shrine for the nine planets.", "சுக்கிரன். ஒன்பது கோயில்களிலும் போல இங்கும் கிரகமாக இருப்பவர் பெருமாளே; நவக்கிரகச் சந்நிதி இல்லை."], "r": ["dm"]},
+{"k": ["Water", "தீர்த்தம்"], "v": ["Sukra Pushkarani and Sanga theertham", "சுக்கிர புஷ்கரணி, சங்க தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Nammalvar: one of the 108 Divya Desams", "நம்மாழ்வார்; 108 திவ்ய தேசங்களில் ஒன்று"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Come before noon", "நண்பகலுக்கு முன் வாருங்கள்"], "x": ["It is shut from noon to five, and closes for the night at half past seven.", "நண்பகல் முதல் மாலை ஐந்து வரை நடை சாத்தியிருக்கும்; இரவு ஏழரைக்கு மூடப்படும்."], "r": ["dm"]},
+{"t": ["Another Kailasanathar, 600 metres on", "600 மீட்டரில் ஒரு கைலாசநாதர்"], "x": ["Shiva’s temple in this village belongs to the Nava Kailayam, the nine Shiva temples of the same river.", "இவ்வூர்ச் சிவன் கோயில், இதே ஆற்றங்கரையின் நவகைலாயங்களில் ஒன்று."], "r": ["osm", "nk"]}
+],
+"festlead":["Eleven days in Panguni, which for this temple means late March or early April. There is a procession morning and evening, on the lion, on Hanuman, on the serpent, on the elephant, on the horse. On the fifth night he rides Garuda. Then comes the car.", "பங்குனியில் திருவிழா; மார்ச் கடைசி அல்லது ஏப்ரல் தொடக்கம். தினமும் காலையும் மாலையும் உலா: சிம்மம், அனுமார், சேஷம், யானை, குதிரை. ஐந்தாம் இரவு கருட சேவை; பிறகு தேர்."],
+"festr":["np", "dt"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The festival, with Garuda and the car. The earrings, the legend says, were given on the full moon of this month.", "திருவிழா: கருட சேவை, தேர். குண்டலங்கள் அணிவித்ததும் இம்மாதப் பௌர்ணமியில் என்பர்."], "r": ["np", "dt", "dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The night of the nine Garudas, at Alwarthirunagari. This god goes there too.", "ஆழ்வார்திருநகரியில் ஒன்பது கருட சேவை; இந்தப் பெருமாளும் அங்கே எழுந்தருள்கிறார்."], "r": ["n23"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["No date is given here for the festival in Panguni: the temple announces it.", "பங்குனித் திருவிழாவின் தேதியை இங்கே தரவில்லை; கோயில் அறிவிக்கும்."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia articles on the temple and on the nine Kailasams, the pages of Maalaimalar and Tirunelveli Today and the news of the festival of 2026 were read through web search. Every other page was opened and read between 26 and 28 December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். கோயிலையும் நவ கைலாசத்தையும் பற்றிய விக்கிப்பீடியா கட்டுரைகள், மாலைமலர், Tirunelveli Today பக்கங்கள், 2026 விழாச் செய்தி ஆகியவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பர் 26 முதல் 28 வரை திறந்து படித்தோம்."],
+"special":[
+{"t": ["He listens", "அவர் கேட்டுக்கொண்டிருக்கிறார்"], "x": ["‘The sound of the Vedas, the sound of the festival, the sound of children at play never end at Thirupperai,’ sang Nammalvar. The place where Garuda stands is explained by this line. The god sits here to listen.", "‘வேத ஒலியும் விழா ஒலியும் பிள்ளைக் குழா விளையாட்டு ஒலியும் அறாத்’ திருப்பேரை என்று பாடினார் நம்மாழ்வார். கருடன் விலகி நிற்கும் காரணத்தையும் இந்த வரியோடு சேர்த்தே சொல்கிறார்கள்: கேட்பதற்காகவே இங்கே அமர்ந்திருக்கிறார்."], "r": ["pm", "mm"]},
+{"t": ["The verse with both his names", "இரு பெயரும் ஒரே பாசுரத்தில்"], "x": ["Makara Nedunkuzhaikathan is the god in the sanctum; Nigaril Mugilvannan is the one who goes out. Both names stand in the tenth verse of the hymn to this town.", "மூலவர் மகரநெடுங்குழைக்காதன்; உற்சவர் நிகரில் முகில்வண்ணன். இரு பெயரும் இத்தலத்துப் பத்தாம் பாசுரத்திலேயே இருக்கின்றன."], "r": ["pm"]}
+],
+"verse":{"ta": "வெள்ளைச் சுரி சங்கொடு ஆழி ஏந்தி\nதாமரைக் கண்ணன் என் நெஞ்சினூடே\nபுள்ளைக் கடாகின்ற ஆற்றைக் காணீர்\nஎன் சொல்லிச் சொல்லுகேன் அன்னைமீர்காள்?\nவெள்ளச் சுகம் அவன் வீற்றிருந்த\nவேத ஒலியும் விழா ஒலியும்\nபிள்ளைக் குழா விளையாட்டு ஒலியும்\nஅறாத் திருப்பேரெயில் சேர்வன் நானே.", "en": "With the white coiled conch and the wheel, the lotus-eyed one drives his bird right through my heart. You do not see it, mothers; how can I tell you? He sits in a flood of joy where the sound of the Vedas, the sound of the festival, the sound of children at play never end. I am going to Thirupperai.", "by": ["Nammalvar, Tiruvaymoli 7.3.1. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 7.3.1."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The Earth and the earrings", "பூமிதேவியும் குண்டலங்களும்"], "x": ["Lakshmi thought that Vishnu cared too much for the Earth. The sage Durvasa heard of it, was badly received by the Earth when he called on her, and cursed her to wear another’s shape. Then he taught her the eight-syllable mantra. She sat by this river saying it. On the full moon of Panguni she went under, came up with the two fish-shaped earrings, and gave them to Vishnu.", "பெருமாள் பூமிதேவியிடமே அதிக அன்பு காட்டுகிறார் என்று ஸ்ரீதேவிக்கு வருத்தம். பார்க்க வந்த துர்வாசரைப் பூமிதேவி சரியாக வரவேற்கவில்லை; உருவம் மாறும்படி சபித்தார். பிறகு அவரே எட்டெழுத்து மந்திரத்தை உபதேசித்தார். இந்த ஆற்றங்கரையில் அதைச் சொல்லித் தவம் இருந்தாள் பூமிதேவி. பங்குனிப் பௌர்ணமியில் ஆற்றில் மூழ்கி எழுந்தபோது மீன் வடிவக் குண்டலங்கள் கிடைத்தன; பெருமாளுக்கே அணிவித்தாள்."], "r": ["dm", "we"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The rain that stayed away", "பெய்ய மறந்த மழை"], "x": ["Varuna, who sends the rain, had insulted his teacher, and the rain stopped. On the full moon of Panguni he bathed the Lord of Thirupperai and prayed. He was forgiven, and it rained.", "மழைக்கு அதிபதியான வருணன், குருவை நிந்தித்த பாவத்தால் வாடினான்; மழையும் பொய்த்தது. பங்குனிப் பௌர்ணமியில் இங்கே பெருமாளுக்குத் திருமஞ்சனம் செய்து வணங்கினான். பாவம் நீங்கியது; மழை பெய்தது."], "r": ["dm"], "go": []},
+{"g": "history", "k": "trad", "t": ["A hundred verses from prison", "சிறையிலிருந்து நூறு பாடல்கள்"], "x": ["‘We have been in prison for a month,’ says the twenty-first verse of an old poem to this god. The poet, Narayana Dikshitar, lived here under the Nayaks of Madurai. There is nobody, he writes, to speak for them before the chief Vadamalaiyappan; will the god not look their way? When he was let go he came straight here, they say, and sang all hundred verses.", "‘திங்களொன்றாகச் சிறையிருந்தோம்’ என்கிறது இப்பெருமாளைப் பாடிய பழைய நூலின் இருபத்தொன்றாம் பாடல். பாடியவர் இவ்வூர் நாராயண தீட்சிதர்; காலம் மதுரை நாயக்கர் ஆட்சி. ‘வடமலையப்பன் முன்னே எங்களுக்காகப் பேச யாரும் இல்லை; நீதான் பார்க்க வேண்டும்’ என்று பெருமாளிடம் முறையிடுகிறார். விடுதலையானதும் நேராக இங்கே வந்து, நூறு பாடல்களையும் பாடினாராம்."], "r": ["pn", "tt"], "go": []}
+],
+"links":[
+{"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukkolur", "Kubera’s treasure, and the woman who was leaving.", "குபேரனின் நிதி; ஊரைவிட்டுப் போன பெண்.", "3.9"], ["tiruchendur", "Murugan by the sea.", "கடற்கரையில் முருகன்.", "23"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["South of the river, and on to the sea", "தென்கரை வழியாகக் கடல் வரை"], "km": 30, "mode": "driving", "x": ["Three of the nine in a morning, all shut at noon. Then the road to Tiruchendur, where the temple is open all day.", "ஒரே காலையில் மூன்று கோயில்கள்; மூன்றும் நண்பகலில் சாத்தப்படும். பிறகு திருச்செந்தூர் சாலை; அங்கே நாள் முழுதும் திறந்திருக்கும்."], "r": ["osm", "dm"], "s": [["alwarthirunagari", 0], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["tiruchendur", 22.8]]},
+{"n": ["All nine in a day, by the clock", "ஒன்பதும் ஒரே நாளில், நேரம் பார்த்து"], "km": 38, "mode": "driving", "x": ["Begin at seven. The first five shut from noon to five; the other four are open again from one or two o’clock till evening.", "காலை ஏழு மணிக்குத் தொடங்குங்கள். முதல் ஐந்து கோயில்கள் நண்பகல் முதல் மாலை ஐந்து வரை சாத்தியிருக்கும்; மற்ற நான்கும் ஒன்று அல்லது இரண்டு மணிக்கே மீண்டும் திறக்கும்."], "r": ["osm", "dm", "wpt"], "s": [["srivaikuntam", 0], ["alwarthirunagari", 5.4], ["thirukkolur", 2.9], ["thenthirupperai", 3.9], ["perungulam", 9.9], ["aravindalochanar", 5.5], ["devarpiran", 0.3], ["pulingudi", 7.3], ["natham", 1.2], ["srivaikuntam", 1.8]]}
+],
+"reach":{"rail": {"x": ["Alwar Tirunagari (AWT), 5.5 km, on the line from Tirunelveli to Tiruchendur", "ஆழ்வார்திருநகரி (AWT), 5.5 கி.மீ.; திருநெல்வேலி – திருச்செந்தூர் பாதையில்"], "r": ["osm"]}, "bus": {"x": ["The bus stand at Srivaikuntam is about 10 km away. By bus from village to village the nine take more than a day; for one day, hire a car.", "ஸ்ரீவைகுண்டம் பேருந்து நிலையம் சுமார் 10 கி.மீ. ஊர் ஊராகப் பேருந்தில் போனால் ஒன்பதையும் ஒரே நாளில் பார்ப்பது கடினம்; கார் எடுத்துக்கொள்வது நல்லது."], "r": ["osm", "dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchendur", "திருச்செந்தூர்", 23, "Tiruchendur, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 33, "Thoothukudi, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 36, "Tirunelveli, Tamil Nadu"], ["Tenkasi", "தென்காசி", 89, "Tenkasi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 91, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 172, "Madurai, Tamil Nadu"], ["Chennai", "சென்னை", 619, "Chennai, Tamil Nadu"]]}, "air": {"x": ["Thoothukudi airport is about 24 km by road.", "தூத்துக்குடி விமான நிலையம் சாலை வழி சுமார் 24 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The nine temples, in Tamil", "ஒன்பது கோயில்களும்"], "u": "https://www.youtube.com/watch?v=lni85QDa8Vo"},
+{"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருப்பேரை"},
+{"k": "read", "t": ["The nine temples on Tamil Wikipedia", "ஒன்பது கோயில்களும், தமிழ் விக்கிப்பீடியா"], "u": "https://ta.wikipedia.org/wiki/நவதிருப்பதி"}
+],
+"refs":{
+"dm": ["Makara Nedunkuzhaikathar Temple, Thenthirupperai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=574", "press"],
+"mm": ["Makara Nedunkuzhaikathar Temple, Thenthirupperai, Maalaimalar", "https://www.maalaimalar.com/devotional/temples/makara-nedunkuzhaikathar-temple-595173", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 7.3, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0517_02.html", "book"],
+"np": ["The horse procession at Thenthirupperai, Dinamalar, April 2024", "https://temple.dinamalar.com/news_detail.php?id=142454", "news"],
+"dt": ["The Panguni festival of Thenthirupperai begins, Daily Thanthi, 2026", "https://www.dailythanthi.com/devotional/panguni-festival-begins-at-makaranedunkuzhaikathar-temple-thenthiruperai", "news"],
+"n23": ["Nine Garudas at Alwarthirunagari, Dinamalar, May 2023", "https://temple.dinamalar.com/news_detail.php?id=135702", "news"],
+"we": ["Makara Nedunkuzhaikathar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Makara_Nedunkuzhaikathar_Temple", "ency"],
+"pn": ["Narayana Dikshitar, Makara Nedunkuzhaikathar Pamalai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0160.html", "book"],
+"tt": ["Thenthirupperai, Tirunelveli Today", "https://www.tirunelveli.today/ta/navathirupathi-7-thenthiruperai/", "blog"],
+"nk": ["Nava Kailasam, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Kailasam", "ency"],
+"wpt": ["Nava Tirupati, Wikipedia", "https://en.wikipedia.org/wiki/Nava_Tirupati", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/8.60312/77.98602", "map"]
+}
+}
