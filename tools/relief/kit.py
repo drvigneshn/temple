@@ -62,7 +62,7 @@ def halo(r,z,rays=26):
     t=np.linspace(math.pi*1.12,-math.pi*.12,40); tube(R,[(r*math.cos(a),-r*math.sin(a),7) for a in t],z,.6)
     for a in np.linspace(math.pi*1.1,-math.pi*.1,rays):
         c,s=math.cos(a),-math.sin(a); tube(R,[(c*(r+7),s*(r+7),6),(c*(r+17)-s*3,s*(r+17)+c*3,5),(c*(r+30),s*(r+30),1.2)],z,.6,gap=1.2)
-def stand(z=20,sex='m',arms=(),bend=0,skirt=True,crownh=88,head='crown',tilt=0,eyes=True,legs=True,jew=True):
+def stand(z=20,sex='m',arms=(),bend=0,skirt=True,crownh=88,head='crown',tilt=0,eyes=True,legs=True,jew=True,hs=1.12):
     """feet at 0,0, about 430 to the brow. arms are drawn by the caller with arm()"""
     f=sex=='f'; b=bend
     for s in(-1,1) if legs else ():
@@ -93,7 +93,7 @@ def stand(z=20,sex='m',arms=(),bend=0,skirt=True,crownh=88,head='crown',tilt=0,e
     for s in(-1,1): tube(R,[(b+s*16,-216,3.6),(b+s*30,-190,3.4),(b+s*42,-214,3)],z+36,.8,gap=1)
     if not f: tube(R,[(-34,-346,2.6),(10,-290,3),(30+b,-236,2.6)],z+42,.8,gap=1)
     tube(R,[(0,-344,17 if f else 20),(tilt*.2,-378,16 if f else 19)],z+16); jew and jewels(34,-352,z+42,2 if f else 3)
-    with R.at(tilt*.35,-408,1.12,tilt):
+    with R.at(tilt*.35,-408-(hs-1.12)*28,hs,tilt):
         if head=='crown': crown(z+10,crownh)
         elif callable(head): head(z+10)
         open_face(z+22)
