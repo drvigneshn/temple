@@ -155,6 +155,10 @@ Every temple has them, the full guides too: `"o": {"h": [[who, address, hours, m
   the stops of `walk`.
 - A drawing of our own can stand where a photo would: an SVG in `photos/`, with a `cap` that says what it was drawn from, and
   without `by`, `lic` and `u` (`tiruvannamalai-faces.svg`, the three outlines of the hill).
+- `photo.stone` (Thirumayam) makes the picture a carving lit by a lamp that moves, in the hero and in `acts`. Both files come from
+  `tools/relief/thirumayam.py` (needs numpy, scipy, Pillow), which carves the scene as a height map; `lib.py` holds the tools for the next one.
+  The numbers for the height in `STONE` in `index.html` are the lowest and the range that the script prints. Its `cap` says that it is a drawing.
+- No toilets on the town maps: the owner does not want them there.
 - Only the owner's own photos, CC0, public domain, CC BY and CC BY-SA. Look at the photo and its page before using it.
   A photo under CC BY-SA stays under that licence after it is cut or resized.
 - Wikimedia turns away programs that fetch its photos without naming someone it can write to. The owner has not agreed to
