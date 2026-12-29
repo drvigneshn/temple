@@ -79,7 +79,7 @@ ok(!/style="[^"]*(font-size|border-radius|margin|padding|color)\s*:/.test(html),
 
 // the main railway line, shared by the guides that say "line": "main"
 list.rail.line.forEach((s, i, A) => { pair(s.slice(0, 2), `rail.line ${s[0]}`); ok(!i || s[2] > A[i - 1][2], `rail.line ${s[0]}: the distances go up`); ok(!s[4] || ids.has(s[4]), `rail.line: no temple ${s[4]}`); });
-const files = ['data/temples.json', 'data/map.json'], ties = {}, scenes = new Set([...html.slice(html.indexOf('const SCENE={'), html.indexOf('function theCurtain')).matchAll(/^ (\w+)\(\)\{/gm)].map(m => m[1]));
+const files = ['data/temples.json', 'data/map.json'], ties = {};
 for (const t of list.temples.filter(t => t.guide)) {
   const f = `data/${t.id}.json`; if (!existsSync(D + f)) { bad.push(`${f} is missing`); continue; }
   const g = read(f), used = new Set(); files.push(f); pairs(g, t.id); ok(g.id === t.id, `${f}: id is ${g.id}`); day(g.checked, `${f}.checked`);
@@ -89,8 +89,8 @@ for (const t of list.temples.filter(t => t.guide)) {
   ok(!g.puja === !g.pujar, `${f}: puja times and their source (pujar) go together`); for (const p of g.puja || []) ok(/^([01]\d|2[0-3]):[0-5]\d$/.test(p), `${f}: puja time ${p}`);
   for (const b of g.tips) if (b.w) { ok(b.w.length === 7, `${f}: ${b.t[0]}: seven spans, Sunday first`); b.w.forEach(h => span(h, `${f}: ${b.t[0]}`)); }
   for (const b of g.tips) if (b.d) b.d.forEach((d, i) => { day(d, `${f}: ${b.t[0]}`); ok(!i || d > b.d[i - 1], `${f}: ${b.t[0]}: dates in order`); });
-  if (g.rahas?.pair) { const P = g.rahas.pair; ok(P.w > 0 && P.h > 0 && P.deep?.length === 4 && !g.rahas.k, `${f}: rahas.pair needs w, h and deep, and no k`); for (const o of [0, 1]) for (const k of ['relief', 'stone']) ok(existsSync(`${D}${P.file}-${o}-${k}.webp`), `${f}: ${P.file}-${o}-${k}.webp is missing`); }
-  ok(!g.rahas?.k || scenes.has(g.rahas.k), `${f}: no drawing called ${g.rahas?.k}`);
+  if (g.rahas?.pair) { const P = g.rahas.pair; ok(P.w > 0 && P.h > 0 && P.deep?.length === 4, `${f}: rahas.pair needs w, h and deep`); for (const o of [0, 1]) for (const k of ['relief', 'stone']) ok(existsSync(`${D}${P.file}-${o}-${k}.webp`), `${f}: ${P.file}-${o}-${k}.webp is missing`); }
+  ok(!g.rahas || g.rahas.pair || t.id === 'chidambaram', `${f}: rahas has no pair of carvings`);
   // sources: each number on the page has one, and none is listed without being used
   const src = (v, at) => { for (const k in v || {}) { const x = v[k]; if (['r', 'pujar', 'festr', 'tr'].includes(k) && Array.isArray(x) && x.every(str)) x.forEach(r => { used.add(r); ok(g.refs[r], `${at}: no source called ${r}`); }); else if (x && typeof x === 'object' && k !== 'refs') src(x, at); } };
   src(g, f); list.events.filter(e => e.t === t.id).forEach(e => src(e, `event ${e.n[0]}`));

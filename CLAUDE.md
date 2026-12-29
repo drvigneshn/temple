@@ -65,8 +65,8 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   `-0-` or `-1-` and `relief.webp` or `stone.webp`), `w`, `h`, `deep` as for `stone`, and `glow` [x, y, radius] for a
   light that belongs to the second one. `lamp` in `index.html` lets the one grow out of the other. They are made with
   `tools/relief/pairs.py <temple> 1.15`, one function each that is called with o=0 and o=1, and put into the guides
-  with `tools/relief/addpairs.py`. The curtain of Chidambaram and `legs`, `hills`, `modak`, `venom` in `SCENE` are still flat
-  drawings, on pages that have a carving of their own. The gods and saints wear no mark on the forehead: the schools
+  with `tools/relief/addpairs.py`. Only the curtain of Chidambaram
+  is a flat drawing. The gods and saints wear no mark on the forehead: the schools
   differ on it. The hill and the towers of Tiruvannamalai are to scale in the carving too.
   Srikalahasti shows lamps, not the sanctum, and behind the doors of Azhagar Kovil are steps and lamps, for
   there is no image. The king at the music stone of Kudumiyanmalai is nobody's portrait: the stone does not name him.
