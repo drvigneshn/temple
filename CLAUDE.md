@@ -60,19 +60,16 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   (Thiruvalangadu, Srikalahasti, Avudaiyarkoil, Kudumiyanmalai, Thirupullani, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam, Alwarthirunagari,
   Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam). A stop of a drawn walk
   that is no building has no `b`: a hall on the steps of Palani, the garden of Srivilliputhur.
-- `rahas` is one story that changes when a button is pressed: the curtain, or a drawing named in `k` and kept in
-  `SCENE` in `index.html` (`seven`, `moon`, `nandi`, `water`, `girl`, `flood`, `sea`, `fire`, `dance`, `steps`, `air`,
-  `athi`, `legs`, `leaf`, `doors`, `fruit`, `hills`, `modak`, `parrot`, `rope`, `ragas`, `tail`, `emerald`, `grass`,
-  `tide`, `crown`, `paddy`, `press`, `mango`, `mirror`, `rooster`, `toad`, `mind`, `chosen`, `hut`, `turn`, `thief`, `tamarind`,
-  `peahill`, `shout`, `vine`, `venom`). One in a guide at the most, and only where the temple is known for it. `dance`, `legs` and `emerald`
-  share the dancer in `SIVA`, `mango` and `rooster` the bird in `COCK`, `press` and `thief` the Vishnu in `VISHNU`, `mind` and `thief` the king in
-  `KNEEL`. Athi Varadar, Rama, that Vishnu, the boy of `tamarind` and the Ramanuja of `shout` wear no
-  mark on the forehead there: the two schools differ on it.
-  The drawing of the air shows lamps, not the sanctum, and behind the doors of Azhagar Kovil are steps and lamps, for
+- `rahas` is one story that changes when a button is pressed. One in a guide at the most, and only where the temple is
+  known for it. In most guides it is two carvings, before and after, named in `pair`: `file` (photos/<temple>, then
+  `-0-` or `-1-` and `relief.webp` or `stone.webp`), `w`, `h`, `deep` as for `stone`, and `glow` [x, y, radius] for a
+  light that belongs to the second one. `lamp` in `index.html` lets the one grow out of the other. They are made with
+  `tools/relief/pairs.py <temple> 1.15`, one function each that is called with o=0 and o=1, and put into the guides
+  with `tools/relief/addpairs.py`. The curtain of Chidambaram and `legs`, `hills`, `modak`, `venom` in `SCENE` are still flat
+  drawings, on pages that have a carving of their own. The gods and saints wear no mark on the forehead: the schools
+  differ on it. The hill and the towers of Tiruvannamalai are to scale in the carving too.
+  Srikalahasti shows lamps, not the sanctum, and behind the doors of Azhagar Kovil are steps and lamps, for
   there is no image. The king at the music stone of Kudumiyanmalai is nobody's portrait: the stone does not name him.
-  Whoever has asked the phone for less motion sees the last picture at once, so it must tell the story by itself. In the
-  styles `--i` says when a part appears, `--w` when one goes, `--t` how long a move takes, `--x` and `--y` how far it
-  goes, `--ro` how far it turns and `--z` what size it ends at. Never set `--r` on a drawing: that is the corner radius.
 - On a tip, `d` is a list of dates worked out beforehand (Pradosham): the page shows the next three. `w` is an hour that
   moves with the day of the week (Rahu kalam): seven spans, Sunday first. The page marks today.
 - `reach.rail.line` is `"main"` for the stops of the main line, or a list of the same shape with the temple's own station

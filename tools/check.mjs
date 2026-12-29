@@ -89,6 +89,7 @@ for (const t of list.temples.filter(t => t.guide)) {
   ok(!g.puja === !g.pujar, `${f}: puja times and their source (pujar) go together`); for (const p of g.puja || []) ok(/^([01]\d|2[0-3]):[0-5]\d$/.test(p), `${f}: puja time ${p}`);
   for (const b of g.tips) if (b.w) { ok(b.w.length === 7, `${f}: ${b.t[0]}: seven spans, Sunday first`); b.w.forEach(h => span(h, `${f}: ${b.t[0]}`)); }
   for (const b of g.tips) if (b.d) b.d.forEach((d, i) => { day(d, `${f}: ${b.t[0]}`); ok(!i || d > b.d[i - 1], `${f}: ${b.t[0]}: dates in order`); });
+  if (g.rahas?.pair) { const P = g.rahas.pair; ok(P.w > 0 && P.h > 0 && P.deep?.length === 4 && !g.rahas.k, `${f}: rahas.pair needs w, h and deep, and no k`); for (const o of [0, 1]) for (const k of ['relief', 'stone']) ok(existsSync(`${D}${P.file}-${o}-${k}.webp`), `${f}: ${P.file}-${o}-${k}.webp is missing`); }
   ok(!g.rahas?.k || scenes.has(g.rahas.k), `${f}: no drawing called ${g.rahas?.k}`);
   // sources: each number on the page has one, and none is listed without being used
   const src = (v, at) => { for (const k in v || {}) { const x = v[k]; if (['r', 'pujar', 'festr', 'tr'].includes(k) && Array.isArray(x) && x.every(str)) x.forEach(r => { used.add(r); ok(g.refs[r], `${at}: no source called ${r}`); }); else if (x && typeof x === 'object' && k !== 'refs') src(x, at); } };
