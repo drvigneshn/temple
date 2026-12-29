@@ -1,11 +1,12 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 80 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
+It grows area by area. All 86 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
 Tiruchirappalli, of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
 Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam; Avudaiyarkoil,
 Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirupullani, Devipattinam, the Kothandaramar
-temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari) and the nine Nava Tirupati below Tirunelveli, of Perur by Coimbatore, of Chennai (four)
+temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari) and the nine Nava Tirupati below Tirunelveli, of the Tenkasi side (Tenkasi, Ilanji, Panpoli,
+Sankarankovil, Papanasam, Kalugumalai), of Perur by Coimbatore, of Chennai (four)
 and Kanchipuram (five), and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). A new temple may start as
 a short entry: `tools/tests/bare.cjs` keeps that page tested.
 
@@ -97,10 +98,10 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   one height after another, the lowest first, taken from the heights that NASA measured (SRTM). A `-plan.json` with `town` and
   no `b` is a town map without a plan of the temple (Thiruvalangadu, Tiruttani, Srikalahasti, Pillaiyarpatti, Avudaiyarkoil,
   Kudumiyanmalai, Thirupullani, Devipattinam, Kothandaramar, the five of the far south, Perur, Vadapalani, Thiruvanmiyur, Srivaikuntam,
-  Kundrakudi, Piranmalai, Thirumayam). It can be as wide as an island: that of the Kothandaramar
+  Kundrakudi, Piranmalai, Thirumayam, Tenkasi, Sankarankovil, Papanasam, Kalugumalai). It can be as wide as an island: that of the Kothandaramar
   temple is 27 km wide, the sea is one of its `ponds`, and the bar is 5 km. That of Srivaikuntam shows all
   nine Nava Tirupati and serves the nine guides (`"plan": "srivaikuntam"`);
-  that of Kundrakudi serves Vairavanpatti, Thiruppathur and Thirukoshtiyur too.
+  that of Kundrakudi serves Vairavanpatti, Thiruppathur and Thirukoshtiyur too, and that of Tenkasi serves Ilanji and Panpoli.
 - A plan can have a `hill` too, and `ways`: `[["path"|"rail"|"rope", d], ...]`, the other ways up (Palani). The lines of a plan
   wider than 480 m grow with it, and one wider than 700 m has a bar of 200 m. On a plan narrower than 130 m (Kailasanathar,
   Vaikunta Perumal) they shrink, and the bar is 20 m. A `town` without `roads` takes those of the plan.

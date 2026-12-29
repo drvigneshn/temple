@@ -52,7 +52,7 @@ let n = 0, bad = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FA
     await p.touchscreen.tap(d[0], d[1]); await p.waitForTimeout(700); const z = await k(); ok(z[2] > a[2] * 1.5, 'tap in the crowded delta zooms in ' + d);
     await p.tap('#smap [data-z="0"]'); await p.waitForTimeout(500);
     // the card opens under the finger: the same tap must not press its buttons
-    for (const name of ['Kanyakumari', 'Suchindram', 'Tiruchendur', 'Courtallam']) {
+    for (const name of ['Kanyakumari', 'Suchindram', 'Tiruchendur', 'Papanasam']) {
       const q = await p.evaluate(n => { const t = [...document.querySelectorAll('#smap .lbl')].find(e => e.textContent.includes(n)); if (!t) return null; const l = t.getBoundingClientRect(), pins = [...document.querySelectorAll('#smap .pin')].map(e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; }); return pins.sort((x, y) => Math.hypot(x[0] - l.left, x[1] - l.top - 8) - Math.hypot(y[0] - l.left, y[1] - l.top - 8))[0]; }, name);
       if (!q) { ok(false, 'no label ' + name); continue; }
       await p.evaluate(() => { window.G = []; document.addEventListener('click', e => { const a = e.target.closest('.peek a'); if (a) { G.push(a.textContent); e.preventDefault(); } }, { capture: true, once: false }); });
