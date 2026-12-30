@@ -44,7 +44,7 @@
 {"c": ["“It is a Vishnu temple, and Shiva came later.”", "“இது பெருமாள் கோயில்; சிவன் பிறகு வந்தவர்.”"], "v": ["He has been here a thousand years", "ஆயிரம் ஆண்டாக இருக்கிறார்"], "k": "no", "x": ["An inscription of Rajaraja Chola already names the Shiva of this temple. The story of the council needs him too: all three great gods sat in it.", "இக்கோயிலில் உள்ள சிவனின் பெயரை இராசராச சோழன் காலக் கல்வெட்டே சொல்கிறது. கதைப்படியும் அவர் இங்கே இருக்க வேண்டியவர்: அந்தக் கூட்டத்தில் மும்மூர்த்திகளும் இருந்தார்கள்."], "r": ["th"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "Ramanuja’s own temple.", "இராமானுசர் வாழ்ந்த கோயில்.", "105"], ["srivilliputhur", "Periyalvar’s home.", "பெரியாழ்வாரின் ஊர்.", "132"], ["alwarthirunagari", "They knew Ramanuja’s face before he was born.", "இராமானுசர் பிறக்கும் முன்பே அவர் முகத்தை அறிந்த ஊர்.", "246"]], "r": ["th"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "Ramanuja’s own temple.", "இராமானுசர் வாழ்ந்த கோயில்.", "105"], ["srivilliputhur", "Periyalvar’s home.", "பெரியாழ்வாரின் ஊர்.", "132"], ["alwarthirunagari", "They knew Ramanuja’s face before he was born.", "இராமானுசர் பிறக்கும் முன்பே அவர் முகத்தை அறிந்த ஊர்.", "203"]], "r": ["th"]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppathur", "Bhairava without a dog.", "நாய் இல்லாத பைரவர்.", "8.4"], ["pillaiyarpatti", "Ganesha in the rock.", "பாறைக்குள் பிள்ளையார்.", "15"], ["piranmalai", "Pari’s hill.", "பாரியின் மலை.", "31"]], "r": ["osm"]}
 ],

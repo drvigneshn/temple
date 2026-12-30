@@ -1,12 +1,13 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 86 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
+It grows area by area. All 92 temples have full guides: those of Chidambaram and Sirkazhi, of Kumbakonam and Thanjavur, of
 Tiruchirappalli, of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
 Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam; Avudaiyarkoil,
 Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirupullani, Devipattinam, the Kothandaramar
 temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari) and the nine Nava Tirupati below Tirunelveli, of the Tenkasi side (Tenkasi, Ilanji, Panpoli,
-Sankarankovil, Papanasam, Kalugumalai), of Perur by Coimbatore, of Chennai (four)
+Sankarankovil, Papanasam, Kalugumalai), of the Kongu country (Perur, Marudamalai, Avinashi, Thirumuruganpoondi, Bhavani,
+Kodumudi, Tiruchengode), of Chennai (four)
 and Kanchipuram (five), and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). A new temple may start as
 a short entry: `tools/tests/bare.cjs` keeps that page tested.
 
