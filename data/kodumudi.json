@@ -42,7 +42,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tiruchengode", "Another piece of the same mountain.", "அதே மேருவின் இன்னொரு துண்டு.", "44"], ["srikalahasti", "One more piece, says the tale.", "இன்னொரு துண்டு.", "420"], ["palani", "Where the water of the Kaveri is carried.", "காவிரி நீர் போய்ச் சேரும் இடம்.", "94"]], "r": ["vk", "dm", "dm531"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "52"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "52"], ["karur", "The leaning linga that a cow uncovered.", "காமதேனு கண்ட, சற்றே சாய்ந்த லிங்கம்.", "26"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The kavadi road", "காவடி செல்லும் வழி"], "km": 91.9, "mode": "driving", "x": ["Every spring people carry water from the Kaveri here to Murugan at Palani, on foot, with a leaf of the vanni tree in the pot.", "பங்குனியில் இங்கிருந்து காவிரி நீரைப் பழனி முருகனுக்குச் சுமந்து நடக்கிறார்கள்; குடத்துக்குள் ஒரு வன்னி இலை."], "r": ["osm", "dm"], "s": [["kodumudi", 0], ["palani", 91.9]]},

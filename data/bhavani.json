@@ -44,7 +44,7 @@
 "verse":{"ta": "வந்தார் மடமந்தி கூத்தாட வார்பொழிலில் வண்டு பாடச்\nசெந்தேன் தெளியொளிரத் தேமாக் கனியுதிர்க்குந் திருந ணாவே.", "en": "The young monkeys dance, in the long groves the bees sing for them, red honey runs clear and bright, and the sweet mangoes fall: that is holy Nana.", "by": ["Sambandar, Tevaram 2.72, verse 1. Translated for this guide.", "திருஞானசம்பந்தர், இரண்டாம் திருமுறை 72, பாடல் 1."], "r": ["pm"]},
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kodumudi", "The next great temple down the Kaveri.", "காவிரியில் அடுத்த பெரிய கோயில்.", "52"]], "r": ["osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["tiruchengode", "The god who is half a woman, on a red hill.", "செம்மலை மேல் மாதொருபாகன்.", "30"], ["avinashi", "The boy from the crocodile’s mouth.", "முதலை வாய்ப் பிள்ளை.", "60"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["tiruchengode", "The god who is half a woman, on a red hill.", "செம்மலை மேல் மாதொருபாகன்.", "30"], ["avinashi", "The boy from the crocodile’s mouth.", "முதலை வாய்ப் பிள்ளை.", "60"], ["tharamangalam", "Rama and Vali on two pillars.", "இரண்டு தூண்களில் இராமரும் வாலியும்.", "51"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Two rivers and a red hill", "இரண்டு ஆறுகளும் ஒரு செம்மலையும்"], "km": 74.2, "mode": "driving", "x": ["Bathe where the rivers meet at Bhavani, early. Be on the hill of Tiruchengode by ten. Kodumudi opens again in the afternoon, when the light lies low on the Kaveri.", "அதிகாலையில் பவானி கூடுதுறையில் நீராடல்; பத்து மணிக்குள் திருச்செங்கோட்டு மலை. பிற்பகலில் கொடுமுடி; அப்போது காவிரியில் வெயில் சாய்ந்திருக்கும்."], "r": ["osm"], "s": [["bhavani", 0], ["tiruchengode", 30.1], ["kodumudi", 44.1]]}

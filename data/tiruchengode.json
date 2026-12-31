@@ -45,7 +45,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kodumudi", "Where the diamond of the same mountain fell.", "அதே மலையின் வைரம் விழுந்த இடம்.", "44"], ["sankarankovil", "There one body holds Shiva and Vishnu.", "அங்கே ஓர் உடலில் சிவனும் திருமாலும்.", "290"]], "r": ["dm", "dm174"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "30"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "30"], ["namakkal", "Hanuman, eighteen feet tall.", "பதினெட்டு அடி ஆஞ்சநேயர்.", "37"], ["tharamangalam", "Rama and Vali on two pillars.", "இரண்டு தூண்களில் இராமரும் வாலியும்.", "44"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Two rivers and a red hill", "இரண்டு ஆறுகளும் ஒரு செம்மலையும்"], "km": 74.2, "mode": "driving", "x": ["Bathe where the rivers meet at Bhavani, early. Be on the hill of Tiruchengode by ten. Kodumudi opens again in the afternoon, when the light lies low on the Kaveri.", "அதிகாலையில் பவானி கூடுதுறையில் நீராடல்; பத்து மணிக்குள் திருச்செங்கோட்டு மலை. பிற்பகலில் கொடுமுடி; அப்போது காவிரியில் வெயில் சாய்ந்திருக்கும்."], "r": ["osm"], "s": [["bhavani", 0], ["tiruchengode", 30.1], ["kodumudi", 44.1]]}

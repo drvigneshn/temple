@@ -1,0 +1,63 @@
+{
+"id":"karur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.96058, 78.0789],
+"lead":["An old man was carrying a basket of flowers to this temple when the king’s elephant came down the street, snatched it and trampled it. Another devotee, Eripatha, killed the elephant with his axe, and its mahouts too. The king rode up. He heard what had happened and asked: was that enough? If the fault is mine as well, here is my own sword. Take it, and take my head.", "ஒரு முதியவர் பூக்கூடையோடு கோயிலுக்கு வந்துகொண்டிருந்தார். எதிரே அரசரின் பட்டத்து யானை. கூடையைப் பறித்துச் சிதறடித்துவிட்டது. எறிபத்தர் என்ற இன்னொரு அடியார் கோடரியால் யானையையும் பாகர்களையும் வெட்டிச் சாய்த்தார். அரசர் வந்தார்; நடந்ததைக் கேட்டார். ‘இது போதுமா? தவறு என்னுடையதும்தான். இதோ என் வாள்; என்னையும் வெட்டுங்கள்’ என்று நீட்டினார்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Pasupatheeswarar, Aanilaiyappar. The linga leans to one side.", "பசுபதீஸ்வரர், ஆனிலையப்பர். லிங்கம் ஒரு பக்கம் சாய்ந்திருக்கும்."], "r": ["dm"]},
+{"k": ["Goddesses", "அம்மன்கள்"], "v": ["Two, side by side: Alankaravalli, the older, and Soundaranayaki", "இருவர்: மூத்தவர் அலங்காரவல்லி; அடுத்து சௌந்தரநாயகி"], "r": ["dm", "vk"]},
+{"k": ["River", "ஆறு"], "v": ["Amaravathi, called Ambiravathi in the old books", "அமராவதி; பழைய நூல்களில் ஆம்பிரவதி"], "r": ["dm"]},
+{"k": ["Sacred tree", "தல விருட்சம்"], "v": ["Vanji", "வஞ்சி"], "r": ["dm"]},
+{"k": ["Gateway", "ராஜகோபுரம்"], "v": ["Seven storeys, facing east", "ஏழு நிலை; கிழக்கு நோக்கி"], "r": ["wk", "sv"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Sambandar, Karuvur Thevar and Arunagirinathar", "திருஞானசம்பந்தர், கருவூர்த் தேவர், அருணகிரிநாதர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Greet both goddesses", "இரு அம்மன்களையும் வணங்குங்கள்"], "x": ["They have separate shrines, and one faces east while the other faces south. It is easy to see one and leave.", "தனித்தனி சந்நிதிகள்; ஒருவர் கிழக்கு நோக்கி, இன்னொருவர் தெற்கு நோக்கி. ஒருவரை மட்டும் பார்த்துவிட்டுத் திரும்பிவிடாதீர்கள்."], "r": ["vk", "dm"]},
+{"t": ["It is a quick temple to reach", "போவது எளிது"], "x": ["The station and the old bus stand are both near. You can get off one train, worship and catch the next.", "ரயில் நிலையமும் பழைய பேருந்து நிலையமும் அருகிலேயே. ஒரு ரயிலில் இறங்கித் தரிசித்துவிட்டு அடுத்த ரயிலைப் பிடிக்கலாம்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/karur", "w": 800, "h": 580, "deep": [-14.2, 293.6, 1200, 870]}, "nav": ["The king’s own sword", "அரசரின் வாள்"], "t": ["The flowers are on the ground", "மண்ணில் சிதறிய பூக்கள்"], "x": ["It was the day before Mahanavami, and the elephant had been bathed and decked. Sivakami Andar was old. He ran after it, fell, and beat the ground with his hands. Eripatha heard him cry out.", "மகாநவமிக்கு முதல் நாள். குளித்து அலங்கரித்த பட்டத்து யானை. சிவகாமி ஆண்டார் வயதானவர்; துரத்தி ஓடினார், விழுந்தார், தரையில் அடித்து அழுதார். அந்தக் குரல் எறிபத்தர் காதில் விழுந்தது."], "b": ["The king arrives", "அரசர் வருகிறார்"], "c": ["Back to the elephant", "யானையிடம் திரும்ப"], "n": ["Eripatha took the sword, looked at such a man, and put it to his own throat instead. The king caught his hand. Then a voice said it had all been done to show the world how much these two loved. The elephant got up, the men got up, and the basket was full of flowers.", "வாளை வாங்கிய எறிபத்தர் அரசரைப் பார்த்தார். இப்படி ஒருவரையா? வாளைத் தன் கழுத்திலேயே வைத்துக்கொண்டார். அரசர் கையைப் பிடித்துத் தடுத்தார். அப்போது ஒரு குரல்: ‘உங்கள் அன்பை உலகம் அறியவே இது நடந்தது.’ யானை எழுந்தது; பாகர்கள் எழுந்தார்கள்; கூடை நிறையப் பூக்கள்."], "r": ["er"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Through the gate, and then slowly.", "கோபுரத்தைக் கடந்து, மெதுவாக."], "r": ["dm", "vk"], "s": [{"n": ["The flagstaff", "கொடிமரம்"], "x": ["It is of stone. On one side is a man holding a head on a plate: the king, Pugazh Chola. On the other a cow is licking a linga.", "கல்லால் ஆனது. ஒரு பக்கம் தட்டில் ஒரு தலையை ஏந்தி நிற்பவர் புகழ்ச்சோழர். இன்னொரு பக்கம் லிங்கத்தை நாவால் வருடும் பசு."], "r": ["dm", "vk"]}, {"n": ["The mark of the cow", "பசுவின் தடம்"], "x": ["There is a dent on the leaning linga. One book says it is from her hoof, the other says from her horn.", "சாய்ந்த லிங்கத்தில் ஒரு தழும்பு. பசுவின் குளம்பு பட்டது என்கிறது ஒரு நூல்; கொம்பு என்கிறது இன்னொன்று."], "r": ["dm", "vk"]}, {"n": ["The goddess with a chip", "சிறு பின்னம் உள்ள அம்மன்"], "x": ["Alankaravalli’s image was slightly damaged, so the king had a new one made. She came in his dream and told him she was not leaving. That is why there are two.", "அலங்காரவல்லியின் திருமேனியில் சிறு பின்னம். அரசர் புதிய சிலை செய்தார். ‘நான் போகமாட்டேன்’ என்று அவள் அவர் கனவில் வந்து சொல்லிவிட்டாள். அதனால்தான் இருவர்."], "r": ["dm"]}, {"n": ["Karuvurar", "கருவூரார்"], "x": ["The Siddha and poet of this town has his shrine at the south-west corner. It is said he was joined with the god here.", "இந்த ஊர்ச் சித்தர்; கவிஞர். தென்மேற்கு மூலையில் சந்நிதி. இங்கேயே இறைவனோடு கலந்தாராம்."], "r": ["dm", "vk"]}]},
+"festlead":["Panguni Uthiram is the great festival, thirteen days. In Panguni too, by most accounts, the morning sun reaches in as far as the linga.", "பங்குனி உத்திரம் பதின்மூன்று நாள் பெருவிழா. காலைச் சூரியன் உள்ளே வந்து லிங்கத்தைத் தொடுவதும் பங்குனியில்தான் என்கிறார்கள் பலர்."],
+"festr":["dm", "sv", "vk"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Arudra Darisanam, thirteen days", "ஆருத்ரா தரிசனம், 13 நாள்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["The great festival, thirteen days", "13 நாள் பெருவிழா"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The second set of hours were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். இரண்டாவது நேரப் பட்டியலை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Brahma’s pride and a cow", "பிரம்மாவின் கர்வமும் ஒரு பசுவும்"], "x": ["Brahma was too proud of being the one who creates. So Shiva let a cow do it for a while. Kamadhenu found the linga in an anthill, poured her milk over it, and was given his work. He came here himself and asked for it back.", "படைப்பது நான்தான் என்ற கர்வம் பிரம்மாவுக்கு. அந்த வேலையைச் சிறிது காலம் ஒரு பசுவுக்குக் கொடுத்தார் சிவன். புற்றுக்குள் இருந்த லிங்கத்தைக் கண்டு பால் சொரிந்த காமதேனு அவள். பிரம்மாவே இங்கே வந்து வேண்டி அதைத் திரும்பப் பெற்றார்."], "r": ["dm", "sv"]},
+{"t": ["Where the Cholas were crowned", "சோழர்கள் முடிசூடிய ஊர்"], "x": ["Karuvur was one of the five towns in which a Chola king could put on his crown. Long before that a Chera capital is said to have stood here.", "சோழ மன்னர்கள் முடிசூடிக்கொண்ட ஐந்து நகரங்களில் கருவூர் ஒன்று. அதற்கும் வெகு முன்னே சேரரின் தலைநகரம் இங்கே இருந்ததாகச் சொல்கிறார்கள்."], "r": ["sv", "vk"]}
+],
+"verse":{"ta": "விண்ணு லாமதி சூடி வேதமே\nபண்ணு ளார்பர மாய பண்பினர்\nகண்ணு ளார்கரு வூரு ளானிலை\nஅண்ண லாரடி யார்க்கு நல்லரே.", "en": "He wears the moon that walks the sky. He is in the Vedas and in the tune they are sung to. He is before our eyes at Aanilai in Karuvur, the great one, and he is good to those who love him.", "by": ["Sambandar, Tevaram 2.28, verse 3. Translated for this guide.", "திருஞானசம்பந்தர், இரண்டாம் திருமுறை 28, பாடல் 3."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who would not live", "உயிர் வாழ விரும்பாத அரசர்"], "x": ["The king of that story was Pugazh Chola. Later his army won a battle and laid the heads of the enemy before him. On one he saw matted hair, the hair of a Shiva devotee. He set that head on a gold plate, lifted it on to his own head, and walked into the fire.", "அந்த அரசர்தான் புகழ்ச்சோழர். பின்னர் ஒரு போரில் வென்ற படை, பகைவரின் தலைகளை அவர் முன் குவித்தது. ஒன்றில் சடைமுடி; அது ஒரு சிவனடியாரின் தலை. அதைப் பொன் தட்டில் ஏந்தித் தன் தலைமேல் வைத்துக்கொண்டு தீயில் இறங்கிவிட்டார்."], "r": ["vk", "dm"], "go": []},
+{"g": "history", "k": "rec", "t": ["Two conches and a pair of sandals", "இரட்டைச் சங்கும் காலில் செருப்பும்"], "x": ["There are seventeen inscriptions here. In one the king gives leave to blow two conches at good times and bad, to beat the drum, to wear sandals and to plaster one’s house. So there was a time when people needed leave for all that.", "இங்கே பதினேழு கல்வெட்டுகள். ஒன்றில் அரசர் அனுமதி தருகிறார்: நன்மை தீமைகளுக்கு இரட்டைச் சங்கு ஊதலாம், முரசு கொட்டலாம், காலில் செருப்பு அணியலாம், வீட்டுக்குச் சாந்து பூசலாம். இதற்கெல்லாம் அனுமதி தேவைப்பட்ட காலம் ஒன்று இருந்திருக்கிறது."], "r": ["sv"], "go": []}
+],
+"checks":[
+{"c": ["“Karur is Vanji, the lost capital of the Cheras.”", "“சேரரின் வஞ்சி மாநகரம் கரூர்தான்.”"], "v": ["Still argued about", "இன்னும் விவாதத்தில்"], "k": "mid", "x": ["Many scholars think so. Others have looked for Vanji on the west coast, in Kerala. We leave it open.", "அறிஞர் பலர் அப்படித்தான் கருதுகிறார்கள். வஞ்சி கேரளக் கடற்கரையில் இருந்தது என்பவர்களும் உண்டு. நாங்கள் முடிவு சொல்லவில்லை."], "r": ["vk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sugavaneswarar", "Another linga found in an anthill, and it leans too.", "அங்கும் புற்று; அங்கும் சாய்ந்த லிங்கம்.", "83"], ["thanjavur", "Karuvurar set the great linga firmly in its base there.", "பெருவுடையாரை ஆவுடையாரில் பொருத்தியவர் கருவூரார்.", "128"]], "r": ["dm", "dm780", "vk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kodumudi", "Three gods beside the Kaveri.", "காவிரிக் கரையில் மும்மூர்த்திகள்.", "26"], ["namakkal", "Hanuman, eighteen feet tall.", "பதினெட்டு அடி ஆஞ்சநேயர்.", "34"], ["tiruchengode", "The god who is half a woman.", "மாதொருபாகன்.", "60"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["A rock, a cow and a diamond", "ஒரு மலை, ஒரு பசு, ஒரு வைரம்"], "km": 59.5, "mode": "driving", "x": ["The rock Hanuman set down, the linga a cow uncovered, and the diamond that fell beside the Kaveri. Karur shuts by noon. Kodumudi can wait for the late afternoon.", "அனுமன் இறக்கி வைத்த மலை; காமதேனு கண்ட லிங்கம்; காவிரிக் கரையில் விழுந்த வைரம். கரூர் நண்பகலில் சாத்தும். கொடுமுடிக்கு மாலையில் போகலாம்."], "r": ["osm"], "s": [["namakkal", 0], ["karur", 33.7], ["kodumudi", 25.8]]}
+],
+"reach":{"rail": {"x": ["Karur Junction (KRR), about 1.3 km by road", "கரூர் சந்திப்பு (KRR), சாலை வழி சுமார் 1.3 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The old bus stand is under a kilometre from the gate.", "பழைய பேருந்து நிலையம் கோபுரத்திலிருந்து ஒரு கி.மீ.க்குள்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Namakkal", "நாமக்கல்", 33, "Namakkal, Tamil Nadu"], ["Erode", "ஈரோடு", 65, "Erode, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 77, "Tiruchirappalli, Tamil Nadu"], ["Salem", "சேலம்", 84, "Salem, Tamil Nadu"], ["Coimbatore", "கோயம்புத்தூர்", 131, "Coimbatore, Tamil Nadu"], ["Madurai", "மதுரை", 135, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 82 km to Tiruchirappalli airport and 125 km to Coimbatore airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 82 கி.மீ., கோயம்புத்தூர் விமான நிலையம் 125 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Inside the temple", "கோயிலுக்குள் ஒரு சுற்று"], "u": "https://www.youtube.com/watch?v=1VvljD-gd1E"},
+{"k": "read", "t": ["The story of Eripatha, at Shaivam.org", "எறிபத்த நாயனார் புராணம், சைவம்.ஆர்க்"], "u": "https://shaivam.org/devotees/eripattha-nayanar-puranam/"}
+],
+"refs":{
+"dm": ["Pasupatheeswarar Temple, Karur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=503", "press"],
+"vk": ["T. M. Bhaskara Thondaiman, Vengadam to Kumari, vol. 3: Aanilaiyappar of Karur, Tamil Wikisource", "https://ta.wikisource.org/wiki/வேங்கடம்_முதல்_குமரி_வரை_3/026-033", "book"],
+"sv": ["Thirukkaruvur Aanilai, Shaivam.org", "https://shaivam.org/hindu-hub/temples/place/thirukkaruvuranilai-pasupatheeswarar-temple/", "inst"],
+"er": ["Eripatha Nayanar Puranam, Shaivam.org", "https://shaivam.org/devotees/eripattha-nayanar-puranam/", "inst"],
+"wk": ["Pasupateeswarar Temple, Karur, Wikipedia", "https://en.wikipedia.org/wiki/Pasupateeswarar_Temple,_Karur", "ency"],
+"pm": ["Sambandar, Tevaram 2.28, Karuvur Aanilai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0157.html", "book"],
+"dm780": ["Sugavaneswarar Temple, Salem, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=780", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9606/78.0785", "map"]
+}
+}

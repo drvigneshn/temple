@@ -1,0 +1,57 @@
+{
+"id":"kottaimariamman",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.65405, 78.1597],
+"lead":["Her room is so small, and its door so low, that nobody can see her standing up. Officers, ministers, children, everyone goes down on their knees. She has stood here since there was a fort on this bank and soldiers who prayed to her before they went out. The fort is gone. She is still called Mariamman of the Fort.", "சந்நிதி அவ்வளவு சிறியது; வாசல் அவ்வளவு தாழ்வு. நின்றுகொண்டு யாராலும் அவளைப் பார்க்க முடியாது. அதிகாரியோ அமைச்சரோ குழந்தையோ, எல்லோரும் மண்டியிட வேண்டும். ஆற்றங்கரையில் ஒரு கோட்டை இருந்த காலம் முதல் இங்கே இருக்கிறாள்; போருக்குப் போகும் வீரர்கள் வணங்கிவிட்டுப் போனார்கள். கோட்டை இப்போது இல்லை. பெயர் மட்டும் இன்றும் கோட்டை மாரியம்மன்."],
+"facts":[
+{"k": ["Goddess", "அம்மன்"], "v": ["Mariamman, seated, with a crown of flames", "மாரியம்மன்; அமர்ந்த கோலம்; தீச்சுவாலைக் கிரீடம்"], "r": ["dm"]},
+{"k": ["In her hands", "கைகளில்"], "v": ["A drum with a snake round it, a trident, a goad and a bowl", "நாகம் சுற்றிய உடுக்கை, திரிசூலம், அங்குசம், கபாலம்"], "r": ["dm"]},
+{"k": ["Sacred tree", "தல விருட்சம்"], "v": ["Arasa, the peepul", "அரசமரம்"], "r": ["dm"]},
+{"k": ["River", "ஆறு"], "v": ["Tirumanimutharu, beside the temple", "கோயிலை ஒட்டித் திருமணிமுத்தாறு"], "r": ["dm"]},
+{"k": ["Age", "காலம்"], "v": ["About 500 years, by the temple’s account", "சுமார் 500 ஆண்டுகள் என்கிறது கோயில் வரலாறு"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Kneeling", "மண்டியிட்டு வணங்க"], "x": ["If your knees hurt, tell the people behind you and take your time. You will need a hand free to get up.", "முழங்கால் வலி உள்ளவர்கள் பின்னால் நிற்பவர்களிடம் சொல்லிவிட்டு மெதுவாகச் செய்யுங்கள். எழுந்திருக்க ஒரு கை தேவைப்படும்."], "r": ["dm"]},
+{"t": ["In Aadi, leave the car", "ஆடியில் வாகனம் வேண்டாம்"], "x": ["The streets round the temple are full for the whole festival. Come by bus or on foot. The town bus stand is a few minutes away.", "திருவிழா முழுவதும் சுற்றியுள்ள தெருக்களில் கூட்டம். பேருந்தில் வாருங்கள்; நகரப் பேருந்து நிலையம் சில நிமிட நடை."], "r": ["osm", "kh"]}
+],
+"rahas":{"pair":{"file": "photos/kottaimariamman", "w": 800, "h": 580, "deep": [-77.0, 308.6, 1200, 870], "glow": [0.35, 0.69, 200]}, "nav": ["The door that makes you kneel", "மண்டியிட வைக்கும் வாசல்"], "t": ["A tall man at a low door", "உயரமான மனிதர்; தாழ்வான வாசல்"], "x": ["He has a crown, a sword and a straight back. From where he is standing he can see only the top of the door.", "தலையில் கிரீடம், இடுப்பில் வாள், நிமிர்ந்த முதுகு. அவர் நிற்கும் இடத்திலிருந்து வாசலின் மேல்விளிம்பு மட்டும்தான் தெரிகிறது."], "b": ["He kneels", "மண்டியிடுகிறார்"], "c": ["He stands again", "மீண்டும் நிற்கிறார்"], "n": ["Now he can see her. She was looking at him all the time.", "இப்போது அவள் தெரிகிறாள். அவள் அவரை முன்பே பார்த்துக்கொண்டுதான் இருந்தாள்."], "r": ["dm"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["There is little to see and a great deal to notice.", "பார்ப்பதற்குச் சிறிய கோயில்; கவனிக்க நிறைய உண்டு."], "r": ["dm"], "s": [{"n": ["She is fed by hand", "கையால் ஊட்டுகிறார்கள்"], "x": ["At the food offering the priest does not just set the plate down. He holds the food to her mouth, as one does for a child.", "நைவேத்தியத்தை முன்னால் வைத்துவிட்டுப் போவதில்லை. அர்ச்சகர் குழந்தைக்கு ஊட்டுவது போல் அம்மனின் வாயருகே கொண்டுபோய் ஊட்டுகிறார்."], "r": ["dm"]}, {"n": ["Clay, eyes and salt", "மண் உருவம், கண்மலர், உப்பு"], "x": ["Small clay figures, thin metal eyes, handfuls of salt left to melt. Each one is somebody’s illness, or somebody’s thanks.", "சின்ன மண் உருவங்கள், உலோகக் கண்மலர்கள், கரைய விடும் உப்பு. ஒவ்வொன்றும் யாரோ ஒருவரின் நோய்; அல்லது குணமான பிறகு சொன்ன நன்றி."], "r": ["dm"]}, {"n": ["A flower for an answer", "பூ சொல்லும் பதில்"], "x": ["People who cannot decide ask her. White and red flowers are wrapped up, and the one that comes is her answer.", "முடிவெடுக்க முடியாதவர்கள் அவளிடம் கேட்பார்கள். வெள்ளைப் பூவும் சிவப்புப் பூவும் பொட்டலமாக; வருவது எதுவோ, அதுதான் அவள் பதில்."], "r": ["dm"]}]},
+"festlead":["In Aadi all of Salem is hers. It begins on a Tuesday, when flowers are laid at her feet. From here they are carried to seven other Mariamman temples of the town, and only then can their festivals begin.", "ஆடி மாதம் சேலம் முழுவதும் அவளுடையது. ஒரு செவ்வாய்க்கிழமை பூச்சாட்டுதலோடு தொடங்கும். இங்கிருந்து எடுத்துப் போகும் பூவை வைத்துத்தான் ஊரில் உள்ள மற்ற ஏழு மாரியம்மன் கோயில்களிலும் விழா ஆரம்பம்."],
+"festr":["dm", "kh"],
+"year":[
+{"k": ["July – August", "ஆடி"], "v": ["Flowers, the post, the Shakti procession, pongal, and the car", "பூச்சாட்டுதல், கம்பம் நடுதல், சக்தி அழைப்பு, பொங்கல், தேர்"], "r": ["dm", "kh"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The hours on the HR&CE page and the dates of the festival of 2026 were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். அறநிலையத்துறைப் பக்கத்தின் நேரங்கள், 2026 திருவிழாத் தேதிகள் ஆகியவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Perhaps the smallest room any goddess has", "மிகச் சிறிய கருவறை"], "x": ["It is probably the smallest sanctum of any goddess in the state. It was made so, people say, so that whoever comes, however grand, has to bow.", "தமிழ்நாட்டு அம்மன் கோயில்களிலேயே சிறிய கருவறை இதுவாகத்தான் இருக்கும். எவ்வளவு பெரியவரானாலும் தலை வணங்க வேண்டும் என்பதற்காகவே இப்படிக் கட்டினார்களாம்."], "r": ["dm"]},
+{"t": ["The eldest of eight", "எட்டுப் பேரில் மூத்தவள்"], "x": ["The eight Mariammans of Salem are spoken of as one family. She is the big one, and the others wait for her word.", "சேலத்தின் எட்டு மாரியம்மன்களும் ஒரே குடும்பம் போல. இவள் பெரிய மாரியம்மன்; மற்றவர்கள் இவள் சொல்லுக்குக் காத்திருப்பார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "கண்கண்ட தெய்வம் மாரி அம்மா - நம்ம\nஈசுவரி மாரி அம்மா\nகண்ணன்ராச கோபாலன்\nதங்கச்சியும் நீயே\nகலியுகத்தி லேவந்து\nஅவதாரம் எடுத் தாயே.", "en": "The god our own eyes have seen is Mariamma, our own queen Mariamma. You are the little sister of Krishna, King Gopala, and in this last bad age you came and were born among us.", "by": ["A village song to Mariamman, from the collection Malaiyaruvi. Not about this temple alone. Translated for this guide.", "மாரியம்மன் பாட்டு; ‘மலையருவி’ நாடோடிப் பாடல் தொகுப்பு. இந்தக் கோயிலுக்கு மட்டும் உரியது அல்ல."], "r": ["pm"]},
+"stories":[
+{"g": "history", "k": "rec", "t": ["For those who came on foot", "நடந்து வந்தவர்களுக்காக"], "x": ["The fort turned into streets of houses, and still people came to her on foot from all the country round. In 1876 Parvathiammal, who held the old fort, and Muthukumara Pillai built them a free house to rest in. The temple itself was renewed in 1881.", "கோட்டை இருந்த இடம் வீடுகளும் தெருக்களுமாக மாறிவிட்டது. ஆனாலும் சுற்றுவட்டாரத்திலிருந்து மக்கள் நடந்தே அவளைப் பார்க்க வந்தார்கள். அவர்கள் தங்குவதற்காக 1876-இல் பழைய கோட்டைப் பட்டக்காரர் பார்வதியம்மாளும் முத்துக்குமார பிள்ளையும் ஒரு தர்ம சத்திரம் கட்டினார்கள். 1881-இல் கோயிலும் புதுப்பிக்கப்பட்டது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Salt melts here, and the illness melts with it.”", "“உப்பு கரைவது போல் நோயும் கரையும்.”"], "v": ["A belief", "ஒரு நம்பிக்கை"], "k": "mid", "x": ["It is a comfort to those who do it. It is not a treatment. For smallpox, once her disease, the cure was the vaccine. See a doctor.", "செய்பவர்களுக்கு அது ஆறுதல்; சிகிச்சை அல்ல. ஒரு காலத்தில் ‘அம்மை’ என்றே அழைக்கப்பட்ட பெரியம்மையை ஒழித்தது தடுப்பூசி. மருத்துவரைப் பாருங்கள்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["samayapuram", "The great Mariamman of the Kaveri country.", "காவிரிக் கரையின் பெரிய மாரியம்மன்.", "126"], ["thillai-kali", "Another goddess from the edge of a town.", "ஊர் எல்லையில் இருக்கும் இன்னொரு அம்மன்.", "234"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sugavaneswarar", "The parrot who became a sage again.", "மீண்டும் முனிவரான கிளி.", "0.5"], ["tharamangalam", "Pillars that play hide and seek.", "கண்ணாமூச்சி ஆடும் தூண்கள்.", "24"], ["arapaleeswarar", "Up in the hills, with the fish.", "மலைமேல், மீன்களோடு.", "83"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two in Salem, then the sunset", "சேலத்தில் இரண்டு; பிறகு ஒரு மாலை"], "km": 24.2, "mode": "driving", "x": ["Mariamman and the parrot’s Shiva are a short walk apart, so see both before noon. Tharamangalam opens again at five. It faces west, and the low sun is the best light for its carvings.", "மாரியம்மனும் கிளியின் சிவனும் நடந்து போகும் தூரம்; நண்பகலுக்குள் இரண்டையும் பார்த்துவிடலாம். தாரமங்கலம் மாலை ஐந்துக்குத் திறக்கும். மேற்கு பார்த்த கோயில்; சாயும் வெயிலில்தான் சிற்பங்கள் அழகு."], "r": ["osm", "dm486"], "s": [["kottaimariamman", 0], ["sugavaneswarar", 0.5], ["tharamangalam", 23.7]]}
+],
+"reach":{"rail": {"x": ["Salem Junction (SA), about 6 km by road; Salem Town station is about a kilometre away", "சேலம் சந்திப்பு (SA), சாலை வழி சுமார் 6 கி.மீ.; சேலம் டவுன் நிலையம் சுமார் ஒரு கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The town bus stand is a few minutes on foot. From the central bus stand take a town bus.", "நகரப் பேருந்து நிலையம் சில நிமிட நடை. மத்தியப் பேருந்து நிலையத்திலிருந்து நகரப் பேருந்துகள் உண்டு."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Rasipuram", "ராசிபுரம்", 25, "Rasipuram, Tamil Nadu"], ["Namakkal", "நாமக்கல்", 50, "Namakkal, Tamil Nadu"], ["Erode", "ஈரோடு", 62, "Erode, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 132, "Tiruchirappalli, Tamil Nadu"], ["Coimbatore", "கோயம்புத்தூர்", 158, "Coimbatore, Tamil Nadu"], ["Madurai", "மதுரை", 217, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 22 km to Salem airport and 150 km to Coimbatore airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 22 கி.மீ., கோயம்புத்தூர் விமான நிலையம் 150 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple and its festival", "கோயிலும் திருவிழாவும்"], "u": "https://www.youtube.com/watch?v=jW4UbIb7Srg"}
+],
+"refs":{
+"dm": ["Kottai Mariamman Temple, Salem, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=622", "press"],
+"kh": ["Holiday in Salem on 5 August for the Aadi festival, Dinamalar (in Tamil), 2026", "https://www.dinamalar.com/news/tamil-nadu-district-news-salem/salem-aadithi-festival-holiday-on-august-5th/4278973", "news"],
+"kt": ["The car of Kottai Mariamman, Daily Thanthi (in Tamil), August 2026", "https://www.dailythanthi.com/news/tamilnadu/salem-chariot-procession-today-at-the-fort-mariamman-temple", "news"],
+"pm": ["Malaiyaruvi, a collection of folk songs, part 2, Project Madurai (in Tamil)", "https://projectmadurai.org/pm_etexts/utf8/pmuni0567_02.html", "book"],
+"dm486": ["Kailasanathar Temple, Tharamangalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=486", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.6541/78.1591", "map"]
+}
+}

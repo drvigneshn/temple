@@ -1,0 +1,57 @@
+{
+"id":"sugavaneswarar",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.65704, 78.15975],
+"lead":["A sage once repeated something he should have kept to himself, and was turned into a parrot. He flew here with all the other parrots of the forest and prayed to a linga hidden in an anthill, bringing fruit and grain in his beak. One day a hunter came after the birds with an axe. The parrot spread his wings over the god, and the axe came down.", "சொல்லக்கூடாத ஒன்றைச் சொல்லிவிட்டார் ஒரு முனிவர். கிளியாகப் பிறக்கும்படி சாபம். காட்டுக் கிளிகளையெல்லாம் கூட்டிக்கொண்டு இங்கே வந்தார். புற்றுக்குள் ஒரு சிவலிங்கம்; அலகில் பழமும் தானியமும் கொண்டுவந்து வழிபட்டார். ஒரு நாள் கிளிகளைத் துரத்திக்கொண்டு ஒரு வேடன், கையில் கோடரியோடு. அந்தக் கிளி சிறகை விரித்து லிங்கத்தை மூடிக்கொண்டது. கோடரி இறங்கியது."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Sugavaneswarar, lord of the forest of parrots. The linga leans a little.", "சுகவனேஸ்வரர்; கிளிகள் வாழ்ந்த வனத்தின் நாதர். லிங்கம் சற்றுச் சாய்ந்திருக்கும்."], "r": ["dm"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Swarnambigai, also Maragathavalli, the emerald one", "சுவர்ணாம்பிகை; மரகதவல்லி என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["Sacred tree", "தல விருட்சம்"], "v": ["Padiri, the trumpet flower tree", "பாதிரி மரம்"], "r": ["dm"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Amanduka Tirtha", "அமண்டுக தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Arunagirinathar, who praised its Murugan", "அருணகிரிநாதர்; இத்தலத்து முருகனைப் பாடினார்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Look at the head of the linga", "லிங்கத்தின் தலையைப் பாருங்கள்"], "x": ["There is a cut on it. That is the mark of the axe. Look when the lamp is lifted.", "தலையில் ஒரு வெட்டுத் தழும்பு; அதுதான் கோடரி பட்ட இடம். தீபாராதனையின்போது கவனித்துப் பாருங்கள்."], "r": ["dm"]},
+{"t": ["Fridays are longer", "வெள்ளிக்கிழமை கூடுதல் நேரம்"], "x": ["On Fridays it stays open half an hour more, at noon and at night.", "வெள்ளிக்கிழமைகளில் நண்பகலிலும் இரவிலும் அரை மணி நேரம் கூடுதலாகத் திறந்திருக்கும்."], "r": ["hr"]},
+{"t": ["Kottai Mariamman is next door", "அருகிலேயே கோட்டை மாரியம்மன்"], "x": ["Under ten minutes on foot. See the two together.", "பத்து நிமிட நடைக்குள். இரண்டையும் சேர்த்துப் பாருங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/sugavaneswarar", "w": 800, "h": 580, "deep": [-15.0, 233.0, 1200, 870], "glow": [0.467, 0.644, 260]}, "nav": ["The parrot and the axe", "கிளியும் கோடரியும்"], "t": ["The birds have gone into the anthill", "புற்றுக்குள் ஒளிந்த கிளிகள்"], "x": ["The hunter had chased them all over his field. Now they were hiding in an anthill, and he had them. He lifted the axe.", "வயலெல்லாம் துரத்தினான் வேடன். கிளிகள் ஒரு புற்றில் போய் ஒளிந்துகொண்டன. இனி தப்பாது என்று கோடரியை ஓங்கினான்."], "b": ["The axe comes down", "கோடரி இறங்குகிறது"], "c": ["Before the blow", "ஓங்கிய கணம்"], "n": ["The king of the parrots was over the linga with his wings spread. The blow went through him, and the stone itself bled. The hunter saw what he had done and turned the axe on himself. Then Shiva stood there, and the parrot was a sage once more. He asked for one thing only: be called by my name.", "கிளி அரசன் சிறகை விரித்து லிங்கத்தை மூடியிருந்தது. வெட்டு அதன் மேல் விழுந்தது; லிங்கத்திலிருந்தும் இரத்தம். தன் தவறை உணர்ந்த வேடன் தன்னையே வெட்டிக்கொண்டான். சிவன் தோன்றினார்; கிளி மீண்டும் முனிவரானது. அவர் கேட்டது ஒன்றுதான்: ‘என் பெயரால் நீங்கள் இங்கே இருக்க வேண்டும்.’"], "r": ["dm"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["The linga first, then these.", "முதலில் லிங்கம்; பிறகு இவை."], "r": ["dm"], "s": [{"n": ["A sage with a beak", "கிளி முகத்தோடு முனிவர்"], "x": ["Suka stands here with the face of a parrot, as a stone figure and as a festival image.", "சுகர்; கிளி முகம். கல்லிலும் உற்சவ மூர்த்தியாகவும் இருக்கிறார்."], "r": ["dm"]}, {"n": ["Two planets have changed places", "இடம் மாறிய இரண்டு கிரகங்கள்"], "x": ["Among the nine planets Rahu and Mars have swapped seats. People come here with troubles that both are blamed for.", "நவகிரகங்களில் இராகுவும் செவ்வாயும் இடம் மாறி இருக்கிறார்கள். இரண்டு தோஷங்களுக்கும் இங்கே வந்து வேண்டிக்கொள்கிறார்கள்."], "r": ["dm"]}, {"n": ["Lizards overhead", "தலைக்கு மேல் பல்லி"], "x": ["Look up from the planets. On the ceiling are a house lizard and a monitor lizard, carved in the stone.", "நவகிரகங்களிலிருந்து அப்படியே மேலே பாருங்கள். கூரைக் கல்லில் ஒரு பல்லியும் ஓர் உடும்பும்."], "r": ["dm"]}, {"n": ["The Ganesha for children", "குழந்தைகளின் விநாயகர்"], "x": ["Vikatachakra Vinayaka. Parents bring children who are not well. Do come, and take the child to a doctor as well.", "விகடசக்கர விநாயகர். உடல்நலம் சரியில்லாத குழந்தைகளைப் பெற்றோர் அழைத்து வருவார்கள். வாருங்கள்; மருத்துவரிடமும் காட்டுங்கள்."], "r": ["dm"]}]},
+"festlead":["Vaikasi is the big festival, ten days of it, with Visakam near the end.", "வைகாசியில் பத்து நாள் பெருவிழா; விசாகம் அதன் உச்சம்."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["The great festival, ten days", "பத்து நாள் பெருவிழா"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["The lamps of Karthigai", "கார்த்திகை தீபம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The hours on the HR&CE page were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். அறநிலையத்துறைப் பக்கத்தின் நேரங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The god took the bird’s name", "பறவையின் பெயரை ஏற்ற கடவுள்"], "x": ["Suka means parrot, and vana means forest. That is all the name says, in the middle of a big, noisy city.", "சுகம் என்றால் கிளி; வனம் என்றால் காடு. பரபரப்பான நகரத்தின் நடுவே இன்றும் அந்தக் காட்டின் பெயர்."], "r": ["dm"]},
+{"t": ["Avvaiyar gave a wedding here", "ஔவையார் நடத்திய திருமணம்"], "x": ["The old poet had a foster daughter, and it was in this temple, they say, that she saw her married.", "ஔவையார் தன் வளர்ப்பு மகளுக்குத் திருமணம் நடத்தி வைத்தது இந்தக் கோயிலில்தானாம்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["What the parrot had repeated", "கிளி சொன்னது என்ன?"], "x": ["Brahma was telling the sages how the world is made. Suka listened, went to Saraswati and told her every word. ‘You say again whatever you hear,’ said Brahma. ‘Then be a parrot.’ But he also told him where to go to be free of it.", "உலகைப் படைக்கும் இரகசியத்தைப் பிரம்மா முனிவர்களுக்குச் சொல்லிக்கொண்டிருந்தார். கேட்டுக்கொண்டிருந்த சுகர் நேரே சரசுவதியிடம் போய் வார்த்தை மாறாமல் சொல்லிவிட்டார். ‘கேட்டதைத் திரும்பச் சொல்கிறாயா? கிளியாகப் பிற!’ என்றார் பிரம்மா. சாபம் தீர எங்கே போக வேண்டும் என்றும் அவரே சொன்னார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The linga leans because of the hunter’s blow.”", "“வேடன் வெட்டியதால்தான் லிங்கம் சாய்ந்திருக்கிறது.”"], "v": ["A legend", "புராணக் கதை"], "k": "mid", "x": ["The lean and the cut are there for anyone to see. How they came about is the temple’s own story.", "சாய்வையும் வெட்டையும் யாரும் பார்க்கலாம். அவை எப்படி வந்தன என்பது கோயிலின் புராணம்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["karur", "Another linga that leans, and another anthill.", "இன்னொரு புற்று; இன்னொரு சாய்ந்த லிங்கம்.", "83"], ["madurai", "The goddess with a parrot in her hand.", "கையில் கிளியோடு ஒரு அம்மன்.", "218"]], "r": ["dm", "dm503"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kottaimariamman", "A few minutes on foot.", "சில நிமிட நடை.", "0.5"], ["tharamangalam", "Rama and Vali on two pillars.", "இரண்டு தூண்களில் இராமரும் வாலியும்.", "24"], ["namakkal", "Hanuman, eighteen feet tall.", "பதினெட்டு அடி ஆஞ்சநேயர்.", "50"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two in Salem, then the sunset", "சேலத்தில் இரண்டு; பிறகு ஒரு மாலை"], "km": 24.2, "mode": "driving", "x": ["Mariamman and the parrot’s Shiva are a short walk apart, so see both before noon. Tharamangalam opens again at five. It faces west, and the low sun is the best light for its carvings.", "மாரியம்மனும் கிளியின் சிவனும் நடந்து போகும் தூரம்; நண்பகலுக்குள் இரண்டையும் பார்த்துவிடலாம். தாரமங்கலம் மாலை ஐந்துக்குத் திறக்கும். மேற்கு பார்த்த கோயில்; சாயும் வெயிலில்தான் சிற்பங்கள் அழகு."], "r": ["osm", "dm486"], "s": [["kottaimariamman", 0], ["sugavaneswarar", 0.5], ["tharamangalam", 23.7]]}
+],
+"reach":{"rail": {"x": ["Salem Junction (SA), about 6 km by road; Salem Town station, with fewer trains, is within walking distance", "சேலம் சந்திப்பு (SA), சாலை வழி சுமார் 6 கி.மீ.; குறைந்த ரயில்கள் நிற்கும் சேலம் டவுன் நிலையம் நடந்து போகும் தூரம்"], "r": ["osm"]}, "bus": {"x": ["The town bus stand is under a kilometre away, the central one, for other cities, about 3 km.", "நகரப் பேருந்து நிலையம் ஒரு கி.மீ.க்குள். வெளியூர்ப் பேருந்துகளுக்கான மத்தியப் பேருந்து நிலையம் சுமார் 3 கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Rasipuram", "ராசிபுரம்", 25, "Rasipuram, Tamil Nadu"], ["Namakkal", "நாமக்கல்", 50, "Namakkal, Tamil Nadu"], ["Erode", "ஈரோடு", 62, "Erode, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 132, "Tiruchirappalli, Tamil Nadu"], ["Coimbatore", "கோயம்புத்தூர்", 158, "Coimbatore, Tamil Nadu"], ["Madurai", "மதுரை", 217, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 22 km to Salem airport and 150 km to Coimbatore airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 22 கி.மீ., கோயம்புத்தூர் விமான நிலையம் 150 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple and its story", "கோயிலும் அதன் கதையும்"], "u": "https://www.youtube.com/watch?v=fhl11sUzRwg"}
+],
+"refs":{
+"dm": ["Sugavaneswarar Temple, Salem, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=780", "press"],
+"hr": ["Sugavaneswarar Temple, Salem, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=4858", "gov"],
+"dm503": ["Pasupatheeswarar Temple, Karur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=503", "press"],
+"dm486": ["Kailasanathar Temple, Tharamangalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=486", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.657/78.1598", "map"]
+}
+}
