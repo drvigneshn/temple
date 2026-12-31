@@ -1,0 +1,60 @@
+{
+"id":"thirupattur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.038, 78.7729],
+"lead":["It is Brahma who writes our fate on our foreheads. Once he grew proud, lost a head and lost his work. In this village he made twelve lingas, bowed to each, and had his own fate written over again. So people come and ask him to do the same for them.", "நம் தலையெழுத்தை எழுதுபவர் பிரம்மா. அவருக்கே ஒரு முறை ஆணவம் வந்தது; ஒரு தலையும் போனது, வேலையும் போனது. இந்த ஊரில் பன்னிரண்டு லிங்கங்களை வைத்து வணங்கினார். அவர் தலையெழுத்தையே மாற்றி எழுதினார் சிவன். அதனால்தான் நம் எழுத்தையும் மாற்றச் சொல்லி இங்கே வருகிறார்கள்."],
+"facts":[
+{"k": ["Shiva", "சிவன்"], "v": ["Brahmapureeswarar, lord of Brahma’s town", "பிரம்மபுரீஸ்வரர்"], "r": ["dmb"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Brahmanayaki, or Brahma Sampath Gauri", "பிரம்மநாயகி, பிரம்ம சம்பத் கௌரி"], "r": ["dmb"]},
+{"k": ["Brahma", "பிரம்மா"], "v": ["A very large image, with beads and a water pot, in a shrine of his own", "மிகப் பெரிய சிலை; கையில் அட்சமாலை, கமண்டலம்; தனிச் சந்நிதி"], "r": ["dmb"]},
+{"k": ["Tree and tank", "மரம், தீர்த்தம்"], "v": ["Magizham, and Brahma theertham", "மகிழ மரம், பிரம்ம தீர்த்தம்"], "r": ["dmb"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thiruppadaiyur, town of the army, or Thiruppidavur", "திருப்படையூர், திருப்பிடவூர்"], "r": ["dmb"]}
+],
+"tips":[
+{"t": ["Thursdays are the busiest", "வியாழன் கூட்டம் அதிகம்"], "x": ["Thursday is Brahma’s own day here and the doors open at six. For a quiet visit choose another day.", "வியாழன் பிரம்மாவுக்குரிய நாள்; காலை ஆறுக்கே நடை திறக்கும். அமைதியாகப் பார்க்க வேறு நாள் நல்லது."], "r": ["dmb", "ht"]},
+{"t": ["A long walk in", "உள்ளே நீண்ட நடை"], "x": ["No hill to climb, but Shiva is some 300 feet from the tower, through seven gateways. Going round Brahma nine times is a custom, not a rule.", "ஏற்றம் இல்லை. ஆனால் கோபுரத்திலிருந்து ஏழு நிலைகள் கடந்து சுமார் 300 அடி உள்ளே சுவாமி. பிரம்மாவை ஒன்பது முறை சுற்றுவது வழக்கம்; கட்டாயம் இல்லை."], "r": ["dmb"]},
+{"t": ["Which Thirupattur", "எந்தத் திருப்பட்டூர்"], "x": ["There is a big town called Tirupattur near Vellore, and a Thiruppathur near Karaikudi. Tell the driver “Siruganur, Trichy district”.", "வேலூர்ப் பக்கம் திருப்பத்தூர் ஒன்று, காரைக்குடிப் பக்கம் இன்னொன்று. ‘திருச்சி, சிறுகனூர் திருப்பட்டூர்’ என்று ஓட்டுநரிடம் சொல்லுங்கள்."], "r": ["osm", "dmb"]}
+],
+"rahas":{"pair":{"file": "photos/thirupattur", "w": 800, "h": 580, "deep": [-13.9, 253.4, 1200, 870], "glow": [0.4, 0.414, 300]}, "nav": ["The fifth head", "ஐந்தாம் தலை"], "t": ["How many heads has he?", "எத்தனை தலைகள்?"], "x": ["Count them, and remember that one face is turned away from you, at the back. He is very pleased with himself.", "எண்ணிப் பாருங்கள்; பின்பக்கம் ஒரு முகம் தெரியாது. முகத்தில் எவ்வளவு பெருமை!"], "b": ["Teach him a lesson", "பாடம் கற்பி"], "c": ["Back to five", "மீண்டும் ஐந்து"], "n": ["He had five, as Shiva has, and began to think they were equals. Shiva took off the one on top. Brahma came to Thirupattur with four heads, bent them all before twelve lingas, and got his work back.", "சிவனைப் போலவே ஐந்து தலை; அதனால் இருவரும் சமம் என்று நினைத்தார். மேலிருந்த தலையைக் கொய்தார் சிவன். நான்கு தலையோடு திருப்பட்டூர் வந்து, பன்னிரண்டு லிங்கங்களின் முன் பணிந்தார் பிரம்மா. படைக்கும் வேலை திரும்பக் கிடைத்தது."], "r": ["dmb"]},
+"walk":{"t": ["The order of a prayer", "ஒரு மந்திரத்தின் வரிசை"], "x": ["“The guru is Brahma, the guru is Vishnu, the guru is Shiva.” Walk round, and you meet them in that order.", "‘குருர் பிரம்மா, குருர் விஷ்ணு, குருர் தேவோ மகேஸ்வர.’ கோயிலைச் சுற்றினால் அதே வரிசையில் தரிசனம்."], "r": ["dmb"], "s": [{"n": ["The guru, then Brahma", "குரு, பிறகு பிரம்மா"], "x": ["Dakshinamurti is on the wall of Shiva’s shrine. Next to him, in a shrine to himself, sits Brahma, covered in turmeric on Thursdays.", "சிவன் சந்நிதிச் சுவரில் தட்சிணாமூர்த்தி. அடுத்துத் தனிச் சந்நிதியில் பிரம்மா; வியாழனன்று மஞ்சள் காப்பு."], "r": ["dmb"]}, {"n": ["The linga of sixteen sides", "பதினாறு பட்டை லிங்கம்"], "x": ["Brahma is said to have worshipped it. It has a hall of its own, with a wooden roof.", "பிரம்மா வணங்கியது என்பார்கள். தனி மண்டபம்; கூரை மரத்தால் ஆனது."], "r": ["dmb"]}, {"n": ["The bull like a real one", "நிஜக் காளை போல"], "x": ["They say that when you stroke this stone Nandi it feels like a live animal.", "இந்தக் கல் நந்தியைத் தடவினால், உயிருள்ள காளையைத் தொட்டது போலவே இருக்கும் என்பார்கள்."], "r": ["dmb"]}, {"n": ["Where Patanjali rests", "பதஞ்சலி ஒடுங்கிய இடம்"], "x": ["The sage who wrote the Yoga Sutras is believed to have been absorbed here. Ten places say so, and this is one.", "யோக சூத்திரம் எழுதிய பதஞ்சலி முனிவர் இங்கே ஐக்கியமானார் என்பது நம்பிக்கை. இப்படிச் சொல்லும் பத்துத் தலங்களில் இது ஒன்று."], "r": ["dmb"]}, {"n": ["Pillars that sing", "பாடும் தூண்கள்"], "x": ["The hall of sound has pillars that give out notes.", "நாத மண்டபத்தில் இசைத் தூண்கள்."], "r": ["dmb"]}]},
+"festlead":["For three mornings in Panguni the sun comes in past all seven gateways and rests on the linga for seven minutes.", "பங்குனியில் மூன்று நாள் காலையில், ஏழு நிலைகளையும் கடந்து வந்து, லிங்கத்தின் மேல் ஏழு நிமிடம் நிற்கும் சூரிய ஒளி."],
+"festr":["dmb"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The festival, ten days", "பத்து நாள் திருவிழா"], "r": ["dmb"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Patanjali’s day, on the star Sadayam", "சதயத்தன்று பதஞ்சலி குருபூஜை"], "r": ["dmb"]},
+{"k": ["July – August", "ஆடி"], "v": ["The song of Kailash, on the star Swathi", "சுவாதியன்று ஞான உலா அரங்கேற்றம்"], "r": ["dmb"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Everything is yellow", "எல்லாமே மஞ்சள்"], "x": ["Turmeric for Brahma, yellow cloth for the lingas and even for Nandi, tamarind rice to eat and turmeric to take home.", "பிரம்மாவுக்கு மஞ்சள் காப்பு; லிங்கங்களுக்கும் நந்திக்கும் மஞ்சள் வஸ்திரம்; புளியோதரை; பிரசாதமும் மஞ்சள்."], "r": ["dmb"]},
+{"t": ["A key for a crying child", "அழும் குழந்தைக்கு ஒரு சாவி"], "x": ["At the last puja of the night the temple key is laid before Bhairava, and the holy ash given then is taken home for babies who wake and cry. If the crying goes on, a doctor should still have a look.", "அர்த்தஜாமத்தில் பைரவர் சந்நிதியில் சாவியை வைத்துப் பூஜை. அப்போது தரும் விபூதியை, இரவில் அழும் குழந்தைக்குப் பூசுவார்கள். இது நம்பிக்கை; அழுகை நிற்கவில்லை என்றால் மருத்துவரிடம் காட்டுங்கள்."], "r": ["dmb"]},
+{"t": ["He does not hear unfair wishes", "நியாயம் இல்லாததைக் கேட்கமாட்டார்"], "x": ["The local saying is that a greedy request to Brahma is not only ignored but may leave you worse off.", "பேராசையோடு கேட்டால் பிரம்மா கவனிக்கமாட்டார்; இருப்பதும் குறைந்துவிடும் என்பார்கள்."], "r": ["dmb"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Murugan’s camp", "முருகனின் படைவீடு"], "x": ["Before he marched against the asuras, Murugan stopped here, set up a linga and prayed, and then called his army together. Padai is an army, so the place was Thiruppadaiyur. Tongues wore it down to Thirupattur. The linga he prayed to is still here, as Kandapureeswarar.", "அசுரர்களை எதிர்க்கப் புறப்பட்ட முருகன், இங்கே ஒரு லிங்கம் வைத்து வணங்கினார்; பிறகே படை திரட்டினார். திருப்படையூர் என்ற பெயர் பேச்சில் தேய்ந்து திருப்பட்டூர் ஆனது. அவர் வணங்கிய லிங்கம் கந்தபுரீஸ்வரர் என்ற பெயரில் இன்றும் உண்டு."], "r": ["dmb"], "go": ["tiruchendur"]},
+{"g": "legend", "k": "trad", "t": ["A poem brought from heaven", "கயிலாயத்திலிருந்து வந்த கவிதை"], "x": ["The Chera king followed his friend Sundarar to Kailash, and there he made a poem in praise of Shiva. The god Ayyanar heard it, carried it down, and recited it to the people here. A shrine to that Ayyanar stands a little way off.", "நண்பர் சுந்தரரோடு கயிலாயம் போன சேரமான், அங்கே சிவனைப் பற்றி ஒரு கவிதை பாடினார். அதைக் கேட்ட ஐயனார், இந்த ஊருக்குக் கொண்டுவந்து அரங்கேற்றினார். அந்த ஐயனாருக்குச் சற்றுத் தள்ளி ஒரு கோயில் உண்டு."], "r": ["dmb"], "go": []}
+],
+"checks":[
+{"c": ["“This is a Brahma temple.”", "“இது பிரம்மா கோயில்.”"], "v": ["It is Shiva’s", "இது சிவன் கோயில்"], "k": "mid", "x": ["The lord of the temple is Shiva, as Brahmapureeswarar. Brahma’s shrine inside it is so large and so loved that the name has stuck. See them both.", "மூலவர் சிவன், பிரம்மபுரீஸ்வரர். உள்ளே பிரம்மாவுக்கு இவ்வளவு பெரிய சந்நிதி இருப்பதால் அந்தப் பெயர் நிலைத்துவிட்டது. இருவரையும் பாருங்கள்."], "r": ["dmb"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["samayapuram", "Mariamman, back towards the city.", "நகருக்குத் திரும்பும் வழியில் மாரியம்மன்.", "17"], ["thiruvellarai", "The lotus-eyed god on a white rock.", "வெள்ளைப் பாறைமேல் செந்தாமரைக் கண்ணன்.", "18"], ["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "25"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three across the Kollidam", "கொள்ளிடத்துக்கு வடக்கே மூன்று"], "km": 28.8, "mode": "driving", "x": ["Brahma’s temple shuts at noon, so begin there. Thiruvellarai is open until a quarter past one. Samayapuram has no midday break.", "பிரம்மா கோயில் நண்பகலில் சாத்தும்; அங்கே தொடங்குங்கள். திருவெள்ளறை மதியம் ஒன்றேகால் வரை. சமயபுரத்தில் இடைவேளை இல்லை."], "r": ["osm", "ht", "dml"], "s": [["thirupattur", 0], ["thiruvellarai", 18.4], ["samayapuram", 10.4]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 32 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 32 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Take a Perambalur bus from Tiruchirappalli and get down at Siruganur. From there it is about 4 km by auto.", "திருச்சியிலிருந்து பெரம்பலூர் பேருந்தில் ஏறி சிறுகனூரில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 4 கி.மீ."], "r": ["bus", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Perambalur", "பெரம்பலூர்", 28, "Perambalur, Tamil Nadu"], ["Tiruchirappalli Junction", "திருச்சி சந்திப்பு", 32, "Tiruchirappalli Junction, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 61, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 80, "Kumbakonam, Tamil Nadu"], ["Madurai", "மதுரை", 155, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 36 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 36 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of the temple", "திருப்பட்டூர் பிரம்மா கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=bafFv62YNMY"},
+{"k": "watch", "t": ["Brahmapureeswarar of Thirupattur", "திருப்பட்டூர் பிரம்மபுரீஸ்வரர்"], "u": "https://www.youtube.com/watch?v=YRjohvH4cmo"}
+],
+"refs":{
+"ht": ["Brahmapureeswarar Temple, Thirupattur, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25871", "gov"],
+"dmb": ["Brahmapureeswarar Temple, Thirupattur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=993", "press"],
+"bus": ["Brahmapureeswarar Temple, Thirupattur: how to get there", "https://tamilnadu-favtourism.blogspot.com/2018/02/brahmapureeswarar-temple-thirupattur-connectivity.html", "blog"],
+"dml": ["Pundarikakshan Temple, Thiruvellarai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=182", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.0385/78.7723", "map"]
+}
+}

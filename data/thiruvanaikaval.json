@@ -58,7 +58,7 @@
 "links":[
 {"id": "bhoota", "n": ["Five elements", "பஞ்சபூதங்கள்"], "c": "bhoota"},
 {"id": "tale", "n": ["Where Kalamegam sang", "காளமேகம் பாடிய தலங்கள்"], "p": [["vaitheeswaran", "He made fun of the god’s medicine there.", "இறைவனின் மருந்தைக் கேலியாகப் பாடிய இடம்.", "128"], ["srirangam", "He was a cook in its kitchen first.", "முதலில் இக்கோயில் மடைப்பள்ளியில் சமையற்காரர்.", "1.7"]], "r": ["wtk", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["srirangam", "The great island temple of Vishnu.", "தீவு முழுதும் பரந்த பெருமாள் கோயில்.", "1.7"], ["samayapuram", "Mariamman, across the Kollidam.", "கொள்ளிடத்துக்கு அப்பால் மாரியம்மன்.", "9.1"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["srirangam", "The great island temple of Vishnu.", "தீவு முழுதும் பரந்த பெருமாள் கோயில்.", "1.7"], ["samayapuram", "Mariamman, across the Kollidam.", "கொள்ளிடத்துக்கு அப்பால் மாரியம்மன்.", "9.1"], ["rockfort", "Ganesha on the peak across the river.", "ஆற்றுக்கு அப்பால், மலை உச்சியில் பிள்ளையார்.", "4.1"], ["vekkali", "The goddess with no roof.", "கூரை இல்லாத அம்மன்.", "6.5"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The goddess, the Lord, the water", "அம்மன், பெருமாள், நீர்த் தலம்"], "km": 12, "mode": "driving", "x": ["One morning, one way. Samayapuram opens at 5:30, and Srirangam opens its doors again at 9. Be at Thiruvanaikaval by 11, for the noon puja.", "ஒரே காலை, ஒரு வழி. சமயபுரம் 5:30-க்குத் திறக்கும்; திருவரங்கத்தில் 9 மணிக்கு மீண்டும் நடை திறக்கும். உச்சிக்காலப் பூஜைக்கு 11 மணிக்குள் திருவானைக்காவல் சேருங்கள்."], "r": ["hs", "hr", "hj", "osm"], "s": [["samayapuram", 0], ["srirangam", 10], ["thiruvanaikaval", 2]]},

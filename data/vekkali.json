@@ -1,0 +1,64 @@
+{
+"id":"vekkali",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.82975, 78.6706],
+"lead":["The Cholas ruled from Uraiyur before there was a Thanjavur. When fire rained on their city, she was the one thing left standing. She has sat under the open sky ever since, in sun and storm. She will have a roof, people say, when every one of her people has one.", "தஞ்சாவூருக்கு முன்பே சோழர்களின் தலைநகரம் உறையூர். ஒரு நாள் ஊர் மேல் நெருப்பு மழை பொழிந்தது; அசையாமல் நின்றது இவர் மட்டுமே. அன்று முதல் வெயிலிலும் மழையிலும் திறந்த வானத்தின் கீழ்தான். ஊரில் எல்லாருக்கும் வீடு கிடைத்த பிறகுதான் எனக்குக் கூரை என்கிறாராம் அம்மன்."],
+"facts":[
+{"k": ["The goddess", "அம்மன்"], "v": ["Vekkali, a form of Kali, seated and facing north", "வெக்காளி; காளியின் வடிவம்; வடக்கு நோக்கி அமர்ந்த கோலம்"], "r": ["dmv"]},
+{"k": ["In her four hands", "நான்கு கைகளில்"], "v": ["Trident, drum, noose and a bowl that never empties", "சூலம், உடுக்கை, பாசம், அட்சய பாத்திரம்"], "r": ["dmv"]},
+{"k": ["The roof", "கூரை"], "v": ["None. There is no tower over her either", "இல்லை; மேலே விமானமும் இல்லை"], "r": ["dmv"]},
+{"k": ["Other names of the town", "ஊரின் வேறு பெயர்கள்"], "v": ["Kozhiyur, Vasapuri, Mookeechuram", "கோழியூர், வாசபுரி, மூக்கீச்சுரம்"], "r": ["dmv"]}
+],
+"tips":[
+{"t": ["Bring a cap or an umbrella", "குடை கொண்டுவாருங்கள்"], "x": ["She has no roof, and in the middle of the court neither have you. Early morning and evening are kindest. No stairs to climb.", "அம்மனுக்குக் கூரை இல்லை; அருகே நிற்கும் நமக்கும் இல்லை. காலையும் மாலையும் இதம். படி ஏற வேண்டாம்."], "r": ["dmv"]},
+{"t": ["Write it down", "எழுதிக் கொண்டுவாருங்கள்"], "x": ["People write their trouble on a slip of paper and tie it to the trident in front of her. Write yours at home, where there is a chair and good light.", "குறையைச் சீட்டில் எழுதி, முன்னே உள்ள சூலத்தில் கட்டுவார்கள். வீட்டிலேயே நிதானமாக எழுதிக் கொண்டுவந்தால் நல்லது."], "r": ["dmv"]},
+{"t": ["Fill the middle of the day", "நண்பகலில் போக நல்ல இடம்"], "x": ["The other temples of the city shut from about noon to four. She does not.", "நகரின் மற்ற கோயில்கள் நண்பகல் முதல் நான்கு வரை சாத்தியிருக்கும். இங்கே இடைவேளை இல்லை."], "r": ["hv"]}
+],
+"rahas":{"pair":{"file": "photos/vekkali", "w": 800, "h": 580, "deep": [-12.9, 259.4, 1200, 870], "glow": [0.5, 0.345, 300]}, "nav": ["The moon", "நிலா"], "t": ["Who can stop this?", "இதை யார் நிறுத்துவது?"], "x": ["Fire is falling on Uraiyur. The king’s fort has gone. The people have run to the one who has not moved.", "உறையூர் மேல் நெருப்பு மழை. மன்னனின் கோட்டையே சிதைந்துவிட்டது. அசையாமல் இருக்கும் ஒருத்தியிடம் ஓடுகிறார்கள் மக்கள்."], "b": ["Ask her", "அம்மனிடம் கேள்"], "c": ["Back to the fire", "மீண்டும் நெருப்பு"], "n": ["She became the full moon and rose in front of Shiva. He looked at that cool face and his anger went. The fire stopped.", "முழு நிலவாக மாறி, சிவனின் முன்னே எழுந்தாள் வெக்காளி. குளிர்ந்த அந்த முகத்தைப் பார்த்ததும் அவர் கோபம் தணிந்தது; நெருப்பு மழையும் நின்றது."], "r": ["dmv"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["A small temple in a town of small streets. Half an hour is plenty.", "சின்னச் சின்னத் தெருக்களுக்கு நடுவே ஒரு சிறிய கோயில். அரை மணி நேரம் போதும்."], "r": ["dmv", "osm"], "s": [{"n": ["Look up", "மேலே பாருங்கள்"], "x": ["Sky, over the goddess herself. Roofs were built more than once, the story goes, and each one burned.", "அம்மனுக்கு நேர் மேலே வானம். பலமுறை கூரை போட்டார்களாம்; ஒவ்வொன்றும் எரிந்துபோனதாம்."], "r": ["wv"]}, {"n": ["Her feet", "அம்மன் பாதம்"], "x": ["Goddesses of this kind fold the left leg and set the right foot on the demon. Vekkali does it the other way round, and that is rare.", "இப்படி அமர்ந்த அம்மன்கள் இடது காலை மடித்து, வலது காலை அசுரன் மேல் வைத்திருப்பார்கள். வெக்காளி வலது காலை மடித்து, இடது காலை வைத்திருக்கிறாள். அரிய காட்சி."], "r": ["dmv"]}, {"n": ["The trident of letters", "கடிதம் சுமக்கும் சூலம்"], "x": ["White with paper. Each slip is somebody’s worry.", "காகிதத்தால் வெள்ளையாகியிருக்கும். ஒவ்வொரு சீட்டும் ஒருவரின் கவலை."], "r": ["dmv"]}, {"n": ["The golden car", "தங்கத் தேர்"], "x": ["Made in 2010.", "2010-இல் செய்தது."], "r": ["wv"]}]},
+"festlead":["On the last Friday of Vaikasi, when the fruit is at its best, she is bathed in mangoes.", "வைகாசி கடைசி வெள்ளி. மாம்பழக் காலம். அம்மனுக்கு மாம்பழத்தாலேயே அபிஷேகம்."],
+"festr":["dmv"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Poochorithal, baskets and baskets of flowers", "பூச்சொரிதல்; கூடை கூடையாகப் பூக்கள்"], "r": ["dmv"]},
+{"k": ["April – May", "சித்திரை"], "v": ["The festival, five days", "ஐந்து நாள் திருவிழா"], "r": ["dmv"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The bath of mangoes", "மாம்பழ அபிஷேகம்"], "r": ["dmv"]},
+{"k": ["August – September", "ஆவணி"], "v": ["The great Chandi fire rite", "மகா சர்வ சண்டி ஹோமம்"], "r": ["dmv"]},
+{"k": ["Fridays of Thai and Aadi", "தை, ஆடி வெள்ளிகள்"], "v": ["Special days, with crowds", "சிறப்பு நாட்கள்; கூட்டம் அதிகம்"], "r": ["dmv"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Before every battle", "போருக்கு முன்"], "x": ["The Chola kings bowed to her before they marched. A goddess who faces north was thought to give victory.", "படையெடுக்கும் முன் சோழ மன்னர்கள் வணங்கிய தெய்வம். வடக்கு பார்த்த அம்மன் வெற்றி தருவாள் என்பது நம்பிக்கை."], "r": ["wv"]},
+{"t": ["A town of three gods", "மூன்று தெய்வங்களின் ஊர்"], "x": ["Within a kilometre are Panchavarneswarar, a Shiva sung in the Tevaram, and Azhagiya Manavalar, where a Chola princess married Vishnu.", "ஒரு கிலோமீட்டருக்குள் இன்னும் இரண்டு: தேவாரத் தலமான பஞ்சவர்ணேஸ்வரர்; சோழ இளவரசி பெருமாளை மணந்த அழகிய மணவாளர் கோயில்."], "r": ["osm", "wur"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Flowers for the queen’s hair", "அரசியின் கூந்தலுக்குப் பூ"], "x": ["A sage named Sarama grew flowers for Shiva on the rock. The king had them picked for his queen Bhuvanamadevi. When the sage protested the king laughed: “Your god can have what my queen leaves over.” That was why the fire fell. The queen, who was near her time, threw herself into the Kaveri. Far downstream a Brahmin pulled her out and hid her in his house. The boy born there was Karikala, the greatest of the early Cholas.", "மலைக்கோட்டையில் சிவனுக்காகப் பூச்செடி வளர்த்தார் சாரமா முனிவர். மன்னன் அதைப் பறித்து அரசி புவனமாதேவிக்குச் சூட்டினான். முனிவர் கேட்டதற்கு, ‘என் ராணிக்குப் போக மீதிதான் உன் இறைவனுக்கு’ என்று சிரித்தான். அதற்குத்தான் அந்த நெருப்பு மழை. நிறைமாதக் கர்ப்பிணியான அரசி காவிரியில் குதித்தாள். உத்தமச்சேரியில் ஓர் அந்தணர் காப்பாற்றித் தன் வீட்டில் வைத்துக்கொண்டார். அங்கே பிறந்த குழந்தைதான் கரிகால் பெருவளத்தான்."], "r": ["dmv"], "go": ["rockfort"]},
+{"g": "legend", "k": "trad", "t": ["No roof for me", "எனக்குக் கூரை வேண்டாம்"], "x": ["When the fire was out, people had no homes. “Until each of you has a house,” the goddess is supposed to have said, “I do not want one.”", "நெருப்பு நின்றது; ஆனால் யாருக்கும் வீடு இல்லை. ‘உங்கள் எல்லாருக்கும் வீடு வரும்வரை எனக்கும் கூரை வேண்டாம்’ என்றாளாம் அம்மன்."], "r": ["roof"], "go": []}
+],
+"checks":[
+{"c": ["“Uraiyur really was buried.”", "“உறையூர் உண்மையிலேயே மண்ணில் புதைந்ததா?”"], "v": ["Nobody has shown it", "ஆதாரம் இல்லை"], "k": "trad", "x": ["It was a real capital of the early Cholas, and the city did fade. The rain of fire, or of earth as the Rockfort tells it, is legend. The temple itself has no old records.", "முற்காலச் சோழர்களின் உண்மையான தலைநகரம்தான்; பிறகு மங்கிப்போனது. நெருப்பு மழையோ, மலைக்கோட்டை சொல்லும் மண் மழையோ, புராணக் கதை. இந்தக் கோயிலுக்குப் பழைய ஆவணங்களும் இல்லை."], "r": ["wv", "dmv"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["rockfort", "Where the flowers were stolen, and Shiva turned round.", "பூக்கள் திருடுபோன மலை; திரும்பி நின்ற சிவன்.", "3.2"]], "r": ["dmv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vayalur", "Murugan among the paddy fields.", "வயல்களின் நடுவே முருகன்.", "7.8"], ["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "6.5"], ["samayapuram", "Mariamman, who also has no midday break.", "மாரியம்மன்; அங்கும் இடைவேளை இல்லை.", "15"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The hill, the fields, the open sky", "மலை, வயல், திறந்த வானம்"], "km": 18.0, "mode": "driving", "x": ["Climb the rock while it is cool. Vayalur is open until one. Vekkali Amman does not shut at midday, so keep her for the last.", "வெயில் ஏறும் முன் மலை ஏறுங்கள். வயலூர் மதியம் ஒன்று வரை திறந்திருக்கும். வெக்காளி அம்மன் நடை நண்பகலிலும் சாத்தாது; கடைசியாகப் போகலாம்."], "r": ["osm", "hr", "hy", "hv"], "s": [["rockfort", 0], ["vayalur", 10.2], ["vekkali", 7.8]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 5 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Uraiyur is part of the city. Chathiram bus stand is about 3 km away and Central about 5 km.", "உறையூர் நகரத்துக்குள்ளேயே உள்ளது. சத்திரம் பேருந்து நிலையம் சுமார் 3 கி.மீ.; மத்தியப் பேருந்து நிலையம் 5 கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli Junction", "திருச்சி சந்திப்பு", 5, "Tiruchirappalli Junction, Tamil Nadu"], ["Pudukkottai", "புதுக்கோட்டை", 56, "Pudukkottai, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 57, "Thanjavur, Tamil Nadu"], ["Karur", "கரூர்", 74, "Karur, Tamil Nadu"], ["Madurai", "மதுரை", 127, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 9 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 9 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Why she has no roof", "ஏன் இந்த அம்மனுக்குக் கூரை இல்லை?"], "u": "https://www.youtube.com/watch?v=f2EgxHQ5fEo"},
+{"k": "watch", "t": ["The story of the temple", "உறையூர் வெக்காளியம்மன் தல வரலாறு"], "u": "https://www.youtube.com/watch?v=JJ0wUFsWEv8"}
+],
+"refs":{
+"hv": ["Vekkali Amman Temple, Woraiyur, Hindu Religious and Charitable Endowments Department", "https://woraiyurvekkaliamman.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25708", "gov"],
+"dmv": ["Vekkali Amman Temple, Uraiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=795", "press"],
+"wv": ["Vekkali Amman Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vekkali_Amman_Temple", "ency"],
+"roof": ["Vekkali Amman: no roof until the town has houses, YouTube (in Tamil)", "https://www.youtube.com/shorts/t4Friq9ZIXA", "blog"],
+"wur": ["Azhagiya Manavalar Temple, Uraiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=168", "press"],
+"hr": ["Thayumanava Swamy Temple, Malaikottai, Hindu Religious and Charitable Endowments Department", "https://malaikottaithayumanavar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25705", "gov"],
+"hy": ["Subramaniya Swamy Temple, Kumaravayalur, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25709", "gov"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.83/78.6703", "map"]
+}
+}

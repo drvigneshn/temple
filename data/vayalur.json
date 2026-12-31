@@ -1,0 +1,69 @@
+{
+"id":"vayalur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.8286, 78.62325],
+"lead":["Arunagirinathar had sung one song and could sing no more. A voice told him to come to Vayalur. He came, saw nobody, and shouted at the empty air that it had lied. Then Murugan stood before him, and with the point of his spear wrote Om on his tongue. The songs have not stopped since.", "முதல் பாடலோடு நின்றுவிட்டார் அருணகிரிநாதர். ‘வயலூருக்கு வா’ என்றது ஒரு குரல். வந்து பார்த்தால் யாரும் இல்லை. ‘அசரீரி பொய்யா?’ என்று கத்தினார். அப்போது எதிரே வந்து நின்றார் முருகன்; வேலின் நுனியால் அவர் நாவில் ஓம் என்று எழுதினார். பிறகு பாட்டு நிற்கவே இல்லை."],
+"facts":[
+{"k": ["Murugan", "முருகன்"], "v": ["Subramaniya Swamy, with Valli and Deivanai", "சுப்பிரமணிய சுவாமி, வள்ளி, தெய்வானை"], "r": ["dmy"]},
+{"k": ["Shiva", "சிவன்"], "v": ["Adinathar, also called Agneeswarar, with Adinayaki", "ஆதிநாதர் (அக்னீஸ்வரர்), ஆதிநாயகி"], "r": ["dmy"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Sakthi theertham, made with Murugan’s spear", "சக்தி தீர்த்தம்; முருகன் வேலால் உண்டாக்கியது"], "r": ["dmy"]},
+{"k": ["Tree", "மரம்"], "v": ["Vanni", "வன்னி"], "r": ["dmy"]},
+{"k": ["Built", "கட்டியது"], "v": ["Under the Cholas, in the ninth century", "சோழர் காலம், ஒன்பதாம் நூற்றாண்டு"], "r": ["wy"]}
+],
+"tips":[
+{"t": ["Level ground", "சமதளம்"], "x": ["The temple stands among fields, on the flat. Nothing to climb.", "வயல்களுக்கு நடுவே சமதளத்தில் கோயில். ஏற்றம் எதுவும் இல்லை."], "r": ["wy", "osm"]},
+{"t": ["Building work", "கட்டட வேலை"], "x": ["The government approved large works here in 2025: new halls and better paths. Some corners may be fenced off.", "புதிய மண்டபங்கள், நடைபாதைகள் கட்ட 2025-இல் அரசு அனுமதி கொடுத்தது. சில இடங்கள் மறைக்கப்பட்டிருக்கலாம்."], "r": ["mp"]},
+{"t": ["On the big days", "விழா நாட்களில்"], "x": ["Tens of thousands come for Panguni Uthiram, Thai Poosam and Visakam, and the doors open before dawn. On a plain weekday you can stand and look as long as you like.", "பங்குனி உத்திரம், தைப்பூசம், விசாகம் நாட்களில் பல்லாயிரம் பேர்; விடியும் முன்பே நடை திறக்கும். சாதாரண நாளில் நின்று நிதானமாகப் பார்க்கலாம்."], "r": ["dmy", "hy"]}
+],
+"rahas":{"pair":{"file": "photos/vayalur", "w": 800, "h": 580, "deep": [-14.1, 252.9, 1200, 870], "glow": [0.6, 0.54, 280]}, "nav": ["The voice", "அசரீரி"], "t": ["Was the voice a lie?", "குரல் பொய்யா?"], "x": ["He walked all the way because a voice told him to. There is nobody here.", "ஒரு குரல் சொன்னதை நம்பி இவ்வளவு தூரம் நடந்து வந்தார். இங்கே யாரும் இல்லை."], "b": ["Shout once more", "இன்னொரு முறை கத்து"], "c": ["Back to the silence", "மீண்டும் மௌனம்"], "n": ["Ganesha came first and said the voice was true, and pointed to his brother. Then the spear touched the poet’s tongue. That Ganesha is Poyya Ganapathi, “the one who does not lie”.", "முதலில் பிள்ளையார் வந்தார். ‘அசரீரி உண்மையே’ என்று சொல்லித் தம்பியைக் காட்டினார். பிறகு வேல் நாவைத் தொட்டது. அந்தப் பிள்ளையாருக்குப் பெயர் பொய்யா கணபதி."], "r": ["dmy"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["The temple is Shiva’s. The crowd is his son’s.", "கோயில் சிவனுடையது; கூட்டம் மகனுக்கு."], "r": ["dmy"], "s": [{"n": ["The tank outside", "வெளியே குளம்"], "x": ["Murugan struck the ground with his spear to bring up water, and here he worshipped his father and mother.", "தாகம் தீர்க்க அல்ல, பூஜைக்காக: வேலால் நிலத்தைக் குத்தி நீரை வரவழைத்து, தாய் தந்தையை வணங்கினார் முருகன்."], "r": ["dmy"]}, {"n": ["Poyya Ganapathi", "பொய்யா கணபதி"], "x": ["Greet him first. It was he who told the poet to trust the voice.", "முதல் வணக்கம் இவருக்கு. குரலை நம்பு என்று கவிஞருக்குச் சொன்னவர் இவரே."], "r": ["dmy"]}, {"n": ["Murugan behind his father", "தந்தைக்குப் பின்னால் மகன்"], "x": ["Shiva’s shrine is in front. Go round it, and there is Murugan with both his wives, dressed for a wedding.", "முன்னால் சிவன் சந்நிதி. சுற்றி வந்தால், பின்னால் வள்ளி தெய்வானையோடு மணக்கோலத்தில் முருகன்."], "r": ["dmy"]}, {"n": ["Nataraja before the dance", "ஆடுவதற்கு முந்தைய நடராஜர்"], "x": ["Both his feet are on the ground. His hair is still tied up, and there is no demon under him. The dance is about to begin.", "இரண்டு காலும் தரையில். சடை இன்னும் அவிழவில்லை. காலடியில் முயலகனும் இல்லை. நடனம் தொடங்கப்போகும் நொடி இது."], "r": ["dmy"]}]},
+"festlead":["At Panguni Uthiram the wedding with Valli is played out. Murugan is dressed as a hunter, and then as an old man, and at last an elephant is sent to frighten her into his arms.", "பங்குனி உத்திரத்தில் வள்ளி திருமணம் ஒரு நாடகம் போலவே நடக்கும். முருகனுக்கு வேடன் வேடம், பிறகு கிழவன் வேடம்; கடைசியில் யானை வந்து வள்ளியை விரட்டும்."],
+"festr":["dmy"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, three days, with the gods of four other temples", "தைப்பூசம், மூன்று நாள்; பக்கத்து நான்கு கோயில் சுவாமிகளும் வருவார்கள்"], "r": ["dmy"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Uthiram, four days", "பங்குனி உத்திரம், நான்கு நாள்"], "r": ["dmy"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Vaikasi Visakam, twelve days", "வைகாசி விசாகம், பன்னிரண்டு நாள்"], "r": ["dmy"]},
+{"k": ["June – July", "ஆனி"], "v": ["Arunagirinathar goes out in procession with Murugan", "மூல நட்சத்திரத்தில், முருகனோடு அருணகிரிநாதர் புறப்பாடு"], "r": ["dmy"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Kanda Sashti, seven days, with the wedding to Deivanai", "கந்த சஷ்டி, ஏழு நாள்; தெய்வானை திருமணம்"], "r": ["dmy"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For those who write", "எழுதுபவர்களின் கோயில்"], "x": ["Poets and song writers come here with their pens. If he could loosen that tongue, they say, he can loosen ours.", "கவிஞர்களும் பாடலாசிரியர்களும் வேண்டிக்கொள்ளும் இடம். அந்த நாவையே பாடவைத்தவர் நம்மையும் எழுதவைக்கமாட்டாரா?"], "r": ["dmy"]},
+{"t": ["A tower from fifty paise", "ஐம்பது காசில் ஒரு கோபுரம்"], "x": ["In 1934 the preacher Kripananda Variyar put half a rupee in the priest’s plate. That night Murugan came in a dream to a temple manager: “You took fifty paise. Can you build me a tower with it?” The coin was sent back. Variyar understood, and built the tower.", "1934-இல் கிருபானந்த வாரியார் இங்கே வந்து ஐம்பது காசு காணிக்கை வைத்தார். அன்றிரவு நிர்வாகியின் கனவில் முருகன்: ‘ஐம்பது காசு வாங்கினாயே, அதில் கோபுரம் கட்ட முடியுமா?’ காசு வாரியாருக்கே திரும்பிப் போனது. விஷயம் தெரிந்த வாரியார், கோபுரத்தையே கட்டிக் குடமுழுக்கும் செய்துவைத்தார்."], "r": ["dmy"]}
+],
+"verse":{"ta": "கைத்தல நிறைகனி அப்பமொ டவல்பொரி\nகப்பிய கரிமுகன் அடிபேணிக்\nகற்றிடும் அடியவர் புத்தியில் உறைபவ\nகற்பகம் எனவினை கடிதேகும்", "en": "Fruit fills his hand, and sweet cakes, beaten rice and popped rice fill his elephant mouth. You live in the minds of those who hold your feet and learn. Call you the wishing tree, and our troubles hurry away.", "by": ["Arunagirinathar, Tiruppugazh. The song to Ganesha with which every singing begins. Translated for this guide.", "அருணகிரிநாதர் திருப்புகழ். எந்தத் திருப்புகழ்க் கச்சேரியும் தொடங்கும் பிள்ளையார் பாட்டு."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Go on to the next hill", "அடுத்த மலைக்கு வா"], "x": ["He sang eighteen songs in praise of the Murugan of Vayalur. Then the god called him again: come to Viralimalai. Neither the poet nor anyone on the road knew where it was, and how he found it is told on that hill.", "வயலூர் முருகன் மேல் பதினெட்டுப் பாடல்கள் பாடினார் அருணகிரிநாதர். மறுபடியும் ஓர் அழைப்பு: ‘விராலிமலைக்கு வா.’ அது எங்கே இருக்கிறது என்று அவருக்குத் தெரியாது. எப்படிப் போய்ச் சேர்ந்தார் என்பது அந்த மலையின் கதை."], "r": ["dmy", "dmi"], "go": ["viralimalai", "tiruvannamalai"]}
+],
+"checks":[
+{"c": ["“Tiruppugazh was born here.”", "“திருப்புகழ் பிறந்த ஊர் வயலூர்.”"], "v": ["The first song was not", "முதல் பாடல் இங்கே அல்ல"], "k": "mid", "x": ["The first, “Muthaitharu”, belongs to Tiruvannamalai. It was here that he found his voice again, and the great flow of songs began.", "முதல் பாடலான ‘முத்தைத்தரு’ திருவண்ணாமலைக்குரியது. நின்றுபோன பாட்டு மீண்டும் பெருக்கெடுத்தது இங்கேதான்."], "r": ["dmy"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["viralimalai", "Where Murugan sent the poet next.", "அடுத்து முருகன் அழைத்த மலை.", "30"], ["tiruvannamalai", "Where he sang his first song.", "முதல் திருப்புகழ் பிறந்த இடம்.", "191"]], "r": ["dmy"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vekkali", "The goddess with no roof.", "கூரை இல்லாத அம்மன்.", "7.8"], ["rockfort", "Ganesha on the peak.", "மலை உச்சியில் பிள்ளையார்.", "10"], ["srirangam", "The great island temple.", "தீவு முழுவதும் பரந்த பெருமாள் கோயில்.", "15"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The hill, the fields, the open sky", "மலை, வயல், திறந்த வானம்"], "km": 18.0, "mode": "driving", "x": ["Climb the rock while it is cool. Vayalur is open until one. Vekkali Amman does not shut at midday, so keep her for the last.", "வெயில் ஏறும் முன் மலை ஏறுங்கள். வயலூர் மதியம் ஒன்று வரை திறந்திருக்கும். வெக்காளி அம்மன் நடை நண்பகலிலும் சாத்தாது; கடைசியாகப் போகலாம்."], "r": ["osm", "hr", "hy", "hv"], "s": [["rockfort", 0], ["vayalur", 10.2], ["vekkali", 7.8]]},
+{"n": ["The road the poet walked", "அருணகிரிநாதர் நடந்த வழி"], "km": 58.4, "mode": "driving", "x": ["Murugan called Arunagirinathar from Vayalur to Viralimalai. Reach the hill well before noon. Then on to the carved halls of Kudumiyanmalai, for the late afternoon.", "வயலூரிலிருந்து விராலிமலைக்கு வா என்று அருணகிரிநாதரை அழைத்தார் முருகன். நண்பகலுக்கு முன்பே மலையை அடையுங்கள். மாலையில் குடுமியான்மலைச் சிற்பங்கள்."], "r": ["osm", "dmi", "hi"], "s": [["vayalur", 0], ["viralimalai", 30.4], ["kudumiyanmalai", 28.0]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 10 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 10 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["City buses marked Vayalur start from Chathiram bus stand, about 11 km away.", "சத்திரம் பேருந்து நிலையத்திலிருந்து ‘வயலூர்’ நகரப் பேருந்துகள்; சுமார் 11 கி.மீ."], "r": ["osm", "ybus"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli Junction", "திருச்சி சந்திப்பு", 10, "Tiruchirappalli Junction, Tamil Nadu"], ["Pudukkottai", "புதுக்கோட்டை", 62, "Pudukkottai, Tamil Nadu"], ["Karur", "கரூர்", 69, "Karur, Tamil Nadu"], ["Madurai", "மதுரை", 126, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 15 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 15 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of Vayalur Murugan", "வயலூர் முருகன் வரலாறு"], "u": "https://www.youtube.com/watch?v=UHLqtRCnCEY"},
+{"k": "watch", "t": ["The tank made with a spear", "வேலால் உருவான சக்தி தீர்த்தம்"], "u": "https://www.youtube.com/watch?v=jyWWAGW2HEI"}
+],
+"refs":{
+"hy": ["Subramaniya Swamy Temple, Kumaravayalur, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25709", "gov"],
+"dmy": ["Subramaniya Swamy Temple, Kumaravayalur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=723", "press"],
+"wy": ["Vayalur Murugan Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vayalur_Murugan_Temple", "ency"],
+"mp": ["Master plan for Vayalur Murugan temple set to be implemented, January 2025", "https://webjosh.com/article/master-plan-for-vayalur-murugan-temple-set-to-be-implemented-1736082753-3620", "news"],
+"ybus": ["Chathiram bus stand to Vayalur Murugan temple, YouTube (in Tamil)", "https://www.youtube.com/watch?v=7zLR3gOOc2E", "blog"],
+"dmi": ["Shanmuganathar Temple, Viralimalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=658", "press"],
+"hr": ["Thayumanava Swamy Temple, Malaikottai, Hindu Religious and Charitable Endowments Department", "https://malaikottaithayumanavar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25705", "gov"],
+"hv": ["Vekkali Amman Temple, Woraiyur, Hindu Religious and Charitable Endowments Department", "https://woraiyurvekkaliamman.hrce.tn.gov.in/hrcehome/index_temple.php?tid=25708", "gov"],
+"hi": ["Subramaniya Swamy Temple, Viralimalai, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25691", "gov"],
+"pm": ["Arunagirinathar, Tiruppugazh, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0180.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.8289/78.6231", "map"]
+}
+}

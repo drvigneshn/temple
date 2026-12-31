@@ -1,0 +1,66 @@
+{
+"id":"viralimalai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.6034, 78.5469],
+"lead":["Peacocks walk about on this rock as if they own it. At the top Murugan has six faces and rides one of them. Each evening he is offered a cigar. It is not that he smokes. He once accepted one from a cold, wet man who had nothing else to give.", "இந்தப் பாறை தங்களுக்கே சொந்தம் என்பதுபோல் நடக்கும் மயில்கள். உச்சியில் ஆறுமுகன், மயில்மேல். மாலைப் பூஜையில் அவருக்கு ஒரு சுருட்டு வைப்பார்கள். புகைப்பதற்காக அல்ல. மழையில் நனைந்து நடுங்கிய ஒருவர், தன்னிடம் இருந்த ஒரே பொருளை அன்போடு கொடுத்ததன் நினைவு."],
+"facts":[
+{"k": ["Murugan", "முருகன்"], "v": ["Shanmuganathar, with six faces, about ten feet high with his peacock", "சண்முகநாதர், ஆறுமுகன்; மயிலோடு சுமார் பத்தடி உயரம்"], "r": ["dmi"]},
+{"k": ["With him", "உடன்"], "v": ["Valli and Deivanai", "வள்ளி, தெய்வானை"], "r": ["dmi"]},
+{"k": ["The name", "பெயர்"], "v": ["From the virali bush that grows here", "இங்கே வளரும் விராலிச் செடி"], "r": ["dmi"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Naga theertham, with a stone snake in the middle", "நாக தீர்த்தம்; நடுவே நாகர் சிலை"], "r": ["dmi"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Arunagirinathar, in eighteen songs", "அருணகிரிநாதர்; பதினெட்டுத் திருப்புகழ்"], "r": ["dmi"]}
+],
+"tips":[
+{"t": ["Drive most of the way", "பெரும்பகுதி வண்டியிலேயே"], "x": ["A motor road up the hill was opened in 2021, for older people above all. Visitors say about 20 to 30 steps are left at the end, and that there is room for only some 15 cars.", "மூத்தவர்களுக்காகவே போட்ட மலைச் சாலை 2021-இல் திறந்தது. முடிவில் 20 முதல் 30 படிகள் மட்டும் ஏற வேண்டும் என்கிறார்கள் போய்வந்தவர்கள். மேலே சுமார் 15 கார்களுக்கே இடம்."], "r": ["wi", "wa"]},
+{"t": ["Or climb 207 steps", "அல்லது 207 படிகள்"], "x": ["They are cut in the rock, with halls to rest in on the way. The stone is hot by late morning.", "பாறையில் வெட்டிய படிகள்; வழியில் இளைப்பாற மண்டபங்கள். முற்பகலிலேயே கல் சூடாகிவிடும்."], "r": ["ta"]},
+{"t": ["Leave the peacocks be", "மயில்களைத் தொந்தரவு செய்யாதீர்கள்"], "x": ["The hill is a sanctuary for them. Keep food and shiny bags out of sight, and keep a little distance.", "இந்த மலை அவற்றின் சரணாலயம். சற்றுத் தள்ளி நின்றே பாருங்கள்; தின்பண்டங்களைப் பைக்குள் வையுங்கள்."], "r": ["wvt"]}
+],
+"rahas":{"pair":{"file": "photos/viralimalai", "w": 800, "h": 580, "deep": [-14.0, 249.9, 1200, 870], "glow": [0.583, 0.494, 300]}, "nav": ["The hunter", "வேடன்"], "t": ["Who is showing the way?", "வழி காட்டுபவர் யார்?"], "x": ["The poet has been told to come to Viralimalai and has no idea where it is. A hunter says, “Follow me.”", "விராலிமலைக்கு வா என்ற அழைப்பு. அது எங்கே என்று கவிஞருக்குத் தெரியாது. ‘என் பின்னால் வா’ என்கிறார் ஒரு வேடன்."], "b": ["Follow him to the hill", "மலை வரை கூடப் போ"], "c": ["Back to the forest", "மீண்டும் காடு"], "n": ["When they reached the hill the hunter was not there. Murugan himself had come down to fetch his poet.", "மலையை அடைந்ததும் வேடனைக் காணவில்லை. தன் கவிஞரை அழைத்துப்போக முருகனே இறங்கி வந்திருந்தார்."], "r": ["dmi"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["If you drive up, walk a little way down the old steps too. That is where the caves are.", "வண்டியில் போனாலும், பழைய படிகளில் கொஞ்சம் இறங்கிப் பாருங்கள். குகை அங்கேதான்."], "r": ["dmi", "ta"], "s": [{"n": ["The cave of Meenakshi", "மீனாட்சி குகைக் கோயில்"], "x": ["Beside the steps: a small cave shrine to Meenakshi and Sundareswarar.", "படிக்கட்டின் ஓரத்தில் ஒரு சிறு குகை; உள்ளே மீனாட்சி சுந்தரேஸ்வரர்."], "r": ["ta"]}, {"n": ["The demon peacock", "அசுர மயில்"], "x": ["Murugan looks to the south, and so does his bird. They call it the asura peacock.", "தெற்கு பார்த்த முருகன்; மயிலும் தெற்கு பார்த்தே. அதை அசுர மயில் என்பார்கள்."], "r": ["dmi"]}, {"n": ["Narada’s bent lute", "நாரதரின் வளைந்த தம்புரா"], "x": ["Narada spoke up for Brahma against Shiva, and his tambura bent as a punishment. He prayed here to be forgiven. His image has the bent lute, and goes out ahead of the god at festivals.", "பிரம்மாவுக்காகச் சிவனிடம் வாதாடினார் நாரதர்; தம்புரா வளைந்துபோனது. இங்கே வணங்கி விமோசனம் பெற்றார். வளைந்த தம்புராவோடு அவர் சிலை; விழாவில் சுவாமிக்கு முன்னே அவர் உலா."], "r": ["dmi"]}, {"n": ["The town below", "கீழே ஊர்"], "x": ["The highway from Madurai to Tiruchirappalli runs right past the foot of the rock.", "மதுரை – திருச்சி நெடுஞ்சாலை மலையின் காலடியிலேயே ஓடுகிறது."], "r": ["osm", "dmi"]}]},
+"festlead":["Two great festivals of ten days each, for Thai Poosam and Vaikasi Visakam, and the battle at Kanda Sashti. The hill once had a dancer for each of the 32 basic steps, and a dance-play of its own, the Viralimalai Kuravanji, performed all night at Sivaratri until 1993.", "தைப்பூசம், வைகாசி விசாகம் இரண்டுக்கும் பத்துப் பத்து நாள் விழா; ஐப்பசியில் சூரசம்ஹாரம். ஒரு காலத்தில் 32 அடவுக்கும் தனித்தனி நடனக் கலைஞர்கள் இருந்த கோயில். இதற்கென்றே ஒரு நாட்டிய நாடகம், விராலிமலைக் குறவஞ்சி; 1993 வரை சிவராத்திரியில் விடிய விடிய நடந்தது."],
+"festr":["dmi", "wvt"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, ten days", "தைப்பூசம், பத்து நாள்"], "r": ["dmi"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Vaikasi Visakam, ten days", "வைகாசி விசாகம், பத்து நாள்"], "r": ["dmi"]},
+{"k": ["July – August", "ஆடி"], "v": ["The music festival for Arunagirinathar", "அருணகிரிநாதர் இசை விழா"], "r": ["wvt", "dmi"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Kanda Sashti, six days", "கந்த சஷ்டி, ஆறு நாள்"], "r": ["dmi"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A child for a bag of bran", "தவிட்டுக்கு ஒரு குழந்தை"], "x": ["When a prayed-for child is born, the parents give it to Murugan. Then an uncle “buys” it back with bran and hands it to the mother. The child is his now, and only on loan.", "வேண்டிப் பிறந்த குழந்தையை முருகனிடமே ஒப்படைத்துவிடுவார்கள். பிறகு தாய்மாமன் தவிட்டைக் கொடுத்துக் குழந்தையை வாங்கி, பெற்றோரிடம் தருவார். இனி அது முருகன் பிள்ளை."], "r": ["dmi"]},
+{"t": ["The gift he gave the poet", "கவிஞருக்குக் கொடுத்த வரம்"], "x": ["Arunagirinathar stayed here a long while, and Murugan gave him the eight powers of the siddhas.", "அருணகிரிநாதர் நீண்ட காலம் தங்கிய மலை. அஷ்டமா சித்திகளை முருகன் அவருக்கு அளித்தது இங்கேதான்."], "r": ["dmi"]}
+],
+"verse":{"ta": "கோடாமல் ஆரவார அலையெறி\nகாவேரி யாறு பாயும் வயலியில்\nகோனாடு சூழ்வி ராலி மலையுறை பெருமாளே", "en": "Lord of Vayalur, where the Kaveri runs loud and full and never fails, and lord of the hill of Virali in the Konadu country.", "by": ["Arunagirinathar, Tiruppugazh. The last lines of a song that names both temples. Translated for this guide.", "அருணகிரிநாதர் திருப்புகழ். வயலூரையும் விராலிமலையையும் சேர்த்துப் பாடிய பாடலின் கடைசி வரிகள்."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A cigar in the rain", "மழையில் ஒரு சுருட்டு"], "x": ["Karuppamuthu was helping to build the temple. One evening he was caught by rain and could not cross the flooded river. He prayed to Murugan, and lit a cigar to keep warm. A stranger came up, shivering. “Would you like one too?” said Karuppamuthu. The man took it, helped him across, and was gone. At the temple he found the cigar lying in front of the god.", "கோயில் திருப்பணியில் இருந்தார் கருப்பமுத்து. ஒரு நாள் பலத்த மழை; ஆற்றில் வெள்ளம். கடக்க முடியவில்லை. முருகனை வேண்டிக்கொண்டு, குளிருக்கு ஒரு சுருட்டைப் பற்றவைத்தார். நடுங்கியபடி ஒருவர் வந்து நின்றார். ‘உங்களுக்கும் வேண்டுமா?’ என்று ஒன்றைக் கொடுத்தார். அவர் ஆற்றைக் கடக்க உதவிவிட்டு மறைந்துபோனார். கோயிலுக்குப் போய்ப் பார்த்தால், அதே சுருட்டு முருகன் முன்னால்."], "r": ["dmi"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The king said stop", "மன்னன் போட்ட தடை"], "x": ["A king of Pudukkottai thought it unseemly and forbade it. Murugan came to him in a dream. “It is not about smoking,” he said. “My man wanted to help someone who was suffering, with whatever he had. Do not stop it.” The cigar is taken home as a blessing and kept, not smoked.", "இது முறையல்ல என்று தடுத்தார் ஒரு புதுக்கோட்டை மன்னர். கனவில் வந்தார் முருகன்: ‘புகைப்பதற்காக அல்ல. துன்பப்படுபவருக்கு ஏதோ ஒரு வழியில் உதவ நினைத்தார் என் பக்தர். அந்த மனம் வளரட்டும். தடை செய்யாதே.’ அந்தச் சுருட்டைப் பிரசாதமாக வாங்கி வீட்டில் வைத்துக்கொள்வார்கள்."], "r": ["dmi"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The tiger and the tree", "வேங்கையும் குரா மரமும்"], "x": ["Long before any temple a hunter chased a tiger up here. At a kura tree it vanished. He decided that a god lived in the tree, and began to pray to it.", "கோயில் வருவதற்கு முன், ஒரு வேங்கையை விரட்டி வந்தான் ஒரு வேடன். ஒரு குரா மரத்தடியில் அது மாயமாக மறைந்தது. மரத்தில் தெய்வம் இருக்கிறது என்று உணர்ந்து வணங்கத் தொடங்கினான்."], "r": ["dmi"], "go": []}
+],
+"checks":[
+{"c": ["“The god here smokes.”", "“இங்கே முருகன் சுருட்டுப் பிடிக்கிறார்.”"], "v": ["It is offered, not smoked", "படைப்பது மட்டுமே"], "k": "mid", "x": ["A cigar is placed before him at the evening puja, as fruit might be. The story itself says that it stands for kindness and is no praise of tobacco.", "மாலைப் பூஜையில் பழம் வைப்பது போல் ஒரு சுருட்டும் வைக்கிறார்கள்; அவ்வளவுதான். அது உதவும் மனத்துக்கு அடையாளம், புகையிலைக்குப் புகழ் அல்ல என்று கதையே சொல்கிறது."], "r": ["dmi"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vayalur", "Where the poet was called from.", "கவிஞர் புறப்பட்ட இடம்.", "30"]], "r": ["dmi"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kudumiyanmalai", "A thousand-year-old hall of great carvings.", "பெரிய சிற்பங்கள் நிறைந்த மண்டபம்.", "28"], ["rockfort", "Ganesha on the peak.", "மலை உச்சியில் பிள்ளையார்.", "32"], ["thirumayam", "Vishnu and Shiva in one rock.", "ஒரே பாறையில் பெருமாளும் சிவனும்.", "55"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The road the poet walked", "அருணகிரிநாதர் நடந்த வழி"], "km": 58.4, "mode": "driving", "x": ["Murugan called Arunagirinathar from Vayalur to Viralimalai. Reach the hill well before noon. Then on to the carved halls of Kudumiyanmalai, for the late afternoon.", "வயலூரிலிருந்து விராலிமலைக்கு வா என்று அருணகிரிநாதரை அழைத்தார் முருகன். நண்பகலுக்கு முன்பே மலையை அடையுங்கள். மாலையில் குடுமியான்மலைச் சிற்பங்கள்."], "r": ["osm", "dmi", "hi"], "s": [["vayalur", 0], ["viralimalai", 30.4], ["kudumiyanmalai", 28.0]]}
+],
+"reach":{"rail": {"x": ["Manapparai (MPA) is the nearest, about 16 km by road", "அருகில் மணப்பாறை (MPA), சாலை வழி சுமார் 16 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Tiruchirappalli and Madurai stop in the town, a short walk from the foot of the hill.", "திருச்சி – மதுரைப் பேருந்துகள் ஊருக்குள் நிற்கும்; அங்கிருந்து மலை அடிவாரம் சில நிமிட நடை."], "r": ["dmi", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli Junction", "திருச்சி சந்திப்பு", 28, "Tiruchirappalli Junction, Tamil Nadu"], ["Pudukkottai", "புதுக்கோட்டை", 42, "Pudukkottai, Tamil Nadu"], ["Karur", "கரூர்", 80, "Karur, Tamil Nadu"], ["Madurai", "மதுரை", 96, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 30 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 30 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Why Murugan is offered a cigar", "முருகனுக்கு ஏன் சுருட்டு?"], "u": "https://www.youtube.com/watch?v=i7f0THoS5s8"},
+{"k": "watch", "t": ["A guide to the hill", "விராலிமலை: தல வரலாறும் வழிகாட்டியும்"], "u": "https://www.youtube.com/watch?v=VmgJGjMIE-4"}
+],
+"refs":{
+"hi": ["Subramaniya Swamy Temple, Viralimalai, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25691", "gov"],
+"dmi": ["Shanmuganathar Temple, Viralimalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=658", "press"],
+"wi": ["Viralimalai Subramanya Swamy Temple, Wikipedia", "https://en.wikipedia.org/wiki/Viralimalai_Subramanya_Swamy_Temple", "ency"],
+"wa": ["Viralimalai Murugan Temple, visitors’ notes, Wanderlog", "https://wanderlog.com/place/details/172575", "blog"],
+"ta": ["Viralimalai Murugan Temple, Trawell", "https://www.trawell.in/tamilnadu/tiruchirappalli/viralimalai-murugan-temple", "blog"],
+"wvt": ["Viralimalai, Wikipedia", "https://en.wikipedia.org/wiki/Viralimalai", "ency"],
+"pm": ["Arunagirinathar, Tiruppugazh, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0187.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.6031/78.5453", "map"]
+}
+}

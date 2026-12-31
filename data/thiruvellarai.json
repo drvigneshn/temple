@@ -1,0 +1,62 @@
+{
+"id":"thiruvellarai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.9559, 78.6688],
+"lead":["Vellarai means white rock, and the temple stands on one, about fifty feet high, inside walls like a fort. The god has eyes like red lotuses. He keeps two doorways: one for the half of the year when the sun goes north, and one for the half when it goes south.", "வெள்ளை அறை, அதாவது வெள்ளைப் பாறை. சுமார் ஐம்பது அடி உயரக் குன்றின் மேல், கோட்டை போன்ற மதிலுக்குள் கோயில். செந்தாமரைக் கண் கொண்ட பெருமாள். அவருக்கு இரண்டு வாசல்: சூரியன் வடக்கே போகும் ஆறு மாதத்துக்கு ஒன்று; தெற்கே போகும் ஆறு மாதத்துக்கு இன்னொன்று."],
+"facts":[
+{"k": ["Vishnu", "பெருமாள்"], "v": ["Pundarikaksha, he of the lotus eyes, standing and facing east", "புண்டரீகாட்சன், செந்தாமரைக் கண்ணன்; கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dml"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Pankajavalli. The image carried in procession is Shenbagavalli", "பங்கயவல்லி. உற்சவர் செண்பகவல்லி"], "r": ["wl"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Periyalvar and Thirumangai Alwar", "பெரியாழ்வார், திருமங்கையாழ்வார்"], "r": ["wl"]},
+{"k": ["Born here", "இங்கே பிறந்தவர்கள்"], "v": ["The teachers Uyyakondar and Engalazhwan", "உய்யக்கொண்டார், எங்களாழ்வான்"], "r": ["dml", "wl"]},
+{"k": ["Oldest writing", "பழைய கல்வெட்டு"], "v": ["Pallava, about 1,200 years old", "பல்லவர் காலம், சுமார் 1,200 ஆண்டு"], "r": ["wl"]}
+],
+"tips":[
+{"t": ["Under thirty steps", "முப்பதுக்கும் குறைவான படிகள்"], "x": ["Eighteen steps, then four, then five. They are stone and there is no lift. Take the first eighteen slowly and the rest is easy.", "முதலில் பதினெட்டு, பிறகு நான்கு, பிறகு ஐந்து. கல் படிகள்; லிஃப்ட் இல்லை. முதல் பதினெட்டை மெதுவாக ஏறினால் மீதி எளிது."], "r": ["dml"]},
+{"t": ["See the well from above", "கிணற்றை மேலிருந்து பாருங்கள்"], "x": ["The swastika well is a few minutes south of the temple. Fifty-one steps go down on each of its four sides. The shape is best seen from the rim, so there is no need to go down.", "கோயிலுக்குத் தெற்கே சில நிமிட நடையில் ஸ்வஸ்திகக் கிணறு. நான்கு பக்கமும் 51 படிகள் கீழே இறங்கும். மேலே நின்றாலே வடிவம் நன்றாகத் தெரியும்; இறங்க வேண்டாம்."], "r": ["wl", "osm"]},
+{"t": ["Ring if you come from far", "தூரத்திலிருந்து வந்தால்"], "x": ["These hours are from Dinamalar. We could not find them on an official page.", "இந்த நேரம் தினமலர் தந்தது. அரசுத் தளத்தில் நேரம் கிடைக்கவில்லை; போன் செய்துவிட்டு வாருங்கள்."], "r": ["dml"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvellarai", "w": 800, "h": 580, "deep": [-14.4, 259.3, 1200, 870], "glow": [0.55, 0.552, 280]}, "nav": ["The boar", "பன்றி"], "t": ["What went into the anthill?", "புற்றுக்குள் போனது எது?"], "x": ["A white boar has upset a whole army. King Sibi himself is chasing it, and it has slipped into the hill.", "ஒரு வெள்ளைப் பன்றி; ஒரு படையையே அலைக்கழித்தது. சிபி மன்னனே விரட்டினான். இதோ, புற்றுக்குள் நுழைந்துவிட்டது."], "b": ["Pour milk on it", "பால் ஊற்று"], "c": ["Back to the chase", "மீண்டும் வேட்டை"], "n": ["Vishnu. The sage Markandeya was sitting in a cave close by, doing penance for that very sight. “You are the lucky one,” he told the king. “Pour milk on the anthill.” And there he stood.", "வந்தது பெருமாள். பக்கத்துக் குகையில் அந்தக் காட்சிக்காகவே தவமிருந்தார் மார்க்கண்டேயர். ‘நீ கொடுத்துவைத்தவன்; புற்றில் பால் ஊற்று’ என்றார். ஊற்றினான்; எழுந்து நின்றார் பெருமாள்."], "r": ["dml", "wl"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Go round the outside first. Then climb.", "முதலில் வெளியே ஒரு சுற்று. பிறகு ஏறுங்கள்."], "r": ["wl", "dml"], "s": [{"n": ["A gateway that stopped", "பாதியில் நின்ற கோபுரம்"], "x": ["The great southern gate has its stone base and no tower. It was never finished.", "தெற்கு வாசலில் கல்லால் ஆன அடிப்பகுதி மட்டும். மேலே கோபுரம் எழவே இல்லை."], "r": ["wl"]}, {"n": ["The steps that teach", "பாடம் சொல்லும் படிகள்"], "x": ["Eighteen for the chapters of the Gita, four for the Vedas, five for the elements.", "பதினெட்டு படிகள், கீதையின் அத்தியாயங்கள். நான்கு, வேதங்கள். ஐந்து, பஞ்சபூதங்கள்."], "r": ["dml"]}, {"n": ["The altar", "பலிபீடம்"], "x": ["Prayers are made here, before the altar. When one is answered, it is the altar that is bathed, and pongal is offered.", "வேண்டுதல் பலிபீடத்தின் முன்தான். நிறைவேறினால் பலிபீடத்துக்கே திருமஞ்சனம்; பிறகு பொங்கல் படையல்."], "r": ["dml"]}, {"n": ["The rooms that answer", "பதில் சொல்லும் அறைகள்"], "x": ["On the south side of the great court are stone rooms. Call out, and the echo comes back clearly.", "பெரிய பிராகாரத்தின் தெற்கே கல் அறைகள். குரல் கொடுங்கள்; தெளிவாகத் திரும்பி வரும்."], "r": ["dml"]}, {"n": ["Krishna and a pot", "குடத்தின் மேல் கண்ணன்"], "x": ["On a pillar he dances on top of a pot, with his hair in a bun.", "ஒரு தூணில், கொண்டை போட்ட கண்ணன் குடத்தின் மேல் நடனமாடுகிறான்."], "r": ["wl"]}]},
+"festlead":["Here the goddess goes first. When Vishnu is carried out at a festival, her palanquin leads and his follows. He promised it to her.", "இங்கே முதலில் தாயார். திருவிழாவில் அவர் பல்லக்கு முன்னே; பெருமாள் பின்னே. அது அவர் கொடுத்த வாக்கு."],
+"festr":["dml"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dml"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Gajendra Moksham, on the full moon. The car festival, with a meal for the whole town", "பௌர்ணமியில் கஜேந்திர மோட்சம். தேர்த் திருவிழா; ஊருக்கே விருந்து"], "r": ["dml", "wl"]},
+{"k": ["January", "தை"], "v": ["The northern doorway opens", "உத்தராயண வாசல் திறப்பு"], "r": ["dml", "wl"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Two doors, six months each", "ஆறு மாதத்துக்கு ஒரு வாசல்"], "x": ["From mid January to mid July you go in by the northern door, and for the rest of the year by the southern one. The other stays shut.", "தை முதல் ஆனி வரை உத்தராயண வாசல்; ஆடி முதல் மார்கழி வரை தட்சிணாயன வாசல். ஒன்று திறந்திருந்தால் மற்றது சாத்தியிருக்கும்."], "r": ["dml"]},
+{"t": ["The big well of Marpidugu", "மார்ப்பிடுகு பெருங்கிணறு"], "x": ["Kamban Araiyan dug the swastika well about the year 800. A poem cut inside it says that nothing in this world lasts, so keep what you need to live on and give the rest away.", "ஸ்வஸ்திக வடிவக் கிணறு; சுமார் கி.பி. 800-இல் கம்பன் அரையன் வெட்டியது. உள்ளே ஒரு பாடல்: உலகில் எதுவும் நிலையில்லை; பிழைக்கத் தேவையானதை வைத்துக்கொண்டு மீதியை நல்லது செய்யக் கொடு."], "r": ["well", "wl"]}
+],
+"verse":{"ta": "கன்றுகள் இல்லம் புகுந்து கதறுகின்ற பசு எல்லாம்\nநின்றொழிந்தேன் உன்னைக் கூவி நேசமேல் ஒன்றும் இலாதாய்\nமன்றில் நில்லேல் அந்திப் போது மதிற் திருவெள்ளறை நின்றாய்\nநன்று கண்டாய் என்தன் சொல்லு நான் உன்னைக் காப்பிட வாராய்", "en": "The cows are home and crying for their calves. I have stood here calling you, and you do not care for me at all. Don’t stay out in the square at dusk, you who stand in walled Vellarai. Listen to me, it is good advice. Come in, and let me tie on your charm.", "by": ["Periyalvar, Tirumozhi 2.8.2, as Krishna’s mother at evening. Translated for this guide.", "பெரியாழ்வார் திருமொழி 2.8.2. அந்தி நேரத்தில் கண்ணனைக் கூப்பிடும் யசோதையாகப் பாடியது."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The three thousand seven hundredth", "மூவாயிரத்து எழுநூறாவது ஆள்"], "x": ["Sibi built the temple and brought 3,700 families to serve in it. One man died on the road, and the king grieved that the number was broken. Then a man came up and said his name was Pundarikakshan. “Count me in,” he said. They counted, and there were 3,700. No one ever found out where he lived. He was the god.", "கோயிலைக் கட்டிய சிபி, சேவை செய்ய 3,700 குடும்பங்களை அழைத்து வந்தான். வழியில் ஒருவர் இறந்துபோனார். எண்ணிக்கை குறைந்ததே என்று வருந்தினான் மன்னன். அப்போது ஒருவர் வந்தார். பெயர் புண்டரீகாட்சன் என்றார். ‘என்னையும் சேர்த்து எண்ணு.’ எண்ணிப் பார்த்தால் சரியாக 3,700. வந்தவர் பெருமாளே."], "r": ["dml", "wl"], "go": []},
+{"g": "legend", "k": "trad", "t": ["What Lakshmi asked for", "லட்சுமி கேட்ட வரம்"], "x": ["“You make all the world happy,” Vishnu told Lakshmi. “Ask for something.” She wanted, for once, more say than he had. “Not here,” he said. “Here I am everything. But on earth, when I appear to King Sibi, you shall have it.” That is why she goes first.", "‘உன்னால் உலகமே மகிழ்ச்சியாக இருக்கிறது. ஒரு வரம் கேள்’ என்றார் பெருமாள். உங்களைவிட எனக்கே உரிமை அதிகம் வேண்டும் என்றார் லட்சுமி. ‘பாற்கடலில் அது முடியாது. பூமியில் சிபிக்குக் காட்சி தரும்போது தருகிறேன்.’ அந்த இடம் இதுதான்."], "r": ["dml"], "go": []}
+],
+"checks":[
+{"c": ["“It is older than Srirangam.”", "“திருவரங்கத்தைவிடப் பழமையான கோயில்.”"], "v": ["By tradition, yes", "மரபு அப்படிச் சொல்கிறது"], "k": "trad", "x": ["That is the belief, and the temple is proud of it. What can be dated is the writing on the stone, and the oldest here is from the eighth century, under the Pallavas.", "கோயிலின் பெருமையே அந்த நம்பிக்கைதான். கல்வெட்டுகளை வைத்துச் சொன்னால், இங்கே கிடைத்த பழையவை எட்டாம் நூற்றாண்டு, பல்லவர் காலம்."], "r": ["wl"]}
+],
+"links":[
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["samayapuram", "Mariamman, on the way back to the city.", "நகருக்குத் திரும்பும் வழியில் மாரியம்மன்.", "10"], ["srirangam", "The sleeping god on his island.", "தீவில் பள்ளிகொண்ட பெருமாள்.", "16"], ["thirupattur", "Where Brahma has a shrine.", "பிரம்மாவுக்குத் தனிச் சந்நிதி.", "18"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three across the Kollidam", "கொள்ளிடத்துக்கு வடக்கே மூன்று"], "km": 28.8, "mode": "driving", "x": ["Brahma’s temple shuts at noon, so begin there. Thiruvellarai is open until a quarter past one. Samayapuram has no midday break.", "பிரம்மா கோயில் நண்பகலில் சாத்தும்; அங்கே தொடங்குங்கள். திருவெள்ளறை மதியம் ஒன்றேகால் வரை. சமயபுரத்தில் இடைவேளை இல்லை."], "r": ["osm", "ht", "dml"], "s": [["thirupattur", 0], ["thiruvellarai", 18.4], ["samayapuram", 10.4]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 22 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 22 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses on the Thuraiyur road leave often from Chathiram bus stand in the city, about 17 km away.", "நகரின் சத்திரம் பேருந்து நிலையத்திலிருந்து துறையூர் சாலையில் அடிக்கடி பேருந்து; சுமார் 17 கி.மீ."], "r": ["dml", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli Junction", "திருச்சி சந்திப்பு", 22, "Tiruchirappalli Junction, Tamil Nadu"], ["Perambalur", "பெரம்பலூர்", 45, "Perambalur, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 66, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 90, "Kumbakonam, Tamil Nadu"], ["Madurai", "மதுரை", 145, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 26 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 26 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of the temple", "திருவெள்ளறைப் பெருமாள் வரலாறு"], "u": "https://www.youtube.com/watch?v=J2kkeP2d0K8"},
+{"k": "watch", "t": ["The swastika well", "ஸ்வஸ்திகக் கிணறு"], "u": "https://www.youtube.com/watch?v=ZRfjJs2hv_g"}
+],
+"refs":{
+"dml": ["Pundarikakshan Temple, Thiruvellarai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=182", "press"],
+"wl": ["Pundarikakshan Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Pundarikakshan_Perumal_Temple", "ency"],
+"well": ["Epigraphia Indica, vol. 11: the Tiruvellarai well inscription", "https://jainqq.org/explore/032565/182", "study"],
+"ht": ["Brahmapureeswarar Temple, Thirupattur, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=25871", "gov"],
+"pm": ["Periyalvar, Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9559/78.6676", "map"]
+}
+}
