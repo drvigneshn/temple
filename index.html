@@ -32,8 +32,8 @@
 /* Seven type sizes in rem, so the reader's own text size counts. Names on maps and plans stay in px: they belong to the drawing. */
 :root{--t1:.85rem;--t2:.9375rem;--t3:1.0625rem;--t4:1.2rem;--t5:min(1.5rem,8vw);--t6:min(clamp(1.75rem,1.3rem + 1.9vw,2.5rem),10vw);--t7:min(clamp(2rem,1.35rem + 2.9vw,3.25rem),10.5vw);--lh:1.5;--lhh:1.1}
 /* Most readers are in their sixties and hold a phone: there the text starts larger, and --z is the size chosen under "Aa". */
-:root{--fs:100%;font-size:calc(var(--fs)*var(--z,1))}
-html[lang=ta]{font-size:calc(var(--fs)*var(--z,1)*.97);--lh:1.65;--lhh:1.32}
+:root{--fs:100%;font-size:max(15px,var(--fs)*var(--z,1))}
+html[lang=ta]{font-size:max(15px,var(--fs)*var(--z,1)*.97);--lh:1.65;--lhh:1.32}
 @media(max-width:739.98px){:root{--fs:clamp(100%,100% + (100vw - 320px)*.05,118%);--t1:.92rem;--t2:1rem}}
 /* Six spaces, two corners. */
 :root{--s1:4px;--s2:8px;--s3:12px;--s4:18px;--s5:28px;--s6:48px;--r:8px;--rs:4px}
@@ -76,8 +76,8 @@ main{min-height:100vh}
 .brand span span{display:block;font-size:min(var(--t1),3.6vw);line-height:1.2}
 .lang{flex:none;min-height:44px;padding:0 var(--s4);border:0;border-radius:var(--r);background:none;box-shadow:inset 0 0 0 2px #fff;color:#fff;font-weight:700;white-space:nowrap}
 .aa{display:flex;align-items:baseline;justify-content:center;gap:1px;min-width:54px;margin-inline-end:-4px;padding:0 6px;font-size:min(var(--t1),4.4vw);line-height:44px}.aa b{font-size:min(var(--t5),6.4vw);line-height:1}
-.size{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s4)}
-.size .chip{width:100%;flex-direction:column;justify-content:space-between;gap:0;min-height:88px;padding:8px 4px;text-align:center}.size b{font-size:var(--t3);line-height:1.5}.size :nth-child(2) b{font-size:var(--t5)}.size :nth-child(3) b{font-size:var(--t6)}
+.size{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s4)}
+.size .chip{width:100%;flex-direction:column;justify-content:space-between;gap:0;min-height:76px;padding:6px 4px;text-align:center}.size b{font-size:var(--t2);line-height:1.5}.size :nth-child(2) b{font-size:var(--t4)}.size :nth-child(3) b{font-size:var(--t5)}.size :nth-child(4) b{font-size:var(--t6)}
 .size.pair{grid-template-columns:1fr 1fr}.size.pair .chip{flex-direction:row;justify-content:center;gap:8px;min-height:56px}.size .ic{width:22px;height:22px}#look .btns .btn{flex:1}
 
 /* The bar under the thumb of a phone: the places of the app, or on a temple's page what to do there. From 740 px the places stand in the title bar, where map and list are one place, and the actions under the temple's name. */
@@ -215,7 +215,6 @@ dialog::backdrop{background:#000a}
 .ln.go path{stroke-dasharray:1;animation:draw 1.6s ease-in-out both}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 .pin{fill:var(--red);stroke:var(--land);stroke-width:1.2;paint-order:stroke}
-.pin.off{opacity:.28}
 .pin.sel,.pin.full{fill:var(--wall);stroke:#fff}
 :root[data-theme=dark] .pin.full{fill:#ff7a5e}
 .halo{fill:var(--gold)}
@@ -749,7 +748,7 @@ const W={
  nextf:['Next festivals','அடுத்த திருவிழாக்கள்'],tale:['A story for today','இன்று ஒரு கதை'],
  count:['{n} temples','{n} கோயில்கள்'],
  search:['Temple, town or deity','கோயில், ஊர், தெய்வம்'],
- look:['Text size and colours','எழுத்தின் அளவும் நிறமும்'],sz1:['Large','பெரிது'],sz2:['Larger','இன்னும் பெரிது'],sz3:['Largest','மிகப் பெரிது'],light:['Light','வெளிர் திரை'],dark:['Dark','இருண்ட திரை'],done:['Done','சரி'],listen:['Listen','கேளுங்கள்'],stop:['Stop','நிறுத்து'],
+ look:['Text size and colours','எழுத்தின் அளவும் நிறமும்'],sz0:['Small','சிறிது'],sz1:['Large','பெரிது'],sz2:['Larger','இன்னும் பெரிது'],sz3:['Largest','மிகப் பெரிது'],light:['Light','வெளிர் திரை'],dark:['Dark','இருண்ட திரை'],done:['Done','சரி'],listen:['Listen','கேளுங்கள்'],stop:['Stop','நிறுத்து'],
  from:['From','எங்கிருந்து'],any:['Choose a town','தேர்க'],mon:['Festival in','திருவிழா மாதம்'],anym:['Any month','எந்த மாதமும்'],me:['My location','என் இருப்பிடம்'],
  straight:['Distances are straight lines. Roads are longer.','தூரம் நேர்கோட்டில். சாலை வழி இன்னும் கூடும்.'],
  all:['All','அனைத்தும்'],none:['No temple matches. Try the town name or a shorter word.','பொருந்தும் கோயில் இல்லை. ஊர்ப் பெயரையோ சிறு சொல்லையோ தேடிப் பாருங்கள்.'],nonem:['No temple matches. Choose another month, or any month.','பொருந்தும் கோயில் இல்லை. வேறு மாதத்தைத் தேர்ந்தெடுங்கள்.'],
@@ -899,7 +898,7 @@ function stateMap(box,{pick,ids}={}){
  const pt=ll=>[(ll[1]-GEO.lon0)*GEO.sx,(GEO.lat1-ll[0])*GEO.sy];
  box.innerHTML=`<svg role="img" aria-label="${esc(w('mapl'))}"><g class="g"><path class="far" d="${GEO.far}"/><path class="nb" d="${GEO.nb}"/><path class="lk" d="${GEO.lk}"/><path class="tn" d="${GEO.tn}"/><path class="py" d="${GEO.py}"/><path class="di" d="${GEO.dist}"/><path class="rd" d="${GEO.road}"/><path class="rl" d="${GEO.rail}"/>${Object.values(GEO.rivers).map(d=>`<path class="rv" d="${d}"/>`).join('')}</g><g class="se"></g><g class="ln"></g><g class="pn"></g></svg><div class="mz"><button type="button" data-z="1.700" aria-label="${esc(w('zin'))}">+</button><button type="button" data-z=".588" aria-label="${esc(w('zout'))}">−</button><button type="button" data-z="0" aria-label="${esc(w('zall'))}"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9V3h6M13 3h6v6M19 13v6h-6M9 19H3v-6" fill="none" stroke="currentColor" stroke-width="2.600"/></svg></button></div>`;
  const svg=$('svg',box),g=$('.g',svg),ln=$('.ln',svg),pn=$('.pn',svg),sea=$('.se',svg);
- let W0=1,H0=1,k=1,tx=0,ty=0,k0=1,pins=ids||DATA.temples.map(t=>t.id),hot=null,path=[],star=null,steps={},sel=null,raf=0,want=null,back=null,low=0,rest=1;
+ let W0=1,H0=1,k=1,tx=0,ty=0,k0=1,pins=ids||DATA.temples.map(t=>t.id),hot=null,path=[],star=null,steps={},sel=null,raf=0,want=null,back=null,low=0,rest=1,names=[];
  const home=()=>fitBox([70,16,872,1192],12);
  const seen=()=>H0<innerHeight*.8?H0:Math.max(240,Math.min(H0,innerHeight-svg.getBoundingClientRect().top));
  function fitBox([a,b,c,d],pad,left=0){const H=seen()-low,q=Math.min((W0-pad*2-left)/(c-a),(H-pad*2)/(d-b));return{k:q,tx:(W0+left)/2-q*(a+c)/2,ty:H/2-q*(b+d)/2+(left?8:0)}}
@@ -907,6 +906,8 @@ function stateMap(box,{pick,ids}={}){
  function fly(v){cancelAnimationFrame(raf);if(still.matches||document.hidden)return put(v);const s={k,tx,ty},t0=performance.now(),f=t=>{let u=Math.min(1,(t-t0)/520);u=u<.5?4*u**3:1-(-2*u+2)**3/2;const nk=s.k*(v.k/s.k)**u,r=Math.abs(v.k-s.k)<1e-6?u:(nk-s.k)/(v.k-s.k);k=nk;tx=s.tx+(v.tx-s.tx)*r;ty=s.ty+(v.ty-s.ty)*r;draw(u<1);if(u<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)}
  function fit(list,anim=true){if(!W0||W0<2){want=list;return}let v;if(!list||!list.length)v=home();else{const P=list.map(i=>pt(T[i].ll)),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]);let b=[Math.min(...xs),Math.min(...ys),Math.max(...xs),Math.max(...ys)];const m=Math.max(0,(46-(b[2]-b[0]))/2),n=Math.max(0,(46-(b[3]-b[1]))/2);v=fitBox([b[0]-m,b[1]-n,b[2]+m,b[3]+n],Math.min(60,W0*.13),W0<700?40:20)}
   rest=v.k/k0;anim?fly(v):put(v)}
+ // in a circuit, or while searching, the other temples leave the map: they only stood in the way of a finger
+ const on=i=>!hot||hot.has(i)||i===sel;
  const scr=i=>{const p=pt(T[i].ll);return[p[0]*k+tx,p[1]*k+ty]};
  function draw(moving){
   g.setAttribute('transform',`translate(${tx.toFixed(1)} ${ty.toFixed(1)}) scale(${k.toFixed(4)})`);
@@ -915,26 +916,26 @@ function stateMap(box,{pick,ids}={}){
   ln.innerHTML=star?rays.map((l,n)=>`<path pathLength="1" style="animation-delay:${n*90}ms" d="M${l.map(at1).join('L')}"/>`).join(''):path.length?`<path pathLength="1" d="M${path.map(at1).join('L')}"/>`:'';
   // a temple with a full guide stands out; on the whole state only Chidambaram does, for its corner is full of them,
   // and where more than half of a circuit has one, only its centre does
-  const z=k/k0,few=hot&&[...hot].filter(i=>T[i].guide).length*2<=hot.size,full=i=>i===star||T[i].guide&&(hot?few&&hot.has(i):z>5||T[i].rk>90), pr=i=>i===sel?1e4:(hot&&hot.has(i)?1e3:0)+(full(i)?500:0)+T[i].rk, vis=pins.map(i=>({i,p:scr(i),r:pr(i)})).filter(o=>o.p[0]>-30&&o.p[0]<W0+30&&o.p[1]>-10&&o.p[1]<H0+40).sort((a,b)=>b.r-a.r);
+  const z=k/k0,few=hot&&[...hot].filter(i=>T[i].guide).length*2<=hot.size,full=i=>i===star||T[i].guide&&(hot?few&&hot.has(i):z>5||T[i].rk>90), pr=i=>i===sel?1e4:(hot&&hot.has(i)?1e3:0)+(full(i)?500:0)+T[i].rk, vis=pins.filter(on).map(i=>({i,p:scr(i),r:pr(i)})).filter(o=>o.p[0]>-30&&o.p[0]<W0+30&&o.p[1]>-10&&o.p[1]<H0+40).sort((a,b)=>b.r-a.r);
   const P=vis.map(o=>{const s=(o.i===sel?1.500:full(o.i)?1.400:hot&&hot.has(o.i)?1.150:.8)*(z>3?1.150:1);o.s=s;return[o.p[0]-7*s,o.p[1]-18*s,o.p[0]+7*s,o.p[1]]});
   const hit=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1],cover=(a,b)=>(Math.min(a[2],b[2])-Math.max(a[0],b[0]))*(Math.min(a[3],b[3])-Math.max(a[1],b[1]))/((b[2]-b[0])*(b[3]-b[1]));
   // how far the lines run through a box: a name takes a place that they leave free, unless another temple would lose its name by it
   const segs=rays.map(l=>l.flatMap(scr)),thru=r=>segs.reduce((n,[a,b,c,d])=>{let s=0,e=1;for(const[p,q]of[[a-c,a-r[0]],[c-a,r[2]-a],[b-d,b-r[1]-3],[d-b,r[3]-3-b]])if(p)p<0?s=Math.max(s,q/p):e=Math.min(e,q/p);else if(q<0)return n;return e>s?n+(e-s)*Math.hypot(c-a,d-b):n},0);
-  const lay=free=>{const B=[[0,0,64,180]];let labels='',m=0;if(!moving)vis.forEach((o,n)=>{
-   const off=hot&&!hot.has(o.i)&&o.i!==sel;if(off||P[n][1]<-4||P[n][0]<-4||P[n][2]>W0+4||P[n][3]>H0+4)return;
+  const lay=free=>{const B=[[0,0,64,180]];let labels='',m=0,at=[];if(!moving)vis.forEach((o,n)=>{
+   if(P[n][1]<-4||P[n][0]<-4||P[n][2]>W0+4||P[n][3]>H0+4)return;
    const big=full(o.i)||o.i===sel,st=steps[o.i]?x(steps[o.i]):'',nm=x(T[o.i].m),H=big?19:17,s=o.s,[a,b]=o.p,force=o.r>=400,two=hot&&big&&nm.includes(' ')?[[nm,'',nm.lastIndexOf(' ')]]:[];
    // a long name that finds no room in one line is tried in two
    for(const[n1,n2,br]of st?[[nm,st],[nm,''],...two,['',st]]:[[nm,''],...two]){
     const f=big?'800 16px':'600 13.5px',l2=br?[n1.slice(0,br),n1.slice(br+1)]:0,h=br?H+17:H,ww=l2?Math.max(...l2.map(t=>cvw(t,f))):(n1?cvw(n1,f):0)+(n2?cvw((n1?' ':'')+n2,'500 13.5px'):0),y0=b-8*s-h/2;
     const R=a+8*s+2,Q=a-8*s-2-ww,m0=a-ww/2,m1=Math.max(6,Math.min(W0-6-ww,m0)),mid=Math.abs(m1-m0)<ww/2-6?m1:m0,C=[[R,y0],[Q,y0],[mid,b+2],[mid,b-19*s-h],[R,y0-9],[R,y0+9],[Q,y0-9],[Q,y0+9]];let best=null,bc=1e9,bq=1e9,bi=0;
-    for(const[ci,c]of C.entries()){const r=[c[0]-2,c[1],c[0]+ww+2,c[1]+h];if(r[0]<3||r[2]>W0-3||r[1]<2||r[3]>H0-2)continue;let q=ci>3?.2:0;for(const e of B)if(hit(r,e))q+=50;P.forEach((e,j)=>{if(j===n)return;const dim=hot&&!hot.has(vis[j].i),gapj=Math.hypot(o.p[0]-vis[j].p[0],o.p[1]-vis[j].p[1]);if(hit(r,e))q+=(vis[j].i===sel?60:vis[j].r>=400?8:dim?.1:gapj<16?2:3)-.05*(1-cover(r,e));else if(!dim&&gapj>12&&e[1]<r[3]-3&&e[3]>r[1]+3&&(Math.abs(r[0]-e[2])<9||Math.abs(e[0]-r[2])<9))q+=1.500});const l=free?thru(r):0,v=q+(l>2?Math.min(1.4,.3+l/ww):0);if(v<bq){bq=v;bc=q;best=r;bi=ci}if(!v)break}
-    if(best&&(bc===0||(force&&bc<50&&(big||bc<8))||(T[o.i].rk>49&&bc<=2))){B.push(best);m++;const tx=(best[0]+2+(l2?[0,ww,ww/2,ww/2,0,0,ww,ww][bi]:0)).toFixed(1);labels+=`<text class="lbl${big?' big':''}"${l2?` text-anchor="${['start','end','middle','middle','start','start','end','end'][bi]}"`:''} x="${tx}" y="${(best[1]+H*.76).toFixed(1)}">${l2?`${esc(l2[0])}<tspan font-size="0"> </tspan><tspan x="${tx}" dy="17">${esc(l2[1])}</tspan>`:esc(n1)}${n2?`<tspan class="st">${n1?' ':''}${esc(n2)}</tspan>`:''}</text>`;break}}});return{B,labels,m}};
-  let one=lay(rays.length);if(rays.length&&one.m<vis.length){const o=lay(0);if(o.m>one.m)one=o}const{B,labels}=one;
+    for(const[ci,c]of C.entries()){const r=[c[0]-2,c[1],c[0]+ww+2,c[1]+h];if(r[0]<3||r[2]>W0-3||r[1]<2||r[3]>H0-2)continue;let q=ci>3?.2:0;for(const e of B)if(hit(r,e))q+=50;P.forEach((e,j)=>{if(j===n)return;const gapj=Math.hypot(o.p[0]-vis[j].p[0],o.p[1]-vis[j].p[1]);if(hit(r,e))q+=(vis[j].i===sel?60:vis[j].r>=400?8:gapj<16?2:3)-.05*(1-cover(r,e));else if(gapj>12&&e[1]<r[3]-3&&e[3]>r[1]+3&&(Math.abs(r[0]-e[2])<9||Math.abs(e[0]-r[2])<9))q+=1.500});const l=free?thru(r):0,v=q+(l>2?Math.min(1.4,.3+l/ww):0);if(v<bq){bq=v;bc=q;best=r;bi=ci}if(!v)break}
+    if(best&&(bc===0||(force&&bc<50&&(big||bc<8))||(T[o.i].rk>49&&bc<=2))){B.push(best);at.push([o.i,best]);m++;const tx=(best[0]+2+(l2?[0,ww,ww/2,ww/2,0,0,ww,ww][bi]:0)).toFixed(1);labels+=`<text class="lbl${big?' big':''}"${l2?` text-anchor="${['start','end','middle','middle','start','start','end','end'][bi]}"`:''} x="${tx}" y="${(best[1]+H*.76).toFixed(1)}">${l2?`${esc(l2[0])}<tspan font-size="0"> </tspan><tspan x="${tx}" dy="17">${esc(l2[1])}</tspan>`:esc(n1)}${n2?`<tspan class="st">${n1?' ':''}${esc(n2)}</tspan>`:''}</text>`;break}}});return{B,labels,m,at}};
+  let one=lay(rays.length);if(rays.length&&one.m<vis.length){const o=lay(0);if(o.m>one.m)one=o}const{B,labels}=one;names=one.at;
   let far='';if(!moving&&z<2.4)for(const q of SEAS){const[a,b]=pt([q[1],q[2]]),X0=a*k+tx,Y0=b*k+ty,h=cvw(x(q[0]),'600 14px')/2+3,r=[X0-h,Y0-14,X0+h,Y0+5];if(r[0]<4||r[2]>W0-4||r[1]<4||r[3]>H0-4||[...B,...P].some(e=>hit(r,e)))continue;far+=`<text class="sea" x="${X0.toFixed(1)}" y="${Y0.toFixed(1)}">${X(q[0])}</text>`}
   // the name of a district, once there is room for it: never in the place of a temple's name
   if(!moving&&z>1.600)for(const[en,ta,a,b,o]of GEO.dn){const s=x([en,ta]),h=cvw(s,'600 14px')*1.05/2+5,X0=a*k+tx,Y0=b*k+ty;for(const[u,v]of[[0,0],[0,26],[0,-26],[0,52],[0,-52],[44,0],[-44,0],[0,90],[0,-90],[90,0],[-90,0]]){if(Math.hypot(u,v)>o*k*.9)continue;const c=X0+u,e=Y0+v,r=[c-h,e-15,c+h,e+6];if(r[0]<4||r[2]>W0-4||r[1]<4||r[3]>H0-4||[...B,...P].some(q=>hit(r,q)))continue;B.push(r);far+=`<text class="dn" x="${c.toFixed(1)}" y="${e.toFixed(1)}">${esc(s)}</text>`;break}}
   sea.innerHTML=far;
-  pn.innerHTML=vis.slice().reverse().map(o=>{const off=hot&&!hot.has(o.i)&&o.i!==sel;return`<g transform="translate(${o.p[0].toFixed(1)} ${o.p[1].toFixed(1)}) scale(${o.s.toFixed(2)})">${o.i===sel?'<circle class="halo" cy="-8" r="14"/>':''}<path class="pin${off?' off':''}${o.i===sel?' sel':''}${T[o.i].guide?' full':''}" d="${GOP}"/></g>`}).join('')+labels}
+  pn.innerHTML=vis.slice().reverse().map(o=>{return`<g transform="translate(${o.p[0].toFixed(1)} ${o.p[1].toFixed(1)}) scale(${o.s.toFixed(2)})">${o.i===sel?'<circle class="halo" cy="-8" r="14"/>':''}<path class="pin${o.i===sel?' sel':''}${T[o.i].guide?' full':''}" d="${GOP}"/></g>`}).join('')+labels}
  function cvw(s,f){cv.font=f+' "Baloo Thambi","Noto Sans Tamil",sans-serif';return cv.measureText(s).width}
  function zoom(f,px=W0/2,py=H0/2,anim){const nk=Math.min(k0*70,Math.max(k0*.92,k*f)),r=nk/k,v={k:nk,tx:px-(px-tx)*r,ty:py-(py-ty)*r};anim?fly(v):put(v)}
  const at=e=>{const r=svg.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top]};
@@ -948,7 +949,10 @@ function stateMap(box,{pick,ids}={}){
  // act on the click, not on pointerup: a card opened earlier would sit under the finger and take the click itself
  svg.addEventListener('click',()=>{const p=tapped;tapped=null;p&&tap(p)});
  svg.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey)return;e.preventDefault();const p=at(e);zoom(Math.exp(-e.deltaY*.01),p[0],p[1])},{passive:false});
- function tap(p){const c=pins.filter(i=>!hot||hot.has(i)||k>k0*3).map(i=>{const q=scr(i);return{i,d:Math.hypot(q[0]-p[0],q[1]-8-p[1])}}).filter(o=>o.d<26).sort((a,b)=>a.d-b.d);
+ function tap(p){const c=pins.filter(on).map(i=>{const q=scr(i);return{i,d:Math.hypot(q[0]-p[0],q[1]-8-p[1])}}).filter(o=>o.d<30).sort((a,b)=>a.d-b.d);
+  // a finger on a temple's name means that temple, unless it is right on another's sign
+  const n=names.find(([,r])=>p[0]>r[0]-4&&p[0]<r[2]+4&&p[1]>r[1]-5&&p[1]<r[3]+5);
+  if(n&&!(c.length&&c[0].d<9))return pick&&pick(n[0]);
   if(!c.length)return pick&&pick(null);
   if(c.length>2&&c[2].d<16&&k<k0*14)return zoom(3,p[0],p[1],true);
   pick&&pick(c[0].i)}
@@ -1378,7 +1382,7 @@ function chrome(){document.documentElement.lang=L?'ta':'en';$('#hT').textContent
 addEventListener('hashchange',()=>DATA&&route());
 $('#lang').onclick=()=>{L=1-L;store.set('kt-lang',L?'ta':'en');chrome();if(!DATA)return stage(cur);const q=$('#q').value;home();$('#q').value=q;q&&apply(false);route('lang')};
 // the size of the text, and light or dark: it changes behind the sheet as it is pressed
-const SIZES=[['1','sz1'],['1.15','sz2'],['1.32','sz3']];
+const SIZES=[['0.84','sz0'],['1','sz1'],['1.15','sz2'],['1.32','sz3']];
 function looks(){const R=document.documentElement,z=R.style.getPropertyValue('--z')||'1',dark=R.dataset.theme==='dark',b=$('#look'),on=v=>`aria-pressed="${v}"`;
  b.innerHTML=`<h2 id="zT">${w('look')}</h2><div class="size">${SIZES.map(([v,k])=>`<button class="chip" type="button" data-z="${v}" ${on(v===z)}><b>${L?'அ':'A'}</b><span>${w(k)}</span></button>`).join('')}</div>
  <div class="size pair"><button class="chip" type="button" id="light" ${on(!dark)}>${I.today}${w('light')}</button><button class="chip" type="button" id="dark" ${on(dark)}>${I.moon}${w('dark')}</button></div><div class="btns"><button class="btn" type="button" data-z="">${w('done')}</button></div>`}
