@@ -1,0 +1,62 @@
+{
+"id":"annankovil",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.19009, 79.76488],
+"lead":["The lord of Tirupati has an elder brother, and he lives here. He has the same name, Srinivasa, and his goddess the same, Alarmelmangai. If you once promised something to Tirupati and cannot make the journey any more, people say, tell him.", "திருப்பதிப் பெருமாளுக்கு ஓர் அண்ணன் உண்டு; அவர் இருப்பது இங்கே. அதே பெயர், சீனிவாசன். தாயாரும் அதே அலர்மேல்மங்கை. அவ்வளவு தூரம் போக முடியாதவர்களுக்கு இந்த அண்ணன் பக்கத்திலேயே இருக்கிறார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Annan Perumal, standing, facing east. In procession, Srinivasan", "அண்ணன் பெருமாள்; கிழக்கு நோக்கி நின்ற கோலம். உற்சவர் சீனிவாசன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Alarmelmangai", "அலர்மேல்மங்கை"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thiruvellakkulam, after its tank", "திருவெள்ளக்குளம்; குளத்தின் பெயரே ஊர்ப் பெயர்"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Vilvam", "வில்வம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["The easiest of the eleven to reach", "எளிதில் போகக்கூடியது"], "x": ["It is only about a kilometre from the Annankoil stop on the Sirkazhi to Nagapattinam road.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்திலிருந்து சுமார் ஒரு கிலோமீட்டர்தான்."], "r": ["osm", "dms"]},
+{"t": ["Do not count on midday", "மதியம் நம்ப வேண்டாம்"], "x": ["Dinamalar says it stays open from seven in the morning to eight at night. We could not confirm that, so come in the morning or evening, or telephone.", "காலை ஏழு முதல் இரவு எட்டு வரை திறந்திருக்கும் என்கிறது தினமலர். இதை உறுதிசெய்ய முடியவில்லை. காலையிலோ மாலையிலோ வாருங்கள்; அல்லது போன் செய்யுங்கள்."], "r": ["dm"]},
+{"t": ["A birthday or a wedding here", "கல்யாணம் நடத்த"], "x": ["If you wish to hold a sixtieth, seventieth or eightieth wedding, or be weighed against an offering, speak to the temple office well ahead.", "அறுபதாம், எழுபதாம், எண்பதாம் கல்யாணமோ துலாபாரமோ செய்ய விரும்பினால், கோயில் அலுவலகத்தில் முன்கூட்டியே பேசுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/annankovil", "w": 800, "h": 580, "deep": [-13.0, 232.1, 1200, 870], "glow": [0.517, 0.494, 320]}, "nav": ["The noose", "எமனின் பாசம்"], "t": ["Will Death take the boy?", "எமன் சிறுவனை அழைப்பானா?"], "x": ["Prince Swethan is nine. His stars say he will not see ten. Death has already thrown the noose. The boy goes on praying.", "இளவரசன் ஸ்வேதனுக்கு ஒன்பது வயது; அதற்கு மேல் ஆயுள் இல்லை என்கிறது ஜாதகம். எமன் பாசத்தை வீசிவிட்டான். சிறுவன் வேண்டுதலை நிறுத்தவில்லை."], "b": ["Someone steps in", "யாரோ வருகிறார்"], "c": ["Back to the noose", "மீண்டும் பாசம்"], "n": ["The sage Vasishta had taught him a mantra of Narasimha, and he said it here for a month beside the tank. Vishnu stood between them, and Death bowed and went away. So people come here afraid of dying, and go home less afraid.", "வசிஷ்டர் நரசிம்ம மந்திரம் சொல்லிக் கொடுத்திருந்தார்; குளக்கரையில் ஒரு மாதம் சொன்னான். பெருமாள் நடுவே வந்து நின்றார். எமன் வணங்கிப் போய்விட்டான். மரண பயத்தோடு வருபவர்கள் கொஞ்சம் தைரியத்தோடு திரும்புகிறார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Think of Tirupati as you go round, without the hill and without the queue.", "மலையும் இல்லை, வரிசையும் இல்லை; ஒரு சின்னத் திருப்பதி என்று நினைத்துக்கொண்டே சுற்றுங்கள்."], "r": ["dm"], "s": [{"n": ["The white tank", "வெள்ளக்குளம்"], "x": ["Heavenly girls came to pick water lilies here, the story says. One of them, Kumudavalli, was seen by a man and could not fly home.", "குமுத மலர் பறிக்கத் தேவலோகப் பெண்கள் வருவார்களாம். அவர்களில் குமுதவல்லியை ஒருவர் பார்த்துவிட்டார்; அவளால் திரும்பிப் பறக்க முடியவில்லை."], "r": ["dm"]}, {"n": ["Kumudavalli", "குமுதவல்லி"], "x": ["Look for her here. It was she who turned a warrior into the poet who sang of all eleven temples.", "இவளைத் தேடிப் பாருங்கள். பதினொரு கோயிலையும் பாடிய ஆழ்வாரை உருவாக்கியவளே இவள்தான்."], "r": ["dm"]}, {"n": ["The same two names", "அதே இரு பெயர்"], "x": ["Srinivasan and Alarmelmangai, as at Tirupati. Say them, and you have said the names on the hill.", "சீனிவாசன், அலர்மேல்மங்கை; திருப்பதியில் சொல்லும் அதே பெயர்கள்."], "r": ["dm"]}]},
+"festlead":["As at Tirupati, the great festival is in Purattasi.", "திருப்பதியைப் போலவே இங்கும் புரட்டாசியில் பிரம்மோற்சவம்."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Spring festival, the first five days of the month", "முதல் ஐந்து நாள் வசந்த உற்சவம்"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["The god’s wedding, on the last Friday", "கடைசி வெள்ளி திருக்கல்யாணம்"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Sixty, seventy, eighty", "அறுபது, எழுபது, எண்பது"], "x": ["Couples come to be married again at sixty, seventy and eighty, before the god who sent Death away.", "எமனை அனுப்பிவைத்த பெருமாள் முன், அறுபது, எழுபது, எண்பது வயதில் தம்பதியர் மீண்டும் மாலை மாற்றிக்கொள்கிறார்கள்."], "r": ["dm"]},
+{"t": ["Your weight in gifts", "துலாபாரம்"], "x": ["For a marriage that is delayed, or a fear of death, people sit on the scales and offer their own weight.", "திருமணம் தடைப்பட்டால், மரண பயம் இருந்தால், தராசில் அமர்ந்து துலாபாரம் கொடுக்கிறார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "கண்ணார் கடல்போல் திருமேனி கரியாய்,\nநண்ணார்முனை வென்றிகொள் வார்மன்னு நாங்கூர்,\nதிண்ணார் மதிள்சூழ் திருவெள்ளக் குளத்துள்\nஅண்ணா, அடியே னிடரைக் களையாயே", "en": "Dark as the wide sea, in strong-walled Thiruvellakkulam, elder brother, take away my trouble.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.7.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.7.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Why he is the elder brother", "ஏன் அண்ணன்?"], "x": ["Thirumangai Alvar called only two Vishnus ‘Anna’, elder brother: the one at Tirupati, and this one. He sang to this one first. So this must be the elder of the two.", "திருமங்கையாழ்வார் இரண்டே பெருமாள்களை ‘அண்ணா’ என்று அழைத்தார்: திருப்பதியில் ஒருவர், இங்கே ஒருவர். முதலில் பாடியது இவரை. அதனால் இவர்தான் மூத்தவர்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The girl who made an Alvar", "ஆழ்வாரை உருவாக்கிய பெண்"], "x": ["Neelan was a general, and he fell in love with Kumudavalli. She agreed to marry him, on conditions. The last was this: feed the devotees of Vishnu, every day. He did it, though it emptied his purse, and Vishnu came to him and taught him the mantra. We know Neelan as Thirumangai Alvar.", "படைத்தளபதி நீலன் குமுதவல்லியை விரும்பினான். அவள் பல நிபந்தனைகள் வைத்தாள். கடைசி நிபந்தனை: பெருமாள் அடியார்களுக்கு அன்னமிட வேண்டும். அவனும் செய்தான். பெருமாளே வந்து திருமந்திரம் சொன்னார். அந்த நீலன்தான் திருமங்கையாழ்வார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“It is one of the temples in Thirunangur village.”", "“இது திருநாங்கூர் ஊருக்குள் இருக்கும் கோயில்.”"], "v": ["Near it", "ஊருக்கு வெளியே"], "k": "mid", "x": ["It is one of the Thirunangur eleven, but it stands near the main road, over 2 km from the village.", "திருநாங்கூர் பதினொன்றில் ஒன்றுதான். ஆனால் இருப்பது பெரிய சாலைக்கு அருகில்; ஊரிலிருந்து 2 கி.மீ.க்கு மேல்."], "r": ["osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukkadaiyur", "Death was stopped there for another boy.", "இன்னொரு சிறுவனுக்காக எமன் தடுக்கப்பட்ட இடம்.", "16"], ["kavalampadi", "The same poet, the same prayer.", "அதே ஆழ்வார், அதே வேண்டுதல்.", "5.5"]], "r": ["pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["devanarthogai", "Where Lakshmi was married.", "இலட்சுமி கல்யாணம் நடந்த இடம்.", "2.3"], ["vaikuntavinnagaram", "Vaikuntha, on this earth.", "பூமியிலேயே வைகுண்டம்.", "2.3"], ["sirkazhi", "Where Sambandar was born.", "சம்பந்தர் பிறந்த ஊர்.", "7.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 9 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. The temple is about a kilometre from there.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து கோயில் சுமார் ஒரு கிலோமீட்டர்."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 8, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 30, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 34, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 52, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Annan Kovil", "அண்ணன் கோயில் தரிசனம்"], "u": "https://www.youtube.com/watch?v=H3-_pMNmSUM"},
+{"k": "watch", "t": ["The story of Thiruvellakkulam", "திருவெள்ளக்குளம் வரலாறு"], "u": "https://www.youtube.com/watch?v=d51EZ923Tbg"}
+],
+"refs":{
+"dm": ["Srinivasa Perumal Temple, Annan Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=307", "press"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1901/79.7649", "map"]
+}
+}

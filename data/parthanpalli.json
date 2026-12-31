@@ -1,0 +1,58 @@
+{
+"id":"parthanpalli",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.16994, 79.79734],
+"lead":["Arjuna, the best archer alive, was dying of thirst. He asked a sage for water, and the sage’s pot was dry. ‘Why ask me,’ said the sage, ‘when you have Krishna?’ Partha is Arjuna’s other name, and this is his place.", "வில்லில் நிகரற்ற அர்ஜுனன் தாகத்தால் வாடினான். ஒரு முனிவரிடம் தண்ணீர் கேட்டான்; அவர் பாத்திரம் காலி. ‘கண்ணன் இருக்கும்போது என்னிடம் ஏன் கேட்கிறாய்?’ என்றார் அவர். பார்த்தன் என்பது அர்ஜுனனின் இன்னொரு பெயர்; இது அவன் ஊர்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Thamaraiyal Kelvan, the husband of Lakshmi; standing, facing west", "தாமரையாள் கேள்வன்; மேற்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Parthasarathy, Arjuna’s charioteer, with a sword in his hand", "பார்த்தசாரதி; கையில் கத்தி"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Thamarai Nayaki", "தாமரை நாயகி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Khadga Pushkarani, the tank of the sword", "கட்க புஷ்கரிணி; கட்கம் என்றால் வாள்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Begin the round here", "இங்கிருந்து தொடங்குங்கள்"], "x": ["By Dinamalar’s hours it opens at six and shuts at ten, one of the first of the eleven to shut.", "தினமலர் தரும் நேரப்படி காலை ஆறு முதல் பத்து வரை. பதினொன்றில் முதலில் சாத்தும் கோயில்களில் ஒன்று."], "r": ["dm"]},
+{"t": ["Join it with Thiruvenkadu", "திருவெண்காட்டோடு சேர்த்து"], "x": ["Thiruvenkadu, with its three tanks, is only about 2 km away by road.", "முக்குளம் உள்ள திருவெண்காடு சாலை வழி சுமார் 2 கி.மீ.தான்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/parthanpalli", "w": 800, "h": 580, "deep": [-13.5, 265.7, 1200, 870], "glow": [0.533, 0.69, 320]}, "nav": ["The empty pot", "காலி கமண்டலம்"], "t": ["Where will Arjuna find water?", "அர்ஜுனனுக்குத் தண்ணீர் எங்கே?"], "x": ["He broke Agastya’s meditation to ask for a drink. The sage gave him the pot. He tipped it up, and not one drop came.", "தாகம் தாங்காமல் அகத்தியரின் தியானத்தைக் கலைத்துவிட்டான். கமண்டலத்தை வாங்கிச் சாய்த்தான்; ஒரு சொட்டும் விழவில்லை."], "b": ["Call Krishna", "கண்ணனைக் கூப்பிடு"], "c": ["Back to the empty pot", "மீண்டும் காலி"], "n": ["Krishna did not give him water. He gave him a sword, and told him to cut the ground anywhere he liked. Arjuna did, and the Ganga came up. The sword is still in the god’s hand here.", "கண்ணன் தண்ணீர் தரவில்லை; ஒரு கத்தியைத் தந்தான். ‘எங்கே வேண்டுமானாலும் கீறிப் பார்’ என்றான். அர்ஜுனன் கீறிய இடத்தில் கங்கை பொங்கியது. அந்தக் கத்தி இன்றும் பெருமாள் கையில்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Small things to find, under a very large tower.", "உயரமான கோபுரம்; உள்ளே தேடிப் பார்க்கச் சின்னச் சின்ன விஷயங்கள்."], "r": ["dm"], "s": [{"n": ["The gopuram", "ராஜகோபுரம்"], "x": ["Three tiers, about 75 feet high. You see it across the fields well before you arrive.", "மூன்று நிலை; சுமார் 75 அடி உயரம்."], "r": ["dm"]}, {"n": ["The sword", "கையில் கத்தி"], "x": ["Parthasarathy usually holds a conch or a whip. This one has the sword that found water.", "உற்சவர் பார்த்தசாரதியின் கையைப் பாருங்கள்; தண்ணீர் கண்ட கத்தி அங்கே இருக்கும்."], "r": ["dm"]}, {"n": ["Rama with a lifted foot", "கால் தூக்கிய ராமர்"], "x": ["He is stepping up out of a fire, with a goddess on each side. It is Rama before he was born, and there is a story to it below.", "தீயிலிருந்து காலைத் தூக்கி எழுந்து வருகிறார்; இருபுறமும் தேவியர். இது ராமர் பிறப்பதற்கு முன்; கதை கீழே."], "r": ["dm"]}, {"n": ["Arjuna’s own shrine", "அர்ஜுனன் சந்நிதி"], "x": ["He has one here, close to his charioteer.", "தன் தேரோட்டிக்கு அருகிலேயே அவனுக்கும் ஒரு தனிச் சந்நிதி."], "r": ["dm"]}]},
+"festlead":["Three days are special: the bath on Thai Poosam, Rama Navami, and Vaikunta Ekadasi.", "தைப்பூசத்தில் தீர்த்தவாரி, ராமநவமி, வைகுண்ட ஏகாதசி; இந்த மூன்றும் இங்கே விசேஷம்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, the holy bath", "தைப்பூசத் தீர்த்தவாரி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["March – April", "பங்குனி – சித்திரை"], "v": ["Rama Navami", "ராமநவமி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For a child", "பிள்ளை வரம்"], "x": ["A king who longed for a son saw him here in stone, before he was born. People who long for a child stand in the same place.", "பிள்ளைக்காக ஏங்கிய தசரதர் கண்ட காட்சி இங்கே சிலையாக இருக்கிறது. குழந்தை வேண்டுவோர் அதே காட்சியின் முன் நிற்கிறார்கள்."], "r": ["dm"]},
+{"t": ["Ask the right person", "யாரிடம் கேட்பது?"], "x": ["People remember what the sage told Arjuna, and it is good advice for any trouble: first ask the one who never says no.", "முனிவர் அர்ஜுனனிடம் சொன்னதை இங்கே எல்லோரும் நினைவில் வைத்திருக்கிறார்கள்: எது கேட்டாலும் கொடுப்பவனிடம் முதலில் கேள்."], "r": ["dm"]}
+],
+"verse":{"ta": "தவளமாட நீடுநாங்கைத் தாமரையாள் கேள்வனென்றும்,\nபவளவாயா ளென்மடந்தை பார்த்தன்பள்ளி பாடுவாளே", "en": "‘Husband of the lady of the lotus, in Nangai of the tall white mansions,’ sings my girl with coral lips, and she sings of Parthanpalli.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.8.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.8.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["What Dasaratha saw in the fire", "தசரதர் தீயில் கண்டது"], "x": ["Dasaratha, making his great offering for a son, was told that Narayana himself would be born to him. He could hardly believe it, and asked for a sign. Out of the fire-pit rose Narayana, one foot lifted, with Sridevi and Bhudevi beside him. The two goddesses had asked to come: they would not live with him as Rama, and wished to see him so just once.", "மகன் வேண்டி யாகம் செய்தார் தசரதர். நாராயணனே மகனாகப் பிறப்பார் என்று தெரிந்தும் நம்ப முடியவில்லை; காட்டச் சொல்லி வேண்டினார். யாக குண்டத்திலிருந்து ஒரு காலைத் தூக்கியபடி நாராயணன் எழுந்தார்; இருபுறமும் இரு தேவியர். ராமனாக வாழும் காலத்தில் உடனிருக்க முடியாது என்பதால், அந்தக் கோலத்தை ஒரு முறை கண்குளிரப் பார்க்க வந்தார்கள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Rama had two wives.”", "“ராமருக்கு இரண்டு மனைவியர்.”"], "v": ["No, only Sita", "இல்லை; சீதை மட்டுமே"], "k": "no", "x": ["The two beside this Rama are Sridevi and Bhudevi. The statue shows Narayana before his birth as Rama.", "இந்த ராமர் அருகில் இருப்பவர்கள் ஸ்ரீதேவியும் பூமாதேவியும். ராமனாகப் பிறப்பதற்கு முன் நாராயணன் தந்த காட்சி இது."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["parthasarathy", "Arjuna’s charioteer, in Chennai.", "சென்னையில் அதே பார்த்தசாரதி.", "279"], ["thirumuruganpoondi", "Another tank from another weapon.", "ஆயுதத்தால் தோன்றிய இன்னொரு தீர்த்தம்.", "306"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "2.2"], ["kavalampadi", "Krishna, and a tree from heaven.", "கண்ணனும் தேவலோக மரமும்.", "4.6"], ["manimadakovil", "Where the eleven Garudas gather.", "பதினொரு கருடன்கள் கூடும் இடம்.", "2.9"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 14 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 14 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["There are buses from Sirkazhi. It is about 13 km by road.", "சீர்காழியிலிருந்து பேருந்து உண்டு; சாலை வழி சுமார் 13 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 13, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 32, "Karaikal, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 35, "Chidambaram, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 50, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 55, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 139 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 139 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The priest speaks about Parthanpalli", "பார்த்தன்பள்ளி பற்றி அர்ச்சகர்"], "u": "https://www.youtube.com/watch?v=-shyyo9kPlc"}
+],
+"refs":{
+"dm": ["Thamaraiyal Kelvan Temple, Parthanpalli, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=253", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1699/79.7973", "map"]
+}
+}

@@ -1,0 +1,61 @@
+{
+"id":"vaikuntavinnagaram",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.17988, 79.77862],
+"lead":["A king and queen prayed so hard that they reached heaven itself. The throne was empty. Vishnu, they were told, does not show himself to those who never gave anything away. He showed himself to them here instead.", "கடும் தவம் செய்து வைகுண்டத்துக்கே போனார்கள் ஒரு ராஜாவும் ராணியும். அங்கே ஆசனம் காலி. ‘நீங்கள் யாருக்கும் எதுவும் கொடுத்ததில்லையே’ என்றார் நாரதர். பிறகு பெருமாள் அவர்களுக்குக் காட்சி தந்தது இங்கேதான்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Vaikuntanathar, seated, facing east", "வைகுண்டநாதர்; கிழக்கு நோக்கி வீற்றிருந்த கோலம்"], "r": ["dm"]},
+{"k": ["His other name", "இன்னொரு பெயர்"], "v": ["Thamaraikannan, the lotus-eyed", "தாமரைக்கண்ணன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Vaikunthavalli", "வைகுந்தவல்லி"], "r": ["dm"]},
+{"k": ["The waters", "தீர்த்தம்"], "v": ["Lakshmi Pushkarani, Uttaranga Pushkarani and Viraja", "லட்சுமி புஷ்கரிணி, உத்தரங்க புஷ்கரிணி, விரஜா"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Telephone the day before", "முதல் நாளே போன் செய்யுங்கள்"], "x": ["The two sources we have give different hours. This is a quiet village temple, so ask before you set out.", "நாங்கள் பார்த்த இரண்டு ஆதாரங்களில் நேரம் வேறுவேறாக இருக்கிறது. அமைதியான கிராமக் கோயில்; புறப்படும் முன் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Purushothamam is about 300 metres away by road, and Thetri Ambalam about half a kilometre.", "சாலை வழி சுமார் 300 மீட்டரில் புருடோத்தமம்; அரை கிலோமீட்டரில் தெற்றியம்பலம்."], "r": ["osm"]},
+{"t": ["Bring something to give", "கொடுக்கவும் ஏதாவது"], "x": ["After this story, nobody likes to come with empty hands. A tulsi garland for him, and a little food for someone at the gate.", "இந்தக் கதையைக் கேட்ட பிறகு வெறுங்கையோடு வர மனம் வராது. பெருமாளுக்கு ஒரு துளசி மாலை; வாசலில் பசித்தவருக்குக் கொஞ்சம் உணவு."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/vaikuntavinnagaram", "w": 800, "h": 580, "deep": [-12.8, 256.1, 1200, 870], "glow": [0.5, 0.483, 320]}, "nav": ["The empty throne", "காலி ஆசனம்"], "t": ["Why is nobody on the throne?", "ஆசனம் ஏன் காலி?"], "x": ["King Svetaketu and Queen Damayanti stood in fire and stared at the sun to come this far. They look about in Vaikuntha. Vishnu is not there.", "தீயின் நடுவே நின்று, சூரியனைப் பார்த்தபடி தவம் செய்து இங்கே வந்தவர்கள் ஸ்வேதகேதுவும் தமயந்தியும். வைகுண்டத்தில் சுற்றிப் பார்க்கிறார்கள். பெருமாளைக் காணோம்."], "b": ["Go back and pray", "பூமியில் வேண்டட்டும்"], "c": ["Back to the empty throne", "மீண்டும் காலி ஆசனம்"], "n": ["Narada told them why: all that penance, and not one gift to anyone. They came down and prayed again beside the Kaveri, and he sat before them just as he does in heaven.", "காரணம் சொன்னார் நாரதர்: அவ்வளவு தவம்; ஆனால் யாருக்கும் ஒரு தானமும் இல்லை. பூமிக்கு வந்து காவிரிக் கரையில் மீண்டும் வேண்டினார்கள். வைகுண்டத்தில் இருப்பது போலவே அவர்கள் முன் வீற்றிருந்தார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A quiet place to sit for a while.", "கொஞ்ச நேரம் அமைதியாக உட்கார ஏற்ற இடம்."], "r": ["dm"], "s": [{"n": ["As he sits in heaven", "வைகுண்டத்தில் இருப்பது போல்"], "x": ["The seated form here is the one the gods are said to see in Vaikuntha.", "வைகுண்டத்தில் தேவர்கள் காணும் கோலமே இங்கேயும் என்கிறார்கள்."], "r": ["dm"]}, {"n": ["Viraja, the last river", "விரஜா நதி"], "x": ["One of the waters here is called Viraja. In the old books that is the river a soul crosses to reach Vaikuntha.", "இங்குள்ள தீர்த்தங்களில் ஒன்றின் பெயர் விரஜா. வைகுண்டம் சேரும் உயிர் கடக்கும் நதியின் பெயர் அது."], "r": ["dm"]}, {"n": ["The fish in the hymn", "பாசுரத்து மீன்கள்"], "x": ["The Alvar saw fish running and playing past gardens of jasmine and shenbagam. Look at the channels and fields around as you leave.", "மல்லிகை, செண்பகச் சோலைகளுக்கு நடுவே கயல்மீன் ஓடி விளையாடியதை ஆழ்வார் பாடினார். போகும்போது சுற்றியுள்ள வாய்க்கால், வயல்களைப் பாருங்கள்."], "r": ["pm"]}]},
+"festlead":["Vaikunta Ekadasi, when the gate of heaven is said to open, belongs to this temple more than most.", "சொர்க்கவாசல் திறக்கும் வைகுண்ட ஏகாதசி இந்தத் தலத்துக்குத் தனிச் சிறப்பு."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is in January 2028. The date of the Garuda night was worked out here from the new moon.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரியில். கருட சேவை நாள் அமாவாசை கொண்டு இங்கே கணக்கிட்டது."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Peace in the family", "குடும்ப ஒற்றுமை"], "x": ["A husband and wife stood before him together. Families who have drifted apart ask him to bring them close again.", "கணவனும் மனைவியும் சேர்ந்தே நின்று வேண்டிய இடம். பிரிந்த குடும்பம் ஒன்றுசேர வேண்டுகிறார்கள்."], "r": ["dm"]},
+{"t": ["Heaven without the waiting", "வாழும்போதே வைகுண்டம்"], "x": ["Others must wait until they die to see Vaikuntha. Here, people say, you may see it while you live.", "வைகுண்டத்தை இறந்த பிறகுதான் பார்க்க முடியும் என்பார்கள். இங்கே வாழும்போதே தரிசிக்கலாம்."], "r": ["dm"]}
+],
+"verse":{"ta": "வலங்கொண்டு கயலோடி விளையாடு நாங்கூர்\nவைகுந்த விண்ணகரம் வணங்குமட நெஞ்சே", "en": "Bow, my simple heart, to Vaikunta Vinnagaram in Nangur, where the fish run round and play.", "by": ["Thirumangai Alvar, Periya Tirumozhi 3.9.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 3.9.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The good king who forgot one thing", "ஒன்றை மறந்த நல்ல ராஜா"], "x": ["Svetaketu was of Rama’s own line. He was just, he was kind to every living thing, and he loved Vishnu. He did his duty as king, and only then went to the forest with his wife. Everything was right, but for one thing: he had never given in charity, nor made even a small offering for the god.", "ஸ்வேதகேது ராமர் பிறந்த குலத்தவன். நீதி தவறாதவன்; எல்லா உயிரிடமும் அன்பு; பெருமாள் மேல் பக்தி. ஆட்சிக் கடமைகளை முடித்த பிறகே மனைவியுடன் காட்டுக்குப் போனான். எல்லாம் சரி; ஒன்றைத் தவிர. தானதர்மம் செய்யவில்லை; பெருமாளுக்காக ஒரு சின்ன ஹோமம்கூடச் செய்யவில்லை."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“This is the Vaikunta Perumal of Kanchipuram.”", "“இது காஞ்சிபுரம் வைகுண்டப் பெருமாள் கோயில்.”"], "v": ["Another temple", "அது வேறு"], "k": "diff", "x": ["Both are among the 108 and the names are alike. That one is the Pallava king’s three-storey temple in Kanchipuram town.", "இரண்டும் 108-இல் உண்டு; பெயரும் ஒன்று போலவே. அது காஞ்சிபுரத்தில் பல்லவ மன்னன் கட்டிய மூன்று அடுக்குக் கோயில்."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["arimeyavinnagaram", "Udanka, who saw him here, met a cowherd there.", "இங்கே தரிசித்த உதங்கர், அங்கே இடையனைச் சந்தித்தார்.", "0.7"], ["vaikuntaperumal", "The other Vaikuntha, at Kanchipuram.", "காஞ்சிபுரத்தில் இன்னொரு வைகுண்டம்.", "228"]], "r": ["dma"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vanpurushothamam", "The sea of milk for a hungry child.", "அழுத குழந்தைக்குப் பாற்கடல்.", "0.3"], ["thetriambalam", "The one who lies down, like Srirangam.", "ஸ்ரீரங்கம் போல் பள்ளிகொண்டவர்.", "0.5"], ["devanarthogai", "Where Lakshmi was married.", "இலட்சுமி கல்யாணம் நடந்த இடம்.", "3.2"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The six in the village", "ஊருக்குள் ஆறு கோயில்கள்"], "km": 1.6, "mode": "driving", "x": ["They stand within a short round of each other. Begin at nine, when Purushothamam opens, and see Semponsei Kovil first because it shuts at ten.", "ஆறும் பக்கத்தில் பக்கத்தில். புருடோத்தமம் திறக்கும் ஒன்பது மணிக்குத் தொடங்குங்கள். செம்பொன்செய் கோயில் பத்துக்கே சாத்தும்; அதை முதலில் பாருங்கள்."], "s": [["semponseikovil", 0], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3]]},
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 3 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 3 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 10, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 33, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 52, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Vaikunta Vinnagaram", "வைகுந்த விண்ணகரம் தரிசனம்"], "u": "https://www.youtube.com/watch?v=cPzRO5FOvbI"}
+],
+"refs":{
+"dm": ["Vaikuntanathar Temple, Thirunangur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=360", "press"],
+"wk": ["Thiruvaikunda Vinnagaram, Wikipedia", "https://en.wikipedia.org/wiki/Thiruvaikunda_Vinnagaram", "ency"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"dma": ["Kudamadu Koothan Temple, Arimeya Vinnagaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=274", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1799/79.7786", "map"]
+}
+}

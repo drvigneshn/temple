@@ -1,0 +1,59 @@
+{
+"id":"semponseikovil",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.17836, 79.77963],
+"lead":["Coming home from the war with Ravana, Rama stopped here with a heavy heart. A sage told him to make a cow of gold, sit inside it for four days, and give it away on the fifth. The man who got the cow sold it, and built this temple.", "ராவணனோடு போர் முடிந்து திரும்பும் வழியில் ராமர் இங்கே தங்கினார்; மனத்தில் பாரம். தங்கத்தால் பசு செய்து, நான்கு நாள் அதனுள் அமர்ந்து, ஐந்தாம் நாள் தானம் செய்யச் சொன்னார் முனிவர். பசுவைப் பெற்றவர் அதை விற்று இந்தக் கோயிலைக் கட்டினார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Perarulalan, the most gracious; standing, facing east", "பேரருளாளன்; கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Semponnarangar, also called Herambar", "செம்பொன்னரங்கர்; ஹேரம்பர் என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Allimamalar Nachiyar", "அல்லிமாமலர் நாச்சியார்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Nitya Pushkarani and Kanaka Theertham", "நித்ய புஷ்கரிணி, கனக தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["See this one first", "இதை முதலில் பாருங்கள்"], "x": ["By Dinamalar’s hours it shuts at ten in the morning, before the others, and opens again only at six.", "தினமலர் தரும் நேரப்படி காலை பத்துக்கே சாத்திவிடும்; மீண்டும் மாலை ஆறுக்குத்தான்."], "r": ["dm"]},
+{"t": ["Telephone the day before", "முதல் நாளே போன் செய்யுங்கள்"], "x": ["The two sources we have give different hours. This is a quiet village temple, so ask before you set out.", "நாங்கள் பார்த்த இரண்டு ஆதாரங்களில் நேரம் வேறுவேறாக இருக்கிறது. அமைதியான கிராமக் கோயில்; புறப்படும் முன் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Purushothamam is about 200 metres away by road.", "சாலை வழி சுமார் 200 மீட்டரில் புருடோத்தமம்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/semponseikovil", "w": 800, "h": 580, "deep": [-14.5, 223.2, 1200, 870], "glow": [0.467, 0.54, 300]}, "nav": ["The golden cow", "தங்கப் பசு"], "t": ["Who is inside the golden cow?", "தங்கப் பசுவுக்குள் யார்?"], "x": ["A cow of pure gold, as big as a room. It has been standing here for four days.", "முழுவதும் தங்கம்; ஒரு அறை அளவு பெரிய பசு. நான்கு நாளாக இங்கேயே நிற்கிறது."], "b": ["Look inside", "உள்ளே பாருங்கள்"], "c": ["Close it again", "மீண்டும் மூடு"], "n": ["Rama. Ravana was a demon, but he was also a learned Brahmin, and killing him weighed on Rama. He sat here in prayer, and came out free of it on the fifth day.", "ராமர். ராவணன் அசுரன்; ஆனால் வேதம் கற்றவனும்கூட. அவனைக் கொன்ற பாரம் ராமரை வாட்டியது. உள்ளே அமர்ந்து தவம் செய்து, ஐந்தாம் நாள் பாரம் நீங்கி வெளியே வந்தார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Everything here is named for gold.", "இங்கே எல்லாப் பெயரிலும் பொன்."], "r": ["dm"], "s": [{"n": ["The golden tower", "பொன் விமானம்"], "x": ["The tower over the sanctum is the Kanaka Vimana, and the tank is Kanaka Theertham. Kanaka is gold.", "கருவறை மேல் கனக விமானம்; குளம் கனக தீர்த்தம். கனகம் என்றால் பொன்."], "r": ["dm"]}, {"n": ["Arulalan, and Per-arulalan", "அருளாளன், பேரருளாளன்"], "x": ["In heaven he is Arulalan, the gracious. Here he stands among us, and that makes him Perarulalan, the more gracious.", "பரமபதத்தில் இருக்கும்போது அருளாளன். நம்மோடு வந்து நிற்பதால் பேரருளாளன்."], "r": ["dm"]}, {"n": ["Lakshmi and the earth", "இரு தேவியர்"], "x": ["The hymn sees him with the lady of the flower and the lady of the earth, one on each side.", "மலர்மகளும் மண்மகளும் இருபக்கமும் நிற்க, அவரைக் கண்டதாகப் பாசுரம் சொல்கிறது."], "r": ["pm"]}]},
+"festlead":["His star is Swathi. The ten-day festival comes in Aippasi, on his star.", "இவருடைய நட்சத்திரம் சுவாதி. பிரம்மோற்சவம் ஐப்பசி சுவாதியில்."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Brahmotsavam, on the star Swathi", "சுவாதி நட்சத்திரத்தில் பிரம்மோற்சவம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For those who have lost what they had", "இழந்தது திரும்ப"], "x": ["A man named Kasyapa of Kanchipuram had lost everything. He came here and said Om Namo Narayanaya thirty-two thousand times in three days, and his fortune came back. People out of work still come.", "காஞ்சிபுரத்தில் காசியபன் என்பவர் எல்லாவற்றையும் இழந்திருந்தார். இங்கே வந்து மூன்று நாளில் முப்பத்திரண்டாயிரம் முறை ‘ஓம் நமோ நாராயணாய’ சொன்னார்; செல்வம் திரும்பியது. வேலை தேடுவோர் இன்றும் வருகிறார்கள்."], "r": ["dm"]},
+{"t": ["He paid for his own temple", "தன் கோயிலுக்குத் தானே"], "x": ["Of the 108, only here did the god himself provide the gold to build it.", "108 தலங்களில், தன் கோயிலைக் கட்டப் பெருமாளே பொன் தந்தது இங்கே மட்டும்."], "r": ["dm"]}
+],
+"verse":{"ta": "சீரணி மாட நாங்கைநன் னடுவுள்\nசெம்பொன்செய் கோயிலி னுள்ளே,\nகாரணி மேகம் நின்றதொப் பானைக்\nகண்டுகொண் டுய்ந்தொழிந் தேனே", "en": "In the middle of Nangur with its fine mansions, inside Semponsei Kovil, he stands like a dark cloud. I have seen him, and I am saved.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.3.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.3.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A cow for a temple", "பசு கோயிலான கதை"], "x": ["The sage was Drudhanetra, and Rama stayed in his hermitage. On the fifth day Rama gave the golden cow to a poor Brahmin. He could have lived like a king on it. Instead he sold it and built a house for Vishnu, and people have called it Semponsei Kovil, the temple made of red gold, ever since.", "முனிவர் பெயர் த்ருடநேத்ரர்; ராமர் தங்கியது அவர் ஆசிரமத்தில். ஐந்தாம் நாள் தங்கப் பசுவை ஓர் ஏழை அந்தணருக்குக் கொடுத்தார். அதை வைத்து அவர் ராஜா போல் வாழ்ந்திருக்கலாம். ஆனால் விற்றுப் பெருமாளுக்குக் கோயில் கட்டினார். அதனால் இது செம்பொன்செய் கோயில்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Rama built this temple.”", "“இது ராமர் கட்டிய கோயில்.”"], "v": ["Not quite", "முழுவதும் சரியில்லை"], "k": "mid", "x": ["In the story Rama gave the gold. The man who received it did the building.", "கதைப்படி பொன் தந்தவர் ராமர். கோயிலைக் கட்டியவர், அதைப் பெற்ற அந்தணர்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["rameswaram", "Rama’s other prayer after the war.", "போருக்குப் பின் ராமர் வழிபட்ட தலம்.", "302"], ["varadharaja", "Another Perarulalan, at Kanchipuram.", "காஞ்சிபுரத்திலும் ஒரு பேரருளாளன்.", "228"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vanpurushothamam", "The sea of milk for a hungry child.", "அழுத குழந்தைக்குப் பாற்கடல்.", "0.2"], ["vaikuntavinnagaram", "Vaikuntha, on this earth.", "பூமியிலேயே வைகுண்டம்.", "0.5"], ["manikkoodam", "Where the Moon was healed.", "சந்திரன் நோய் தீர்ந்த இடம்.", "1.1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The six in the village", "ஊருக்குள் ஆறு கோயில்கள்"], "km": 1.6, "mode": "driving", "x": ["They stand within a short round of each other. Begin at nine, when Purushothamam opens, and see Semponsei Kovil first because it shuts at ten.", "ஆறும் பக்கத்தில் பக்கத்தில். புருடோத்தமம் திறக்கும் ஒன்பது மணிக்குத் தொடங்குங்கள். செம்பொன்செய் கோயில் பத்துக்கே சாத்தும்; அதை முதலில் பாருங்கள்."], "s": [["semponseikovil", 0], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3]]},
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 4 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 4 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 10, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 33, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 52, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Semponsei Kovil", "செம்பொன்செய் கோயில் தரிசனம்"], "u": "https://www.youtube.com/watch?v=6xRfhtnUvpo"}
+],
+"refs":{
+"dm": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"wk": ["Thiruchsemponsey, Wikipedia", "https://en.wikipedia.org/wiki/Thiruchsemponsey", "ency"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1784/79.7796", "map"]
+}
+}

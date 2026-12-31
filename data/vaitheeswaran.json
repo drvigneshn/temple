@@ -48,7 +48,7 @@
 ],
 "links":[
 {"id": "graha", "n": ["Nine planets", "நவக்கிரகங்கள்"], "c": "graha"},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppunkur", "The bull that moved aside for Nandanar.", "நந்தனாருக்காக விலகிய நந்தி.", "4.5"], ["sirkazhi", "Where the child Sambandar began to sing.", "ஞானசம்பந்தர் பாடத் தொடங்கிய இடம்.", "6"], ["thiruvenkadu", "Aghora, and the shrine of Mercury.", "அகோர மூர்த்தி; புதன் சந்நிதி.", "14"], ["thirukkadaiyur", "Abirami, and Shiva who stopped death.", "அபிராமி; காலனை உதைத்த சிவன்.", "21.5"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppunkur", "The bull that moved aside for Nandanar.", "நந்தனாருக்காக விலகிய நந்தி.", "4.5"], ["sirkazhi", "Where the child Sambandar began to sing.", "ஞானசம்பந்தர் பாடத் தொடங்கிய இடம்.", "6"], ["annankovil", "The elder brother of Tirupati.", "திருப்பதிப் பெருமாளுக்கு அண்ணன்.", "7.1"], ["thiruvenkadu", "Aghora, and the shrine of Mercury.", "அகோர மூர்த்தி; புதன் சந்நிதி.", "14"], ["thirukkadaiyur", "Abirami, and Shiva who stopped death.", "அபிராமி; காலனை உதைத்த சிவன்.", "21.5"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Four planets in a day", "ஒரே நாளில் நான்கு கிரகத் தலங்கள்"], "km": 92, "mode": "driving", "x": ["Mars, Mercury, Ketu and Saturn, with Abirami on the way. The town of Mayiladuthurai says that all nine can be seen in one day.", "செவ்வாய், புதன், கேது, சனி; வழியில் அபிராமி. ஒன்பதையுமே ஒரே நாளில் பார்க்கலாம் என்கிறது மயிலாடுதுறை நகராட்சி."], "r": ["osm", "utm"], "s": [["vaitheeswaran", 0], ["thiruvenkadu", 14], ["keezhaperumpallam", 7], ["thirukkadaiyur", 11], ["thirunallar", 22], ["vaitheeswaran", 38]]},

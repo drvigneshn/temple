@@ -1,0 +1,57 @@
+{
+"id":"manikkoodam",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.1808, 79.78767],
+"lead":["The Moon was fading, a little every night. He went from temple to temple asking for help, and this was the last. Here he was made whole. People who have been ill for a long time still come where he came.", "சந்திரன் ஒவ்வோர் இரவும் கொஞ்சம் கொஞ்சமாகத் தேய்ந்துகொண்டிருந்தான். கோயில் கோயிலாகப் போனவன் கடைசியாக வந்தது இங்கே. இங்கேதான் நோய் தீர்ந்தது. நீண்ட நாள் நோயோடு இருப்பவர்கள் இன்றும் இங்கே வருகிறார்கள்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Varadaraja, standing on a lotus, facing east. Also called Gajendra Varadan", "வரதராஜர்; தாமரை மேல், கிழக்கு நோக்கி நின்ற கோலம். கஜேந்திர வரதன் என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Thirumamagal Nachiyar", "திருமாமகள் நாச்சியார்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Chandra Pushkarani, the Moon’s own", "சந்திர புஷ்கரிணி; சந்திரனின் பெயர்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Come in the morning", "காலையில் வாருங்கள்"], "x": ["It is open from six to eleven, and again from five to eight in the evening. It stands by itself, about a kilometre outside the village.", "காலை ஆறு முதல் பதினொன்று; மாலை ஐந்து முதல் எட்டு. ஊருக்கு வெளியே சுமார் ஒரு கிலோமீட்டரில் தனியாக இருக்கிறது."], "r": ["dm", "osm"]},
+{"t": ["Keep your doctor and your medicines", "மருந்தை நிறுத்த வேண்டாம்"], "x": ["People pray here for long illnesses to end. Pray, and take your tablets too.", "தீராத நோய் தீர இங்கே வேண்டுகிறார்கள். வேண்டுங்கள்; மாத்திரையையும் மறக்காதீர்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Semponsei Kovil is about a kilometre to the west, and Kavalampadi a little over 2 km to the north-east.", "மேற்கே சுமார் ஒரு கிலோமீட்டரில் செம்பொன்செய் கோயில்; வடகிழக்கே 2 கி.மீ.க்குச் சற்று மேல் காவளம்பாடி."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/manikkoodam", "w": 800, "h": 580, "deep": [-34.8, 262.8, 1200, 870], "glow": [0.5, 0.379, 330]}, "nav": ["The fading Moon", "தேயும் நிலவு"], "t": ["Why is the Moon fading?", "நிலவு ஏன் தேய்கிறது?"], "x": ["He married twenty-seven sisters, the stars, and promised to love them all alike. He loved only Rohini. The others went home and told their father.", "இருபத்தேழு நட்சத்திரப் பெண்களை மணந்தான்; எல்லோரிடமும் ஒரே அன்பு என்று வாக்குக் கொடுத்தான். ஆனால் ரோகிணியிடம் மட்டுமே அன்பு. மற்றவர்கள் அப்பாவிடம் போய்ச் சொன்னார்கள்."], "b": ["Bring him here", "இங்கே வரட்டும்"], "c": ["Back to the dark", "மீண்டும் இருட்டு"], "n": ["‘Lose your light day by day,’ said Daksha. The Moon tried Srirangam, Indalur and Thalachangadu. At the last door, here, Vishnu stood before him as Varadaraja, the king of those who give, and gave him back his light.", "‘உன் ஒளி நாளுக்கு நாள் குறையட்டும்’ என்றான் தக்கன். ஸ்ரீரங்கம், இந்தளூர், தலைச்சங்காடு என்று போனான் சந்திரன். கடைசியாக இங்கே, கேட்டதைக் கொடுக்கும் வரதராஜனாகப் பெருமாள் நின்றார்; ஒளி திரும்பியது."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small temple. Stand still a moment before each figure.", "சிறிய கோயில். ஒவ்வொரு உருவத்தின் முன்னும் ஒரு நிமிடம் நில்லுங்கள்."], "r": ["dm"], "s": [{"n": ["Garuda at the door", "வாசலில் கருடன்"], "x": ["The altar and the shrine of Garuda come first. He too, they say, saw Vishnu here.", "முதலில் பலிபீடம்; பிறகு கருடன் சந்நிதி. அவரும் இங்கே பெருமாளைத் தரிசித்தவர்."], "r": ["dm"]}, {"n": ["Two lotuses", "இரண்டு தாமரை"], "x": ["On his right Sridevi holds a lotus in her left hand. On his left Bhudevi holds a bud in her right.", "வலப்பக்கம் ஸ்ரீதேவி, இடக்கையில் தாமரை மலர். இடப்பக்கம் பூமாதேவி, வலக்கையில் தாமரை மொட்டு."], "r": ["dm"]}, {"n": ["Nammalvar, seated", "அமர்ந்த நம்மாழ்வார்"], "x": ["Look to the north side of the hall before the sanctum.", "கருவறைக்கு முன் மண்டபத்தில் வடக்குப் பக்கம் பாருங்கள்."], "r": ["dm"]}]},
+"festlead":["Vaikunta Ekadasi is kept here, and in Thai he joins the ten others on Garuda.", "வைகுண்ட ஏகாதசி இங்கே விசேஷம். தை மாதத்தில் மற்ற பத்துப் பெருமாள்களோடு கருடன் மேல் எழுந்தருள்கிறார்."],
+"festr":["dm", "gs"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is in January 2028. The date of the Garuda night was worked out here from the new moon.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரியில். கருட சேவை நாள் அமாவாசை கொண்டு இங்கே கணக்கிட்டது."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For a long illness", "தீராத நோய்க்கு"], "x": ["The belief is firm here: whatever would not heal elsewhere heals at Manikkoodam. It is faith, and it goes hand in hand with a doctor.", "எங்கும் தீராத நோய் மணிக்கூடத்தில் தீரும் என்று உறுதியாக நம்புகிறார்கள். இது நம்பிக்கை; மருத்துவமும் கூடவே வேண்டும்."], "r": ["dm"]},
+{"t": ["The elephant’s friend", "யானையைக் காத்தவர்"], "x": ["He is also Gajendra Varadan, who came when an elephant called. The first line of the hymn here is about that elephant.", "யானை அழைத்ததும் ஓடிவந்த கஜேந்திர வரதன் இவர். இங்குள்ள பாசுரத்தின் முதல் வரியே அந்த யானையைப் பற்றியதுதான்."], "r": ["dm", "pm"]}
+],
+"verse":{"ta": "தூம்புடைப் பனைக்கை வேழம்\nதுயர்கெடுத் தருளி, மன்னு\nகாம்புடைக் குன்ற மேந்திக்\nகடுமழை காத்த எந்தை", "en": "Our father, who ended the pain of the elephant with a trunk like a palm, and lifted the bamboo hill against the hard rain.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.5.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.5.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Four temples and one cure", "நான்கு கோயில், ஒரு மருந்து"], "x": ["The road the Moon took can still be travelled: Srirangam on its island, Indalur by Mayiladuthurai, Thalachangadu near the sea, and then Manikkoodam among the fields. The first three heard him. The fourth healed him.", "சந்திரன் போன வழியில் இன்றும் போகலாம்: தீவில் ஸ்ரீரங்கம்; மயிலாடுதுறையில் இந்தளூர்; கடல் பக்கம் தலைச்சங்காடு; பிறகு வயல்களுக்கு நடுவே மணிக்கூடம். நான்காவது இடத்தில் நோய் தீர்ந்தது."], "r": ["dm"], "go": ["srirangam"]}
+],
+"checks":[
+{"c": ["“It is 6 km from Sirkazhi.”", "“சீர்காழியிலிருந்து 6 கி.மீ.”"], "v": ["More like eleven", "சுமார் பதினொன்று"], "k": "diff", "x": ["Dinamalar prints 6 km. Measured along the road on the map, it is about 11 km from Sirkazhi town.", "தினமலர் 6 கி.மீ. என்கிறது. வரைபடத்தில் சாலை வழியே அளந்தால் சீர்காழி ஊரிலிருந்து சுமார் 11 கி.மீ."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "Where the Moon went first.", "சந்திரன் முதலில் போன தலம்.", "137"], ["thingalur", "The Moon’s own temple.", "சந்திரனுக்கே உரிய கோயில்.", "85"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["semponseikovil", "The temple paid for with a golden cow.", "தங்கப் பசுவால் எழுந்த கோயில்.", "1.1"], ["kavalampadi", "Krishna, and a tree from heaven.", "கண்ணனும் தேவலோக மரமும்.", "2.3"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "4.1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 12 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 12 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 4 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 4 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 11, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 33, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 34, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 52, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 55, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 139 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 139 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The Divya Desams of Thirunangur", "திருநாங்கூர் திவ்ய தேசங்கள்"], "u": "https://www.youtube.com/watch?v=p18Aoy7SDdo"}
+],
+"refs":{
+"dm": ["Varadaraja Perumal Temple, Thirumanikkoodam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=251", "press"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1808/79.7877", "map"]
+}
+}

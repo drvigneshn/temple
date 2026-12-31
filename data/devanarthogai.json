@@ -1,0 +1,59 @@
+{
+"id":"devanarthogai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.19684, 79.77554],
+"lead":["When Lakshmi rose out of the sea of milk and Vishnu married her, every god wanted to be at the wedding. They came all together, in one crowd. Thogai means a crowd, and this is the place where the gods crowded in.", "பாற்கடலிலிருந்து வந்த இலட்சுமியைப் பெருமாள் மணந்தார். அந்தக் கல்யாணத்தைப் பார்க்கத் தேவர்கள் எல்லோரும் கூட்டமாக வந்தார்கள். தொகை என்றால் கூட்டம். தேவர்கள் கூடிய இடம், தேவனார்தொகை."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Deivanayakan, standing, facing west", "தெய்வநாயகன்; மேற்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Madhava Perumal", "மாதவப் பெருமாள்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Kadalmagal Nachiyar, the daughter of the sea", "கடல்மகள் நாச்சியார்"], "r": ["dm"]},
+{"k": ["The village", "ஊர்"], "v": ["Keezhachalai", "கீழச்சாலை"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Ask for Keezhachalai", "கீழச்சாலை என்று கேளுங்கள்"], "x": ["It is not in Thirunangur village but over 3 km to the north, in the fields. Tell the driver both names.", "திருநாங்கூர் ஊருக்குள் இல்லை; வடக்கே 3 கி.மீ.க்கு மேல், வயல்களுக்கு நடுவே. ஓட்டுநரிடம் இரண்டு பெயரும் சொல்லுங்கள்."], "r": ["dm", "osm"]},
+{"t": ["Come before eleven", "பதினொன்றுக்குள் வாருங்கள்"], "x": ["It is open from six to eleven, and from five to eight in the evening.", "காலை ஆறு முதல் பதினொன்று; மாலை ஐந்து முதல் எட்டு."], "r": ["dm"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Annan Kovil, the elder brother of Tirupati, is a little over 2 km away by road. Go there next.", "சாலை வழி 2 கி.மீ.க்குச் சற்று மேல் அண்ணன் கோயில். அடுத்து அங்கே போகலாம்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/devanarthogai", "w": 800, "h": 580, "deep": [-12.1, 304.6, 1200, 870], "glow": [0.5, 0.494, 320]}, "nav": ["The garland", "அந்த மாலை"], "t": ["What happened to the garland?", "மாலை என்ன ஆனது?"], "x": ["It came from Vishnu’s own neck. The sage Durvasa gave it to Indra, who tossed it on his elephant, and the elephant threw it on the ground.", "அது பெருமாளின் கழுத்திலிருந்த மாலை. துர்வாசர் இந்திரனிடம் கொடுத்தார். அவன் அதை யானை மேல் வீசினான்; யானை கீழே எறிந்தது."], "b": ["Then the wedding", "பிறகு கல்யாணம்"], "c": ["Back to the garland", "மீண்டும் மாலை"], "n": ["Durvasa’s temper is famous. All Indra’s fortune left him and went into the sea. It came back only when the sea of milk was churned and Lakshmi rose from it, and here he saw her married.", "துர்வாசரின் கோபம் பெயர்பெற்றது. இந்திரனின் செல்வம் எல்லாம் போய்விட்டது. பாற்கடலைக் கடைந்து இலட்சுமி வந்த பிறகுதான் திரும்பியது. அவள் கல்யாணம் நடந்தது இங்கே."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Come round to the far side; this temple is entered from the west.", "இந்தக் கோயிலில் பெருமாள் பார்ப்பது மேற்குப் பக்கம்."], "r": ["dm"], "s": [{"n": ["He looks west", "மேற்குப் பார்வை"], "x": ["Most gods look east, to the sunrise. This one looks west, so the evening light comes to him.", "பெரும்பாலும் சந்நிதி கிழக்கே, சூரிய உதயத்தை நோக்கும். இவர் பார்ப்பது மேற்கு; மாலை வெயில் இவர் பக்கம்."], "r": ["dm"]}, {"n": ["A tower that keeps its shadow", "நிழல் விழாத விமானம்"], "x": ["The tower over the sanctum has two levels, built so that its shadow falls on itself.", "கருவறை மேல் உள்ள விமானம் இரண்டு நிலை. அதன் நிழல் அதன் மேலேயே விழும்படி அமைந்தது."], "r": ["dm"]}, {"n": ["The wedding tower", "மங்கல விமானம்"], "x": ["It is called the Sobhana Vimana. Sobhana means a happy event, and here that means the wedding.", "அதன் பெயர் சோபன விமானம். சோபனம் என்றால் மங்கலம்; இங்கே நடந்த கல்யாணம்."], "r": ["dm"]}, {"n": ["The river", "மண்ணியாறு"], "x": ["The hymn puts him on the south bank of the wide Manni, where the waves shake pollen from the flowers. The river is still there, to the north.", "அகன்ற மண்ணியின் தென்கரையில் இவர் இருப்பதாகப் பாசுரம் சொல்கிறது. அந்த ஆறு இன்றும் உண்டு."], "r": ["pm"]}]},
+"festlead":["Vaikunta Ekadasi is kept here. In Thai he rides to Manimada Kovil as Madhava.", "வைகுண்ட ஏகாதசி இங்கே விசேஷம். தை மாதத்தில் மாதவனாக மணிமாடக் கோயிலுக்கு எழுந்தருள்கிறார்."],
+"festr":["dm", "gs"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is in January 2028. The date of the Garuda night was worked out here from the new moon.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரியில். கருட சேவை நாள் அமாவாசை கொண்டு இங்கே கணக்கிட்டது."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For a marriage", "கல்யாணம் கூடிவர"], "x": ["A wedding made this place. Families looking for a match come once, and pray to the goddess too.", "கல்யாணத்தால் பெயர் பெற்ற ஊர். வரன் தேடும் குடும்பங்கள் வந்து பெருமாளையும் தாயாரையும் வேண்டுகிறார்கள்."], "r": ["dm"]},
+{"t": ["Take prasadam with both hands", "பிரசாதத்தை மதியுங்கள்"], "x": ["Durvasa’s lesson to Indra is remembered here: what comes from God is God. Do not leave a flower or a leaf of tulsi where feet will fall.", "துர்வாசர் இந்திரனுக்குச் சொன்னது இதுதான்: பிரசாதமும் பெருமாளும் ஒன்று. வாங்கிய பூவையும் துளசியையும் கால்படும் இடத்தில் போடாதீர்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "மாதவன்றா னுறையுமிடம்\nவயல்நாங்கை வரிவண்டு\nதேதெனவென் றிசைபாடும்\nதிருத்தேவ னார்தொகையே", "en": "The place where Madhava lives, among the fields of Nangai, where striped bees hum their song: Devanar Thogai.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.1.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.1.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Ask your own teacher", "உன் குருவிடம் கேள்"], "x": ["Indra begged Durvasa to forgive him. ‘Did your teacher never tell you that the gift and the giver are one? Go and ask him,’ said the sage, and left. So the king of the gods walked to the bank of the Ganga, to Brihaspati, and learned to wait until the sea would give Lakshmi back.", "இந்திரன் மன்னிப்புக் கேட்டான். ‘பிரசாதமும் இறைவனும் ஒன்று என்று உன் குரு சொல்லவில்லையா? அவரிடமே கேள்’ என்று சொல்லிப் போய்விட்டார் துர்வாசர். தேவர்களின் அரசன் கங்கைக் கரைக்கு நடந்தான், பிரகஸ்பதியிடம். பாற்கடல் இலட்சுமியைத் திருப்பித் தரும்வரை பொறுக்கக் கற்றுக்கொண்டான்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Of the eleven, only this one faces west.”", "“பதினொன்றில் இவர் மட்டுமே மேற்கு நோக்கியவர்.”"], "v": ["There are two", "இருவர் உண்டு"], "k": "mid", "x": ["Parthanpalli’s Vishnu also faces west, by Dinamalar’s own page on that temple.", "பார்த்தன்பள்ளிப் பெருமாளும் மேற்கு நோக்கியவரே என்கிறது, அந்தக் கோயிலின் தினமலர் பக்கம்."], "r": ["dm", "dmp"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukannamangai", "The gods came to Lakshmi’s wedding there too, as bees.", "அங்கேயும் இலட்சுமி கல்யாணம்; தேனீக்களாக வந்த தேவர்கள்.", "64"], ["parthanpalli", "The other one who faces west.", "மேற்கு நோக்கிய இன்னொருவர்.", "6.3"]], "r": ["dm", "dmp"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["annankovil", "The elder brother of Tirupati.", "திருப்பதிப் பெருமாளுக்கு அண்ணன்.", "2.3"], ["vaikuntavinnagaram", "Vaikuntha, on this earth.", "பூமியிலேயே வைகுண்டம்.", "3.2"], ["sirkazhi", "Where Sambandar was born.", "சம்பந்தர் பிறந்த ஊர்.", "8.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 10 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 10 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 3 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 3 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 9, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 21, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 31, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 36, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 54, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 55, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 139 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 139 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The Divya Desams of Thirunangur", "திருநாங்கூர் திவ்ய தேசங்கள்"], "u": "https://www.youtube.com/watch?v=qnAKqJS7Qbs"}
+],
+"refs":{
+"dm": ["Deivanayaka Perumal Temple, Thiruthevanar Thogai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=248", "press"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"dmp": ["Thamaraiyal Kelvan Temple, Parthanpalli, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=253", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1968/79.7755", "map"]
+}
+}

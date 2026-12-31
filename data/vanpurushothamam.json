@@ -1,0 +1,61 @@
+{
+"id":"vanpurushothamam",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.17878, 79.77999],
+"lead":["A small boy sat crying at the garden gate. His father had gone in to pick flowers for the god, and he was hungry. Vishnu heard him, and did not send a cup of milk. He made a whole sea of it.", "நந்தவன வாசலில் ஒரு சிறுவன் அழுதுகொண்டிருந்தான். அப்பா பூப்பறிக்க உள்ளே போயிருந்தார்; பசி. அழுகை பெருமாளுக்குக் கேட்டது. அவர் ஒரு கிண்ணம் பால் அனுப்பவில்லை; ஒரு பாற்கடலையே உண்டாக்கினார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Purushothaman, standing, facing east, with Sridevi and Bhudevi", "புருஷோத்தமன்; ஸ்ரீதேவி, பூதேவியுடன் கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Purushothama Nayaki, seated, in the south-west corner", "புருஷோத்தம நாயகி; தென்மேற்கு மூலையில் அமர்ந்த கோலம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Thirupparkadal, the sea of milk", "திருப்பாற்கடல் தீர்த்தம்"], "r": ["dm"]},
+{"k": ["The trees", "தல விருட்சம்"], "v": ["Jackfruit and plantain", "பலா, வாழை"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Short hours in the morning", "காலையில் குறைந்த நேரம்"], "x": ["By Dinamalar’s hours it opens only at nine and shuts at half past eleven. In the evening it opens at six. Telephone before you come.", "தினமலர் தரும் நேரப்படி ஒன்பதுக்குத்தான் திறக்கும்; பதினொன்றரைக்குச் சாத்தும். மாலையில் ஆறு மணிக்கு. வரும் முன் போன் செய்யுங்கள்."], "r": ["dm"]},
+{"t": ["Bring shenbagam flowers", "செண்பகப் பூ கொண்டுவாருங்கள்"], "x": ["They are his favourite. The old hymn already names them among the trees around his house.", "இவருக்கு மிகவும் பிடித்தது செண்பகம். கோயிலைச் சுற்றி அது பூத்ததைப் பழைய பாசுரமும் சொல்கிறது."], "r": ["dm", "pm"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Semponsei Kovil is about 200 metres away by road. See it first; it shuts at ten.", "சாலை வழி சுமார் 200 மீட்டரில் செம்பொன்செய் கோயில். அது பத்துக்கே சாத்தும்; முதலில் அதைப் பாருங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/vanpurushothamam", "w": 800, "h": 580, "deep": [-12.9, 256.4, 1200, 870], "glow": [0.467, 0.644, 320]}, "nav": ["The hungry child", "பசித்த குழந்தை"], "t": ["Who will feed him?", "யார் பால் தருவார்?"], "x": ["His father Vyaghrapada is inside, picking flowers, and has forgotten the time. The boy is Upamanyu.", "உள்ளே பூப்பறிக்கும் வியாக்ரபாதர் நேரத்தை மறந்துவிட்டார். வாசலில் அழுவது அவர் மகன் உபமன்யு."], "b": ["Someone has heard", "யாரோ கேட்டுவிட்டார்"], "c": ["Back to the gate", "மீண்டும் வாசல்"], "n": ["The sea of milk came to the child. The goddess herself sat down and fed him. The tank to the north is called the sea of milk, and they say moss never grows on it.", "பாற்கடலே குழந்தையிடம் வந்தது. தாயார் பக்கத்தில் அமர்ந்து பாலூட்டினாள். வடக்கே உள்ள குளத்துக்குத் திருப்பாற்கடல் என்று பெயர். அதில் பாசி படியாது என்கிறார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Take one slow round; the shrines are close together.", "மெதுவாக ஒரு சுற்று. சந்நிதிகள் பக்கத்தில் பக்கத்தில் இருக்கும்."], "r": ["dm"], "s": [{"n": ["Three Hanumans", "மூன்று அனுமன்"], "x": ["Count them as you go round. The one in Rama’s shrine stands with folded arms and a hand over his mouth, as one does before an elder.", "சுற்றி வரும்போது எண்ணுங்கள். ராமர் சந்நிதியில் இருப்பவர் கைகட்டி, வாய்பொத்தி நிற்கிறார்; பெரியவர் முன் நிற்பது போல."], "r": ["dm"]}, {"n": ["Rama, in the hymn", "பாசுரத்தில் ராமர்"], "x": ["The Alvar sang of this Vishnu as Rama, who bridged the sea and cut down the king of Lanka.", "கடலை அடைத்து இலங்கை வேந்தனை வென்ற ராமராகவே இவரை ஆழ்வார் பாடியிருக்கிறார்."], "r": ["pm", "dm"]}, {"n": ["The tank to the north", "வடக்கே உள்ள குளம்"], "x": ["Thirupparkadal, where the milk came. Look at it from the edge; wet steps are slippery.", "பால் வந்த இடம், திருப்பாற்கடல். கரையில் நின்றே பாருங்கள்; ஈரப்படி வழுக்கும்."], "r": ["dm"]}]},
+"festlead":["Ten days in Panguni are his great festival. In Avani, at full moon, he is garlanded with silk threads.", "பங்குனியில் பத்து நாள் பிரம்மோற்சவம். ஆவணிப் பௌர்ணமியில் பவித்ர உற்சவம்."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam, ten days", "பிரம்மோற்சவம், பத்து நாள்"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Pavitra Utsavam, at full moon", "பௌர்ணமியில் பவித்ர உற்சவம்"], "r": ["dm"]}
+],
+"festnote":["The temple announces the days each year. The date of the Garuda night was worked out here from the new moon.", "ஒவ்வோர் ஆண்டும் தேதியைக் கோயில் அறிவிக்கும். கருட சேவை நாள் அமாவாசை கொண்டு இங்கே கணக்கிட்டது."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For children, and for schooling", "குழந்தைக்காக, படிப்புக்காக"], "x": ["He fed a child, so people ask him for one, or for a marriage, or for a child who will study well.", "குழந்தைக்குப் பாலூட்டியவர். பிள்ளை வரம், திருமணம், பிள்ளைகளின் படிப்பு இவற்றுக்காக வேண்டுகிறார்கள்."], "r": ["dm"]},
+{"t": ["Forty-eight days", "நாற்பத்தெட்டு நாள்"], "x": ["Those with a heavy trouble have the thousand names of Vishnu said here for forty-eight days in a row.", "பெரிய கஷ்டம் உள்ளவர்கள் நாற்பத்தெட்டு நாள் தொடர்ந்து விஷ்ணு சகஸ்ரநாம அர்ச்சனை செய்கிறார்கள்."], "r": ["dm"]},
+{"t": ["The teacher who stayed two years", "இரண்டு ஆண்டு தங்கிய ஆசாரியர்"], "x": ["Manavala Mamuni, one of the great teachers of the Vaishnavas, stayed and served here for two years.", "வைணவப் பெரியவர் மணவாள மாமுனிகள் இரண்டு ஆண்டுகள் இங்கேயே தங்கித் தொண்டு செய்தார்."], "r": ["dm"]}
+],
+"verse":{"ta": "செம்ப லாநிரை செண்பகம் மாதவி\nசூதகம் வாழைகள்சூழ்\nவம்பு லாம்கமு கோங்கிய நாங்கூர்\nவண்புரு டோத்தமமே", "en": "Rows of red jackfruit, shenbagam, madhavi, mango and plantain stand round it, and tall fragrant areca palms: Purushothamam, in Nangur.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.2.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.2.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The father was the tiger-footed sage", "புலிக்கால் முனிவர்"], "x": ["Vyaghrapada asked for tiger’s feet, so that he could climb trees before dawn and bring Shiva flowers no bee had touched. Chidambaram remembers him for that. Here he is only a father, late with the flowers, whose little boy was fed by a goddess.", "வண்டு தொடாத பூவைச் சிவனுக்குப் பறிக்க வேண்டும்; விடியுமுன் மரம் ஏற வேண்டும். அதற்காகப் புலிக்கால் கேட்டு வாங்கியவர் வியாக்ரபாதர். சிதம்பரம் அவரை அப்படி நினைக்கிறது. இங்கே அவர் பூப்பறிப்பில் நேரம் மறந்த ஓர் அப்பா; பிள்ளைக்குப் பாலூட்டியவள் தாயார்."], "r": ["dm"], "go": ["chidambaram"]}
+],
+"checks":[
+{"c": ["“Purushothaman has no other temple.”", "“புருஷோத்தமனுக்கு வேறு கோயில் கிடையாது.”"], "v": ["There is one more", "இன்னொன்று உண்டு"], "k": "mid", "x": ["Dinamalar’s page itself names it: Thirukkarambanur, near Tiruchirappalli. Among the 108 it says there are just these two.", "தினமலர் பக்கமே அதைச் சொல்கிறது: திருச்சி அருகே திருக்கரம்பனூர். தனிச் சந்நிதி இந்த இரண்டு இடங்களில் மட்டும் என்கிறது."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sirkazhi", "Parvati fed a crying child there.", "அங்கே அழுத குழந்தைக்குப் பார்வதி பால் தந்தாள்.", "10"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["semponseikovil", "The temple paid for with a golden cow.", "தங்கப் பசுவால் எழுந்த கோயில்.", "0.2"], ["vaikuntavinnagaram", "Vaikuntha, on this earth.", "பூமியிலேயே வைகுண்டம்.", "0.3"], ["manikkoodam", "Where the Moon was healed.", "சந்திரன் நோய் தீர்ந்த இடம்.", "0.9"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The six in the village", "ஊருக்குள் ஆறு கோயில்கள்"], "km": 1.6, "mode": "driving", "x": ["They stand within a short round of each other. Begin at nine, when Purushothamam opens, and see Semponsei Kovil first because it shuts at ten.", "ஆறும் பக்கத்தில் பக்கத்தில். புருடோத்தமம் திறக்கும் ஒன்பது மணிக்குத் தொடங்குங்கள். செம்பொன்செய் கோயில் பத்துக்கே சாத்தும்; அதை முதலில் பாருங்கள்."], "s": [["semponseikovil", 0], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3]]},
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 3 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 3 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 10, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 20, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 33, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 52, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Van Purushothamam", "வண்புருடோத்தமம் தரிசனம்"], "u": "https://www.youtube.com/watch?v=UA5xYwTBI1s"}
+],
+"refs":{
+"dm": ["Van Purushothaman Temple, Thirunangur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=514", "press"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1788/79.78", "map"]
+}
+}

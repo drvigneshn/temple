@@ -1,0 +1,60 @@
+{
+"id":"thetriambalam",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.1765, 79.77728],
+"lead":["He went to the bottom of the world to bring the earth back. When it was done he came here, tired, his eyes red, and lay down. Ask in the village for the Pallikonda Perumal temple; that is the name everyone knows.", "பூமியை மீட்கப் பாதாளம் வரை போனவர். வேலை முடிந்ததும், களைத்து, கண் சிவந்து, இங்கே வந்து படுத்துக்கொண்டார். ஊரில் ‘பள்ளிகொண்ட பெருமாள் கோயில்’ என்று கேளுங்கள்; அந்தப் பெயர்தான் எல்லோருக்கும் தெரியும்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Senkanmal, the one with red eyes; also Pallikonda Ranganatha. Lying down, facing east", "செங்கண்மால், அதாவது சிவந்த கண்ணர்; பள்ளிகொண்ட ரங்கநாதர். கிழக்கு நோக்கிய சயனம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Senkamalavalli, in her own shrine", "செங்கமலவல்லி; தனிச் சந்நிதி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Surya Pushkarani", "சூரிய புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["The name", "பெயர்"], "v": ["The only one of the 108 Divya Desams called an Ambalam", "108 திவ்ய தேசங்களில் அம்பலம் என்று பெயர் பெற்றது இது மட்டுமே"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Ask for the right name", "பெயர் தெரிந்து கேளுங்கள்"], "x": ["Few people here use the name Thetri Ambalam. Say Pallikonda Perumal and any child will point the way.", "தெற்றியம்பலம் என்றால் பலருக்குத் தெரியாது. பள்ளிகொண்ட பெருமாள் என்று சொல்லுங்கள்; யாரும் வழி காட்டுவார்கள்."], "r": ["dm"]},
+{"t": ["A good one to begin or end with", "முதலிலோ கடைசியிலோ"], "x": ["It is open from six to eleven and again from five to eight, longer than most of the village temples.", "காலை ஆறு முதல் பதினொன்று, மாலை ஐந்து முதல் எட்டு. ஊரில் உள்ள மற்ற கோயில்களை விட அதிக நேரம் திறந்திருக்கும்."], "r": ["dm"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Manimada Kovil is about 300 metres to the south, and Vaikunta Vinnagaram about half a kilometre to the north.", "தெற்கே சுமார் 300 மீட்டரில் மணிமாடக் கோயில்; வடக்கே அரை கிலோமீட்டரில் வைகுந்த விண்ணகரம்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thetriambalam", "w": 800, "h": 580, "deep": [-14.7, 226.1, 1200, 870], "glow": [0.467, 0.54, 330]}, "nav": ["The boar", "வராகர்"], "t": ["What did he do when the work was over?", "வேலை முடிந்ததும் என்ன செய்தார்?"], "x": ["A demon had hidden the earth at the bottom of the sea. Vishnu went down as a boar and brought it up on his tusks.", "பூமியைக் கடலடியில் ஒளித்துவைத்தான் ஒரு அசுரன். பெருமாள் வராகமாகப் போய்க் கொம்பில் ஏந்தி மேலே கொண்டுவந்தார்."], "b": ["Let him rest", "ஓய்வெடுக்கட்டும்"], "c": ["Back to the sea", "மீண்டும் கடல்"], "n": ["Lakshmi and his serpent had been waiting in this wood, with Shiva for company. He came to them, stretched out, and has not got up since. His red eyes are why he is called Senkanmal.", "இந்த வனத்தில் இலட்சுமியும் ஆதிசேஷனும் காத்திருந்தார்கள்; துணைக்குச் சிவன். அவர்களிடம் வந்து படுத்தவர் இன்னும் எழுந்திருக்கவில்லை. சிவந்த கண்களால் செங்கண்மால் என்று பெயர்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Let your eyes get used to the dark, then look slowly from left to right.", "இருட்டுக்குக் கண் பழகட்டும்; பிறகு மெதுவாகப் பாருங்கள்."], "r": ["dm"], "s": [{"n": ["The pillow", "தலையணை"], "x": ["His head and his right hand rest on a marakkal, the round wooden measure used for paddy.", "தலையும் வலது கையும் ஒரு மரக்கால் மேல்; நெல் அளக்கும் அந்த மரக்கால்தான்."], "r": ["dm"]}, {"n": ["Head and foot", "தலைமாட்டிலும் காலடியிலும்"], "x": ["Sridevi sits by his head and Bhudevi, the earth he saved, at his feet.", "தலைமாட்டில் ஸ்ரீதேவி; காலடியில், அவர் மீட்ட பூமாதேவி."], "r": ["dm"]}, {"n": ["A small Krishna", "குட்டிக் கண்ணன்"], "x": ["Santana Gopala, the child Krishna, is in the sanctum too.", "கருவறையிலேயே சந்தான கோபால கிருஷ்ணனும் இருக்கிறார்."], "r": ["dm"]}, {"n": ["The twelve Alwars", "பன்னிரு ஆழ்வார்கள்"], "x": ["In the hall in front they all stand facing south, with Hanuman.", "முன்மண்டபத்தில் அனைவரும் தெற்கு நோக்கி; கூடவே அனுமன்."], "r": ["dm"]}]},
+"festlead":["Vaikunta Ekadasi is his day, as it is at Srirangam.", "ஸ்ரீரங்கம் போலவே இங்கும் வைகுண்ட ஏகாதசிதான் பெரிய நாள்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is in January 2028. The date of the Garuda night was worked out here from the new moon.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரியில். கருட சேவை நாள் அமாவாசை கொண்டு இங்கே கணக்கிட்டது."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Srirangam, close to home", "அருகிலேயே ஸ்ரீரங்கம்"], "x": ["Of the eleven Vishnus, this one is Ranganatha. To bow to him, people here say, is as good as going to Srirangam.", "பதினொரு பெருமாள்களில் இவர் ரங்கநாதர். இவரை வணங்கினால் ஸ்ரீரங்கம் போனதற்குச் சமம் என்கிறார்கள்."], "r": ["dm"]},
+{"t": ["A government post", "அரசு வேலை"], "x": ["People ask him for a government job or an office. When it comes, they bring him pongal and tulsi.", "அரசு வேலை, பதவி வேண்டுவோர் இவரிடம் வருகிறார்கள். கிடைத்ததும் பொங்கல் படைத்துத் துளசியால் அர்ச்சனை."], "r": ["dm"]}
+],
+"verse":{"ta": "சீராரு மணிமாடம் திகழும் நாங்கூர்த்\nதிருத்தெற்றி யம்பலத்தென் செங்கண் மாலே", "en": "My red-eyed Lord, in Thetri Ambalam of Nangur, where fine jewelled mansions shine.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.4.4. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.4.4"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["‘And what about me?’", "‘அப்போது நான்?’"], "x": ["When Vishnu agreed to become a boar, Lakshmi was upset. ‘I live on your heart and never leave it. How am I to be alone?’ The serpent Adisesha asked the same. ‘Go to the palasa wood and think of me there,’ he told them. ‘Shiva will come too. I shall finish this and come to you.’ This was the wood, and he kept his promise.", "வராகமாகப் போக ஒப்புக்கொண்டதும் இலட்சுமிக்கு வருத்தம். ‘உங்கள் மார்பை விட்டுப் பிரியாதவள் நான்; தனியாக எப்படி இருப்பேன்?’ ஆதிசேஷனும் அதையே கேட்டார். ‘இருவரும் பலாச வனம் போய் என்னை நினைத்துக்கொண்டிருங்கள். சிவனும் வருவார். முடித்துவிட்டு வந்துவிடுகிறேன்’ என்றார். அந்த வனம் இதுதான்; சொன்னபடியே வந்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Ambalam means Chidambaram.”", "“அம்பலம் என்றால் சிதம்பரம்தானே.”"], "v": ["Not here", "இங்கே இல்லை"], "k": "diff", "x": ["An ambalam is an open hall, and at Chidambaram the word means Shiva’s hall of dance. This is the one Vishnu temple of the 108 that carries it.", "அம்பலம் என்றால் பொது மண்டபம். சிதம்பரத்தில் அது சிவன் ஆடும் சபை. 108 பெருமாள் தலங்களில் அந்தப் பெயர் இங்கே மட்டும்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The Ranganatha he is compared with.", "இவரோடு ஒப்பிடப்படும் ரங்கநாதர்.", "136"], ["srimushnam", "The boar who lifted the earth.", "பூமியை மீட்ட வராகர்.", "64"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["manimadakovil", "Where the eleven Garudas gather.", "பதினொரு கருடன்கள் கூடும் இடம்.", "0.3"], ["vaikuntavinnagaram", "Vaikuntha, on this earth.", "பூமியிலேயே வைகுண்டம்.", "0.5"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "4.5"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The six in the village", "ஊருக்குள் ஆறு கோயில்கள்"], "km": 1.6, "mode": "driving", "x": ["They stand within a short round of each other. Begin at nine, when Purushothamam opens, and see Semponsei Kovil first because it shuts at ten.", "ஆறும் பக்கத்தில் பக்கத்தில். புருடோத்தமம் திறக்கும் ஒன்பது மணிக்குத் தொடங்குங்கள். செம்பொன்செய் கோயில் பத்துக்கே சாத்தும்; அதை முதலில் பாருங்கள்."], "s": [["semponseikovil", 0], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3]]},
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 3 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 3 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 10, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 19, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 33, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 51, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Pallikonda Perumal", "பள்ளிகொண்ட பெருமாள் தரிசனம்"], "u": "https://www.youtube.com/watch?v=sJLjFitK6jw"},
+{"k": "watch", "t": ["The story of Thetri Ambalam", "தெற்றியம்பலம் வரலாறு"], "u": "https://www.youtube.com/watch?v=oyorEuU0zyI"}
+],
+"refs":{
+"dm": ["Senkanmal Ranganatha Temple, Thiruthetri Ambalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=306", "press"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1765/79.7773", "map"]
+}
+}

@@ -1,0 +1,60 @@
+{
+"id":"arimeyavinnagaram",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.17492, 79.77897],
+"lead":["He sits with one foot resting on a pot. The story says he once came down this road as a cowherd, dancing, with that pot balanced on his head. His name here is Kudamadu Koothan, the one who danced with the pot.", "ஒரு பானை மேல் திருவடி வைத்து அமர்ந்திருக்கிறார். ஒரு காலத்தில் இந்த வழியில் இடையனாக, அந்தப் பானையைத் தலையில் வைத்து ஆடிக்கொண்டே வந்தாராம். அதனால் இங்கே அவர் பெயர் குடமாடு கூத்தன்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Kudamadu Koothan, seated. In procession, Chaturbhuja Gopala", "குடமாடு கூத்தன், அமர்ந்த கோலம். உற்சவர் சதுர்புஜ கோபாலர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Amirthavalli", "அமிர்தவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Amirtha Theertham", "அமிர்த தீர்த்தம்"], "r": ["dm"]},
+{"k": ["The name of the place", "ஊர்ப் பெயர்"], "v": ["Arimeya Vinnagaram: the heaven where Hari stays", "அரிமேய விண்ணகரம்: அரி தங்கியிருக்கும் விண்ணகரம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Telephone the day before", "முதல் நாளே போன் செய்யுங்கள்"], "x": ["The two sources we have give different hours. This is a quiet village temple, so ask before you set out.", "நாங்கள் பார்த்த இரண்டு ஆதாரங்களில் நேரம் வேறுவேறாக இருக்கிறது. அமைதியான கிராமக் கோயில்; புறப்படும் முன் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["Not before nine", "ஒன்பதுக்கு முன் வேண்டாம்"], "x": ["By Dinamalar’s hours it opens at nine and stays open until noon, the latest of the six in the village. So keep it for the last of the round.", "தினமலர் தரும் நேரப்படி ஒன்பதுக்குத் திறந்து பன்னிரண்டு வரை இருக்கும். ஊருக்குள் உள்ள ஆறில் கடைசியாகச் சாத்துவது இதுவே. அதனால் இதைக் கடைசியில் வைத்துக்கொள்ளுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/arimeyavinnagaram", "w": 800, "h": 580, "deep": [-13.9, 289.5, 1200, 870], "glow": [0.533, 0.54, 320]}, "nav": ["The pot", "அந்தப் பானை"], "t": ["What is in the pot?", "பானையில் என்ன இருக்கிறது?"], "x": ["Udanka is dying of thirst. A cowherd comes dancing with a pot on his head. ‘Only cow dung and urine,’ he says. ‘But your teacher drank it.’", "தாகத்தால் வாடும் உதங்கர். தலையில் பானையோடு ஆடிவரும் இடையன். ‘சாணமும் கோமியமும்தான் இருக்கிறது; ஆனால் உன் குருவும் இதைக் குடித்தார்’ என்கிறான்."], "b": ["Drink it", "குடிக்கட்டும்"], "c": ["Back to the road", "மீண்டும் சாலை"], "n": ["He trusted his teacher and drank. It was nectar, and the cowherd was Vishnu, come to see how far that trust would go. The pot is under his foot now.", "குரு குடித்தது என்றதும் தயங்காமல் குடித்தார். அது அமுதம்; இடையன் பெருமாள். குருபக்தியைச் சோதிக்க வந்தவர். அந்தப் பானைதான் இப்போது அவர் திருவடியின் கீழ்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small temple, and an unusual one.", "சிறிய கோயில்; ஆனால் வித்தியாசமானது."], "r": ["dm"], "s": [{"n": ["No flagstaff", "கொடிமரம் இல்லை"], "x": ["Most temples greet you with a tall flagstaff. This one has none.", "பெரும்பாலான கோயில்களில் முதலில் தெரிவது கொடிமரம். இங்கே அது கிடையாது."], "r": ["dm"]}, {"n": ["An altar with steps", "படி வைத்த பலிபீடம்"], "x": ["The altar is so large that people climb steps to worship at it. Bhakti, it is said, is climbed the same way, a step at a time. You can bow from below just as well.", "பலிபீடம் பெரியது; படியேறிச் சென்று வணங்குகிறார்கள். பக்தியும் இப்படிப் படிப்படியாக ஏறுவதுதான் என்பார்கள். ஏற முடியாவிட்டால் கீழிருந்தே வணங்கலாம்."], "r": ["dm"]}, {"n": ["The foot on the pot", "பானை மேல் திருவடி"], "x": ["Ask the priest to show you the pot when the lamp is raised. To see him with it, people say, is to have a home that rises with joy like butter.", "தீபம் காட்டும்போது பானையையும் காட்டச் சொல்லுங்கள். பானையோடு தரிசித்தால் குடும்பத்தில் மகிழ்ச்சி வெண்ணெய் போலத் திரளும் என்பது நம்பிக்கை."], "r": ["dm"]}]},
+"festlead":["The great day is Vaikasi Visakam. In Thai he rides out with the other ten on Garuda.", "வைகாசி விசாகம் இங்கே பெரிய நாள். தை மாதத்தில் மற்ற பத்துப் பெருமாள்களோடு கருடன் மேல் எழுந்தருள்கிறார்."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Vaikasi Visakam", "வைகாசி விசாகம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Debts and enemies", "கடனும் பகையும்"], "x": ["People weighed down by debt, or by someone’s ill will, bring it to him.", "கடன் தொல்லை, எதிரிகளால் தொல்லை உள்ளவர்கள் இவரிடம் வேண்டுகிறார்கள்."], "r": ["dm"]},
+{"t": ["The same foot, the same hill", "மலையைத் தூக்கியவர்"], "x": ["The hymn calls him the one who held a hill against the rain, and who danced with the pot. It is Krishna, twice over.", "மலையைக் குடையாகப் பிடித்து மழையைத் தடுத்தவர், குடமாடிய கூத்தர் என்று பாசுரம் சொல்கிறது. இரண்டும் கண்ணனே."], "r": ["pm"]}
+],
+"verse":{"ta": "குன்றதனால் மழைதடுத்துக் குடமாடு கூத்தன்\nகுலவுமிடம்", "en": "The place where he is happy, who stopped the rain with a hill, who danced with the pot.", "by": ["Thirumangai Alvar, Periya Tirumozhi 3.10.8. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 3.10.8"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The queen’s earrings", "ராணியின் குண்டலம்"], "x": ["Udanka had finished his studies and wished to pay his teacher Vaida. The teacher’s wife asked for the queen’s own earrings, and the queen gave them. On the way back he put them down to drink from the cowherd’s pot, and a thief snatched them and slid into a hole in the ground. The cowherd pointed to a rider on the road. The rider’s horse breathed fire into the hole, and the thief came out and gave them back. At home the teacher understood at once who the cowherd had been.", "கல்வி முடிந்ததும் குரு வைதருக்குத் தட்சணை தர விரும்பினார் உதங்கர். குருவின் மனைவி ராணி அணிந்த குண்டலத்தைக் கேட்டாள்; ராணியும் கொடுத்துவிட்டாள். திரும்பும் வழியில், இடையனின் பானையிலிருந்து குடிப்பதற்காகக் கீழே வைத்தபோது, ஒருவன் எடுத்துக்கொண்டு ஓடிப் பொந்துக்குள் ஒளிந்தான். இடையன் வழியில் வந்த குதிரைக்காரரைக் காட்டினான். குதிரை பொந்துக்குள் நெருப்பைக் கக்கியது; திருடன் வெளியே வந்து திருப்பிக் கொடுத்தான். வந்த இடையன் யார் என்று குருவுக்கு உடனே புரிந்துவிட்டது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The pot holds butter.”", "“பானையில் இருப்பது வெண்ணெய்.”"], "v": ["There are two tellings", "இரண்டு கதை உண்டு"], "k": "mid", "x": ["Dinamalar’s own page calls it a butter pot in one paragraph, and in the next tells the story of Udanka, where it turns out to be nectar. Both are told here.", "தினமலர் பக்கத்திலேயே ஓரிடத்தில் வெண்ணெய்ப் பானை என்றும், அடுத்து உதங்கர் கதையில் அமுதம் என்றும் வருகிறது. இரண்டையும் இங்கே சொல்கிறார்கள்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vaikuntavinnagaram", "Udanka saw Vishnu there as well.", "உதங்கர் அங்கேயும் பெருமாளைக் கண்டார்.", "0.7"]], "r": ["dmv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["manimadakovil", "Where the eleven Garudas gather.", "பதினொரு கருடன்கள் கூடும் இடம்.", "0.3"], ["thetriambalam", "Vishnu asleep on the serpent.", "பாம்பணையில் பள்ளிகொண்டவர்.", "0.5"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "4"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The six in the village", "ஊருக்குள் ஆறு கோயில்கள்"], "km": 1.6, "mode": "driving", "x": ["They stand within a short round of each other. Begin at nine, when Purushothamam opens, and see Semponsei Kovil first because it shuts at ten.", "ஆறும் பக்கத்தில் பக்கத்தில். புருடோத்தமம் திறக்கும் ஒன்பது மணிக்குத் தொடங்குங்கள். செம்பொன்செய் கோயில் பத்துக்கே சாத்தும்; அதை முதலில் பாருங்கள்."], "s": [["semponseikovil", 0], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3]]},
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the Annankoil stop on the Sirkazhi to Nagapattinam road. From there it is about 4 km by auto. Buses into the villages run only at certain hours.", "சீர்காழி – நாகப்பட்டினம் சாலையில் அண்ணன் கோயில் நிறுத்தத்தில் இறங்குங்கள். அங்கிருந்து ஆட்டோவில் சுமார் 4 கி.மீ. ஊருக்குள் வரும் பேருந்துகள் சில நேரங்களில் மட்டுமே."], "r": ["dms", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 11, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 19, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 33, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 51, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 54, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Arimeya Vinnagaram", "அரிமேய விண்ணகரம் தரிசனம்"], "u": "https://www.youtube.com/watch?v=V_pLAAKxmVM"}
+],
+"refs":{
+"dm": ["Kudamadu Koothan Temple, Arimeya Vinnagaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=274", "press"],
+"wk": ["Thiruarimeya Vinnagaram, Wikipedia", "https://en.wikipedia.org/wiki/Thiruarimeya_Vinnagaram", "ency"],
+"dms": ["Perarulalan Temple, Semponsei Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=267", "press"],
+"dmv": ["Vaikuntanathar Temple, Thirunangur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=360", "press"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1749/79.779", "map"]
+}
+}

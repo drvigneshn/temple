@@ -1,0 +1,60 @@
+{
+"id":"kavalampadi",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[11.1919, 79.79607],
+"lead":["Krishna wanted a second home, green like Dwaraka, for himself and Bhama. He chose this. She missed a flower that grew only in heaven, so he went and fetched the tree. The temple is small, and the land around it is still green.", "துவாரகை போலப் பசுமையான இன்னோர் இடம் வேண்டும் என்று கண்ணன் தேடினான்; பாமாவுடன் இருக்க. தேர்ந்தெடுத்தது இந்த இடம். தேவலோகப் பூ ஒன்று வேண்டும் என்றாள் அவள்; மரத்தையே கொண்டுவந்துவிட்டான். கோயில் சிறியது; சுற்றிலும் இன்றும் பசுமை."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Gopalakrishna, standing, facing east, with Bhama and Rukmini", "கோபாலகிருஷ்ணன்; பாமா, ருக்மிணியுடன் கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Sengamala Nachiyar", "செங்கமல நாச்சியார்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Thadamalar Poigai, the pond of wide flowers", "தடமலர்ப் பொய்கை"], "r": ["dm"]},
+{"k": ["The name", "பெயர்"], "v": ["Kavalam means a grove of flowers", "காவளம் என்றால் பூஞ்சோலை"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Telephone the day before", "முதல் நாளே போன் செய்யுங்கள்"], "x": ["The two sources we have give different hours. This is a quiet village temple, so ask before you set out.", "நாங்கள் பார்த்த இரண்டு ஆதாரங்களில் நேரம் வேறுவேறாக இருக்கிறது. அமைதியான கிராமக் கோயில்; புறப்படும் முன் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["Come with an auto that will wait", "ஆட்டோவைக் காத்திருக்கச் சொல்லுங்கள்"], "x": ["It is on the way from Sirkazhi to Poompuhar, away from the village, about 4 km by road from Manimada Kovil.", "சீர்காழியிலிருந்து பூம்புகார் போகும் வழியில், ஊருக்கு வெளியே. மணிமாடக் கோயிலிலிருந்து சாலை வழி சுமார் 4 கி.மீ."], "r": ["dm", "osm"]},
+{"t": ["See the others too", "மற்ற கோயில்களும் உண்டு"], "x": ["Thiruvenkadu, Shiva’s great temple, is about 3 km away. See Krishna first.", "புகழ்பெற்ற திருவெண்காடு சிவன் கோயில் சுமார் 3 கி.மீ. முதலில் கண்ணனைப் பாருங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/kavalampadi", "w": 800, "h": 580, "deep": [-12.2, 243.6, 1200, 870], "glow": [0.5, 0.379, 320]}, "nav": ["What Bhama wants", "பாமாவின் ஆசை"], "t": ["What is she asking for?", "பாமா கேட்பது என்ன?"], "x": ["‘It is a lovely place,’ says Bhama. ‘But the parijata does not grow here.’ She is pointing up, a long way up.", "‘அழகான இடம்தான்; ஆனால் பாரிஜாதம் இல்லையே’ என்கிறாள் பாமா. அவள் காட்டுவது மேலே; வெகு தூரம் மேலே."], "b": ["Fetch it for her", "கொண்டுவரட்டும்"], "c": ["Back to before", "மீண்டும் முன்பு"], "n": ["The tree belonged to Indra, and he did not give it up without a fight. Krishna won, and planted it here with his own hands. The Alvar’s hymn remembers it: you who went and brought back the wishing tree.", "மரம் இந்திரனுடையது; சும்மா கொடுக்கவில்லை, சண்டைக்கு வந்தான். வென்ற கண்ணன் தன் கையாலேயே இங்கே நட்டான். ‘கற்பகம் கொண்டு போந்தாய்’ என்று பாசுரமும் இதைச் சொல்கிறது."], "r": ["dm", "pm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A little temple that asks for only a few minutes. Give it more.", "சில நிமிடங்களில் பார்த்துவிடலாம்; ஆனால் கொஞ்சம் கூடுதலாக இருங்கள்."], "r": ["dm"], "s": [{"n": ["Krishna between his queens", "இரு தேவியர் நடுவே"], "x": ["Bhama and Rukmini stand on his two sides, at peace here.", "ஒருபுறம் பாமா, மறுபுறம் ருக்மிணி; இங்கே இருவரும் ஒற்றுமையாக."], "r": ["dm"]}, {"n": ["The pond in the hymn", "பாசுரத்துப் பொய்கை"], "x": ["The first verse speaks of a pond of wide flowers and of a frightened serpent he comforted. The tank here keeps the name.", "முதல் பாசுரத்திலேயே தடமலர்ப் பொய்கை வருகிறது; அதில் நாகத்தின் நடுக்கம் தீர்த்ததும். இங்குள்ள குளத்துக்கு அதே பெயர்."], "r": ["pm", "dm"]}, {"n": ["The fields around", "சுற்றியுள்ள வயல்கள்"], "x": ["Stand outside and listen to the paddy. On the Garuda day, people here take that rustle for the footsteps of the Alvar.", "வெளியே நின்று நெற்பயிரின் ஓசையைக் கேளுங்கள். கருட சேவை நாளில் அந்தச் சலசலப்பே ஆழ்வாரின் வருகை என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["Krishna’s birthday is the day to come. In Thai he joins the other ten on Garuda.", "கிருஷ்ண ஜயந்தி இங்கே சிறப்பு. தை மாதத்தில் மற்ற பத்துப் பெருமாள்களோடு கருடன் மேல் எழுந்தருள்கிறார்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["January – February", "தை"], "v": ["The night of the eleven Garudas at Manimada Kovil, the day after the new moon: 7 February in 2027", "அமாவாசைக்கு மறுநாள் மணிமாடக் கோயிலில் 11 கருட சேவை: 2027-இல் பிப்ரவரி 7"], "r": ["gs"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Krishna Jayanthi", "கிருஷ்ண ஜயந்தி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For a child", "பிள்ளை வரம்"], "x": ["Couples pray to Krishna for a child. When it comes, they coat him with butter and share out payasam.", "குழந்தை வேண்டிக் கண்ணனிடம் வருகிறார்கள். பிறந்ததும் வெண்ணெய் சார்த்தி, பாயசம் செய்து படைக்கிறார்கள்."], "r": ["dm"]},
+{"t": ["Dwaraka in the south", "தென்னாட்டுத் துவாரகை"], "x": ["The temple’s own story sets it beside Dwaraka in the north. For those who will never see Gujarat, this is Krishna’s city.", "வடக்கே உள்ள துவாரகைக்கு இணை என்கிறது தல புராணம். அவ்வளவு தூரம் போக முடியாதவர்களுக்குக் கண்ணன் ஊர் இதுவே."], "r": ["dm"]}
+],
+"verse":{"ta": "மாவளம் பெருகி மன்னும்\nமறையவர் வாழும் நாங்கைக்,\nகாவளம் பாடி மேய\nகண்ணனே களைகணீயே", "en": "Krishna of Kavalampadi, in rich Nangai where the learned live, you alone are my refuge.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.6.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.6.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The house-hunt", "வீடு தேடிய கண்ணன்"], "x": ["Dwaraka was full of gardens, and Bhama loved it. When Krishna thought of staying in the south, he looked for a place with just as many flowers, and tried more than one. This grove is one of those where he sat down and stayed.", "துவாரகை முழுவதும் பூஞ்சோலை; பாமாவுக்கு மிகவும் பிடிக்கும். தெற்கே தங்க நினைத்த கண்ணன், அதே அளவு பூக்கள் உள்ள இடம் தேடினான். அப்படி அமர்ந்து தங்கிய சோலைகளில் ஒன்று இது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The parijata came from heaven.”", "“பாரிஜாதம் தேவலோகத்திலிருந்து வந்தது.”"], "v": ["An old belief", "பழைய நம்பிக்கை"], "k": "trad", "x": ["It is a legend, but an old one. Thirumangai Alvar’s hymn on this very temple already praises the one who brought the tree of heaven away.", "இது கதைதான்; ஆனால் பழையது. இதே கோயிலைப் பாடிய திருமங்கையாழ்வாரே, கற்பக மரத்தைக் கொண்டுவந்தவர் என்று போற்றுகிறார்."], "r": ["pm", "dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["manimadakovil", "He rides there on the Garuda night.", "கருட சேவைக்கு எழுந்தருளும் இடம்.", "3.9"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["manikkoodam", "Where the Moon was healed.", "சந்திரன் நோய் தீர்ந்த இடம்.", "2.3"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "3.2"], ["parthanpalli", "Where Arjuna found water.", "அர்ஜுனனுக்குத் தண்ணீர் கிடைத்த இடம்.", "4.6"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All eleven in one morning", "ஒரே காலையில் பதினொன்றும்"], "km": 15.6, "mode": "driving", "x": ["Hire a car or auto for the morning and start at seven. Parthanpalli and Semponsei Kovil shut first, at ten. Be at Devanar Thogai before eleven. If you miss one, do not worry; every one of them is open again in the evening.", "காலை முழுவதற்கும் கார் அல்லது ஆட்டோ பேசிக்கொள்ளுங்கள். ஏழு மணிக்குத் தொடங்குங்கள். பார்த்தன்பள்ளியும் செம்பொன்செய் கோயிலும் பத்து மணிக்கே சாத்தும். தேவனார்தொகைக்கு பதினொன்றுக்குள் போய்விடுங்கள். ஏதேனும் விட்டுப்போனால் கவலை வேண்டாம்; எல்லாக் கோயிலும் மாலையில் மீண்டும் திறக்கும்."], "s": [["parthanpalli", 0], ["kavalampadi", 4.6], ["manikkoodam", 2.3], ["semponseikovil", 1.1], ["vanpurushothamam", 0.2], ["vaikuntavinnagaram", 0.3], ["thetriambalam", 0.5], ["manimadakovil", 0.3], ["arimeyavinnagaram", 0.3], ["devanarthogai", 3.7], ["annankovil", 2.3]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["It lies on the way from Sirkazhi to Poompuhar. Buses are few, so an auto or car from Sirkazhi, about 11 km, is easier.", "சீர்காழியிலிருந்து பூம்புகார் போகும் வழியில் உள்ளது. பேருந்து குறைவு; சீர்காழியிலிருந்து சுமார் 11 கி.மீ., ஆட்டோ அல்லது காரில் வருவது எளிது."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 11, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 23, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 35, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 54, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 57, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 141 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 141 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Kavalampadi", "காவளம்பாடி தரிசனம்"], "u": "https://www.youtube.com/watch?v=0Nis0J0hDzQ"},
+{"k": "watch", "t": ["The story of Kavalampadi", "காவளம்பாடி வரலாறு"], "u": "https://www.youtube.com/watch?v=ROFHWPk_z6w"}
+],
+"refs":{
+"dm": ["Gopalakrishnan Temple, Kavalampadi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=247", "press"],
+"wk": ["Thirukkavalampadi, Wikipedia", "https://en.wikipedia.org/wiki/Thirukkavalampadi", "ency"],
+"gs": ["The eleven Divya Desams of Thirunangur (in Tamil), Dinamalar, 12 October 2018", "https://temple.dinamalar.com/news_detail.php?id=85071", "news"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1919/79.7961", "map"]
+}
+}
