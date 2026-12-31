@@ -1,0 +1,62 @@
+{
+"id":"virinchipuram",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.9225, 79.023],
+"lead":["A small boy came to do his dead father’s work, to bathe the god. He lifted the pot and could not reach. He stood there and wept. So the linga leaned over. It has leaned ever since.", "இறந்துபோன அப்பாவின் பூஜையைச் செய்ய வந்தான் ஒரு சிறுவன். குடத்தைத் தூக்கினான்; சுவாமியின் முடி எட்டவில்லை. அழுதுகொண்டு நின்றான். லிங்கமே தலை சாய்த்துக் கொடுத்தது. இன்றும் சாய்ந்தபடியே இருக்கிறது."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Margabandeeswarar, or Vazhithunai Nathar, the friend on the road", "மார்க்கபந்தீஸ்வரர்; வழித்துணைநாதர்"], "r": ["dmv"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Maragathambigai", "மரகதாம்பிகை"], "r": ["dmv"]},
+{"k": ["Tree", "தலமரம்"], "v": ["Palmyra", "பனை"], "r": ["dmv"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Simha theertham, entered through a lion’s mouth", "சிம்ம தீர்த்தம்; சிங்க முகப்பு கொண்ட குளம்"], "r": ["dmv", "vkn"]},
+{"k": ["Born here", "இங்கே பிறந்தவர்"], "v": ["Appayya Dikshitar, the great scholar", "மகான் அப்பய்ய தீட்சிதர்"], "r": ["dmv"]}
+],
+"tips":[
+{"t": ["Be there by ten", "பத்துக்குள் வாருங்கள்"], "x": ["It shuts at eleven in the morning, earlier than most.", "காலை பதினொன்றுக்கே நடை சாத்தும்; மற்ற கோயில்களைவிட முன்னதாக."], "r": ["dmv"]},
+{"t": ["A level walk", "சமதளம்"], "x": ["The temple stands on flat ground by the Palar. There is no hill to climb.", "பாலாற்றங்கரையில் சமதளத்தில் இருக்கும் கோயில். ஏற்றம் இல்லை."], "r": ["osm"]},
+{"t": ["Repairs may be going on", "திருப்பணி நடக்கலாம்"], "x": ["The consecration was overdue in 2026 and the High Court had asked why. Some parts may be covered.", "2026-இல் குடமுழுக்கு தாமதமாகி உயர் நீதிமன்றமே கேள்வி கேட்டது. சில பகுதிகள் மூடியிருக்கலாம்."], "r": ["dl"]}
+],
+"rahas":{"pair":{"file": "photos/virinchipuram", "w": 800, "h": 580, "deep": [-11.0, 179.0, 1200, 870], "glow": [0.583, 0.494, 260]}, "nav": ["The god who bent", "குனிந்த சிவன்"], "t": ["The boy cannot reach", "சிறுவனுக்கு எட்டவில்லை"], "x": ["The pot is over his head, and still the top of the linga is higher.", "குடத்தைத் தலைக்கு மேல் தூக்கியும் லிங்கத்தின் முடி அதைவிட உயரம்."], "b": ["Shiva sees him", "சிவன் பார்த்துவிட்டார்"], "c": ["Before he saw", "பார்ப்பதற்கு முன்"], "n": ["The stone leaned down to him. The boy was Brahma, born again. Once, as a god, he flew up to find Shiva’s head, failed, and lied. What he could not find by pride he was given as a crying child.", "கல் குனிந்து கொடுத்தது. அந்தச் சிறுவன், மறுபடி பிறந்த பிரம்மா. ஒரு காலத்தில் அன்னமாகப் பறந்து தேடியும் காணாமல், கண்டேன் என்று பொய் சொன்னவர். அகந்தையில் கிடைக்காத திருமுடி, அழுத குழந்தைக்குக் கிடைத்தது."], "r": ["dmv"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Read the gate first, then go in to him.", "முதலில் கோபுரக் கல்வெட்டு; பிறகு சுவாமி."], "r": ["dmv", "osm"], "s": [{"n": ["The promise on the gate", "கோபுரத்தில் ஓர் ஒப்பந்தம்"], "x": ["Cut in stone in the front gateway: no bride-price, no gold. More on this below.", "முன் கோபுரத்துக் கல்லில்: பெண்ணுக்குப் பொன் வாங்கவும் கூடாது, கொடுக்கவும் கூடாது. முழுக் கதை கீழே."], "r": ["si1"]}, {"n": ["The leaning linga", "சாய்ந்த லிங்கம்"], "x": ["He leans a little to the north-east, under a canopy of rudraksha beads.", "சற்றே வடகிழக்காகச் சாய்ந்திருக்கிறார். மேலே ருத்ராட்சப் பந்தல்."], "r": ["dmv"]}, {"n": ["The palm in the passage", "பிராகாரத்துப் பனைமரம்"], "x": ["One year its fruit is black, the next year white, they say.", "ஓர் ஆண்டு கறுப்புக் காய்; அடுத்த ஆண்டு வெள்ளைக் காய் என்பார்கள்."], "r": ["dmv"]}]},
+"festlead":["On the last Sunday of Karthigai the lion tank is opened at midnight. Women who long for a child bathe there, come in wet clothes and lie down to sleep in the temple. If he comes in the dream, they say, there will be a child within the year.", "கார்த்திகைக் கடைசி ஞாயிறன்று நள்ளிரவில் சிம்மக் குளம் திறக்கும். குழந்தை வேண்டும் பெண்கள் நீராடி, ஈர உடையோடு கோயிலில் படுத்துக்கொள்வார்கள். கனவில் சுவாமி வந்தால் அடுத்த ஆண்டுக்குள் குழந்தை என்பது நம்பிக்கை."],
+"festr":["dmv", "vkn"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Ten days of festival. In this month the sun’s rays fall on the linga.", "பத்து நாள் பிரம்மோற்சவம். இந்த மாதத்தில் சூரியக் கதிர் லிங்கத்தின் மேல் விழும்."], "r": ["dmv"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["The last Sunday, Kadai Gnayiru", "கடைஞாயிறு"], "r": ["dmv", "vkn"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["No dowry, since 1425", "வரதட்சணை வேண்டாம்: 1425"], "x": ["The Brahmins of the whole Padaividu country met here, those of the Tamil, Kannada, Telugu and Gujarat country alike, and signed one rule. A daughter is to be given as a gift. Whoever takes gold for a marriage, or pays it, answers to the king and is put out of the community. It is on the stone still.", "படைவீட்டு ராஜ்யத்து அந்தணர்கள் இங்கே கூடினார்கள்; தமிழர், கன்னடர், தெலுங்கர், இலாடர் எல்லோரும். ஒரே விதியில் கையெழுத்திட்டார்கள்: பெண்ணைக் கன்னிகாதானமாக மட்டுமே கொடுக்க வேண்டும். பொன் வாங்கினாலும் கொடுத்தாலும் அரச தண்டனை; சமூகத்தை விட்டு விலக்கு. அந்தக் கல் இன்றும் இருக்கிறது."], "r": ["si1"]},
+{"t": ["The friend on the road", "வழித்துணை"], "x": ["A trader called Dhanapalan had to travel alone. A hunter with a bow walked with him the whole way, and then was not there. People stop here before a long journey.", "தனபாலன் என்ற வணிகர் தனியாகப் பயணம் போனார். வில்லேந்திய ஒரு வேடர் வழி முழுக்கக் கூடவே நடந்தார்; ஊர் வந்ததும் காணோம். நீண்ட பயணத்துக்கு முன் இங்கே வேண்டிக்கொள்கிறார்கள்."], "r": ["dmv"]}
+],
+"verse":{"ta": "வானோர் புகழ்விரிஞ்சை மார்க்க சகாயரே!\nஏனோ தலை இறைஞ்சினீர்?", "en": "Friend on the road at Virinchai, praised by the gods, why have you bowed your head?", "by": ["Kalamegam, the teasing poet of the 1400s. In the same song he guesses: is it from shame, for being beaten by the Pandya king? Translated for this guide.", "கவி காளமேகம், 15-ஆம் நூற்றாண்டு. பாண்டியன் கையில் அடிபட்ட வெட்கமா என்று அதே பாட்டில் கேலி செய்கிறார்."], "r": ["pmk"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["An old man at the tank", "குளக்கரையில் ஒரு முதியவர்"], "x": ["When the father died, the relatives wanted his post and his land, and refused to teach the boy. His mother cried to Shiva. In a dream he told her to bring the child to the tank before dawn. An old Brahmin was waiting there. He taught the boy, stepped into the water and was gone. The boy rode to the temple on an elephant, and the locked doors opened.", "அப்பா இறந்ததும் உறவினர்கள் சொத்தையும் பூஜை உரிமையையும் கேட்டார்கள்; பையனுக்கு மந்திரம் சொல்லித் தர மறுத்தார்கள். அம்மா சிவனிடம் அழுதாள். ‘விடியும் முன் மகனைக் குளக்கரைக்கு அழைத்து வா’ என்றது கனவு. அங்கே ஒரு முதியவர் காத்திருந்தார். எல்லாம் சொல்லிக் கொடுத்துவிட்டு நீரில் மறைந்தார். யானை மேல் வந்த சிறுவனுக்குப் பூட்டிய கதவுகள் தானாகத் திறந்தன."], "r": ["dmv"], "go": []}
+],
+"checks":[
+{"c": ["“It has a clock of stone that needs no battery.”", "“பேட்டரி இல்லாத கல் கடிகாரம் இங்கே இருக்கிறது.”"], "v": ["Not confirmed", "உறுதி செய்யவில்லை"], "k": "open", "x": ["Visitors write of a sun clock in the temple. We did not find it in the older books or the government pages. If you see it, look for the numbers cut in the stone.", "கோயிலில் சூரியக் கடிகாரம் உண்டு என்று பயணிகள் எழுதுகிறார்கள். பழைய நூல்களிலோ அரசுப் பக்கத்திலோ நாங்கள் பார்க்கவில்லை. கண்டால், கல்லில் செதுக்கிய எண்களைக் கவனியுங்கள்."], "r": ["vv", "dmv"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tiruvannamalai", "There Brahma lied about seeing his head.", "முடியைக் கண்டேன் என்று பிரம்மா பொய் சொன்ன இடம்.", "90"]], "r": ["dmv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sripuram", "The golden temple.", "தங்கக் கோயில்.", "12"], ["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "13"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["He who bent, and he who lives in water", "குனிந்த சிவன்; நீரில் நின்ற சிவன்"], "km": 13.4, "mode": "driving", "x": ["Virinchipuram shuts at eleven, so go there first. The fort temple stays open until one.", "விரிஞ்சிபுரம் பதினொன்றுக்குச் சாத்தும்; அதனால் முதலில் அங்கே. கோட்டைக் கோயில் ஒரு மணி வரை திறந்திருக்கும்."], "r": ["osm", "dmv", "dmj"], "s": [["virinchipuram", 0], ["vellore", 13.4]]}
+],
+"reach":{"rail": {"x": ["Katpadi Junction (KPD), where most trains on the Chennai–Bengaluru line stop, about 18 km by road", "காட்பாடி சந்திப்பு (KPD); சென்னை – பெங்களூரு வழி ரயில்கள் பெரும்பாலும் நிற்கும், சாலை வழி சுமார் 18 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run often from Vellore.", "வேலூரிலிருந்து பேருந்துகள் அடிக்கடி உண்டு."], "r": ["dmv"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Vellore", "வேலூர்", 13, "Vellore, Tamil Nadu"], ["Ranipet", "ராணிப்பேட்டை", 38, "Ranipet, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 81, "Kanchipuram, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 90, "Tiruvannamalai, Tamil Nadu"], ["Tirupati", "திருப்பதி", 111, "Tirupati, Andhra Pradesh"], ["Chennai", "சென்னை", 148, "Chennai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 174, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 124 km to Tirupati airport and 136 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 124 கி.மீ., சென்னை விமான நிலையம் 136 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple and its stories, in Tamil", "விரிஞ்சிபுரம் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=BIz0udK8vzo"},
+{"k": "watch", "t": ["A walk through the temple", "கோயிலுக்குள் ஒரு நடை"], "u": "https://www.youtube.com/watch?v=V6vGLW_TDsI"}
+],
+"refs":{
+"dmv": ["Margabandeeswarar Temple, Virinchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=828", "press"],
+"vkn": ["The lion tank of Virinchipuram, Vikatan (in Tamil)", "https://www.vikatan.com/spiritual/markabandheeswarar-of-virinjipuram-the-bestower-of-progeny-women-offer-fervent-prayers-while-clad-in-wet-garments-at-the-simha-kulam", "news"],
+"si1": ["South Indian Inscriptions, vol. 1: Virinchipuram", "https://www.whatisindia.com/inscriptions/south_indian_inscriptions/volume_1/virinchipuram.html", "book"],
+"dl": ["High Court on the delayed consecration at Virinchipuram, Dinamalar, 2026", "https://www.dinamalar.com/news/tamil-nadu-news/virinchipuram-markapandheeswarar-temple-kumbhabhishekam-delayed-high-court-condemns/4418650", "news"],
+"vv": ["Margabandeeshwarar Temple, Vellore District", "https://vellore.nic.in/tourist-place/margabandeeshwarar-temple/", "gov"],
+"pmk": ["Kalamegam’s poems, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0220.html", "book"],
+"dmj": ["Jalakandeswarar Temple, Vellore, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=284", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.9225/79.0226", "map"]
+}
+}

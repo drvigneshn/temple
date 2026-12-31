@@ -54,6 +54,7 @@
 "links":[
 {"id": "town", "n": ["In town", "இவ்வூரில்"], "p": [["kamakshi", "His sister, the one goddess of Kanchipuram.", "அவர் தங்கை; காஞ்சிக்கு ஒரே அம்பாள்.", "4"], ["ekambareswarar", "Shiva as earth, under the mango tree.", "மாமரத்தடியில் மண் லிங்கம்.", "5"], ["vaikuntaperumal", "Vishnu on three floors, and the Pallavas in stone.", "மூன்று தளங்களில் பெருமாள்; சுவரில் பல்லவர் வரலாறு.", "3.5"]], "r": ["tb", "osm"]},
 {"id": "ramanuja", "n": ["Ramanuja’s road", "இராமானுசர் நடந்த வழி"], "p": [["parthasarathy", "His father prayed there for a son.", "இவர் தந்தை பிள்ளை வரம் வேண்டிய கோயில்.", "73"], ["srirangam", "He set the great temple in order, and is seated there still.", "பெரிய கோயிலை நெறிப்படுத்தினார்; இன்றும் அங்கே வீற்றிருக்கிறார்.", ""]], "r": ["wpp", "dmr", "osm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sholinghur", "Thottachariar’s own town, and the pond where the god came to him.", "தொட்டாச்சாரியாரின் ஊர்; பெருமாள் அவரைத் தேடி வந்த குளம் அங்கேதான்.", ""]], "r": ["dm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Pallavas’ temple by the sea.", "கடலோரத்தில் பல்லவர் கோயில்.", "63"], ["tiruvannamalai", "Shiva as fire, at the foot of his hill.", "மலையடிவாரத்தில் நெருப்பு வடிவாகச் சிவன்.", "110"]], "r": ["osm"]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
 ],

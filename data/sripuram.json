@@ -1,0 +1,58 @@
+{
+"id":"sripuram",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.8699, 79.0885],
+"lead":["You do not walk straight up to her. The path runs along the lines of a great star, over a kilometre and a half of it, past lawns and trees, with a thought to read every few steps. Only at the end do you come to the water, and beyond it a temple covered in gold.", "நேராகப் போய்ப் பார்த்துவிட முடியாது. பெரிய நட்சத்திரக் கோடுகளின் வழியே நடக்க வேண்டும்; ஒன்றரை கிலோமீட்டருக்கும் மேல். இருபுறமும் புல்வெளி, மரங்கள், சிந்திக்கச் சில வரிகள். கடைசியில்தான் தண்ணீரும், அதன் நடுவே தங்கக் கோயிலும்."],
+"facts":[
+{"k": ["Goddess", "அம்மன்"], "v": ["Lakshmi Narayani, the giver of plenty", "லட்சுமி நாராயணி; செல்வம் தருபவள்"], "r": ["dms", "wk"]},
+{"k": ["Opened", "குடமுழுக்கு"], "v": ["24 August 2007", "2007 ஆகஸ்ட் 24"], "r": ["wk"]},
+{"k": ["Gold", "தங்கம்"], "v": ["About 1,500 kg is the figure usually given", "சுமார் 1,500 கிலோ என்பது பொதுவாகச் சொல்லும் கணக்கு"], "r": ["dms"]},
+{"k": ["The path", "நடைபாதை"], "v": ["Star-shaped, over 1.8 km", "நட்சத்திர வடிவம், 1.8 கி.மீ.க்கு மேல்"], "r": ["wk"]},
+{"k": ["Grounds", "பரப்பு"], "v": ["100 acres, with some 3,000 trees", "100 ஏக்கர்; சுமார் 3,000 மரங்கள்"], "r": ["dms"]}
+],
+"tips":[
+{"t": ["It is a long walk", "நிறைய நடக்க வேண்டும்"], "x": ["There is no climb, but the path is long. Visitors speak of wheelchairs and battery cars for older people. Ask at the gate before you start.", "ஏற்றம் இல்லை; ஆனால் தூரம் அதிகம். முதியவர்களுக்குச் சக்கர நாற்காலி, பேட்டரி வண்டி உண்டு என்கிறார்கள் போய் வந்தவர்கள். நடக்கத் தொடங்கும் முன் வாசலில் கேளுங்கள்."], "r": ["wk", "gt"]},
+{"t": ["Phones stay outside", "கைபேசி வெளியிலேயே"], "x": ["Phones, cameras, bags and food are handed in at the entrance. Agree on a place to meet before you give up your phone.", "கைபேசி, கேமரா, பை, உணவு எல்லாவற்றையும் நுழைவாயிலில் கொடுத்துவிட வேண்டும். அதற்கு முன்பே எங்கே சந்திப்பது என்று பேசி வைத்துக்கொள்ளுங்கள்."], "r": ["dms"]},
+{"t": ["Dress as for any temple", "கோயிலுக்கு உரிய உடை"], "x": ["Shorts and sleeveless tops are turned back.", "அரைக்கால் சட்டை, கையில்லாத மேலாடைக்கு அனுமதி இல்லை."], "r": ["gt"]}
+],
+"rahas":{"pair":{"file": "photos/sripuram", "w": 800, "h": 580, "deep": [-12.2, 178.9, 1200, 870], "glow": [0.5, 0.517, 420]}, "nav": ["The star", "நட்சத்திரம்"], "t": ["Why is the path so long?", "பாதை ஏன் இவ்வளவு நீளம்?"], "x": ["From above, the path is a star of two triangles. You go in at one point, and the temple is far off in the middle.", "மேலிருந்து பார்த்தால் இரண்டு முக்கோணங்கள் சேர்ந்த நட்சத்திரம். ஒரு முனையில் நுழைகிறோம்; கோயில் நடுவே, தொலைவில்."], "b": ["Walk to the middle", "நடுவே போய்ச் சேர்"], "c": ["Back to the gate", "மீண்டும் நுழைவாயில்"], "n": ["She was in the middle all the time. The star is laid out like the Sri Chakra, the drawing in which the goddess is worshipped, and the walk is meant to quieten you before you see her.", "அவள் எப்போதும் நடுவேதான் இருந்தாள். அம்பாளை வழிபடும் ஸ்ரீசக்கரத்தின் அமைப்பு இது. அவளைப் பார்க்கும் முன் மனம் அமைதியாகட்டும் என்பதற்கே இந்த நீண்ட நடை."], "r": ["dms", "wk"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Go slowly. It is part of the visit, not the way to it.", "மெதுவாக நடங்கள். இந்த நடையும் தரிசனத்தின் ஒரு பகுதிதான்."], "r": ["dms", "osm"], "s": [{"n": ["Eighteen gates", "பதினெட்டு வாசல்கள்"], "x": ["One for each of the eighteen traits of the human mind.", "மனித மனத்தின் பதினெட்டுக் குணங்களுக்கும் ஒவ்வொரு வாசல்."], "r": ["dms"]}, {"n": ["The tall lamp", "பெரிய விளக்கு"], "x": ["Across from the shrine: 27 feet high, in ten tiers, cast in five metals, with room for a thousand wicks.", "சந்நிதிக்கு எதிரே. 27 அடி உயரம், பத்து அடுக்கு, ஐம்பொன். ஆயிரம் திரி ஏற்றலாம்."], "r": ["dms"]}, {"n": ["The hut across the road", "சாலைக்கு எதிரே ஒரு குடில்"], "x": ["Do not miss it. In a thatched hut at the Peedam is the older Narayani, a form that rose by itself. The gold came later.", "தவறவிடாதீர்கள். எதிரே நாராயணி பீடத்தில், ஓலைக் குடிலில் சுயம்பு நாராயணி. தங்கக் கோயிலுக்கு முன்பே இருந்தவள்."], "r": ["dms"]}]},
+"festlead":["Vaikunta Ekadasi is the great day here. But the temple is as beautiful on an ordinary weekday, and far emptier.", "வைகுண்ட ஏகாதசி இங்கே பெரிய நாள். ஆனால் சாதாரண வார நாளிலும் கோயில் இதே அழகுதான்; கூட்டமும் குறைவு."],
+"festr":["dms"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dms"]},
+{"k": ["24 August", "ஆகஸ்ட் 24"], "v": ["The day the temple was opened, in 2007", "2007-இல் குடமுழுக்கு நடந்த நாள்"], "r": ["wk"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The temple’s visitor page were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். கோயிலின் பயணியர் பக்கத்தை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Gold like cloth", "துணி போல் தங்கம்"], "x": ["The craftsmen beat the gold into foil, then laid nine or ten layers of it over copper plates they had already carved. Every line was made by hand.", "தங்கத்தை மெல்லிய தகடாக அடித்தார்கள். செதுக்கிய செப்புத் தகடுகளின் மேல் ஒன்பது, பத்து அடுக்காகப் போர்த்தினார்கள். ஒவ்வொரு கோடும் கைவேலை."], "r": ["wk"]},
+{"t": ["Quiet is asked for", "பேசாமல் வாருங்கள்"], "x": ["There is no loose talk inside until you are out again. For a place with so many visitors it is wonderfully still.", "உள்ளே நுழைந்தது முதல் வெளியே வரும் வரை வீண் பேச்சு இல்லை. இவ்வளவு பேர் வரும் இடத்தில் அந்த அமைதியே ஓர் அனுபவம்."], "r": ["dms"]}
+],
+"verse":{"ta": "திருக்கண்டேன் பொன்மேனி கண்டேன்", "en": "I saw the goddess of fortune. I saw the golden form.", "by": ["Peyalvar, Third Antati 1. An old song to Vishnu with Lakshmi at his heart, not sung for this temple. Translated for this guide.", "பேயாழ்வார், மூன்றாம் திருவந்தாதி 1. லட்சுமியை மார்பில் வைத்த பெருமாளைப் பாடியது; இந்தக் கோயிலுக்காகப் பாடியது அல்ல."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["On the way to Tirupati", "திருப்பதி போகும் வழியில்"], "x": ["The place was called Thirumalaikodi, the end of the holy hill, and people say she faces the lord of Tirupati. Going to him, they come to her as well.", "இந்த ஊரின் பழைய பெயர் திருமலைக்கோடி. திருப்பதிப் பெருமாளின் நேர்ப்பார்வையில் இவள் இருக்கிறாள் என்பார்கள். அவரைப் பார்க்கப் போகிறவர்கள் இவளையும் பார்க்கிறார்கள்."], "r": ["dms"], "go": []}
+],
+"checks":[
+{"c": ["“The temple is solid gold.”", "“முழுக்க முழுக்கத் தங்கத்தால் ஆன கோயில்.”"], "v": ["Gold on copper", "செம்பின் மேல் தங்கம்"], "k": "no", "x": ["What shines is foil, laid over carved copper. That covers the tower over the shrine and the hall before it.", "மின்னுவது மெல்லிய தங்கத் தகடு; அடியில் செதுக்கிய செம்பு. விமானத்தையும் அர்த்த மண்டபத்தையும் அப்படிப் போர்த்தியிருக்கிறார்கள்."], "r": ["wk"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "8.6"], ["virinchipuram", "Shiva who bent his head for a boy.", "சிறுவனுக்காகத் தலை குனிந்த சிவன்.", "12"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The stone fort, then the gold", "கல் கோட்டை; பிறகு தங்கக் கோயில்"], "km": 8.6, "mode": "driving", "x": ["The fort temple is best before the sun is high. Sripuram does not shut at noon, but its long path is kinder after four, and the gold is lit at dusk.", "வெயில் ஏறும் முன் கோட்டைக் கோயில். ஸ்ரீபுரம் நடுப்பகலிலும் திறந்திருக்கும்; ஆனால் நீண்ட நடைபாதைக்கு மாலை நான்குக்குப் பிறகு நல்லது. அந்தியில் விளக்கொளியில் தங்கம் மின்னும்."], "r": ["osm", "dms"], "s": [["vellore", 0], ["sripuram", 8.6]]}
+],
+"reach":{"rail": {"x": ["Katpadi Junction (KPD), where most trains on the Chennai–Bengaluru line stop, about 14 km by road", "காட்பாடி சந்திப்பு (KPD); சென்னை – பெங்களூரு வழி ரயில்கள் பெரும்பாலும் நிற்கும், சாலை வழி சுமார் 14 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Town buses run from Vellore to Sripuram, on the Hosur dam road.", "வேலூரிலிருந்து ஸ்ரீபுரத்துக்கு நகரப் பேருந்துகள் உண்டு."], "r": ["dms", "gt"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Vellore", "வேலூர்", 8, "Vellore, Tamil Nadu"], ["Ranipet", "ராணிப்பேட்டை", 33, "Ranipet, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 76, "Kanchipuram, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 79, "Tiruvannamalai, Tamil Nadu"], ["Tirupati", "திருப்பதி", 112, "Tirupati, Andhra Pradesh"], ["Chennai", "சென்னை", 144, "Chennai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 182, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 125 km to Tirupati airport and 131 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 125 கி.மீ., சென்னை விமான நிலையம் 131 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The golden temple of Vellore", "வேலூர் தங்கக் கோயில்"], "u": "https://www.youtube.com/watch?v=8_ioz6RPmqs"},
+{"k": "watch", "t": ["A visit to Sripuram", "ஸ்ரீபுரத்துக்கு ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=bTPbprLjDB0"}
+],
+"refs":{
+"dms": ["Sri Lakshmi Narayani Temple, Sripuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=602", "press"],
+"wk": ["Sri Lakshmi Narayani Golden Temple, Wikipedia", "https://en.wikipedia.org/wiki/Sri_Lakshmi_Narayani_Golden_Temple", "ency"],
+"gt": ["Visitor guide, Sripuram Golden Temple", "https://sripuramgoldentemple.org/sripuram-golden-temple-visitor-guide", "list"],
+"pm": ["Peyalvar, Third Antati, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.8742/79.0885", "map"]
+}
+}

@@ -1,0 +1,65 @@
+{
+"id":"vellore",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.92216, 79.1299],
+"lead":["An anthill stood among thorn trees, and rain water lay round it. Under the water was a linga. Shiva came to the chieftain Bommi in a dream and asked for a temple. Bommi broke open the anthill, found the god, and set him up where he was, in the water. So he is Jalakandeswarar, the lord in the water.", "வேலமரக் காடு. நடுவே ஒரு பாம்புப் புற்று; அதைச் சுற்றி மழைநீர். நீருக்குள் ஒரு லிங்கம். சிற்றரசர் பொம்மியின் கனவில் வந்த சிவன், கோயில் வேண்டும் என்றார். புற்றை அகற்றிய பொம்மி, தண்ணீரிலேயே சுவாமியை நிறுவினார். ஜலம் சூழ்ந்த இடத்தில் இருப்பதால் ஜலகண்டேஸ்வரர்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Jalakandeswarar", "ஜலகண்டேஸ்வரர்"], "r": ["dmj", "wk"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Akhilandeswari", "அகிலாண்டேஸ்வரி"], "r": ["dmj", "wk"]},
+{"k": ["Where", "இடம்"], "v": ["Inside Vellore Fort, with a wide moat all round", "வேலூர்க் கோட்டைக்கு உள்ளே; சுற்றிலும் அகழி"], "r": ["dmj", "wf"]},
+{"k": ["Built", "கட்டியது"], "v": ["In the 1500s, under the kings of Vijayanagara", "16-ஆம் நூற்றாண்டு, விஜயநகரப் பேரரசுக் காலம்"], "r": ["wk", "wf"]},
+{"k": ["Tree", "தலமரம்"], "v": ["Vanni", "வன்னி"], "r": ["dmj"]}
+],
+"tips":[
+{"t": ["All on the flat", "படி ஏற்றம் இல்லை"], "x": ["There is no hill here. From the bridge over the moat it is a level walk to the temple.", "மலை ஏற வேண்டியதில்லை. அகழிப் பாலத்திலிருந்து கோயில் வரை சமதளத்தில் நடக்கலாம்."], "r": ["osm"]},
+{"t": ["After five is safest", "மாலை ஐந்துக்குப் பிறகு"], "x": ["Some pages say it opens again at three, others at five. If you go after five, both are right.", "மூன்றுக்குத் திறக்கும் என்று சிலர்; ஐந்துக்கு என்று சிலர். ஐந்துக்குப் பிறகு போனால் குழப்பம் இல்லை."], "r": ["dmj", "vj"]},
+{"t": ["Carry a clay lamp", "ஓர் அகல் விளக்கு"], "x": ["People leave a small clay lamp, unlit, before the bull and make their wish.", "வேண்டுதல் நிறைவேற நந்தியின் முன் ஏற்றாத அகல் விளக்கை வைப்பது இங்கே வழக்கம்."], "r": ["dmj"]}
+],
+"rahas":{"pair":{"file": "photos/vellore", "w": 800, "h": 580, "deep": [-12.2, 222.1, 1200, 870], "glow": [0.467, 0.598, 300]}, "nav": ["The anthill", "பாம்புப் புற்று"], "t": ["What is inside the anthill?", "புற்றுக்குள் என்ன இருக்கிறது?"], "x": ["A thorn wood after rain. The chieftain has come to the place he saw in his dream.", "மழை பெய்து ஓய்ந்த வேலங்காடு. கனவில் கண்ட இடத்துக்கு வந்து நிற்கிறார் பொம்மி."], "b": ["Open it", "புற்றைத் திறந்து பார்"], "c": ["Back to the thorn wood", "மீண்டும் வேலங்காடு"], "n": ["A linga, and it was standing in water. He did not dry the place out or move the god. He built the temple round them both.", "ஒரு லிங்கம்; தண்ணீரிலேயே நின்றது. நீரை வற்ற வைக்கவில்லை; சுவாமியை நகர்த்தவும் இல்லை. இரண்டையும் சேர்த்தே கோயில் கட்டினார்."], "r": ["dmj"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Begin with the hall on your way in. Then the lamp, the well and the lizards.", "உள்ளே நுழைந்ததும் கல்யாண மண்டபம். பிறகு விளக்கு, கிணறு, பல்லிகள்."], "r": ["dmj", "osm"], "s": [{"n": ["One body, two animals", "ஓர் உடல், இரண்டு விலங்குகள்"], "x": ["In the wedding hall find the carving that is a bull from one side and an elephant from the other. Look up too: stone parrots hold the ceiling.", "கல்யாண மண்டபத்தில் ஒரு சிற்பம்: இந்தப் பக்கம் பார்த்தால் காளை, அந்தப் பக்கம் பார்த்தால் யானை. மேலேயும் பாருங்கள்; விதானத்தைக் கல் கிளிகள் தாங்குகின்றன."], "r": ["dmj"]}, {"n": ["Kasi in Vellore", "வேலூரில் ஒரு காசி"], "x": ["A well, a linga that was found in it, and Bhairava behind. You may pour the water on this linga yourself.", "ஒரு கிணறு; அதிலிருந்து கிடைத்த லிங்கம்; பின்னால் பைரவர். இந்த லிங்கத்துக்கு நீங்களே தண்ணீர் ஊற்றி அபிஷேகம் செய்யலாம்."], "r": ["dmj"]}, {"n": ["The lamp of nine flames", "நவசக்தி ஜோதி"], "x": ["Before the goddess. It is never allowed to go out.", "அம்பாள் சந்நிதிக்கு எதிரே. அணையாமல் காக்கும் விளக்கு."], "r": ["dmj"]}, {"n": ["Gold and silver lizards", "தங்கப் பல்லி, வெள்ளிப் பல்லி"], "x": ["Carved in the passage, with Rahu and Ketu swallowing the sun and the moon.", "பிராகாரத்தில் சிற்பமாக. அருகே சூரிய சந்திரரை விழுங்கும் ராகு, கேது."], "r": ["dmj"]}]},
+"festlead":["On the night of Karthigai the tower is lit, and Brahma, Vishnu and Shiva come out together in one palanquin. It is the only night of the year you can see all three side by side.", "கார்த்திகை தீபத்தன்று ராஜகோபுரத்தில் தீபம். பிரம்மா, திருமால், சிவன் மூவரும் ஒரே பல்லக்கில் வருவார்கள். மூவரையும் ஒன்றாகப் பார்க்க ஆண்டில் அந்த ஒரு நாள்தான்."],
+"festr":["dmj"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["The great festival. The 63 Nayanmars ride in eight litters, and Shiva follows on an elephant.", "பிரம்மோற்சவம். எட்டுச் சப்பரங்களில் 63 நாயன்மார்கள்; பின்னால் யானை வாகனத்தில் சிவன்."], "r": ["dmj"]},
+{"k": ["October – November", "ஐப்பசி பௌர்ணமி"], "v": ["Shiva is dressed in cooked rice, and the goddess in vegetables and fruit.", "சிவனுக்கு அன்னாபிஷேகம்; அம்பாளுக்குக் காய்கறி, பழங்களால் அலங்காரம்."], "r": ["dmj"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["The three gods in one palanquin. On the last Monday, 1,008 conches of water.", "ஒரே பல்லக்கில் மும்மூர்த்திகள். கடைசித் திங்களன்று 1008 சங்காபிஷேகம்."], "r": ["dmj"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The god who came home in a lorry", "லாரியில் திரும்பி வந்த சுவாமி"], "x": ["The fort was taken in war, and the linga was carried off to Sathuvachari to keep it safe. For generations the temple held weapons and no god. On 16 March 1981 the linga was driven back in a closed lorry and set in its place. The bells have rung since.", "போரில் கோட்டை பிடிபட்டது. பாதுகாப்புக்காக லிங்கத்தைச் சத்துவாச்சாரிக்குக் கொண்டுபோனார்கள். பல தலைமுறைகள் கோயிலில் ஆயுதங்கள்தான்; சுவாமி இல்லை. 1981 மார்ச் 16 அன்று, மூடிய லாரியில் லிங்கம் திரும்பி வந்தது. அன்று முதல் மீண்டும் பூஜை."], "r": ["wk"]},
+{"t": ["The lamp that turns", "தானாகச் சுற்றும் விளக்கு"], "x": ["Behind the bull there is a clay lamp on the altar. Put your hands on it and think of your wish. For some it turns, for others it stays still. Nobody has explained it.", "நந்திக்குப் பின்னால் பலிபீடத்தில் ஓர் அகல் விளக்கு. அதன்மேல் கை வைத்து வேண்டிக்கொண்டால் சிலருக்குச் சுற்றும்; சிலருக்குச் சுற்றாது. காரணம் யாருக்கும் தெரியவில்லை."], "r": ["dmj"]}
+],
+"verse":{"ta": "இருநிலனாய்த் தீயாகி நீரு மாகி\nஇயமான னாயெறியுங் காற்று மாகி\nஅருநிலைய திங்களாய் ஞாயி றாகி\nஆகாச மாயட்ட மூர்த்தி யாகி", "en": "He is the wide earth, and fire, and water. He is the one who worships, and the wind that blows. He is the moon and the sun. He is the sky. Eight forms, and all of them he.", "by": ["Appar, Tevaram 6.94.1. He sang of Shiva everywhere, not of this temple, which is much later. Translated for this guide.", "அப்பர் தேவாரம் 6.94.1. எங்கும் நிறைந்த சிவனைப் பாடியது; இந்தக் கோயில் பிற்காலத்தது."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Lord of fevers", "காய்ச்சலைத் தீர்ப்பவர்"], "x": ["Change one letter and he is Jurakandeswarar, the lord who drives away fever. People pray to him for the sick. Then they go to the doctor as well, and so should you.", "ஜலகண்டேஸ்வரருக்கு ஜுரகண்டேஸ்வரர் என்றும் ஒரு பெயர்; நோய் தீர்ப்பவர் என்ற நம்பிக்கை. வேண்டிக்கொள்ளுங்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["dmj"], "go": []},
+{"g": "history", "k": "rec", "t": ["A fort of prisoners", "சிறையான கோட்டை"], "x": ["The family of Tipu Sultan was kept here, and so was the last king of Kandy in Sri Lanka. In July 1806, long before the great revolt of 1857, Indian soldiers rose against the Company inside these walls. A church and a mosque stand in the fort too.", "திப்பு சுல்தானின் குடும்பம் இங்கேதான் சிறையிருந்தது; இலங்கையின் கடைசி மன்னரும் கூட. 1857-க்கு அரை நூற்றாண்டு முன்பே, 1806 ஜூலையில், இந்தக் கோட்டைக்குள் சிப்பாய்கள் கிளர்ந்தெழுந்தார்கள். கோட்டைக்குள் ஒரு தேவாலயமும் ஒரு மசூதியும் உண்டு."], "r": ["wf"], "go": []}
+],
+"checks":[
+{"c": ["“There was no worship here for 400 years.”", "“400 ஆண்டுகள் இங்கே பூஜை இல்லை.”"], "v": ["Long, but not measured", "நீண்ட காலம்; கணக்கு உறுதியில்லை"], "k": "mid", "x": ["The number is repeated everywhere, but the temple itself is not much older than that, and worship did not stop on its first day. What is certain is the day it began again, in 1981.", "எல்லோரும் சொல்லும் எண் இது. ஆனால் கோயில் கட்டியே சுமார் 450 ஆண்டுகள்தான்; முதல் நாளிலேயே பூஜை நின்றுவிடவில்லை. மீண்டும் தொடங்கிய 1981 மட்டும் உறுதி."], "r": ["wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["ekambareswarar", "There he is earth. Here he sits in water.", "அங்கே நிலமாக; இங்கே நீருக்குள்.", "68"]], "r": ["dmj"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sripuram", "The golden temple.", "தங்கக் கோயில்.", "8.6"], ["virinchipuram", "Shiva who bent his head for a boy.", "சிறுவனுக்காகத் தலை குனிந்த சிவன்.", "13"], ["thiruvalam", "A bull that faces the gate.", "வாசலைப் பார்க்கும் நந்தி.", "19"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The stone fort, then the gold", "கல் கோட்டை; பிறகு தங்கக் கோயில்"], "km": 8.6, "mode": "driving", "x": ["The fort temple is best before the sun is high. Sripuram does not shut at noon, but its long path is kinder after four, and the gold is lit at dusk.", "வெயில் ஏறும் முன் கோட்டைக் கோயில். ஸ்ரீபுரம் நடுப்பகலிலும் திறந்திருக்கும்; ஆனால் நீண்ட நடைபாதைக்கு மாலை நான்குக்குப் பிறகு நல்லது. அந்தியில் விளக்கொளியில் தங்கம் மின்னும்."], "r": ["osm", "dms"], "s": [["vellore", 0], ["sripuram", 8.6]]},
+{"n": ["He who bent, and he who lives in water", "குனிந்த சிவன்; நீரில் நின்ற சிவன்"], "km": 13.4, "mode": "driving", "x": ["Virinchipuram shuts at eleven, so go there first. The fort temple stays open until one.", "விரிஞ்சிபுரம் பதினொன்றுக்குச் சாத்தும்; அதனால் முதலில் அங்கே. கோட்டைக் கோயில் ஒரு மணி வரை திறந்திருக்கும்."], "r": ["osm", "dmv", "dmj"], "s": [["virinchipuram", 0], ["vellore", 13.4]]}
+],
+"reach":{"rail": {"x": ["Katpadi Junction (KPD), where most trains on the Chennai–Bengaluru line stop, about 7 km by road", "காட்பாடி சந்திப்பு (KPD); சென்னை – பெங்களூரு வழி ரயில்கள் பெரும்பாலும் நிற்கும், சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The old bus stand is about a kilometre from the temple. The fort gate is on the main road through the town.", "பழைய பேருந்து நிலையத்திலிருந்து சுமார் ஒரு கி.மீ. கோட்டை வாசல் ஊரின் முக்கியச் சாலையிலேயே இருக்கிறது."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Ranipet", "ராணிப்பேட்டை", 26, "Ranipet, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 69, "Kanchipuram, Tamil Nadu"], ["Tiruttani", "திருத்தணி", 71, "Tiruttani, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 83, "Tiruvannamalai, Tamil Nadu"], ["Tirupati", "திருப்பதி", 104, "Tirupati, Andhra Pradesh"], ["Chennai", "சென்னை", 136, "Chennai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 186, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 117 km to Tirupati airport and 124 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 117 கி.மீ., சென்னை விமான நிலையம் 124 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple in the fort, in Tamil", "கோட்டைக்குள் ஒரு கோயில்"], "u": "https://www.youtube.com/watch?v=FvtpxDMEetg"},
+{"k": "watch", "t": ["A look round the temple", "கோயிலைச் சுற்றி ஒரு பார்வை"], "u": "https://www.youtube.com/watch?v=_G0p-ekHEhg"}
+],
+"refs":{
+"dmj": ["Jalakandeswarar Temple, Vellore, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=284", "press"],
+"wk": ["Jalakandeswarar Temple, Vellore, Wikipedia", "https://en.wikipedia.org/wiki/Jalakandeswarar_Temple,_Vellore", "ency"],
+"wf": ["Vellore Fort, Wikipedia", "https://en.wikipedia.org/wiki/Vellore_Fort", "ency"],
+"vj": ["Jalakandeshwarar Temple, Vellore District", "https://vellore.nic.in/tourist-place/jalakandeshwarar-temple/", "gov"],
+"pm": ["Appar, sixth Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0196.html", "book"],
+"dms": ["Sri Lakshmi Narayani Temple, Sripuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=602", "press"],
+"dmv": ["Margabandeeswarar Temple, Virinchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=828", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.9223/79.1293", "map"]
+}
+}

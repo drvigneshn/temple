@@ -1,0 +1,64 @@
+{
+"id":"sholinghur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[13.0893, 79.42215],
+"lead":["Everywhere else Narasimha is anger. Here he has sat down, crossed his legs, tied a band round his knees and closed his eyes. Seven sages had asked to see him as he appeared to Prahlada, and for them he grew calm. Stay with him for one kadigai, the 24 minutes of the old clock, and it is enough for a lifetime, they say.", "மற்ற இடங்களில் நரசிம்மர் என்றால் கோபம். இங்கே கால்களை மடித்து, யோகப் பட்டை கட்டி, கண்களை மூடி உட்கார்ந்திருக்கிறார். பிரகலாதனுக்குக் காட்சி தந்ததுபோல் எங்களுக்கும் தர வேண்டும் என்று ஏழு முனிவர்கள் வேண்டினார்கள்; அவர்களுக்காகச் சாந்தமானார். ஒரு கடிகை, அதாவது 24 நிமிடம், இங்கே இருந்தால் முக்தி என்பார்கள்."],
+"facts":[
+{"k": ["God", "பெருமாள்"], "v": ["Yoga Narasimha. Thirumangai Alvar called him Akkarakkani, a fruit sweet as sugar.", "யோக நரசிம்மர். ‘அக்காரக்கனி’ என்றார் திருமங்கையாழ்வார்."], "r": ["dmn", "pm"]},
+{"k": ["Goddess", "தாயார்"], "v": ["Amirthavalli", "அமிர்தவல்லித் தாயார்"], "r": ["dmn"]},
+{"k": ["Big hill", "பெரிய மலை"], "v": ["About 1,305 steps, or the rope car", "சுமார் 1,305 படிகள்; அல்லது ரோப் கார்"], "r": ["dmn", "vk"]},
+{"k": ["Small hill", "சிறிய மலை"], "v": ["Hanuman: 406 steps, and no rope car", "ஆஞ்சநேயர்: 406 படிகள்; ரோப் கார் இல்லை"], "r": ["dmn", "vk"]},
+{"k": ["Counted among", "எண்ணிக்கை"], "v": ["The 108 Divya Desams, by its old name Thirukkadigai", "108 திவ்ய தேசங்களில் ஒன்று; பழைய பெயர் திருக்கடிகை"], "r": ["dmn"]}
+],
+"tips":[
+{"t": ["Ring before you go", "போகும் முன் ஒரு போன்"], "x": ["The rope car stops for repairs, often for two or three days and once in 2026 for 22. If climbing is hard for you, ring the temple first.", "பராமரிப்புக்காக ரோப் கார் அடிக்கடி இரண்டு, மூன்று நாள் நிற்கும்; 2026-இல் ஒரு முறை 22 நாள் நின்றது. படி ஏற முடியாதவர்கள் முதலில் கோயிலுக்குப் போன் செய்யுங்கள்."], "r": ["dt", "d22"]},
+{"t": ["The rope car", "ரோப் கார்"], "x": ["It was opened in March 2024. The fare reported in the papers was Rs 50 each way. It is quietest on weekday mornings. On the Fridays and Sundays of Karthigai, seats are booked online only.", "2024 மார்ச்சில் தொடங்கியது. ஒரு வழிக்கு ரூ. 50 என்பது செய்தித்தாள்கள் சொன்ன கட்டணம். வார நாள் காலையில் கூட்டம் குறைவு. கார்த்திகை வெள்ளி, ஞாயிறுகளில் இணையத்தில் மட்டுமே முன்பதிவு."], "r": ["vk", "dt"]},
+{"t": ["The hill shuts early", "மலைக்கோயில் சீக்கிரம் சாத்தும்"], "x": ["Half past five. Start climbing by three at the latest, or go at eight in the morning, before the stone is hot.", "மாலை ஐந்தரைக்குச் சாத்தும். படியேறுபவர்கள் மூன்றுக்குள் தொடங்குங்கள்; காலை எட்டுக்கே போனால் வெயில் குறைவு."], "r": ["dmn"]},
+{"t": ["Not everyone should climb", "எல்லோரும் ஏற வேண்டாம்"], "x": ["With heart trouble, bad knees or breathlessness, do not take the steps. The festival image of the god is in the town temple, on level ground.", "இதய நோய், மூட்டுவலி, மூச்சுத்திணறல் உள்ளவர்கள் படியேற வேண்டாம். உற்சவர் ஊருக்குள் இருக்கும் கோயிலிலேயே, சமதளத்தில் இருக்கிறார்."], "r": ["dmn"]}
+],
+"rahas":{"pair":{"file": "photos/sholinghur", "w": 800, "h": 580, "deep": [-18.0, 287.0, 1200, 870], "glow": [0.392, 0.448, 330]}, "nav": ["The eyes", "திறக்கும் கண்கள்"], "t": ["His eyes are closed", "கண்களை மூடியிருக்கிறார்"], "x": ["For eleven months of the year he sits so, in yoga. On the lower hill Hanuman sits the same way, looking at his feet.", "ஆண்டில் பதினொரு மாதம் யோகத்தில் இப்படியே. எதிர்ச் சிறிய மலையில் அனுமனும் அதே யோகத்தில், அவர் திருவடியைப் பார்த்தபடி."], "b": ["Karthigai comes", "கார்த்திகை வந்தது"], "c": ["The other eleven months", "மற்ற பதினொரு மாதம்"], "n": ["In Karthigai he opens his eyes, they say, and that is when the crowds come. Hanuman was given Vishnu’s own discus and conch to help a king against a demon, and then told to stay. He has four arms here.", "கார்த்திகையில் கண் திறந்து பார்க்கிறார் என்பது நம்பிக்கை; அதனால்தான் அப்போது அவ்வளவு கூட்டம். ஓர் அரசரை அசுரனிடமிருந்து காக்க அனுமனுக்குத் தன் சங்கையும் சக்கரத்தையும் கொடுத்தார் பெருமாள்; இங்கேயே இரு என்றார். இங்கே அனுமனுக்கு நான்கு கைகள்."], "r": ["mm", "dmn"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["The custom is Narasimha first, then Hanuman.", "முதலில் நரசிம்மர், பிறகு ஆஞ்சநேயர் என்பதே வழக்கம்."], "r": ["dmn", "osm"], "s": [{"n": ["The big hill", "பெரிய மலை"], "x": ["One single rock. He faces east and wears a garland of salagrama stones.", "ஒரே பாறையால் ஆன மலை. கிழக்கு நோக்கி, சாளக்கிராம மாலையோடு இருக்கிறார்."], "r": ["dmn"]}, {"n": ["The small hill", "சிறிய மலை"], "x": ["Hanuman holds a conch, a discus and prayer beads. There is a spring by the temple.", "அனுமன் கைகளில் சங்கு, சக்கரம், ஜபமாலை. கோயிலருகே ஒரு சுனை."], "r": ["dmn"]}, {"n": ["Little towers of stones", "சின்னச் சின்னக் கல் அடுக்குகள்"], "x": ["Along the path. Each was built by someone who hopes for a house.", "படி ஓரங்களில். சொந்த வீடு வேண்டும் என்று யாரோ அடுக்கியவை."], "r": ["dmn"]}, {"n": ["The town temple", "ஊர்க் கோயில்"], "x": ["Three or four kilometres from the hill. The great festivals are held here.", "மலையிலிருந்து மூன்று, நான்கு கி.மீ. பெரிய விழாக்கள் நடப்பது இங்கேதான்."], "r": ["dmn", "osm"]}]},
+"festlead":["Every Friday and Sunday of Karthigai the hill is full before dawn, for this is the month he looks back at you.", "கார்த்திகையின் ஒவ்வொரு வெள்ளியும் ஞாயிறும் விடியும் முன்பே மலை நிறைந்துவிடும். அவர் நம்மைப் பார்க்கும் மாதம் அல்லவா!"],
+"festr":["dmn", "mm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Ten days of festival in the town temple", "ஊர்க் கோயிலில் பத்து நாள் பிரம்மோற்சவம்"], "r": ["dmn"]},
+{"k": ["May", "வைகாசி"], "v": ["Narasimha Jayanti", "நரசிம்மர் ஜெயந்தி"], "r": ["dmn"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["The Fridays and Sundays", "வெள்ளி, ஞாயிறுகள்"], "r": ["dmn", "mm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The umbrella at Kanchi", "காஞ்சியில் ஒரு குடை"], "x": ["Doddacharya of this town went to Kanchipuram every year to see Vishnu ride out on Garuda. One year he was ill. He sat by the tank here and cried, and the god came to him on Garuda, all that way. To this day the god of Kanchi is hidden for a moment during that ride. He has gone to Sholinghur, people say.", "இந்த ஊர்த் தொட்டாச்சாரியார் ஆண்டுதோறும் காஞ்சி கருட சேவைக்குப் போவார். ஓர் ஆண்டு உடம்பு முடியவில்லை. இங்கே குளக்கரையில் உட்கார்ந்து அழுதார்; கருடன் மேல் பெருமாளே வந்துவிட்டார். இன்றும் காஞ்சி கருட சேவையில் ஒரு கணம் குடை மறைக்கும். அந்தக் கணம் அவர் சோளிங்கரில் இருக்கிறார் என்பார்கள்."], "r": ["dmn", "wk"]}
+],
+"verse":{"ta": "மிக்கானை மறையாய் விரிந்த விளக்கை என்னுள்\nபுக்கானைப் புகழ்சேர் பொலிகின்ற பொன்மலையை\nதக்கானைக் கடிகைத் தடங்குன்றின் மிசையிருந்த\nஅக்காரக் கனியை அடைந்துய்ந்து போனேனே.", "en": "He is greater than all, the light that spread out as the Veda, and he came into me. A shining hill of gold. On the wide hill of Kadigai he sits, my fruit of sugar. I reached him, and I am saved.", "by": ["Thirumangai Alvar, Periya Tirumozhi 8.9.4. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 8.9.4."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The deer that became a flame", "சுடராக மாறிய மான்"], "x": ["A king called Indradyumna chased a deer up here. He drew his bow, and there was no deer, only a flame. He never hunted again. When the demon Kumbhodara came for his people, it was Hanuman who was sent to help him.", "இந்திரத்துய்மன் என்ற அரசர் ஒரு மானைத் துரத்தி இங்கே வந்தார். அம்பை எடுத்தார்; மானைக் காணோம், ஒரு சுடர் மட்டும். அன்றோடு வேட்டையை விட்டார். பிறகு கும்போதரன் என்ற அரக்கன் மக்களைத் தாக்கியபோது, உதவிக்கு வந்தவர் அனுமன்."], "r": ["dmn"], "go": []}
+],
+"checks":[
+{"c": ["“The temple is of the 3rd century.”", "“3-ஆம் நூற்றாண்டுக் கோயில்.”"], "v": ["No proof that early", "அவ்வளவு பழமைக்குச் சான்று இல்லை"], "k": "open", "x": ["That is what is told. What we can be sure of is the song: Thirumangai Alvar sang of the god on this hill more than 1,100 years ago.", "அப்படிச் சொல்வது வழக்கம். உறுதியாகத் தெரிவது பாட்டு: 1,100 ஆண்டுகளுக்கும் முன்பே இந்த மலைப் பெருமாளைப் பாடியிருக்கிறார் திருமங்கையாழ்வார்."], "r": ["dmn", "pm"]}
+],
+"links":[
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["varadharaja", "Where the umbrella hides him for a moment.", "கருட சேவையில் ஒரு கணம் குடை மறைக்கும் கோயில்.", "53"], ["namakkal", "There too Hanuman stands looking at Narasimha.", "அங்கும் நரசிம்மரைப் பார்த்தபடி ஆஞ்சநேயர்.", "287"]], "r": ["dmn"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vallimalai", "Valli’s hill.", "வள்ளி பிறந்த மலை.", "24"], ["tiruttani", "The hill where Murugan married Valli.", "முருகன் வள்ளியை மணந்த மலை.", "29"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two hills, no climbing", "ஏறாமலே இரண்டு மலைகள்"], "km": 28.8, "mode": "driving", "x": ["On a day the rope car runs, it takes you up to Narasimha. At Tiruttani a motor road goes to the top. Go to Sholinghur first; the hill shuts at half past five.", "ரோப் கார் ஓடும் நாளில் நரசிம்மரிடம் அதுவே கொண்டுபோய் விடும். திருத்தணியில் உச்சி வரை வண்டிச் சாலை. சோளிங்கர் மலை மாலை ஐந்தரைக்குச் சாத்தும்; முதலில் அங்கே."], "r": ["osm", "dmn", "vk"], "s": [["sholinghur", 0], ["tiruttani", 28.8]]}
+],
+"reach":{"rail": {"x": ["Arakkonam Junction (AJJ), with many trains from Chennai, about 29 km by road", "அரக்கோணம் சந்திப்பு (AJJ); சென்னையிலிருந்து நிறைய ரயில்கள், சாலை வழி சுமார் 29 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses come from Tiruttani, Arakkonam, Vellore and Chittoor. From the bus stand in town it is about 3 km to the hill; take an auto.", "திருத்தணி, அரக்கோணம், வேலூர், சித்தூரிலிருந்து பேருந்துகள் உண்டு. ஊர்ப் பேருந்து நிலையத்திலிருந்து மலை சுமார் 3 கி.மீ.; ஆட்டோவில் போகலாம்."], "r": ["dmn", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Ranipet", "ராணிப்பேட்டை", 26, "Ranipet, Tamil Nadu"], ["Tiruttani", "திருத்தணி", 27, "Tiruttani, Tamil Nadu"], ["Vellore", "வேலூர்", 48, "Vellore, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 50, "Kanchipuram, Tamil Nadu"], ["Tirupati", "திருப்பதி", 75, "Tirupati, Andhra Pradesh"], ["Chennai", "சென்னை", 104, "Chennai, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 115, "Tiruvannamalai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 224, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 77 km to Tirupati airport and 96 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 77 கி.மீ., சென்னை விமான நிலையம் 96 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Up the hill of Narasimha", "சோளிங்கர் நரசிம்மர் மலைக்கு"], "u": "https://www.youtube.com/watch?v=ijjNJ7UI1VA"},
+{"k": "watch", "t": ["How to book the rope car", "ரோப் கார் முன்பதிவு செய்வது எப்படி"], "u": "https://www.youtube.com/watch?v=fT2HCdI1cto"}
+],
+"refs":{
+"dmn": ["Yoga Narasimha Temple, Sholinghur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=542", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"wk": ["Sholinghur, Wikipedia", "https://en.wikipedia.org/wiki/Sholinghur", "ency"],
+"vk": ["The Karthigai festival at Sholinghur and the rope car, Vikatan (in Tamil)", "https://www.vikatan.com/spiritual/karthigai-festival-at-sholinghur-yoga-narasimhar-temple-online-booking-available-for-ropeway-travel", "news"],
+"dt": ["Rope car at Sholinghur stopped for two days, Daily Thanthi (in Tamil)", "https://www.dailythanthi.com/news/tamilnadu/ranipet-ropeway-service-at-the-yoga-narasimhar-temple-on-periyamalai-in-sholinghur-will-be-suspended-for-two-days", "news"],
+"d22": ["Rope car at Sholinghur stopped for 22 days, Daily Thanthi (in Tamil)", "https://www.dailythanthi.com/news/tamilnadu/ranipet-cholingar-rope-car-service-suspended-for-22-days", "news"],
+"mm": ["Narasimha opens his eyes in Karthigai, Maalaimalar (in Tamil)", "https://www.maalaimalar.com/spirituality/temples/cholinga-narasimha-opens-his-eyes-in-karthigai-798503", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/13.0887/79.4182", "map"]
+}
+}

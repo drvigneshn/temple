@@ -1,0 +1,61 @@
+{
+"id":"thiruvalam",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.9833, 79.2667],
+"lead":["In every Shiva temple the bull lies looking at his master. Not here. This bull has turned his back and watches the gate. A giant used to waylay the priest who carried the water, and somebody has to keep an eye on the road.", "எல்லாச் சிவன் கோயிலிலும் நந்தி சுவாமியைப் பார்த்தபடி இருப்பார். இங்கே இல்லை. முதுகைக் காட்டிக்கொண்டு வாசலைப் பார்க்கிறார். தண்ணீர் கொண்டுவரும் அர்ச்சகரை ஓர் அசுரன் வழிமறித்தான்; அதனால் யாராவது காவல் இருக்க வேண்டுமே!"],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Vilvanatheswarar, lord of the vilva", "வில்வநாதேஸ்வரர்"], "r": ["dmt", "wk"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Vallambigai", "வல்லாம்பிகை"], "r": ["dmt", "pm"]},
+{"k": ["Tree", "தலமரம்"], "v": ["Vilva. Its leaves are the prasadam.", "வில்வம்; அதன் இலையே பிரசாதம்"], "r": ["dmt"]},
+{"k": ["River", "ஆறு"], "v": ["Neeva, now called Ponnai", "நீவா; இன்று பொன்னை ஆறு"], "r": ["dmt", "osm"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Sambandar, and later Arunagirinathar", "சம்பந்தர்; பிற்காலத்தில் அருணகிரிநாதர்"], "r": ["pm", "dmt"]}
+],
+"tips":[
+{"t": ["Flat and roomy", "சமதளம், விசாலம்"], "x": ["A big temple with wide passages on level ground. No hill to climb.", "அகலமான பிராகாரங்கள் கொண்ட பெரிய கோயில். ஏற்றம் இல்லை."], "r": ["dmt", "osm"]},
+{"t": ["Shut from noon to four", "12 முதல் 4 வரை சாத்தும்"], "x": ["Come by eleven, or after four.", "பதினொன்றுக்குள் வாருங்கள்; இல்லாவிட்டால் நான்குக்குப் பிறகு."], "r": ["dmt", "vv"]},
+{"t": ["There is a railway station", "ரயில் நிலையமும் உண்டு"], "x": ["Few trains stop. Katpadi is the better station, and the road from there is short.", "நிற்கும் ரயில்கள் குறைவு. காட்பாடியில் இறங்கிச் சாலை வழி வருவதே எளிது."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvalam", "w": 800, "h": 580, "deep": [-9.8, 241.6, 1200, 870], "glow": [0.817, 0.54, 240]}, "nav": ["The bull who turned", "திரும்பிய நந்தி"], "t": ["The priest cannot pass", "அர்ச்சகரால் போக முடியவில்லை"], "x": ["Every day he fetched water for Shiva from the Kanjan hill. Every day the giant Kanjan stood in his way.", "சுவாமிக்குக் காஞ்சன மலையிலிருந்து நாள்தோறும் தண்ணீர் எடுத்து வருவார். நாள்தோறும் வழிமறிப்பான் அசுரன் கஞ்சன்."], "b": ["Shiva calls the bull", "நந்தியை அழைத்தார் சிவன்"], "c": ["Back to the giant", "மீண்டும் அசுரன்"], "n": ["The bull tore the giant into eight. But the giant had a boon and could not die. So the bull never turned round again. He is still on guard.", "அசுரனை எட்டுத் துண்டாக்கினார் நந்தி. ஆனால் சாகாத வரம் பெற்றவன் அவன். அதனால் நந்தி மறுபடி திரும்பவே இல்லை; இன்றும் காவல்."], "r": ["dmt"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["From the gate, look straight at the bull’s face.", "வாசலில் நின்றாலே நந்தியின் முகம் தெரியும்."], "r": ["dmt", "osm"], "s": [{"n": ["Between bull and god", "நந்திக்கும் சுவாமிக்கும் நடுவே"], "x": ["The resting place of the sage Sanaka, a pupil of Dakshinamurthy. People sit here a while in silence.", "தட்சிணாமூர்த்தியின் சீடரான சனகர் சமாதி. இங்கே கொஞ்ச நேரம் அமைதியாக உட்காருங்கள்."], "r": ["dmt"]}, {"n": ["Ganesha with the mango", "கனி வாங்கிய பிள்ளையார்"], "x": ["He sits on his mouse, facing north, with the mango in his trunk.", "மூஞ்சூறின் மேல், வடக்கு நோக்கி; துதிக்கையில் மாங்கனி."], "r": ["dmt"]}, {"n": ["A linga in a tub", "தொட்டிக்குள் ஒரு லிங்கம்"], "x": ["To the right of the shrine, down in the water. He is Pataleswarar, and he is prayed to for rain.", "சந்நிதிக்கு வலப்புறம், தண்ணீருக்குள் பாதாளேஸ்வரர். மழைக்காக வேண்டுவது இவரிடம்."], "r": ["dmt"]}, {"n": ["The jackfruit tree", "பலா மரம்"], "x": ["Sivananda, a saint who kept silence, sat in prayer under it.", "மௌனமாக வாழ்ந்த சிவானந்த சுவாமிகள் தவம் செய்த இடம்."], "r": ["dmt"]}]},
+"festlead":["The third day of Pongal belongs to the giant. Shiva is carried out to the eight places where his pieces fell, and there he forgives him.", "பொங்கல் மூன்றாம் நாள் அசுரனுக்கு உரியது. அவன் உடல் விழுந்த எட்டு இடங்களுக்கும் சுவாமி எழுந்தருளி அவனுக்கு முக்தி தருகிறார்."],
+"festr":["dmt"],
+"year":[
+{"k": ["January", "தை"], "v": ["Shiva visits the eight places of Kanjan", "கஞ்சனுக்கு முக்தி தரும் விழா"], "r": ["dmt"]},
+{"k": ["Every full moon", "பௌர்ணமிதோறும்"], "v": ["Special worship of the lingas on Kanjan hill", "காஞ்சன மலை லிங்கங்களுக்குச் சிறப்புப் பூஜை"], "r": ["dmt"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The District’s page and the inscriptions were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். மாவட்ட அரசுப் பக்கத்தையும் கல்வெட்டு நூலையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Why the name", "பெயர் வந்த கதை"], "x": ["Valam is to walk round with your right hand to the centre. Shiva offered a mango to whichever son went round the world first. Murugan flew off on his peacock. Ganesha walked round his parents and said, you are my world. People say it was here, so the place is Thiruvalam.", "வலம் என்றால் சுற்றி வருவது. உலகை முதலில் சுற்றும் பிள்ளைக்கு மாங்கனி என்றார் சிவன். மயிலேறிப் பறந்தார் முருகன். ‘அம்மையப்பன்தான் உலகம்’ என்று பெற்றோரை வலம் வந்தார் பிள்ளையார். அது இங்கேதான் என்பதால் திருவலம்."], "r": ["dmt"]},
+{"t": ["One of the first to name the singers", "பாடகர்களைச் சொல்லும் பழைய கல்வெட்டு"], "x": ["The walls are full of writing, from the 700s on. One on the north wall is among the earliest anywhere to speak of people paid to sing the Tevaram in a temple.", "8-ஆம் நூற்றாண்டு முதல் கல்வெட்டுகள். வடக்குச் சுவரில் உள்ள ஒன்று, கோயிலில் தேவாரம் பாடுபவர்களைக் குறிப்பிடும் மிகப் பழைய கல்வெட்டுகளில் ஒன்று."], "r": ["wk", "si3"]}
+],
+"verse":{"ta": "சார்ந்தவர்க் கின்பங்கள் தழைக்கும்வண்ணம்\nநேர்ந்தவன் நேரிழை யோடுங்கூடித்\nதேர்ந்தவர் தேடுவார் தேடச்செய்தே\nசேர்ந்தவன் உறைவிடந் திருவல்லமே.", "en": "He joined himself to his lady, so that joy might grow for all who come to him. He lets the seekers seek, and is with them all the while. Where he lives is Thiruvallam.", "by": ["Sambandar, Tevaram 1.113.5, 7th century. Translated for this guide.", "சம்பந்தர் தேவாரம் 1.113.5, 7-ஆம் நூற்றாண்டு."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Oh river, come", "நீ வா"], "x": ["The hill road was dangerous even with the giant gone. So Shiva said to the river, nee va, you come here. It came, and it has been the Neeva ever since.", "அசுரன் போன பிறகும் மலைவழி கடினம்தான். ‘நீ வா’ என்று ஆற்றையே அழைத்தார் சிவன். அது வந்தது. அன்று முதல் அதற்கு நீவா நதி என்றே பெயர்."], "r": ["vv"], "go": []}
+],
+"checks":[
+{"c": ["“The tower has seven tiers.”", "“ராஜகோபுரம் ஏழு நிலை.”"], "v": ["Seven or five", "ஏழா, ஐந்தா?"], "k": "diff", "x": ["Dinamalar says seven, Wikipedia says five. Count them as you go in.", "தினமலர் ஏழு என்கிறது; விக்கிப்பீடியா ஐந்து என்கிறது. உள்ளே போகும்போது நீங்களே எண்ணிப் பாருங்கள்."], "r": ["dmt", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vallimalai", "His brother’s hill, and his brother’s bride.", "தம்பி முருகன் வள்ளியை மணந்த மலை.", "12"]], "r": ["dmm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "19"], ["sholinghur", "The lion who sits in yoga.", "யோக நரசிம்மர்.", "30"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two sons of one father", "ஒரே தந்தையின் இரண்டு பிள்ளைகள்"], "km": 12.5, "mode": "driving", "x": ["Ganesha holds the mango he won at Thiruvalam. At Vallimalai his brother holds the bride he won. Do the hill in the cool of the late afternoon.", "திருவலத்தில் பிள்ளையார், வென்ற மாங்கனியோடு. வள்ளிமலையில் தம்பி முருகன், வென்ற வள்ளியோடு. மாலைக் குளிர்ச்சியில் மலை ஏறுங்கள்."], "r": ["osm", "dmt", "dmm"], "s": [["thiruvalam", 0], ["vallimalai", 12.5]]}
+],
+"reach":{"rail": {"x": ["Katpadi Junction (KPD), where most trains on the Chennai–Bengaluru line stop, about 15 km by road", "காட்பாடி சந்திப்பு (KPD); சென்னை – பெங்களூரு வழி ரயில்கள் பெரும்பாலும் நிற்கும், சாலை வழி சுமார் 15 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On the road from Vellore to Ranipet; buses are frequent.", "வேலூர் – ராணிப்பேட்டை சாலையில் இருக்கிறது; பேருந்துகள் அடிக்கடி உண்டு."], "r": ["dmt"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Ranipet", "ராணிப்பேட்டை", 10, "Ranipet, Tamil Nadu"], ["Vellore", "வேலூர்", 18, "Vellore, Tamil Nadu"], ["Tiruttani", "திருத்தணி", 52, "Tiruttani, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 54, "Kanchipuram, Tamil Nadu"], ["Tirupati", "திருப்பதி", 96, "Tirupati, Andhra Pradesh"], ["Tiruvannamalai", "திருவண்ணாமலை", 100, "Tiruvannamalai, Tamil Nadu"], ["Chennai", "சென்னை", 121, "Chennai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 200, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 102 km to Tirupati airport and 108 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 102 கி.மீ., சென்னை விமான நிலையம் 108 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple and its bull, in Tamil", "திருவலம் கோயில் சிறப்புகள்"], "u": "https://www.youtube.com/watch?v=_wn_YamocGE"},
+{"k": "watch", "t": ["A visit to Thiruvalam", "திருவலத்துக்கு ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=3OE9_WZlF9Y"}
+],
+"refs":{
+"dmt": ["Vilvanatheswarar Temple, Thiruvalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=119", "press"],
+"wk": ["Vilwanatheswarar temple, Wikipedia", "https://en.wikipedia.org/wiki/Vilwanatheswarar_temple", "ency"],
+"pm": ["Sambandar, first Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0151.html", "book"],
+"vv": ["Vilvatheeswarar Temple, Thiruvalam, Vellore District", "https://vellore.nic.in/tourist-place/vilvatheeswarar-temple-thiruvalam/", "gov"],
+"si3": ["South Indian Inscriptions, vol. 3: Tiruvallam", "https://whatisindia.com/inscriptions/south_indian_inscriptions/volume_3/tiruvallam.html", "book"],
+"dmm": ["Subramanyaswami Temple, Vallimalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=178", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.9842/79.2667", "map"]
+}
+}

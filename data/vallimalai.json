@@ -1,0 +1,60 @@
+{
+"id":"vallimalai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[13.07335, 79.2644],
+"lead":["She was found as a baby among valli creepers, and the hunters’ chief brought her up. She sat on a platform in the millet field and drove off the birds with a sling. Murugan, a god with an army, came here and tried every trick he knew to make her look at him.", "வள்ளிக்கொடிகளுக்கு நடுவே கிடைத்த குழந்தை; வேடர் தலைவர் வளர்த்தார். தினைப்புனத்தில் பரண் மேல் உட்கார்ந்து, கவண்கல்லால் கிளி விரட்டினாள். தேவர் படைக்கே தலைவரான முருகன், அவள் தன்னைப் பார்க்க வேண்டும் என்று இங்கே வந்து செய்யாத வேலை இல்லை."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Subramanya, with Valli and Deivanai, in a cave in the rock", "சுப்பிரமணியர்; வள்ளி, தெய்வானையோடு, பாறைக் குகைக்குள்"], "r": ["dmm"]},
+{"k": ["Steps", "படிகள்"], "v": ["444 to the cave temple", "குகைக் கோயிலுக்கு 444"], "r": ["vv"]},
+{"k": ["Tree", "தலமரம்"], "v": ["Vengai, the kino tree", "வேங்கை"], "r": ["dmm"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Saravana Poigai, at the foot", "சரவணப் பொய்கை, அடிவாரத்தில்"], "r": ["dmm"]},
+{"k": ["Offering", "நைவேத்தியம்"], "v": ["Honey and millet flour, hunters’ food", "தேனும் தினைமாவும்; வேடர்களின் உணவு"], "r": ["dmm"]}
+],
+"tips":[
+{"t": ["If you cannot climb", "ஏற முடியாவிட்டால்"], "x": ["Murugan with six faces has a temple at the foot of the hill, by the tank, and Valli has a shrine there too. We found no road or rope car to the top.", "மலையடிவாரத்திலேயே, குளத்தருகே, ஆறுமுகர் கோயில் உண்டு; குமரி வள்ளிக்கும் ஒரு சந்நிதி. மேலே போக வண்டிச் சாலையோ ரோப் காரோ இருப்பதாகத் தெரியவில்லை."], "r": ["dmm", "vv"]},
+{"t": ["Shut from half past twelve to two", "12:30 முதல் 2 வரை சாத்தும்"], "x": ["And closed for the night at six or half past. Climb early in the morning.", "இரவில் நடை இல்லை; மாலை ஆறு, ஆறரைக்கே சாத்திவிடும். காலையிலேயே ஏறுங்கள்."], "r": ["dmm"]},
+{"t": ["The forest places", "காட்டுக்குள் இருப்பவை"], "x": ["The spring where she bathed and the rock where she sat are deep in the scrub. Do not go alone. Go with people of the village.", "அவள் நீராடிய சுனையும், கிளி விரட்டிய இடமும் காட்டுக்குள். தனியாகப் போக வேண்டாம்; ஊர்க்காரர்களோடு போங்கள்."], "r": ["dmm"]}
+],
+"rahas":{"pair":{"file": "photos/vallimalai", "w": 800, "h": 580, "deep": [-13.3, 220.9, 1200, 870]}, "nav": ["The new tree", "புதிய மரம்"], "t": ["Her father is coming", "அப்பா வருகிறார்"], "x": ["Murugan and Valli are talking in the millet field. Behind the stalks somebody is walking this way with a bow.", "தினைப்புனத்தில் முருகனும் வள்ளியும் பேசிக்கொண்டிருக்கிறார்கள். யாரோ வில்லோடு இந்தப் பக்கம் நடந்து வருகிறார்."], "b": ["Hide!", "ஒளிந்துகொள்!"], "c": ["Before he came", "அவர் வருவதற்கு முன்"], "n": ["The chief found his daughter standing beside a vengai tree in full flower. There had been no tree there yesterday. She said nothing. It is the temple’s tree to this day.", "மகள் ஒரு வேங்கை மரத்தடியில் நிற்பதைப் பார்த்தார் நம்பிராஜன்; மரம் முழுக்கப் பூ. நேற்று வரை அங்கே மரமே இல்லை. அவள் ஒன்றும் சொல்லவில்லை. இன்றும் இந்தக் கோயிலின் தலமரம் அதுதான்."], "r": ["dmm"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["The tank and the lower temple first, then the steps.", "முதலில் குளமும் அடிவாரக் கோயிலும்; பிறகு படிகள்."], "r": ["dmm", "osm"], "s": [{"n": ["Valli with her sling", "கவண்கல் ஏந்திய வள்ளி"], "x": ["Here she is a girl, not yet a bride. In her hands are the bow and the stone for the birds.", "இங்கே அவள் இன்னும் மணமாகாத குமரி. கையில் உண்டிவில்லும் கவண்கல்லும்."], "r": ["dmm"]}, {"n": ["The father at the door", "வாசலில் அப்பா"], "x": ["Nambirajan stands in the front hall with Murugan’s nine captains.", "முன்மண்டபத்தில் நவவீரர்களோடு நம்பிராஜனும் நிற்கிறார்."], "r": ["dmm"]}, {"n": ["Vishnu’s feet in a Murugan temple", "முருகன் கோயிலில் சடாரி"], "x": ["The crown with Vishnu’s feet is placed on your head, because Valli prayed to Vishnu for this wedding. She was his daughter.", "பெருமாள் பாதம் பதித்த சடாரியை இங்கே தலையில் வைக்கிறார்கள். இந்தத் திருமணத்துக்காக வள்ளி வேண்டியது திருமாலை; அவருடைய மகள் அவள்."], "r": ["dmm"]}, {"n": ["The elephant hill", "யானை மலை"], "x": ["Look across. Ganesha came as an elephant to frighten her into his brother’s arms, and that hill is he.", "எதிரே பாருங்கள். தம்பிக்காக யானையாக வந்து வள்ளியைப் பயமுறுத்திய பிள்ளையார்தான் அந்த மலை."], "r": ["dmm"]}]},
+"festlead":["Masi is the wedding month. The car goes round the hill for four days, not one. In the villages on the way the women of Valli’s people bring rice, jaggery, fruit and cloth, as a family does for its bride. On the full moon she is married.", "மாசியில் கல்யாணம். தேர் ஒரு நாளில் அல்ல, நான்கு நாள் மலையைச் சுற்றும். வழியில் வள்ளியின் குலத்துப் பெண்கள் அரிசி, வெல்லம், பழம், துணி என்று பிறந்த வீட்டுச் சீர் கொண்டுவருவார்கள். பௌர்ணமியன்று திருக்கல்யாணம்."],
+"festr":["dmm"],
+"year":[
+{"k": ["January – February", "தைப்பூசம்"], "v": ["Thai Poosam", "தைப்பூசத் திருவிழா"], "r": ["dmm"]},
+{"k": ["February – March", "மாசி"], "v": ["Four days of the car, and Valli’s wedding", "நான்கு நாள் தேர்; வள்ளி திருக்கல்யாணம்"], "r": ["dmm"]},
+{"k": ["July – August", "ஆடி"], "v": ["The float on Saravana Poigai", "சரவணப் பொய்கையில் தெப்பம்"], "r": ["dmm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The District’s page were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். மாவட்ட அரசுப் பக்கத்தை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Jain teachers in stone", "கல்லில் சமண முனிவர்கள்"], "x": ["On the same hill are caves with rows of seated Jain teachers, carved about the year 870 under Rachamalla, a Ganga king. The writing below them names him. The Archaeological Survey protects them.", "இதே மலையில் குகைகள்; அமர்ந்த நிலையில் சமணத் தீர்த்தங்கரர்கள். சுமார் 870-இல், கங்க மன்னர் இராசமல்லர் காலத்தில் செதுக்கியவை. கீழே உள்ள கல்வெட்டு அவர் பெயரைச் சொல்கிறது. தொல்லியல் துறை பாதுகாக்கிறது."], "r": ["wk"]}
+],
+"verse":{"ta": "வல்லசுரர் மாள நல்லசுரர் வாழ\nவல்லைவடி வேலைத் தொடுவோனே\nவள்ளிபடர் சாரல் வள்ளிமலை மேவு\nவள்ளிமண வாளப் பெருமாளே.", "en": "You threw the sharp spear, that the cruel might fall and the gods might live. On Vallimalai, where the valli creeper climbs the slopes, you live, great one, Valli’s bridegroom.", "by": ["Arunagirinathar, Tiruppugazh 530, 15th century. Translated for this guide.", "அருணகிரிநாதர், திருப்புகழ் 530, 15-ஆம் நூற்றாண்டு."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A daughter of Vishnu", "திருமாலின் மகள்"], "x": ["Vishnu had come to earth as a sage. Lakshmi came to him as a deer, and he looked at her. The deer bore a human child, left her among the creepers, and was gone. The hunters’ chief heard her cry.", "முனிவராகப் பூமிக்கு வந்திருந்தார் திருமால். மான் வடிவில் வந்தாள் லட்சுமி; அவர் பார்வை பட்டது. அந்த மான் ஒரு பெண் குழந்தையை ஈன்று, கொடிகளுக்கு நடுவே விட்டுப் போனது. அழுகுரல் கேட்டு வந்தார் வேடர் தலைவர்."], "r": ["dmm"], "go": []}
+],
+"checks":[
+{"c": ["“They were married here.”", "“திருமணம் நடந்தது இங்கேதான்.”"], "v": ["The courting here, the wedding there", "காதல் இங்கே; கல்யாணம் அங்கே"], "k": "mid", "x": ["The story has it that they met here, and that her father gave her away at Tiruttani. The wedding is still acted out here each Masi.", "சந்தித்தது இங்கே; நம்பிராஜன் முறைப்படி மணம் செய்து கொடுத்தது திருத்தணியில் என்கிறது கதை. ஆனாலும் ஒவ்வொரு மாசியிலும் இங்கே திருக்கல்யாணம் உண்டு."], "r": ["dmm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tiruttani", "Where her father gave her to him.", "முருகன் வள்ளியை மணந்த மலை.", "46"], ["thiruvalam", "His brother, with the mango he won.", "மாங்கனி வென்ற அண்ணன் பிள்ளையார்.", "12"]], "r": ["dmm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sholinghur", "The lion who sits in yoga.", "யோக நரசிம்மர்.", "24"], ["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "26"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two sons of one father", "ஒரே தந்தையின் இரண்டு பிள்ளைகள்"], "km": 12.5, "mode": "driving", "x": ["Ganesha holds the mango he won at Thiruvalam. At Vallimalai his brother holds the bride he won. Do the hill in the cool of the late afternoon.", "திருவலத்தில் பிள்ளையார், வென்ற மாங்கனியோடு. வள்ளிமலையில் தம்பி முருகன், வென்ற வள்ளியோடு. மாலைக் குளிர்ச்சியில் மலை ஏறுங்கள்."], "r": ["osm", "dmt", "dmm"], "s": [["thiruvalam", 0], ["vallimalai", 12.5]]}
+],
+"reach":{"rail": {"x": ["Katpadi Junction (KPD), where most trains on the Chennai–Bengaluru line stop, about 20 km by road", "காட்பாடி சந்திப்பு (KPD); சென்னை – பெங்களூரு வழி ரயில்கள் பெரும்பாலும் நிற்கும், சாலை வழி சுமார் 20 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Vellore to Ponnai, and some to Sholinghur, pass through Vallimalai.", "வேலூரிலிருந்து பொன்னை போகும் பேருந்துகளும், சோளிங்கர் போகும் சில பேருந்துகளும் வள்ளிமலை வழியே செல்லும்."], "r": ["dmm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Ranipet", "ராணிப்பேட்டை", 21, "Ranipet, Tamil Nadu"], ["Vellore", "வேலூர்", 26, "Vellore, Tamil Nadu"], ["Tiruttani", "திருத்தணி", 45, "Tiruttani, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 64, "Kanchipuram, Tamil Nadu"], ["Tirupati", "திருப்பதி", 85, "Tirupati, Andhra Pradesh"], ["Tiruvannamalai", "திருவண்ணாமலை", 108, "Tiruvannamalai, Tamil Nadu"], ["Chennai", "சென்னை", 122, "Chennai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 204, "Bengaluru, Karnataka"]]}, "air": {"x": ["By road it is about 93 km to Tirupati airport and 113 km to Chennai airport.", "சாலை வழி திருப்பதி விமான நிலையம் சுமார் 93 கி.மீ., சென்னை விமான நிலையம் 113 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Valli’s hill, in Tamil", "வள்ளிமலை முருகன் கோயில்"], "u": "https://www.youtube.com/watch?v=3-h2YrZA52M"},
+{"k": "watch", "t": ["Up the steps to the cave", "படியேறிக் குகைக் கோயிலுக்கு"], "u": "https://www.youtube.com/watch?v=5AgH-eTThHI"}
+],
+"refs":{
+"dmm": ["Subramanyaswami Temple, Vallimalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=178", "press"],
+"vv": ["Vallimalai Murugan Temple, Vellore District", "https://vellore.nic.in/tourist-place/vallimalai-murugan-temple/", "gov"],
+"wk": ["Vallimalai Jain caves, Wikipedia", "https://en.wikipedia.org/wiki/Vallimalai_Jain_caves", "ency"],
+"pm": ["Tiruppugazh, part 2, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0187.html", "book"],
+"dmt": ["Vilvanatheswarar Temple, Thiruvalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=119", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/13.0734/79.2637", "map"]
+}
+}
