@@ -30,7 +30,7 @@ anywhere is one anonymous visit per opening, to the owner's GoatCounter (`visits
 | `data/temples.json` | Every temple's short entry with its opening hours, the areas, circuits, start towns and festival dates |
 | `data/<id>.json` | One full guide |
 | `data/<id>-plan.json` | Its drawings to scale: temple plan and town map, in metres from the temple's centre |
-| `data/map.json` | The state map |
+| `data/map.json` | The state map. `dist` the borders between the 38 districts, `dn` their names: English, Tamil, x, y and how far a name may move and stay inside |
 | `sw.js` | Offline copy. `FILES` lists what is kept |
 | `tools/check.mjs`, `tools/test.cjs` | The checks |
 

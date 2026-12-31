@@ -26,8 +26,8 @@
 @font-face{font-family:"Tiro Tamil";font-display:swap;src:url(fonts/tiro-tamil-la.woff2) format("woff2"),url(https://fonts.gstatic.com/s/tirotamil/v11/m8JXjfVIf7OT22n3M-S_YLNlaw.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2212}
 
 /* Colours: temple-wall red and white lead, turmeric is the accent, teal is water and links. What each one means is in DESIGN.md. */
-:root{color-scheme:light;--bg:#fff;--ink:#21130e;--mute:#57443b;--line:#e8ddd8;--soft:#fbf0ec;--red:#b02a18;--wall:#b02a18;--white:#fff;--gold:#f6b912;--ongold:#2a1905;--link:#0a5d62;--sea:#8fd3d5;--water:#2f949b;--land:#fff;--out:#ebe5e1;--floor:#fff;--build:#eab9aa}
-:root[data-theme=dark]{color-scheme:dark;--bg:#17100d;--ink:#f8ede7;--mute:#d3c0b6;--line:#3d2b24;--soft:#241814;--red:#ff917a;--wall:#a32716;--white:#f4e6df;--link:#83d9d9;--sea:#11484d;--water:#55bac0;--land:#2c1f1a;--out:#1c1411;--floor:#33241e;--build:#7a3a2b}
+:root{color-scheme:light;--bg:#fff;--ink:#21130e;--mute:#57443b;--line:#e8ddd8;--soft:#fbf0ec;--red:#b02a18;--wall:#b02a18;--white:#fff;--gold:#f6b912;--ongold:#2a1905;--link:#0a5d62;--sea:#8fd3d5;--water:#2f949b;--land:#fff;--edge:#b08d7d;--out:#ebe5e1;--floor:#fff;--build:#eab9aa}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17100d;--ink:#f8ede7;--mute:#d3c0b6;--line:#3d2b24;--soft:#241814;--red:#ff917a;--wall:#a32716;--white:#f4e6df;--link:#83d9d9;--sea:#11484d;--water:#55bac0;--land:#2c1f1a;--edge:#927260;--out:#1c1411;--floor:#33241e;--build:#7a3a2b}
 
 /* Seven type sizes in rem, so the reader's own text size counts. Names on maps and plans stay in px: they belong to the drawing. */
 :root{--t1:.85rem;--t2:.9375rem;--t3:1.0625rem;--t4:1.2rem;--t5:min(1.5rem,8vw);--t6:min(clamp(1.75rem,1.3rem + 1.9vw,2.5rem),10vw);--t7:min(clamp(2rem,1.35rem + 2.9vw,3.25rem),10.5vw);--lh:1.5;--lhh:1.1}
@@ -205,7 +205,8 @@ dialog::backdrop{background:#000a}
 .g .nb,.g .lk,.g .far{fill:var(--out)}
 .g .tn,.g .py{fill:var(--land);stroke:var(--mute);stroke-width:1}
 .g .py{stroke-width:.6}
-.g .di{fill:none;stroke:var(--line);stroke-width:1}
+.g .di{fill:none;stroke:var(--edge);stroke-width:1.2;stroke-linejoin:round}
+.near .g .di{stroke-width:1.8}
 .g .rv{fill:none;stroke:var(--water);stroke-width:1.4;opacity:.75}
 .g .rd,.g .rl{fill:none;stroke:var(--mute);stroke-width:1;opacity:0;transition:opacity .3s}
 .g .rl{stroke-width:1.6;stroke-dasharray:6 4}
@@ -222,6 +223,7 @@ dialog::backdrop{background:#000a}
 .lbl.big{font-weight:800;font-size:16px}
 .lbl .st{font:500 13.5px "Baloo Thambi","Noto Sans Tamil",sans-serif;fill:var(--mute)}
 .sea{font:600 14px "Baloo Thambi","Noto Sans Tamil",sans-serif;fill:var(--ink);opacity:.6;text-anchor:middle}
+.dn{font:600 14px "Baloo Thambi","Noto Sans Tamil",sans-serif;letter-spacing:.05em;fill:var(--mute);paint-order:stroke;stroke:var(--land);stroke-width:3px;stroke-linejoin:round;text-anchor:middle}
 .mz{position:absolute;left:10px;top:10px;display:grid;border-radius:var(--r);background:var(--bg);color:var(--ink);box-shadow:0 1px 6px #0004}
 .mz button{display:grid;place-items:center;width:46px;height:46px;border:0;background:none;font-size:24px;font-weight:700;line-height:1}
 .mz button+button{border-top:1px solid var(--line)}
@@ -929,6 +931,8 @@ function stateMap(box,{pick,ids}={}){
     if(best&&(bc===0||(force&&bc<50&&(big||bc<8))||(T[o.i].rk>49&&bc<=2))){B.push(best);m++;const tx=(best[0]+2+(l2?[0,ww,ww/2,ww/2,0,0,ww,ww][bi]:0)).toFixed(1);labels+=`<text class="lbl${big?' big':''}"${l2?` text-anchor="${['start','end','middle','middle','start','start','end','end'][bi]}"`:''} x="${tx}" y="${(best[1]+H*.76).toFixed(1)}">${l2?`${esc(l2[0])}<tspan font-size="0"> </tspan><tspan x="${tx}" dy="17">${esc(l2[1])}</tspan>`:esc(n1)}${n2?`<tspan class="st">${n1?' ':''}${esc(n2)}</tspan>`:''}</text>`;break}}});return{B,labels,m}};
   let one=lay(rays.length);if(rays.length&&one.m<vis.length){const o=lay(0);if(o.m>one.m)one=o}const{B,labels}=one;
   let far='';if(!moving&&z<2.4)for(const q of SEAS){const[a,b]=pt([q[1],q[2]]),X0=a*k+tx,Y0=b*k+ty,h=cvw(x(q[0]),'600 14px')/2+3,r=[X0-h,Y0-14,X0+h,Y0+5];if(r[0]<4||r[2]>W0-4||r[1]<4||r[3]>H0-4||[...B,...P].some(e=>hit(r,e)))continue;far+=`<text class="sea" x="${X0.toFixed(1)}" y="${Y0.toFixed(1)}">${X(q[0])}</text>`}
+  // the name of a district, once there is room for it: never in the place of a temple's name
+  if(!moving&&z>1.600)for(const[en,ta,a,b,o]of GEO.dn){const s=x([en,ta]),h=cvw(s,'600 14px')*1.05/2+5,X0=a*k+tx,Y0=b*k+ty;for(const[u,v]of[[0,0],[0,26],[0,-26],[0,52],[0,-52],[44,0],[-44,0],[0,90],[0,-90],[90,0],[-90,0]]){if(Math.hypot(u,v)>o*k*.9)continue;const c=X0+u,e=Y0+v,r=[c-h,e-15,c+h,e+6];if(r[0]<4||r[2]>W0-4||r[1]<4||r[3]>H0-4||[...B,...P].some(q=>hit(r,q)))continue;B.push(r);far+=`<text class="dn" x="${c.toFixed(1)}" y="${e.toFixed(1)}">${esc(s)}</text>`;break}}
   sea.innerHTML=far;
   pn.innerHTML=vis.slice().reverse().map(o=>{const off=hot&&!hot.has(o.i)&&o.i!==sel;return`<g transform="translate(${o.p[0].toFixed(1)} ${o.p[1].toFixed(1)}) scale(${o.s.toFixed(2)})">${o.i===sel?'<circle class="halo" cy="-8" r="14"/>':''}<path class="pin${off?' off':''}${o.i===sel?' sel':''}${T[o.i].guide?' full':''}" d="${GOP}"/></g>`}).join('')+labels}
  function cvw(s,f){cv.font=f+' "Baloo Thambi","Noto Sans Tamil",sans-serif';return cv.measureText(s).width}
