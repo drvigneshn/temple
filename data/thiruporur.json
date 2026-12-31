@@ -1,0 +1,64 @@
+{
+"id":"thiruporur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.7253, 80.18945],
+"lead":["Meenakshi of Madurai sent him. “Far to the north, by the sea, my son lies buried in a wood of palms,” she told the poet Chidambara Swamigal. He walked the length of the country. For seven days he searched among the trees. Under one of them, in a pot made of palm wood, stood Murugan.", "அனுப்பியது மதுரை மீனாட்சி. “வடக்கே, கடலோரத்தில், பனங்காட்டில் என் மகன் புதைந்து கிடக்கிறான்” என்றாள் சிதம்பர சுவாமிகளிடம். தமிழ்நாட்டின் நீளம் முழுக்க நடந்து வந்தார். ஏழு நாள் தேடினார். ஒரு பனைமரத்தடியில், பனையில் செய்த பாத்திரத்துக்குள் நின்றிருந்தார் முருகன்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Kandaswamy: Murugan, with Valli and Deivanai", "கந்தசுவாமி; உடன் வள்ளி, தெய்வானை"], "r": ["dmp", "hp"]},
+{"k": ["The name", "பெயர்"], "v": ["Por, war; ur, town", "போர் நடந்த ஊர்"], "r": ["dmp"]},
+{"k": ["Built by", "கட்டியவர்"], "v": ["Chidambara Swamigal, in the 1600s", "சிதம்பர சுவாமிகள், 17-ஆம் நூற்றாண்டு"], "r": ["wk", "dmp"]},
+{"k": ["Gateway", "ராஜகோபுரம்"], "v": ["Five tiers", "ஐந்து நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["No climbing", "ஏற்றம் இல்லை"], "x": ["Unlike most homes of Murugan, this one is on the flat, beside its tank.", "முருகன் என்றால் மலை; இங்கே மட்டும் சமதளம். குளக்கரையிலேயே கோயில்."], "r": ["osm"]},
+{"t": ["The small hill is extra", "சிறிய மலை, விருப்பம் இருந்தால்"], "x": ["Shiva and Balambigai have a temple on a low hill near by, about a hundred steps up. Go only if your knees agree.", "அருகே தாழ்வான குன்றில் கைலாசநாதர், பாலாம்பிகை கோயில்; சுமார் நூறு படிகள். முழங்கால் ஒத்துழைத்தால் மட்டும் ஏறுங்கள்."], "r": ["kf", "osm"]},
+{"t": ["Come before noon", "நண்பகலுக்குள் வாருங்கள்"], "x": ["It shuts at half past twelve and opens again at half past three. In Margazhi the hours change.", "பன்னிரண்டரைக்குச் சாத்தி மூன்றரைக்குத் திறக்கும். மார்கழியில் நேரம் மாறும்."], "r": ["hp"]}
+],
+"rahas":{"pair":{"file": "photos/thiruporur", "w": 800, "h": 580, "deep": [-16.3, 261.9, 1200, 870], "glow": [0.633, 0.747, 250]}, "nav": ["Under the palm", "பனைமரத்தடி"], "t": ["Where is Murugan?", "முருகன் எங்கே?"], "x": ["Palms as far as he can see. No temple, and no one in the village has heard of one.", "கண்ணுக்கு எட்டிய தூரம் வரை பனைமரங்கள். இங்கே முருகன் கோயிலே இல்லை என்கிறார்கள் ஊர்க்காரர்கள்."], "b": ["The seventh day", "ஏழாம் நாள்"], "c": ["Back to the first day", "மீண்டும் முதல் நாள்"], "n": ["At the foot of a palm. The poet took him up in his arms and wept. The palm-wood pot is still in the temple, and the rice for the god’s meal is kept in it.", "ஒரு பனையின் அடியில். அள்ளி எடுத்து அணைத்துக்கொண்டார் சுவாமிகள். அந்தப் பனைப் பாத்திரம் இன்றும் கோயிலில் இருக்கிறது; சுவாமியின் நைவேத்திய அரிசி அதில்தான்."], "r": ["dmp", "dnc"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Walk round it once from outside. The whole temple is laid out in the shape of Om.", "முதலில் வெளியே ஒரு சுற்று சுற்றுங்கள். கோயிலே ஓம் வடிவில் அமைந்தது."], "r": ["dmp", "osm"], "s": [{"n": ["Three gods in one", "ஒருவரில் மூவர்"], "x": ["He holds Brahma’s beads, blesses with Shiva’s right hand, and rests his left on his thigh as Vishnu does.", "பிரம்மாவின் ஜபமாலை; சிவனைப் போல ஆசி தரும் வலது கை; பெருமாளைப் போலத் தொடையில் ஊன்றிய இடது கை."], "r": ["dmp"]}, {"n": ["The plate of 300 names", "300 பெயர்கள்"], "x": ["The image rose by itself, so it is never bathed. The worship goes to this yantra, on the back of a tortoise.", "சுயம்பு என்பதால் சுவாமிக்கு அபிஷேகம் இல்லை. ஆமையின் மேல் இருக்கும் இந்த யந்திரத்துக்கே பூஜை."], "r": ["dmp"]}, {"n": ["A white elephant", "வெள்ளை யானை"], "x": ["Elsewhere a peacock waits before Murugan. Here an elephant does too.", "முருகன் எதிரே மயில் நிற்கும். இங்கே யானையும் நிற்கிறது."], "r": ["dmp"]}, {"n": ["The poet’s own shrine", "சுவாமிகள் சந்நிதி"], "x": ["Chidambara Swamigal has a place in the temple he built.", "தான் கட்டிய கோயிலில் சிதம்பர சுவாமிகளுக்கும் ஓர் இடம்."], "r": ["dmp"]}]},
+"festlead":["At Kanda Sashti the war is fought again, and here they will tell you where it was fought. Murugan beat the demons on land at Thiruparankundram and at sea at Tiruchendur. At Thiruporur he fought them in the sky.", "கந்த சஷ்டியன்று போர் மீண்டும் நடக்கும். நிலத்தில் வென்றது திருப்பரங்குன்றம்; கடலில் வென்றது திருச்செந்தூர். வானத்தில் நின்று வென்றது இங்கே, திருப்போரூரில்."],
+"festr":["dmp", "dnp"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["The great festival", "பிரம்மோற்சவம்"], "r": ["dmp"]},
+{"k": ["May – June", "வைகாசி விசாகம்"], "v": ["The poet’s day. They act out how he became one with Murugan.", "சிதம்பர சுவாமிகளின் குருபூஜை; முருகனோடு அவர் கலந்ததை நடித்துக் காட்டுவார்கள்"], "r": ["dmp"]},
+{"k": ["September – October", "நவராத்திரி"], "v": ["Nine nights, not for the mother but for her daughters-in-law, Valli and Deivanai", "அம்மனுக்கு அல்ல; மருமகள்கள் வள்ளி, தெய்வானைக்கு"], "r": ["dmp"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Kanda Sashti. Then, at full moon, Murugan is dressed in cooked rice, as Shiva is elsewhere.", "கந்த சஷ்டி. பௌர்ணமியன்று, சிவனுக்குச் செய்வது போல முருகனுக்கு அன்னாபிஷேகம்."], "r": ["dmp"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["You have said its name", "தினமும் சொல்லும் பெயர்"], "x": ["If you say the Kanda Sashti Kavasam, you know this place. “Samarapuri vazh Shanmugattharase” is the king of six faces who lives at Samarapuri, the city of war. That is Thiruporur.", "கந்த சஷ்டி கவசத்தில் ‘சமராபுரிவாழ் சண்முகத்து அரசே’ என்று வருகிறதே, அந்தச் சமராபுரி இந்த ஊர்தான். சமர் என்றால் போர்."], "r": ["dmp"]},
+{"t": ["The Nawab’s gift", "நவாபின் கொடை"], "x": ["The Nawab of Arcot’s wife had a pain that no one could cure. The poet put sacred ash on her, and it went. The Nawab gave 650 acres for the temple.", "ஆற்காடு நவாபின் மனைவிக்குத் தீராத வயிற்றுவலி. சுவாமிகள் திருநீறு பூசினார்; வலி நின்றது. நவாப் கோயிலுக்கு 650 ஏக்கர் நிலம் கொடுத்தார்."], "r": ["dnp"]}
+],
+"verse":{"ta": "நோயுற்று அடராமல் நொந்துமனம் வாடாமல்\nபாயிற் கிடவாமல் பாவியேன் காயத்தை\nஓர்நொடிக்குள் நீக்கியெனை என்போரூரா நின்\nசீறடிக்கீழ் வைப்பாய் தெரிந்து", "en": "Let me not be worn down by illness, nor lie on a mat with a broken heart. When it is time, take this body from me in one moment, lord of Porur, and put me at your small feet.", "by": ["Chidambara Swamigal, who built this temple and sang 726 songs in it. Old people still ask for this every day. Translated for this guide.", "இந்தக் கோயிலைக் கட்டி, 726 பாடல்கள் பாடிய சிதம்பர சுவாமிகள்."], "r": ["dnc"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Six times destroyed", "ஆறு முறை அழிந்த கோயில்"], "x": ["Six temples stood here before this one, the story says, and a great flood took every one. This is the seventh.", "இதற்கு முன் ஆறு கோயில்கள் இருந்தனவாம்; ஒவ்வொன்றும் பெருவெள்ளத்தில் அழிந்தது. இது ஏழாவது."], "r": ["dnp"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The robbers’ hands", "திருடர்களின் கை"], "x": ["People brought gold for the building, and robbers heard of it. They raised their hands to strike the poet, and the hands would not come down. Then they could not see. They fell at his feet, and gave to the temple all they had ever stolen.", "திருப்பணிக்கு மக்கள் பொன் கொண்டுவந்து கொடுத்தார்கள். கொள்ளையர் வந்தார்கள். அடிக்க ஓங்கிய கை அசையவில்லை; கண்ணும் தெரியவில்லை. சுவாமிகளின் காலில் விழுந்து, அதுவரை திருடியதை எல்லாம் கோயிலுக்கே கொடுத்துவிட்டார்கள்."], "r": ["dnc"], "go": []}
+],
+"checks":[
+{"c": ["“This temple is a thousand years old.”", "“ஆயிரம் ஆண்டுப் பழைய கோயில்.”"], "v": ["The place, perhaps", "இடம் பழையது"], "k": "mid", "x": ["A Pallava temple is said to lie under the ground here. What you see was built by the poet in the 1600s and enlarged after him.", "பல்லவர் காலக் கோயில் மண்ணுக்குள் புதைந்ததாகச் சொல்வார்கள். இன்று நாம் பார்ப்பது 17-ஆம் நூற்றாண்டில் சுவாமிகள் கட்டியது; பிறகும் விரிவாக்கினார்கள்."], "r": ["wk", "dnc"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruparankundram", "He won the war on land there.", "நிலத்தில் போரை வென்ற இடம்.", "420"], ["tiruchendur", "He won the war at sea there.", "கடலில் போரை வென்ற இடம்.", "585"], ["madurai", "The mother who sent the poet.", "சுவாமிகளை அனுப்பிய மீனாட்சி.", "413"]], "r": ["dmp", "dnc"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Pallava rocks by the sea.", "கடலோரப் பல்லவச் சிற்பங்கள்.", "16"], ["thirukazhukundram", "The hill of the eagles.", "கழுகுகள் வந்த குன்றம்.", "21"], ["thiruvanmiyur", "Shiva the physician.", "மருந்து சொன்ன சிவன்.", "32"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The hill, the palm grove, the sea", "மலை, பனங்காடு, கடல்"], "km": 37.6, "mode": "driving", "x": ["Climb early, before the steps are hot. Thiruporur is open until half past twelve. The carved rocks by the sea are best when the day cools.", "படி சூடாகும் முன் காலையிலேயே மலை ஏறுங்கள். திருப்போரூர் பன்னிரண்டரை வரை திறந்திருக்கும். கடற்கரைச் சிற்பங்களுக்கு மாலை வெயில் நல்லது."], "r": ["osm", "hz", "hp"], "s": [["thirukazhukundram", 0], ["thiruporur", 21.3], ["mahabalipuram", 16.3]]}
+],
+"reach":{"rail": {"x": ["Chengalpattu Junction (CGL), with suburban trains from Chennai Beach and Tambaram, about 26 km by road", "செங்கல்பட்டு சந்திப்பு (CGL); சென்னை கடற்கரை, தாம்பரத்திலிருந்து புறநகர் ரயில்கள், சாலை வழி சுமார் 26 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["It is on the Old Mahabalipuram Road, OMR, south of Kelambakkam. The bus stand is under a kilometre from the temple.", "கேளம்பாக்கத்துக்குத் தெற்கே, பழைய மகாபலிபுரம் சாலையில் (OMR). பேருந்து நிலையத்திலிருந்து ஒரு கி.மீ.க்குள்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Mamallapuram", "மாமல்லபுரம்", 16, "Mamallapuram, Tamil Nadu"], ["Kilambakkam", "கிளாம்பாக்கம்", 28, "Kilambakkam, Tamil Nadu"], ["Tambaram", "தாம்பரம்", 32, "Tambaram, Tamil Nadu"], ["Chennai Central", "சென்னை சென்ட்ரல்", 44, "Chennai Central, Tamil Nadu"], ["Koyambedu", "கோயம்பேடு", 44, "Koyambedu, Tamil Nadu"]]}, "air": {"x": ["By road it is about 37 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 37 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Murugan of Thiruporur", "திருப்போரூர் முருகன்"], "u": "https://www.youtube.com/watch?v=kzN5KX68OJw"},
+{"k": "watch", "t": ["A look round the temple", "கோயிலைச் சுற்றி ஒரு பார்வை"], "u": "https://www.youtube.com/watch?v=_1j0NvBhhDM"}
+],
+"refs":{
+"dmp": ["Kandaswamy Temple, Thiruporur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1365", "press"],
+"hp": ["Kandaswamy Temple, Thiruporur, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1734", "gov"],
+"hz": ["Vedagireeswarar Temple, Thirukkalukkundram, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=1688", "gov"],
+"wk": ["Thiruporur Kandaswamy temple, Wikipedia", "https://en.wikipedia.org/wiki/Thiruporur_Kandaswamy_temple", "ency"],
+"dnp": ["The temple at Thiruporur, Dinamalar (in Tamil)", "https://temple.dinamalar.com/sabarimala/detail.php?id=150463", "news"],
+"dnc": ["Chidambara Swamigal, Dinamalar (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=40170", "news"],
+"kf": ["Shiva temple, Thiruporur, a visitor’s blog, 2016", "https://tamilnadu-favtourism.blogspot.com/2016/12/thiruporur-shiva-temple-kanchipuram.html", "blog"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.7253/80.1888", "map"]
+}
+}

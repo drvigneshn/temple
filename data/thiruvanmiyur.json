@@ -49,7 +49,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vaitheeswaran", "The other temple where Shiva is a physician", "சிவன் வைத்தியராக இருக்கும் இன்னொரு தலம்", ""], ["thiruvarur", "The first home of the dancing Thyagaraja", "நடனமாடும் தியாகராஜரின் முதல் வீடு", ""]], "r": ["dm", "sh"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["kapaleeshwarar", "", "", "6.4"], ["parthasarathy", "", "", "9.3"], ["vadapalani", "", "", "11.9"], ["mahabalipuram", "", "", "43"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["kapaleeshwarar", "", "", "6.4"], ["parthasarathy", "", "", "9.3"], ["vadapalani", "", "", "11.9"], ["mahabalipuram", "", "", "43"], ["thiruporur", "Murugan from under a palm tree.", "பனைமரத்தடியில் கிடைத்த முருகன்.", "32"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Along the shore", "கடற்கரைச் சாலையில்"], "km": 43, "mode": "driving", "x": ["One way. At Thiruvidanthai Vishnu weds every day of the year, it is said, so those who hope to marry go to him. At the end of the road stands the Shore Temple, open until six in the evening.", "ஒரு வழி. திருவிடந்தைப் பெருமாள் ஆண்டு முழுதும் தினமும் மணமகனாக இருப்பவர்; கல்யாணம் வேண்டுவோர் அவரிடம் போவர். கடைசியில் மாமல்லபுரம் கடற்கரைக் கோயில்; மாலை ஆறு மணி வரை."], "r": ["osm", "wv"], "s": [["thiruvanmiyur", 0], [["Nithya Kalyana Perumal, Thiruvidanthai", "நித்ய கல்யாணப் பெருமாள், திருவிடந்தை", 12.762, 80.243], 25.7], ["mahabalipuram", 17.7]]},

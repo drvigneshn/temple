@@ -1,0 +1,63 @@
+{
+"id":"mangadu",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[13.02989, 80.1105],
+"lead":["She only covered his eyes for a joke. But they were Shiva’s eyes, and the whole world went dark. “Go down to earth,” he said, “and win me back.” She came to a wood of mango trees, lit five fires, and stood in them on one foot.", "விளையாட்டாகத்தான் கண்ணைப் பொத்தினாள். பொத்தியது சிவனின் கண்; உலகமே இருண்டுவிட்டது. பூமிக்குப் போய்த் தவம் செய், பிறகு கல்யாணம் என்றார் அவர். மாமரக் காட்டுக்கு வந்தாள். ஐந்து தீ மூட்டினாள். நடுவே ஒற்றைக்காலில் நின்றாள்."],
+"facts":[
+{"k": ["Goddess", "அம்மன்"], "v": ["Kamakshi", "காமாட்சி"], "r": ["dmm", "hm"]},
+{"k": ["The name", "பெயர்"], "v": ["Mangadu: mango forest", "மாங்காடு: மாமரக் காடு"], "r": ["dmm"]},
+{"k": ["Worship goes to", "பூஜை"], "v": ["A Sri Chakra pressed out of eight fragrant herbs", "எட்டு மூலிகைகளால் ஆன ஸ்ரீசக்கரம்"], "r": ["dmm"]},
+{"k": ["Set up by", "நிறுவியவர்"], "v": ["Adi Shankara, by tradition", "ஆதிசங்கரர் என்பது மரபு"], "r": ["dmm"]}
+],
+"tips":[
+{"t": ["Sunday, Tuesday, Friday: no midday break", "ஞாயிறு, செவ்வாய், வெள்ளி"], "x": ["On those three days the doors stay open from five in the morning till nine at night. On the others they shut from half past one to three.", "இந்த மூன்று நாட்களும் காலை ஐந்து முதல் இரவு ஒன்பது வரை இடைவேளை இல்லை. மற்ற நாட்களில் மதியம் ஒன்றரை முதல் மூன்று வரை நடை சாத்தும்."], "r": ["hm", "dmm"]},
+{"t": ["Come at dusk for the car", "மாலையில் தங்கத்தேர்"], "x": ["Every evening Kamakshi, Saraswati and Lakshmi go round in a golden car.", "தினமும் மாலையில் காமாட்சி, சரஸ்வதி, லட்சுமி மூவரும் தங்கத்தேரில் உலா வருவார்கள்."], "r": ["dmm"]},
+{"t": ["No climbing", "ஏற்றம் இல்லை"], "x": ["The temple, its tank and Shiva’s temple are all on level streets.", "கோயில், குளம், பக்கத்துச் சிவன் கோயில் எல்லாம் சமதளத் தெருக்களில்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/mangadu", "w": 800, "h": 580, "deep": [-14.6, 233.7, 1200, 870], "glow": [0.5, 0.908, 260]}, "nav": ["The fifth fire", "ஐந்தாம் தீ"], "t": ["Where is the fifth fire?", "ஐந்தாவது தீ எங்கே?"], "x": ["The story says five. Count them. There are only four.", "ஐந்து தீ என்கிறது கதை. எண்ணிப் பாருங்கள். நான்குதான் இருக்கிறது."], "b": ["She begins", "தவம் தொடங்குகிறது"], "c": ["Before she began", "தொடங்கும் முன்"], "n": ["It was under her own foot. She stood on the tip of one left toe, the other foot laid over her thigh, prayer beads above her head and her eyes shut. She did not move until he spoke.", "அவள் காலடியில். இடது கட்டைவிரல் நுனி தீயில்; வலது கால் தொடையின் மேல்; தலைக்கு மேல் ஜபமாலை; மூடிய கண்கள். அவர் வாய் திறக்கும் வரை அசையவில்லை."], "r": ["dmm"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Four Kamakshis can be seen here at one time. Find them all.", "இங்கே ஒரே நேரத்தில் நான்கு காமாட்சிகளைப் பார்க்கலாம். தேடுங்கள்."], "r": ["dmm", "osm"], "s": [{"n": ["First, the Sri Chakra", "முதலில், ஸ்ரீசக்கரம்"], "x": ["A low hill of 43 triangles, on the back of a tortoise. It wears a silver cover.", "ஆமையின் மேல் 43 முக்கோணங்கள் கொண்ட சிறு மேரு. வெள்ளிக் கவசத்தில் இருக்கும்."], "r": ["dmm"]}, {"n": ["Second, the bronze behind it", "இரண்டாவது, பின்னால்"], "x": ["Adi Kamakshi, cast in five metals. The holy bath is given to her.", "ஐம்பொன்னால் ஆன ஆதி காமாட்சி. அபிஷேகம் இவளுக்கே."], "r": ["dmm"]}, {"n": ["Third, a small lamp", "மூன்றாவது, ஒரு விளக்கு"], "x": ["It burns beside the bronze, and it too is worshipped as the goddess.", "ஆதி காமாட்சி அருகே எரிகிறது. அந்த விளக்கும் அம்பாள்தான்."], "r": ["dmm"]}, {"n": ["Fourth, the one in the fire", "நான்காவது, தீயில் நிற்பவள்"], "x": ["In the front hall, left of the standing lamp: Kamakshi on one foot.", "முன் மண்டபத்தில், குத்துவிளக்குக்கு இடப்பக்கம். ஒற்றைக்காலில் நிற்கும் தவக் காமாட்சி."], "r": ["dmm"]}]},
+"festlead":["On the full moon of Purattasi three halls are hung from end to end with fruit, vegetables, grain and sweets. It is called Niraimani, and whoever sees it, they say, will not be in want.", "புரட்டாசிப் பௌர்ணமியில் நிறைமணிக் காட்சி. பழம், காய்கறி, தானியம், இனிப்பு என்று மூன்று மண்டபங்களும் நிறைந்து தொங்கும். பார்த்தவர் வீட்டில் குறை இருக்காது என்பது நம்பிக்கை."],
+"festr":["dmm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["The great festival, ten days", "பத்து நாள் பிரம்மோற்சவம்"], "r": ["dmm"]},
+{"k": ["September – October", "புரட்டாசிப் பௌர்ணமி"], "v": ["Niraimani", "நிறைமணிக் காட்சி"], "r": ["dmm"]},
+{"k": ["October", "விஜயதசமி"], "v": ["The one day of the year when the Sri Chakra wears gold", "ஸ்ரீசக்கரத்துக்குத் தங்கக் கவசம்; ஆண்டில் இந்த ஒரு நாள்தான்"], "r": ["dmm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Six weeks, one lemon", "ஆறு வாரம், ஓர் எலுமிச்சை"], "x": ["Choose a day of the week. Come with a lemon, see her, and come again on that same day for six weeks running. That is how people here ask for something.", "கிழமை ஒன்றைத் தேர்ந்தெடுங்கள். எலுமிச்சைக் கனியோடு வந்து தரிசியுங்கள். அதே கிழமையில் ஆறு வாரம் தொடர்ந்து வாருங்கள். இங்கே வேண்டிக்கொள்ளும் முறை இதுதான்."], "r": ["dmm"]},
+{"t": ["The fires she forgot", "அணைக்க மறந்த தீ"], "x": ["When Shiva called her to Kanchi she ran, and left the fires burning. The country round dried up. Much later Adi Shankara set the Sri Chakra here to cool it.", "காஞ்சிக்கு வா என்று சிவன் சொன்னதும் புறப்பட்டுவிட்டாள்; தீயை அணைக்கவில்லை. சுற்று வட்டாரமே வறண்டது. பல காலம் கழித்து வந்த ஆதிசங்கரர், ஸ்ரீசக்கரத்தை நிறுவி வெப்பத்தைத் தணித்தார்."], "r": ["dmm"]}
+],
+"verse":{"ta": "ஏல வார்குழ லாள்உமை நங்கை\nஎன்றும் ஏத்தி வழிபடப் பெற்ற\nகால காலனைக் கம்பனெம் மானைக்\nகாணக் கண்அடி யேன்பெற்ற வாறே", "en": "Uma of the long scented hair praised him and served him without end, and he let himself be won. He is the death of Death, my lord at Kampa. How did I come by eyes to see him?", "by": ["Sundarar, Tevaram 7.61.1. The wedding was at Kanchi, and this was sung there, on getting back the sight of one eye. Translated for this guide.", "சுந்தரர் தேவாரம் 7.61.1. கல்யாணம் நடந்த காஞ்சியில், பார்வை திரும்பியபோது பாடியது."], "r": ["pm", "dmo"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Standing on one leg", "ஒற்றைக்காலில் நிற்பது"], "x": ["When a child will not give up until he gets what he wants, Tamil mothers say, “He stood on one leg and got it.” They are talking about her.", "“ஒத்தக்கால்ல நின்னு சாதிச்சுட்டான்” என்று சொல்கிறோமே, அது இவளிடமிருந்து வந்ததுதான். அடம்பிடித்த குழந்தைக்கும் சொல்வோம்; தேர்வில் ஜெயித்த குழந்தைக்கும் சொல்வோம்."], "r": ["dmm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Why he kept her waiting", "காத்திருக்க வைத்தவர்"], "x": ["Half a kilometre off is Shiva’s own temple, Velliswarar. He had come to Mangadu, but he showed himself to the sage Sukra first, and sent word to her to wait for him in Kanchi. There is no goddess in his temple. Her two feet are there, cut in stone, facing him.", "அரை கி.மீ. தள்ளி வெள்ளீஸ்வரர் கோயில். சிவன் மாங்காட்டுக்கு வந்தார்; ஆனால் முதலில் காட்சி கொடுத்தது சுக்கிராசாரியாருக்கு. அவளைக் காஞ்சியில் காத்திருக்கச் சொல்லிவிட்டார். அந்தக் கோயிலில் அம்மன் சந்நிதியே கிடையாது. அவர் எதிரே அவளுடைய பாதங்கள் மட்டும்."], "r": ["dmvl", "osm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The brother with a ring", "மோதிரம் கொண்டுவந்த அண்ணன்"], "x": ["Vishnu came to Mangadu with wedding presents for his sister and found that the wedding had moved to Kanchi. The sage Markandeya begged him to stay. He has a temple near by, and still holds the ring.", "தங்கைக்குக் கல்யாணச் சீர் கொண்டுவந்தார் திருமால். கல்யாணமோ காஞ்சிக்கு மாறிவிட்டது. இங்கேயே தங்குங்கள் என்று வேண்டினார் மார்க்கண்டேயர். பக்கத்தில் ஒரு கோயிலில், கையில் மோதிரத்தோடு இன்றும் இருக்கிறார்."], "r": ["dmm"], "go": []}
+],
+"checks":[
+{"c": ["“There is no abhishekam in this temple.”", "“இந்தக் கோயிலில் அபிஷேகமே கிடையாது.”"], "v": ["Not for the Sri Chakra", "ஸ்ரீசக்கரத்துக்கு மட்டும் இல்லை"], "k": "mid", "x": ["It is made of herbs and water would spoil it, so it is worshipped with kumkum. The bronze Kamakshi behind it is bathed.", "அது மூலிகையால் ஆனது; அதனால் குங்கும அர்ச்சனை மட்டும். பின்னால் இருக்கும் ஐம்பொன் காமாட்சிக்கு அபிஷேகம் உண்டு."], "r": ["dmm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["ekambareswarar", "Where he married her, under a mango tree.", "மாமரத்தடியில் கல்யாணம் நடந்த இடம்.", "53"], ["kamakshi", "Kamakshi, after the fire.", "தவம் முடித்த காமாட்சி.", "53"]], "r": ["dmm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "5.6"], ["vadapalani", "Murugan of the palm-leaf hut.", "ஓலைக் கொட்டகையில் வந்த முருகன்.", "13"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two mothers in one morning", "ஒரே காலையில் இரண்டு அம்மன்கள்"], "km": 5.6, "mode": "driving", "x": ["On most days Mangadu shuts at half past one, so go there first. Thiruverkadu stays open right through the day.", "மாங்காடு பெரும்பாலான நாட்களில் மதியம் ஒன்றரைக்குச் சாத்தும்; முதலில் அங்கே. திருவேற்காடு நாள் முழுவதும் திறந்திருக்கும்."], "r": ["osm", "hk", "hm"], "s": [["mangadu", 0], ["thiruverkadu", 5.6]]}
+],
+"reach":{"rail": {"x": ["Avadi (AVD), on the suburban line from Chennai Central to Tiruvallur and Arakkonam, about 11 km by road", "ஆவடி (AVD); சென்னை சென்ட்ரல் – திருவள்ளூர் – அரக்கோணம் புறநகர் ரயில் பாதை, சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Poonamallee, about 3.5 km away, is the nearest big bus stand.", "பக்கத்தில் பெரிய பேருந்து நிலையம் பூந்தமல்லி; சுமார் 3.5 கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Koyambedu", "கோயம்பேடு", 14, "Koyambedu, Tamil Nadu"], ["Tambaram", "தாம்பரம்", 15, "Tambaram, Tamil Nadu"], ["Chennai Central", "சென்னை சென்ட்ரல்", 21, "Chennai Central, Tamil Nadu"], ["Kilambakkam", "கிளாம்பாக்கம்", 22, "Kilambakkam, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 53, "Kanchipuram, Tamil Nadu"]]}, "air": {"x": ["By road it is about 13 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 13 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of Mangadu", "மாங்காடு காமாட்சியின் கதை"], "u": "https://www.youtube.com/watch?v=rRIrIah5-Rk"},
+{"k": "watch", "t": ["A look round the temple", "கோயிலைச் சுற்றி ஒரு பார்வை"], "u": "https://www.youtube.com/watch?v=gv_yatyTtFA"}
+],
+"refs":{
+"dmm": ["Kamakshi Amman Temple, Mangadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=444", "press"],
+"hm": ["Kamakshi Amman Temple, Mangadu, Hindu Religious and Charitable Endowments Department", "https://mangadukamakshi.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1649", "gov"],
+"hk": ["Devi Karumariamman Temple, Hindu Religious and Charitable Endowments Department", "https://thiruverkadukarumari.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1646", "gov"],
+"dmvl": ["Velliswarar Temple, Mangadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=445", "press"],
+"dmo": ["Thyagarajar Temple, Thiruvottiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=592", "press"],
+"pm": ["Sundarar, seventh Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0211.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/13.0299/80.1102", "map"]
+}
+}

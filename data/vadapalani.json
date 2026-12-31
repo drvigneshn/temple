@@ -47,7 +47,7 @@
 ],
 "links":[
 {"id": "palani", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["palani", "The southern Palani, where the picture came from", "தென்பழனி; படம் வந்த இடம்", ""], ["tiruttani", "Where Annasami kept his vow", "அண்ணாசாமி வேண்டுதல் நிறைவேற்றிய தலம்", ""]], "r": ["we", "wt"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["parthasarathy", "", "", "7.4"], ["kapaleeshwarar", "", "", "8"], ["thiruvanmiyur", "", "", "11.9"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["parthasarathy", "", "", "7.4"], ["kapaleeshwarar", "", "", "8"], ["thiruvanmiyur", "", "", "11.9"], ["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "13"], ["mangadu", "She stood on one foot in the fire.", "நெருப்பில் ஒற்றைக்காலில் நின்றவள்.", "13"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Three old temples of Chennai", "சென்னையின் மூன்று பழைய கோயில்கள்"], "km": 18, "mode": "driving", "x": ["One way, to the temples that the old hymns sing of: Krishna the charioteer at Triplicane, Shiva at Mylapore, Shiva the healer at Thiruvanmiyur. Leave after the morning puja; all of them close around noon.", "ஒரு வழி; பழைய பாடல்கள் போற்றும் கோயில்களுக்கு. திருவல்லிக்கேணியில் தேரோட்டிக் கண்ணன், மயிலாப்பூரில் கபாலீசுவரர், திருவான்மியூரில் மருந்தீசர். காலைப் பூஜை முடிந்ததும் புறப்படுங்கள்; நண்பகலில் எல்லாக் கோயிலும் நடை சாத்தும்."], "r": ["osm"], "s": [["vadapalani", 0], ["parthasarathy", 7.4], ["kapaleeshwarar", 3.9], ["thiruvanmiyur", 6.4]]},

@@ -1,0 +1,62 @@
+{
+"id":"thiruverkadu",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[13.07191, 80.1242],
+"lead":["Before there was a temple there was an anthill with a snake in it, and people brought their troubles to it. Then the goddess came to one of them in a dream and asked for a house. They opened the anthill to build. Under it was her face, made by nobody.", "முதலில் இங்கே கோயில் இல்லை. ஒரு பாம்புப் புற்றுதான்; மக்கள் அதையே கும்பிட்டார்கள். ஒருவர் கனவில் வந்த அம்மன், தனக்கு ஒரு கோயில் வேண்டும் என்றாள். புற்றை அகற்றினார்கள். அடியில் அவளே இருந்தாள்; யாரும் செதுக்காத வடிவில்."],
+"facts":[
+{"k": ["Goddess", "அம்மன்"], "v": ["Devi Karumariamman", "தேவி கருமாரியம்மன்"], "r": ["dmk", "hk"]},
+{"k": ["Her name", "பெயர்"], "v": ["She who was not formed in any womb", "கருவில் உருவாகாதவள் என்பதால் கருமாரி"], "r": ["dmk"]},
+{"k": ["Tree", "தலமரம்"], "v": ["Black babul, a thorn tree", "கருவேல மரம்"], "r": ["dmk"]},
+{"k": ["Where", "இடம்"], "v": ["West of Chennai, 11 km from Koyambedu", "சென்னைக்கு மேற்கே; கோயம்பேட்டிலிருந்து 11 கி.மீ."], "r": ["osm"]}
+],
+"tips":[
+{"t": ["Open right through the day", "நடுப்பகலிலும் உண்டு"], "x": ["It does not shut at noon. The early afternoon of a working day is the quietest time.", "மதியம் நடை சாத்துவதில்லை. வார நாட்களில் பிற்பகல் கூட்டம் குறைவாக இருக்கும்."], "r": ["hk", "dmk"]},
+{"t": ["Not a Sunday, if you can help it", "ஞாயிறு வேண்டாம்"], "x": ["Sunday is her day and the queues are long. In Aadi they are longer still.", "ஞாயிறு அவளுக்கு உகந்த நாள்; வரிசை நீளம். ஆடி மாதத்தில் இன்னும் நீளும்."], "r": ["hb", "gt"]},
+{"t": ["No climbing", "ஏற்றம் இல்லை"], "x": ["It is all on the flat. The bus stand is about half a kilometre away.", "எல்லாம் சமதளம். பேருந்து நிலையம் சுமார் அரை கி.மீ. தூரத்தில்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruverkadu", "w": 800, "h": 580, "deep": [-14.4, 230.6, 1200, 870], "glow": [0.583, 0.414, 300]}, "nav": ["The old woman", "குறி சொன்ன கிழவி"], "t": ["Who is the old woman?", "யார் இந்தக் கிழவி?"], "x": ["She has come to tell the Sun his fortune. He is the Sun. What can she tell him? He turns her away.", "சூரியனுக்குக் குறி சொல்ல வந்திருக்கிறாள். “எனக்கா?” என்று அவர் அலட்சியமாகப் போகச் சொல்கிறார்."], "b": ["She turns to go", "அவள் திரும்பிப் போகிறாள்"], "c": ["Back to the door", "மீண்டும் வாசல்"], "n": ["His light went out, and then he knew her. He begged her pardon and gave her two things: his own day, Sunday, and his rays. In Panguni and in Purattasi they still come in to touch her.", "அவருடைய ஒளி மங்கியது. அப்போதுதான் புரிந்தது. மன்னிப்புக் கேட்டு, தன் நாளான ஞாயிறை அவளுக்கே கொடுத்தார். பங்குனியிலும் புரட்டாசியிலும் அவர் கதிர்கள் இன்றும் உள்ளே வந்து அவளைத் தொடும்."], "r": ["hb", "hs"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["See her first, under the golden roof. Then these.", "தங்க விமானத்தின் கீழ் முதலில் அம்மன். பிறகு இவை."], "r": ["dmk", "osm"], "s": [{"n": ["The lamp that never goes out", "அணையாத விளக்கு"], "x": ["It is called the Pathi lamp. Ganesha, Murugan, the sun and the moon stand round the flame.", "பதி விளக்கு என்பார்கள். சுடரைச் சுற்றி விநாயகர், முருகன், சூரியன், சந்திரன்."], "r": ["dmk"]}, {"n": ["The wooden goddess", "மரச்சிலை அம்மன்"], "x": ["In a shrine of her own. Look at the box beside her. It is covered with padlocks.", "தனிச் சந்நிதி. பக்கத்து உண்டியலைப் பாருங்கள்; முழுக்கப் பூட்டுகள்."], "r": ["dmk"]}, {"n": ["Where the snake went", "பாம்பு போன இடம்"], "x": ["When the temple was built the snake moved to a tree left of the gateway tower. There is a great anthill there now.", "கோயில் கட்டியதும் பாம்பு ராஜகோபுரத்துக்கு இடப்பக்கம் ஒரு மரத்தடிக்குப் போய்விட்டதாம். இப்போது அங்கே பெரிய புற்று."], "r": ["dmk"]}, {"n": ["The ash in your hand", "கையில் தரும் சாம்பல்"], "x": ["The gift of this temple is ash, made from cow dung.", "பசுஞ்சாணத்தில் செய்த சாம்பலே இங்கே பிரசாதம்."], "r": ["dmk"]}]},
+"festlead":["Most temples keep Aadi for a month. Here it goes on for twelve Sundays, into Purattasi. Every Sunday she is bathed from 108 pots and taken round the streets, and on the ninth she rides in a palanquin of flowers.", "மற்ற கோயில்களில் ஆடித் திருவிழா ஒரு மாதம். இங்கே பன்னிரண்டு வாரம்; புரட்டாசி வரை. ஞாயிறுதோறும் 108 குட அபிஷேகம், வீதியுலா. ஒன்பதாம் ஞாயிறன்று பூப்பல்லக்கு."],
+"festr":["dmk"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The great festival, which begins with a flag, as in the temples of Shiva and Vishnu", "பிரம்மோற்சவம்; சிவன், பெருமாள் கோயில் போலக் கொடியேற்றத்தோடு தொடங்கும்"], "r": ["dmk"]},
+{"k": ["February – March", "மாசி மகம்"], "v": ["She goes to the sea to bathe.", "நீராடக் கடலுக்குப் போகிறாள்."], "r": ["dmk"]},
+{"k": ["July – October", "ஆடி முதல் புரட்டாசி வரை"], "v": ["Twelve Sundays", "பன்னிரண்டு ஞாயிறுகள்"], "r": ["dmk"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Leave her the lock", "பூட்டு போட்டுவிட்டுப் போங்கள்"], "x": ["People who are worried about their home bring a padlock, pray to the wooden goddess, and lock it on to her box. From then on, they say, the house is hers to watch.", "வீட்டை நினைத்துக் கவலையா? ஒரு பூட்டு வாங்கி வந்து, மரச்சிலை அம்மனை வேண்டி, அவள் உண்டியலில் பூட்டிவிடுகிறார்கள். அதன் பிறகு வீட்டையும் குடும்பத்தையும் அவள் பார்த்துக்கொள்வாள் என்பது நம்பிக்கை."], "r": ["dmk"]}
+],
+"verse":{"ta": "ஆழ்க டலெனக் கங்கை கரந்தவன்\nவீழ்ச டையினன் வேற்காடு\nதாழ்வு டைமனத் தாற்பணிந் தேத்திட\nபாழ்ப டும்மவர் பாவமே", "en": "He hid the Ganga, deep as the sea, in his falling hair. Verkadu is his. Let them come with a lowly heart and bow and praise him, and their sins are laid waste.", "by": ["Sambandar, Tevaram 1.57.4. He sang of the Shiva temple of this village, 1.4 km from the goddess. Translated for this guide.", "சம்பந்தர் தேவாரம் 1.57.4. இதே ஊரில், 1.4 கி.மீ. தள்ளி இருக்கும் வேதபுரீஸ்வரர் கோயிலைப் பாடியது."], "r": ["pm", "osm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A wedding seen from Verkadu", "வேற்காட்டில் தெரிந்த கல்யாணம்"], "x": ["The other old temple here is Shiva’s. When he married Parvati in the north the whole world went to see, and the earth tipped over. Agastya was sent south to balance it. So that he should not miss the wedding, Shiva showed it to him here. Behind the linga the bride and groom still sit.", "இந்த ஊரின் இன்னொரு பழைய கோயில் வேதபுரீஸ்வரர். வடக்கே சிவன் – பார்வதி கல்யாணம்; எல்லோரும் அங்கே போக, பூமி சாய்ந்தது. சமன் செய்யத் தெற்கே அனுப்பினார்கள் அகத்தியரை. அவர் கல்யாணத்தைத் தவறவிடக் கூடாதே என்று இங்கேயே காட்சி தந்தார் சிவன். லிங்கத்தின் பின்னால் இன்றும் மணமக்கள் அமர்ந்திருக்கிறார்கள்."], "r": ["dmv"], "go": []}
+],
+"checks":[
+{"c": ["“The goddess here is carved of wood.”", "“இங்கே அம்மன் மரத்தால் ஆனவள்.”"], "v": ["One of them is", "ஒருத்தி மட்டும்"], "k": "mid", "x": ["There are two. The wooden one has her own shrine. The goddess under the golden roof is the one the anthill hid.", "இரண்டு பேர் இருக்கிறார்கள். மரச்சிலைக்குத் தனிச் சந்நிதி. தங்க விமானத்தின் கீழ் இருப்பவள் புற்றில் கிடைத்த சுயம்பு."], "r": ["dmk"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mangadu", "She stood on one foot in the fire.", "நெருப்பில் ஒற்றைக்காலில் நின்றவள்.", "5.6"], ["vadapalani", "Murugan of the palm-leaf hut.", "ஓலைக் கொட்டகையில் வந்த முருகன்.", "13"], ["thiruvallur", "Vishnu, who asked where he might sleep.", "எங்கே படுப்பது என்று கேட்ட பெருமாள்.", "29"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two mothers in one morning", "ஒரே காலையில் இரண்டு அம்மன்கள்"], "km": 5.6, "mode": "driving", "x": ["On most days Mangadu shuts at half past one, so go there first. Thiruverkadu stays open right through the day.", "மாங்காடு பெரும்பாலான நாட்களில் மதியம் ஒன்றரைக்குச் சாத்தும்; முதலில் அங்கே. திருவேற்காடு நாள் முழுவதும் திறந்திருக்கும்."], "r": ["osm", "hk", "hm"], "s": [["mangadu", 0], ["thiruverkadu", 5.6]]}
+],
+"reach":{"rail": {"x": ["Avadi (AVD), on the suburban line from Chennai Central to Tiruvallur and Arakkonam, about 7 km by road", "ஆவடி (AVD); சென்னை சென்ட்ரல் – திருவள்ளூர் – அரக்கோணம் புறநகர் ரயில் பாதை, சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["City buses run to Thiruverkadu from Koyambedu, Poonamallee and Iyyappanthangal.", "கோயம்பேடு, பூந்தமல்லி, ஐயப்பன்தாங்கலிலிருந்து மாநகரப் பேருந்துகள் உண்டு."], "r": ["lc"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Koyambedu", "கோயம்பேடு", 11, "Koyambedu, Tamil Nadu"], ["Chennai Central", "சென்னை சென்ட்ரல்", 18, "Chennai Central, Tamil Nadu"], ["Tambaram", "தாம்பரம்", 20, "Tambaram, Tamil Nadu"], ["Kilambakkam", "கிளாம்பாக்கம்", 28, "Kilambakkam, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 56, "Kanchipuram, Tamil Nadu"]]}, "air": {"x": ["By road it is about 17 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 17 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple at Thiruverkadu", "திருவேற்காடு கருமாரியம்மன்"], "u": "https://www.youtube.com/watch?v=FoAJosVCUck"},
+{"k": "watch", "t": ["A look round the temple", "கோயிலைச் சுற்றி ஒரு பார்வை"], "u": "https://www.youtube.com/watch?v=uP4sz1ww9dY"}
+],
+"refs":{
+"dmk": ["Devi Karumariamman Temple, Thiruverkadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=17", "press"],
+"hk": ["Devi Karumariamman Temple, Hindu Religious and Charitable Endowments Department", "https://thiruverkadukarumari.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1646", "gov"],
+"hm": ["Kamakshi Amman Temple, Mangadu, Hindu Religious and Charitable Endowments Department", "https://mangadukamakshi.hrce.tn.gov.in/hrcehome/index_temple.php?tid=1649", "gov"],
+"dmv": ["Vedapureeswarar Temple, Thiruverkadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=304", "press"],
+"hb": ["Story of Devi Karumariamman and Surya, Hindu Blog", "https://www.hindu-blog.com/2020/09/story-of-devi-karumariamman-and-surya.html", "blog"],
+"hs": ["Sunlight falls inside the main sanctum, Hindu Blog", "https://www.hindu-blog.com/2025/02/thiruverkadu-karumariamman-temple-sunlight-falls.html", "blog"],
+"gt": ["Thiruverkadu temple timings, GoTirupati", "https://gotirupati.com/thiruverkadu-temple-timings-open-close-today/", "blog"],
+"lc": ["Devi Karumariamman Temple, Live Chennai", "https://www.livechennai.com/detailnews.asp?newsid=81364", "list"],
+"pm": ["Sambandar, first Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0150.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/13.0719/80.1238", "map"]
+}
+}

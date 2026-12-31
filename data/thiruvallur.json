@@ -1,0 +1,62 @@
+{
+"id":"thiruvallur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[13.14337, 79.90735],
+"lead":["An old man came to the sage’s hut and asked for food. He was given flour, ate it all, and asked for more. The sage gave him his own share as well. Then the old man said, “Which room is mine? I should like to lie down.” He is lying there still. In old Tamil “which room” is evvul, and that became the name of the town.", "முனிவரின் குடிசைக்கு ஒரு முதியவர் வந்தார். பசி என்றார். இருந்த மாவைக் கொடுத்தார் முனிவர்; இன்னும் வேண்டும் என்றார். தன் பங்கையும் கொடுத்தார். சாப்பிட்டு முடித்ததும், படுக்க வேண்டும், ‘எவ்வுள்?’ என்று கேட்டார். எந்த அறை என்று பொருள். படுத்தவர் இன்னும் எழுந்திருக்கவில்லை. ஊருக்கும் அதுவே பெயரானது: திருஎவ்வுள்."],
+"facts":[
+{"k": ["God", "பெருமாள்"], "v": ["Veeraraghava, lying on the serpent, some 15 feet long and 5 high", "வீரராகவர்; சுமார் 15 அடி நீளம், 5 அடி உயரம், பாம்பணையில் பள்ளிகொண்டவர்"], "r": ["dmt"]},
+{"k": ["Goddess", "தாயார்"], "v": ["Kanakavalli", "கனகவல்லி"], "r": ["wk"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Thirumangai Alvar and Thirumazhisai Alvar", "திருமங்கை ஆழ்வார், திருமழிசை ஆழ்வார்"], "r": ["wk"]},
+{"k": ["Built", "கட்டியது"], "v": ["Begun under the Pallavas, added to by the Cholas and the Nayaks", "பல்லவர் தொடங்கியது; சோழரும் நாயக்கரும் விரிவாக்கியது"], "r": ["wk"]},
+{"k": ["Looked after by", "நிர்வாகம்"], "v": ["The Ahobila Mutt", "அகோபில மடம்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Keep away on a new moon", "அமாவாசையில் பெருங்கூட்டம்"], "x": ["Unless you want the crowd. It opens at five that morning and does not shut at noon. Any other weekday is easy.", "கூட்டம் வேண்டாம் என்றால் அன்று தவிர்க்கவும். அன்று காலை ஐந்துக்கே திறந்து, மதியமும் சாத்தாது. மற்ற வார நாட்களில் நிம்மதியாகப் பார்க்கலாம்."], "r": ["dmt"]},
+{"t": ["No climbing", "ஏற்றம் இல்லை"], "x": ["The temple stands on level ground in the middle of town, about half a kilometre from the bus stand.", "ஊரின் நடுவே சமதளத்தில் இருக்கும் கோயில். பேருந்து நிலையம் சுமார் அரை கி.மீ."], "r": ["osm"]},
+{"t": ["The tank may be dry", "குளத்தில் நீர் இருக்காது"], "x": ["The district’s own page says there is no water in it. Come for him, not for a dip.", "குளம் வறண்டிருப்பதாக மாவட்ட இணையதளமே சொல்கிறது. நீராடலாம் என்று எதிர்பார்த்து வராதீர்கள்."], "r": ["td"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvallur", "w": 800, "h": 580, "deep": [-11.1, 231.7, 1200, 870], "glow": [0.467, 0.517, 300]}, "nav": ["The hungry guest", "பசித்த விருந்தாளி"], "t": ["Who is the hungry guest?", "யார் இந்த விருந்தாளி?"], "x": ["For a year the sage has fasted. The flour in his hands is all the food he has, and a stranger is asking for it.", "ஓராண்டு தவம். கையில் இருக்கும் மாவுதான் முனிவரின் ஒரே உணவு. அதையும் கேட்கிறார் வந்தவர்."], "b": ["Give it to him", "கொடுத்துவிடுங்கள்"], "c": ["Back to the hut", "மீண்டும் குடிசை"], "n": ["Vishnu. He lay down on his serpent, reached out his right hand and laid it on the head of the sage Salihotra. Look for that hand in the shrine. The sage is still under it.", "திருமாலே. பாம்பணையில் சாய்ந்தபடி வலது கையை நீட்டி, சாலிஹோத்திர முனிவரின் தலையில் வைத்தார். சந்நிதியில் அந்தக் கையைப் பாருங்கள்; அடியில் முனிவர் இன்றும் இருக்கிறார்."], "r": ["dmt", "wk"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["He is long, and the lamps are small. Begin at the face and let your eyes go slowly down to the feet.", "படுத்திருக்கும் பெருமாள். முகத்தில் தொடங்கிப் பாதம் வரை மெதுவாகப் பாருங்கள்."], "r": ["dmt", "osm"], "s": [{"n": ["The hand on the sage", "முனிவர் தலையில் கை"], "x": ["His right hand. With the other he is teaching Brahma, who sits on a lotus.", "வலது கை. இடது கை, தாமரையில் அமர்ந்த பிரம்மாவுக்கு உபதேசிக்கிறது."], "r": ["wk"]}, {"n": ["Skin that no water touches", "நீர் படாத திருமேனி"], "x": ["He is never bathed. He is rubbed with sandal oil, and with nothing else.", "இவருக்கு நீராட்டு இல்லை. சந்தனத் தைலக் காப்பு மட்டுமே."], "r": ["dmt"]}, {"n": ["Little hands and eyes of metal", "கண், கை, கால் தகடுகள்"], "x": ["Small metal plates stamped with the part of the body that hurts. People buy one and leave it with him.", "வலிக்கும் உறுப்பின் உருவம் பதித்த சிறு தகடுகள். வாங்கி அவரிடம் கொடுத்துவிடுவார்கள்."], "r": ["wk"]}, {"n": ["Salt and pepper in the hall", "மண்டபத்தில் உப்பும் மிளகும்"], "x": ["Left by people who came with warts or a lump. Others stir milk and jaggery into the tank.", "மரு, கட்டி மறைய வேண்டியவர்கள் வைத்தது. சிலர் குளத்தில் பாலும் வெல்லமும் கரைப்பார்கள்."], "r": ["dmt"]}]},
+"festlead":["It was in the month of Thai that the old man lay down. The great festival is in that month, ten days of it, and the new moon of Thai is a great day of its own.", "அந்த முதியவர் வந்து படுத்தது ஒரு தை மாதத்தில். பத்து நாள் பிரம்மோற்சவமும் அந்த மாதத்தில்தான். தை அமாவாசை தனியாக ஒரு பெரிய நாள்."],
+"festr":["dmt"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["The great festival, ten days, and the new moon of Thai", "பத்து நாள் பிரம்மோற்சவம்; தை அமாவாசை"], "r": ["dmt"]},
+{"k": ["April – May", "சித்திரை"], "v": ["A second festival, also ten days", "இன்னொரு பத்து நாள் திருவிழா"], "r": ["dmt"]},
+{"k": ["Every new moon", "ஒவ்வோர் அமாவாசையும்"], "v": ["Open all day", "நாள் முழுவதும் திறந்திருக்கும்"], "r": ["dmt"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Wikipedia, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், விக்கிப்பீடியா, மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The doctor", "வைத்திய வீரராகவர்"], "x": ["That is what people call him. The custom is to come on three new moons, one after the other, and to give up the illness to him.", "மக்கள் இவரை இப்படித்தான் அழைக்கிறார்கள். தொடர்ந்து மூன்று அமாவாசை வந்து, நோயை இவரிடம் ஒப்படைத்துவிடுவது வழக்கம்."], "r": ["dmt", "wk"]},
+{"t": ["He came for a bride too", "மாப்பிள்ளையாக வந்தவர்"], "x": ["Another story of this place: King Dharmasena had a daughter, Vasumathi, who was Lakshmi herself. Vishnu came here to marry her. She has a shrine beside his, as Kanakavalli.", "இன்னொரு கதையும் உண்டு. தர்மசேனன் என்ற அரசனின் மகள் வசுமதி; பிறந்தவள் லட்சுமியே. அவளை மணக்கத் திருமால் இங்கே வந்தார். பக்கத்திலேயே கனகவல்லியாக அவளுக்கும் சந்நிதி."], "r": ["wk"]}
+],
+"verse":{"ta": "தனியன் சேயன் தானொருவன்\nஆகிலும் தன்னடியார்க்கு\nஇனியன், எந்தை யெம்பெருமான்\nஎவ்வுள் கிடந்தானே", "en": "He is alone, and far off, and there is no other like him. And yet to those who are his own he is sweet, my father, my lord, who lay down at Evvul.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.2.8. Translated for this guide.", "திருமங்கை ஆழ்வார், பெரிய திருமொழி 2.2.8."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Vallalar’s stomach-ache", "வள்ளலாரின் வயிற்றுவலி"], "x": ["Ramalinga Swamigal, the saint of Vadalur, suffered from a pain in the stomach. He came and prayed here, it is said, and it left him.", "வடலூர் இராமலிங்க சுவாமிகளுக்குத் தீராத வயிற்றுவலி. இங்கே வந்து வேண்டிக்கொண்டதும் நீங்கியதாகச் சொல்வார்கள்."], "r": ["wk"], "go": []},
+{"g": "legend", "k": "trad", "t": ["What Shiva washed here", "சிவன் நீராடிய குளம்"], "x": ["Shiva had Daksha killed, and the sin of it clung to him. It was in this tank that he washed it off. He has a small shrine of his own on the bank, as Theertheswarar.", "தட்சன் கொலையால் வந்த பாவம் சிவனை விடவில்லை. இந்தக் குளத்தில் நீராடித்தான் அது போனது. கரையில் தீர்த்தீஸ்வரராக அவருக்கும் ஒரு சந்நிதி உண்டு."], "r": ["wk"], "go": []}
+],
+"checks":[
+{"c": ["“Three new moons here will cure any disease.”", "“மூன்று அமாவாசை வந்தால் எந்த நோயும் தீரும்.”"], "v": ["A prayer, not a treatment", "நம்பிக்கை; சிகிச்சை அல்ல"], "k": "mid", "x": ["It is an old and much loved belief, and it has carried many people through bad months. Keep it, and keep your doctor and your medicines too. Three months is a long time to wait with a lump.", "பழைய, பலருக்கும் ஆறுதல் தரும் நம்பிக்கை. வேண்டிக்கொள்ளுங்கள்; மருத்துவரையும் பாருங்கள், மருந்தையும் நிறுத்தாதீர்கள். கட்டி போன்றவற்றுக்கு மூன்று மாதம் காத்திருக்கக் கூடாது."], "r": ["dmt"]}
+],
+"links":[
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vadalur", "The house of light that Vallalar built.", "வள்ளலார் கட்டிய ஒளிக் கோயில்.", "200"]], "r": ["wk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvalangadu", "Where Shiva won the dance.", "ஆட்டத்தில் சிவன் ஜெயித்த இடம்.", "18"], ["mangadu", "She stood on one foot in the fire.", "நெருப்பில் ஒற்றைக்காலில் நின்றவள்.", "27"], ["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "29"], ["tiruttani", "Murugan, calm on his hill.", "மலைமேல் அமைதியான முருகன்.", "38"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The sleeper, the dancer, the hill", "பள்ளிகொண்டவர், ஆடியவர், மலைமேல் முருகன்"], "km": 43.9, "mode": "driving", "x": ["Vishnu lying down, Shiva with his foot in the air, and Murugan at rest after war. At Tiruttani a motor road goes to the top. See the first two before noon.", "படுத்திருக்கும் பெருமாள்; காலைத் தூக்கி ஆடும் சிவன்; போர் முடித்து அமைதியான முருகன். திருத்தணியில் உச்சி வரை வண்டிச் சாலை. முதல் இரண்டையும் நண்பகலுக்குள் பாருங்கள்."], "r": ["osm"], "s": [["thiruvallur", 0], ["thiruvalangadu", 18.2], ["tiruttani", 25.7]]}
+],
+"reach":{"rail": {"x": ["Tiruvallur (TRL); suburban trains run from Chennai Central. Take an auto from the station, about 3.2 km by road", "திருவள்ளூர் (TRL); சென்னை சென்ட்ரலிலிருந்து புறநகர் ரயில்கள் உண்டு. நிலையத்திலிருந்து ஆட்டோ, சாலை வழி சுமார் 3.2 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The town bus stand is half a kilometre from the temple. Poonamallee is on the way to Chennai.", "ஊர்ப் பேருந்து நிலையத்திலிருந்து அரை கி.மீ. சென்னை போகும் வழியில் பூந்தமல்லி."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Koyambedu", "கோயம்பேடு", 37, "Koyambedu, Tamil Nadu"], ["Tiruttani", "திருத்தணி", 37, "Tiruttani, Tamil Nadu"], ["Tambaram", "தாம்பரம்", 41, "Tambaram, Tamil Nadu"], ["Chennai Central", "சென்னை சென்ட்ரல்", 44, "Chennai Central, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 48, "Kanchipuram, Tamil Nadu"]]}, "air": {"x": ["By road it is about 39 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 39 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple at Thiruvallur", "திருவள்ளூர் வீரராகவர் கோயில்"], "u": "https://www.youtube.com/watch?v=KseDBbXypy8"},
+{"k": "watch", "t": ["The story of Veeraraghava", "வீரராகவரின் கதை"], "u": "https://www.youtube.com/watch?v=YjdUeQVsmXM"}
+],
+"refs":{
+"dmt": ["Veeraraghavar Temple, Thiruvallur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=127", "press"],
+"wk": ["Veeraraghava Swamy Temple, Wikipedia", "https://en.wikipedia.org/wiki/Veeraraghava_Swamy_Temple", "ency"],
+"td": ["Lord Veeraraghava Perumal Temple, Tiruvallur District", "https://tiruvallur.nic.in/tourist-place/lord-veeraraghava-perumal-temple-tiruvallur/", "gov"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/13.1434/79.9068", "map"]
+}
+}
