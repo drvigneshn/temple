@@ -18,7 +18,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="fonts/baloo-thambi-la.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/baloo-thambi-ta.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{if(localStorage.getItem("kt-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}</script>
+<script>try{if(localStorage.getItem("kt-theme")==="dark")document.documentElement.dataset.theme="dark";document.documentElement.style.setProperty("--z",localStorage.getItem("kt-size")||1)}catch{}</script>
 <style>
 @font-face{font-family:"Baloo Thambi";font-weight:400 800;ascent-override:98%;descent-override:43%;line-gap-override:0%;font-display:swap;src:url(fonts/baloo-thambi-ta.woff2) format("woff2");unicode-range:U+0964-0965,U+0B82-0BFA,U+200C-200D,U+20B9,U+25CC}
 @font-face{font-family:"Baloo Thambi";font-weight:400 800;ascent-override:98%;descent-override:43%;line-gap-override:0%;font-display:swap;src:url(fonts/baloo-thambi-la.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -26,12 +26,15 @@
 @font-face{font-family:"Tiro Tamil";font-display:swap;src:url(fonts/tiro-tamil-la.woff2) format("woff2"),url(https://fonts.gstatic.com/s/tirotamil/v11/m8JXjfVIf7OT22n3M-S_YLNlaw.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2212}
 
 /* Colours: temple-wall red and white lead, turmeric is the accent, teal is water and links. What each one means is in DESIGN.md. */
-:root{color-scheme:light;--bg:#fff;--ink:#21130e;--mute:#6a564d;--line:#e8ddd8;--soft:#fbf0ec;--red:#b02a18;--wall:#b02a18;--white:#fff;--gold:#f6b912;--ongold:#2a1905;--link:#0a5d62;--sea:#8fd3d5;--water:#2f949b;--land:#fff;--out:#ebe5e1;--floor:#fff;--build:#eab9aa}
-:root[data-theme=dark]{color-scheme:dark;--bg:#17100d;--ink:#f8ede7;--mute:#c6b1a6;--line:#3d2b24;--soft:#241814;--red:#ff917a;--wall:#a32716;--white:#f4e6df;--link:#83d9d9;--sea:#11484d;--water:#55bac0;--land:#2c1f1a;--out:#1c1411;--floor:#33241e;--build:#7a3a2b}
+:root{color-scheme:light;--bg:#fff;--ink:#21130e;--mute:#57443b;--line:#e8ddd8;--soft:#fbf0ec;--red:#b02a18;--wall:#b02a18;--white:#fff;--gold:#f6b912;--ongold:#2a1905;--link:#0a5d62;--sea:#8fd3d5;--water:#2f949b;--land:#fff;--out:#ebe5e1;--floor:#fff;--build:#eab9aa}
+:root[data-theme=dark]{color-scheme:dark;--bg:#17100d;--ink:#f8ede7;--mute:#d3c0b6;--line:#3d2b24;--soft:#241814;--red:#ff917a;--wall:#a32716;--white:#f4e6df;--link:#83d9d9;--sea:#11484d;--water:#55bac0;--land:#2c1f1a;--out:#1c1411;--floor:#33241e;--build:#7a3a2b}
 
 /* Seven type sizes in rem, so the reader's own text size counts. Names on maps and plans stay in px: they belong to the drawing. */
 :root{--t1:.85rem;--t2:.9375rem;--t3:1.0625rem;--t4:1.2rem;--t5:min(1.5rem,8vw);--t6:min(clamp(1.75rem,1.3rem + 1.9vw,2.5rem),10vw);--t7:min(clamp(2rem,1.35rem + 2.9vw,3.25rem),10.5vw);--lh:1.5;--lhh:1.1}
-html[lang=ta]{font-size:97%;--lh:1.65;--lhh:1.32}
+/* Most readers are in their sixties and hold a phone: there the text starts larger, and --z is the size chosen under "Aa". */
+:root{--fs:100%;font-size:calc(var(--fs)*var(--z,1))}
+html[lang=ta]{font-size:calc(var(--fs)*var(--z,1)*.97);--lh:1.65;--lhh:1.32}
+@media(max-width:739.98px){:root{--fs:clamp(100%,100% + (100vw - 320px)*.05,118%);--t1:.92rem;--t2:1rem}}
 /* Six spaces, two corners. */
 :root{--s1:4px;--s2:8px;--s3:12px;--s4:18px;--s5:28px;--s6:48px;--r:8px;--rs:4px}
 
@@ -72,7 +75,10 @@ main{min-height:100vh}
 .brand b{display:block;font-size:min(1.375rem,7.4vw - 8px);line-height:1.25;font-weight:800;white-space:nowrap}
 .brand span span{display:block;font-size:min(var(--t1),3.6vw);line-height:1.2}
 .lang{flex:none;min-height:44px;padding:0 var(--s4);border:0;border-radius:var(--r);background:none;box-shadow:inset 0 0 0 2px #fff;color:#fff;font-weight:700;white-space:nowrap}
-.moon{display:grid;place-items:center;width:44px;margin-inline-end:-4px;padding:0}
+.aa{display:flex;align-items:baseline;justify-content:center;gap:1px;min-width:54px;margin-inline-end:-4px;padding:0 6px;font-size:min(var(--t1),4.4vw);line-height:44px}.aa b{font-size:min(var(--t5),6.4vw);line-height:1}
+.size{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s2);margin:var(--s2) 0 var(--s4)}
+.size .chip{width:100%;flex-direction:column;justify-content:space-between;gap:0;min-height:88px;padding:8px 4px;text-align:center}.size b{font-size:var(--t3);line-height:1.5}.size :nth-child(2) b{font-size:var(--t5)}.size :nth-child(3) b{font-size:var(--t6)}
+.size.pair{grid-template-columns:1fr 1fr}.size.pair .chip{flex-direction:row;justify-content:center;gap:8px;min-height:56px}.size .ic{width:22px;height:22px}#look .btns .btn{flex:1}
 
 /* The bar under the thumb of a phone: the places of the app, or on a temple's page what to do there. From 740 px the places stand in the title bar, where map and list are one place, and the actions under the temple's name. */
 .nav{display:none}
@@ -125,6 +131,7 @@ main{min-height:100vh}
 .tint .ref{background:var(--bg)}
 .gold .ref,.dark .ref{background:#fff;color:#0a5d62}
 .x{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:none;font-size:24px;line-height:1}
+.ear{margin:var(--s2) 0 var(--s3)}html:not([data-ear]) .ear{display:none}
 /* a press is felt */
 .btn,.chip,.lang,.mz button{transition:transform .12s,filter .15s}
 :is(.btn,.chip,.lang,.mz button,.ref):active{transform:scale(.96)}
@@ -155,7 +162,7 @@ dialog::backdrop{background:#000a}
 .none{padding:var(--s4) 0 var(--s6)}
 .err{padding:var(--s6) var(--s4)}
 :is(#rows,#near) .err{padding-inline:0}
-.failed :is(.where,.find,.cnt,.mini,.now,.about,.pick,.next,#nT){display:none}
+.failed :is(.where,.find,.cnt,.mini,.now,.about,.pick,.next,#nT){display:none!important}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
 /* photos and their credits */
@@ -182,6 +189,7 @@ dialog::backdrop{background:#000a}
 .row .km{font-weight:700;white-space:nowrap}
 .row .step{font-weight:800;color:var(--red)}
 .row .m{display:flex;flex-wrap:wrap;gap:0 14px;margin-top:3px}
+@media(max-width:379.98px){.row{grid-template-columns:70px minmax(0,1fr)}.row .th{width:70px;height:70px}}
 .row:active{background:var(--soft)}
 @media(hover:hover){.row:hover .n{text-decoration:underline;text-underline-offset:3px}}
 @media(max-width:359px){.row{grid-template-columns:56px minmax(0,1fr);gap:2px 12px}.row .th{width:56px;height:56px}}
@@ -236,7 +244,6 @@ dialog::backdrop{background:#000a}
 .intro .wrap{display:grid;gap:var(--s4) var(--s3);padding-top:var(--s4)}
 .intro h1{font-size:var(--t6);margin-bottom:var(--s2)}
 .hey p{margin:0;max-width:30rem}
-.about{margin-inline:calc(var(--s4)*-1);margin-top:calc(var(--s4)*-1);padding:var(--s3) var(--s4) 0;background:var(--bg);color:var(--ink)}
 .about p{min-height:1.55em;margin:0;font-weight:700}
 .about .btns{margin:var(--s2) 0 0}
 .mini{display:block;margin-inline:calc(var(--s4)*-1);padding:var(--s4);background:#1a0f0b}
@@ -256,14 +263,21 @@ dialog::backdrop{background:#000a}
 .fest :is(b,span){display:block;font-weight:800}
 .fest span{font-weight:400}
 .fest u{display:inline-flex;align-items:center;min-height:32px;text-underline-offset:3px}
-@container (min-width:24rem){
- .intro .wrap{grid-template:"hey now" auto "mini mini" auto "about about" auto/minmax(0,1fr) minmax(0,9.6rem)}
- .hey{grid-area:hey}.about{grid-area:about}.now{grid-area:now}.mini{grid-area:mini}
+/* On a phone: the name with the date in its corner, then at once the way to a temple, then what today brings. */
+@media(max-width:739.98px){
+ .intro .wrap{grid-template:"h d" auto "x x" auto "a a" auto "p p" auto "f f" auto "m m" auto/minmax(0,1fr) fit-content(min(7.4rem,36cqi));gap:var(--s3)}
+ .hey,.now{display:contents}
+ .intro h1{grid-area:h;margin:0;font-size:min(var(--t6),7.6cqi)}html[lang=ta] .intro h1{font-size:min(var(--t6),7cqi)}.hey p{grid-area:x}.about{grid-area:a}.mini{grid-area:m}
+ .now .d{grid-area:d;margin:0;font-size:min(var(--t3),5cqi);padding-inline-start:var(--s3);border-inline-start:1px solid}
+ #dayp{grid-area:p;min-height:1.4em;margin:0}.fest{grid-area:f}
+ .fest[hidden]{display:block;visibility:hidden;min-height:7rem}
+ .about .btn{flex:1 1 100%;min-height:56px;font-size:var(--t4)}
 }
 @container (min-width:46rem){
+ .hey{grid-area:hey}.about{grid-area:about}.now{grid-area:now}.mini{grid-area:mini}
  .intro .wrap{grid-template:"hey mini now" auto "about mini now" 1fr/minmax(0,1.15fr) minmax(0,1fr) minmax(0,13rem);gap:var(--s3) var(--s5);padding-block:var(--s5)}
  .intro h1{font-size:min(var(--t7),4.7cqi)}
- .about,.mini{margin:0}.about{padding:0;background:none;color:inherit}
+ .mini{margin:0}
  .mini{align-self:start;border-radius:var(--r)}.mini svg,.mini:empty::before{max-width:21rem}
  .now{align-self:start}
 }
@@ -293,7 +307,7 @@ dialog::backdrop{background:#000a}
 .rest{padding:0 var(--s4) var(--s6)}
 .where .chips{margin:0;min-height:68px;padding:var(--s3) var(--s4)}
 .cnt{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s1) var(--s3);min-height:44px;margin:var(--s1) 0 0}
-.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,9.5rem),1fr));gap:var(--s2);margin:var(--s2) 0 0}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,8.4rem),1fr));gap:var(--s2);margin:var(--s2) 0 0}
 :is(.box input,.pick :is(select,input,textarea)){width:100%;border:1px solid var(--mute);border-radius:var(--r);background:var(--bg);text-overflow:ellipsis}
 .box{position:relative;grid-column:1/-1}
 .box input{min-height:50px;padding:8px 12px 8px 44px}
@@ -396,6 +410,7 @@ dialog::backdrop{background:#000a}
 .parts [aria-current]{color:var(--red);font-weight:800;box-shadow:inset 0 -3px var(--red)}
 .jump{display:flex;gap:var(--s2);padding:var(--s3) var(--s4)}
 .secnav .jump{display:none}
+@media(max-width:739.98px){.part .jump{flex-wrap:wrap}}
 /* where a part begins, its name on the red of the temple wall */
 .pt{margin:0;max-width:none;padding:var(--s4) max(var(--s4),50% - 590px + var(--s4));background:var(--wall);color:#fff;font-size:var(--t5);font-weight:800;line-height:var(--lhh)}
 .part{scroll-margin-top:0}
@@ -421,7 +436,7 @@ dialog::backdrop{background:#000a}
 .fe+.fe{margin-top:6px}
 .week{margin:var(--s2) 0 0}
 .week>div{padding:5px 0 6px}
-.week dt{flex-basis:5rem}
+.week dt{flex-basis:5.4rem}
 .week dd{flex-basis:9rem}
 .gl{display:grid;gap:var(--s4)}
 .gl .facts{margin-top:var(--s1)}
@@ -470,7 +485,8 @@ h3 .pd{margin-inline-end:var(--s2);vertical-align:.12em}
 .cal{list-style:none;margin:var(--s3) 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,25rem),1fr));gap:0 var(--s6)}
 .cal li{display:flex;flex-wrap:wrap;gap:0 14px;padding:var(--s3) 0;border-top:1px solid var(--line);align-content:start}
 .cal li>div{flex:1 1 11rem}
-.cal time{flex:0 0 5.4rem;font-size:var(--t2);font-weight:700;line-height:1.25}
+@media(max-width:379.98px){.cal li{column-gap:var(--s2)}}
+.cal time{flex:0 0 5.65rem;font-size:var(--t2);font-weight:700;line-height:1.25}
 .cal time b{display:block;font-size:var(--t5);line-height:1;font-weight:800}
 .cal .big time b{color:var(--red)}
 .cal p{margin:2px 0 0}
@@ -598,7 +614,7 @@ p.been{margin:var(--s2) 0 0}
 .rail .me{font-size:var(--t4);font-weight:800}
 .rail a{display:inline-flex;align-items:center;min-height:44px;font-weight:600}
 .rail .me a{font-weight:800}
-.trip .rail{font-size:var(--t2)}.trip .km{font-size:var(--t1)}
+.trip .rail{font-size:min(var(--t2),4.65vw)}.trip .km{font-size:var(--t1)}
 table{border-collapse:collapse;width:100%;margin:var(--s2) 0 10px}
 th,td{text-align:start;padding:9px 8px 9px 0;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
 th{border:0;font-size:var(--t1);color:var(--mute);font-weight:600}
@@ -648,7 +664,7 @@ td:nth-child(n+2){font-weight:700;white-space:nowrap}
    <span><b lang="ta">கோயில் துணை</b><span lang="en">Kovil Thunai</span></span>
   </a>
   <nav class="nav" id="nav"></nav>
-  <button class="lang moon" id="dark" type="button"></button><button class="lang" id="lang" type="button"></button>
+  <button class="lang aa" id="aa" type="button" aria-haspopup="dialog"></button><button class="lang" id="lang" type="button"></button>
  </div>
  <div class="wall"></div>
 </header>
@@ -658,8 +674,8 @@ td:nth-child(n+2){font-weight:700;white-space:nowrap}
    <section class="intro"><div class="wrap">
     <div class="hey"><h1 id="oT"></h1><p id="oX"></p></div>
     <div class="now"><p class="d" id="tT"></p><p id="dayp"></p><a class="fest" id="fest" href="#list"></a></div>
+    <div class="about"><p id="oN"></p><div class="btns"><a class="btn" id="oL" href="#list"></a><a class="btn line" id="oM" href="#map"></a></div></div>
     <a class="mini" id="mini" href="#map"></a>
-    <div class="about"><p id="oN"></p><div class="btns"><a class="btn" id="oM" href="#map"></a><a class="btn line" id="oL" href="#list"></a></div></div>
    </div></section>
    <div class="wrap tday">
     <div>
@@ -700,7 +716,7 @@ td:nth-child(n+2){font-weight:700;white-space:nowrap}
 <footer class="foot"><div class="wall"></div><div class="wrap" id="foot"></div></footer>
 <div class="dock"><aside id="src" role="dialog" aria-describedby="srct" hidden></aside><nav class="bar" id="bar"></nav><div class="bar do" id="do" role="group" hidden></div></div>
 
-<dialog class="sheet" id="sheet" aria-labelledby="vT"></dialog><dialog class="zoom" id="big"></dialog><p class="vh" id="told" role="status"></p>
+<dialog class="sheet" id="look" aria-labelledby="zT"></dialog><dialog class="sheet" id="sheet" aria-labelledby="vT"></dialog><dialog class="zoom" id="big"></dialog><p class="vh" id="told" role="status"></p>
 
 <script>
 {
@@ -725,12 +741,12 @@ const W={
  about2:['Every fact names its source, in Tamil and in English. It is not the official site of any temple.','ஒவ்வொரு தகவலுக்கும் ஆதாரம் உண்டு, தமிழிலும் ஆங்கிலத்திலும். இது எந்தக் கோயிலின் அதிகாரப்பூர்வத் தளமும் அல்ல.'],
  visits:['{n} visits. Counted by GoatCounter without cookies; your diary is never sent.','{n} வருகைகள். GoatCounter குக்கீ இல்லாமல் எண்ணுகிறது; உங்கள் நாட்குறிப்பு எங்கும் அனுப்பப்படாது.'],
  made:['Created by Dr Vignesh N','உருவாக்கியவர்: டாக்டர் விக்னேஷ் N'],
- sums:['{n} temples, {m} with a full guide','{n} கோயில்கள்; {m} முழு வழிகாட்டிகள்'],seemap:['See the map','வரைபடம் பார்க்க'],seelist:['All temples','எல்லாக் கோயில்களும்'],
+ sums:['{n} temples, {m} with a full guide','{n} கோயில்கள்; {m} முழு வழிகாட்டிகள்'],seemap:['See the map','வரைபடம் பார்க்க'],seelist:['Find a temple','கோயிலைத் தேடு'],
  planet:['Today’s planet is {n}:','இன்றைய கிரகம் {n}:'],
  nextf:['Next festivals','அடுத்த திருவிழாக்கள்'],tale:['A story for today','இன்று ஒரு கதை'],
  count:['{n} temples','{n} கோயில்கள்'],
  search:['Temple, town or deity','கோயில், ஊர், தெய்வம்'],
- dark:['Switch to dark mode','இருண்ட திரைக்கு மாற்று'],light:['Switch to light mode','வெளிர் திரைக்கு மாற்று'],
+ look:['Text size and colours','எழுத்தின் அளவும் நிறமும்'],sz1:['Large','பெரிது'],sz2:['Larger','இன்னும் பெரிது'],sz3:['Largest','மிகப் பெரிது'],light:['Light','வெளிர் திரை'],dark:['Dark','இருண்ட திரை'],done:['Done','சரி'],listen:['Listen','கேளுங்கள்'],stop:['Stop','நிறுத்து'],
  from:['From','எங்கிருந்து'],any:['Choose a town','தேர்க'],mon:['Festival in','திருவிழா மாதம்'],anym:['Any month','எந்த மாதமும்'],me:['My location','என் இருப்பிடம்'],
  straight:['Distances are straight lines. Roads are longer.','தூரம் நேர்கோட்டில். சாலை வழி இன்னும் கூடும்.'],
  all:['All','அனைத்தும்'],none:['No temple matches. Try the town name or a shorter word.','பொருந்தும் கோயில் இல்லை. ஊர்ப் பெயரையோ சிறு சொல்லையோ தேடிப் பாருங்கள்.'],nonem:['No temple matches. Choose another month, or any month.','பொருந்தும் கோயில் இல்லை. வேறு மாதத்தைத் தேர்ந்தெடுங்கள்.'],
@@ -847,7 +863,7 @@ const GOP='M-7 0-5-11H5L7 0H2v-3.500a2 2 0 0 0-4 0V0zM-5.500-12C-5.500-16-3-17.5
 const gop=(c='')=>`<svg viewBox="-8 -21 16 22" aria-hidden="true" class="${c}"><path fill="var(--gold)" d="M-3.200-18h1.200v-2.500h-1.200zM-.6-18H.6v-3H-.6zM2-18h1.200v-2.500H2z"/><path fill="var(--red)" d="${GOP}"/></svg>`;
 const I={watch:'<svg viewBox="0 0 22 22" aria-hidden="true"><rect y="3" width="22" height="16" rx="4" fill="var(--wall)"/><path d="M9 7.500v7l6-3.500z" fill="#fff"/></svg>',read:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 4c4-1.500 7-.5 9 1.500C13 3.500 16 2.500 20 4v14c-4-1.500-7-.5-9 1.500C9 17.500 6 16.500 2 18z" fill="currentColor"/><path d="M11 6v12" stroke="var(--bg)" stroke-width="1.500"/></svg>',go:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5h7v2.500H9.300l7.700 7.700-1.800 1.800-7.700-7.700V12H5z" transform="rotate(90 11 11)" fill="currentColor"/></svg>'};
 // the bar on a phone: f is filled where you are, in is drawn on top of it
-Object.assign(I,Object.fromEntries(Object.entries({moon:'<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>',today:'<circle class="f" cx="12" cy="12" r="4.500"/><path d="M12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M5.300 18.700 7 17M17 7l1.700-1.700"/>',map:'<path class="f" d="M3 6.500 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20z"/><path class="in" d="M9 4.500v12.500M15 7v12.500"/>',list:'<path d="M9.500 6H21M9.500 12H21M9.500 18H21"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3.600"/>',diary:'<path class="f" d="M7 3h11.500A1.500 1.500 0 0 1 20 4.500v15a1.500 1.500 0 0 1-1.500 1.500H7z"/><path d="M4 7.500h5M4 12h5M4 16.500h5"/><path class="in" d="M12.500 8.500h4M12.500 12.500h4"/>',pen:'<path d="m4 20 1-4.500L16.500 4l3.500 3.500L8.500 19z"/>',tick:'<path d="m5 12.500 5 5L19.500 7"/>',way:'<path class="f" d="M20.500 3.500 3.500 10.500l7.200 2.800 2.800 7.200z"/>',call:'<path d="M8.500 3.500H5.200a1.700 1.700 0 0 0-1.700 1.900A17 17 0 0 0 18.600 20.500a1.700 1.700 0 0 0 1.900-1.700v-3.300l-4.300-1.600-1.900 1.900a12.500 12.500 0 0 1-6.100-6.100l1.900-1.900z"/>'}).map(([k,d])=>[k,`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`])));
+Object.assign(I,Object.fromEntries(Object.entries({ear:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>',stop:'<rect x="6" y="6" width="12" height="12" rx="1.500"/>',moon:'<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>',today:'<circle class="f" cx="12" cy="12" r="4.500"/><path d="M12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M5.300 18.700 7 17M17 7l1.700-1.700"/>',map:'<path class="f" d="M3 6.500 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20z"/><path class="in" d="M9 4.500v12.500M15 7v12.500"/>',list:'<path d="M9.500 6H21M9.500 12H21M9.500 18H21"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3.600"/>',diary:'<path class="f" d="M7 3h11.500A1.500 1.500 0 0 1 20 4.500v15a1.500 1.500 0 0 1-1.500 1.500H7z"/><path d="M4 7.500h5M4 12h5M4 16.500h5"/><path class="in" d="M12.500 8.500h4M12.500 12.500h4"/>',pen:'<path d="m4 20 1-4.500L16.500 4l3.500 3.500L8.500 19z"/>',tick:'<path d="m5 12.500 5 5L19.500 7"/>',way:'<path class="f" d="M20.500 3.500 3.500 10.500l7.200 2.800 2.800 7.200z"/>',call:'<path d="M8.500 3.500H5.200a1.700 1.700 0 0 0-1.700 1.900A17 17 0 0 0 18.600 20.500a1.700 1.700 0 0 0 1.900-1.700v-3.300l-4.300-1.600-1.900 1.900a12.500 12.500 0 0 1-6.100-6.100l1.900-1.900z"/>'}).map(([k,d])=>[k,`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`])));
 const deed=l=>{const m=/^CC BY(-SA)? ([\d.]+)/.exec(l);return m?`https://creativecommons.org/licenses/by${m[1]?'-sa':''}/${m[2]}/`:l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':''};
 const credit=q=>q.by?`<span class="by">${w('photo')}: <a href="${esc(q.u)}"${OUT}>${esc(q.by)}</a>, ${deed(q.lic)?`<a href="${deed(q.lic)}"${OUT}>${esc(q.lic)}</a>`:esc(q.lic)}${q.crop?', '+w('cropped'):''}</span>`:'';
 const shot=(q,now)=>q?`<figure class="shot${q.w<q.h?' tall':''}"><img src="${esc(q.src)}" width="${q.w}" height="${q.h}" alt="${X(q.alt)}"${q.y?` style="--y:${q.y}%"`:''}${now?'':' loading="lazy"'}><figcaption>${q.cap?X(q.cap)+' ':''}${credit(q)}</figcaption></figure>`:'';
@@ -868,6 +884,7 @@ const keepPhotos=G=>!framed&&navigator.serviceWorker?.controller&&!navigator.con
 const cv=document.createElement('canvas').getContext('2d');
 /* How wide a line a name needs, in ems: its longest word, or more if it takes that much to fit three lines. */
 const em=s=>{cv.font='800 100px "Baloo Thambi","Noto Sans Tamil",sans-serif';return cv.measureText(s).width/98};
+const some=()=>DATA.temples.some(t=>!t.guide); // "Full guide" tells something only while there are short entries
 const longest=s=>Math.max(...s.split(' ').map(em)).toFixed(2);
 const lines=(s,m)=>{let n=1,l='';for(const q of s.split(' ')){const t=l?l+' '+q:q;if(l&&em(t)>m){n++;l=q}else l=t}return n};
 const fitted=s=>{let m=+longest(s);while(lines(s,m)>3)m+=.1;return m.toFixed(2)};
@@ -945,7 +962,7 @@ const origin=()=>S.from==='me'?S.me:(DATA.start.find(s=>s.n[0]===S.from)||{}).ll
 // a big festival: n name, m the months it falls in, x one more thing about it
 const fes=f=>`<b>${X(f.n)}</b>${f.m?`, ${MON[L][f.m[0]-1]}${f.m[1]?'–'+MON[L][f.m.at(-1)-1]:''}`:''}${f.x?` (${X(f.x)})`:''}`;
 function row(t,{st,km,why,bare}={}){const f=S.mon&&(t.f||[]).filter(f=>f.m?.includes(S.mon)).map(fes).join('<br>'),a=f?`<br>${f}`:'';
- return`<li><a class="row" href="#${t.id}" data-id="${t.id}">${thumb(t)}<span class="hd"><span class="n"${km?` style="--w:${longest(x(t.n))}"`:''}>${st?`<span class="step">${esc(st)}</span> `:''}${X(t.n)}${t.guide?` <span class="tag">${w('full')}</span>`:''}</span>${km?`<span class="km">${km}</span>`:''}</span><span class="o">${other(t.n)}</span><span class="s">${bare?'':why||X(t.s)}${why||bare?'':a}<span class="m">${BOOK.some(v=>v.t===t.id)?`<span class="been">${I.tick}${w('been')}</span>`:''}<span class="mute">${X(DEITY[t.d])} · ${X(t.dist)}</span></span></span></a></li>`}
+ return`<li><a class="row" href="#${t.id}" data-id="${t.id}">${thumb(t)}<span class="hd"><span class="n"${km?` style="--w:${longest(x(t.n))}"`:''}>${st?`<span class="step">${esc(st)}</span> `:''}${X(t.n)}${t.guide&&some()?` <span class="tag">${w('full')}</span>`:''}</span>${km?`<span class="km">${km}</span>`:''}</span><span class="o">${other(t.n)}</span><span class="s">${bare?'':why||X(t.s)}${why||bare?'':a}<span class="m">${BOOK.some(v=>v.t===t.id)?`<span class="been">${I.tick}${w('been')}</span>`:''}<span class="mute">${X(DEITY[t.d])} · ${X(t.dist)}</span></span></span></a></li>`}
 function list(){
  const q=norm($('#q').value),o=origin(),c=DATA.circuits.find(c=>c.id===S.circ);let A=DATA.temples;
  if(c)A=c.st.map(s=>T[s[0]]);
@@ -985,14 +1002,16 @@ function home(){fromMenus();
 /* ---------- today ---------- */
 // the day to go by: the first, or, when a festival comes on separate days (`on`), the next of them
 const day1=e=>e.on?.find(d=>gap(ist().d,d)>=0)||e.d,far=e=>away(day1(e),e.on?0:e.d2);
-const ahead=t=>DATA.events.filter(e=>(!t||e.t===t.id)&&gap(ist().d,e.d2||e.d)>=0).sort((a,b)=>gap(day1(b),day1(a))||(b.big||0)-(a.big||0)||T[b.t].rk-T[a.t].rk);
+// how well known a temple is: first those that everyone names (DATA.known, in order), then by rk, which also decides whose name the map shows
+const fame=t=>{const i=DATA.known.indexOf(t.id);return i<0?t.rk:200-i};
+const ahead=t=>DATA.events.filter(e=>(!t||e.t===t.id)&&gap(ist().d,e.d2||e.d)>=0).sort((a,b)=>gap(day1(b),day1(a))||(b.big||0)-(a.big||0)||fame(T[b.t])-fame(T[a.t]));
 const join=(d,z)=>gap(d,z)>1?'–':'/',same=(d,z)=>d.slice(5,7)===z.slice(5,7);
 const span2=(d,z,o={day:'numeric',month:'long'})=>same(d,z)?fmt(d,o).replace(/\d+/,m=>m+join(d,z)+ +z.slice(8)):fmt(d,o)+` ${join(d,z)} `+fmt(z,o);
 const when=e=>{const d=day1(e),z=!e.on&&e.d2,mon=d=>MON[L][+d.slice(5,7)-1],in1=z&&same(d,z);
  return`<time datetime="${d}"><b>${+d.slice(8)}${in1?join(d,z)+ +z.slice(8):''}</b>${mon(d)} ${z&&!in1?`${join(d,z)} ${+z.slice(8)} ${mon(z)} `:''}${(z||d).slice(0,4)}</time>`};
 // five temples: the nearest, or while no town is chosen the best known
 function near(){const o=origin();$('#nT').textContent=S.from==='me'?w('nearme'):o?w('near',x(DATA.start.find(s=>s.n[0]===S.from).n)):w('known');
- $('#near').innerHTML=`<ul class="list">${DATA.temples.map(t=>({t,d:o?kmBetween(o,t.ll):100-t.rk})).sort((a,b)=>a.d-b.d).slice(0,5).map(a=>row(a.t,{km:o?kms(a.d):'',bare:1})).join('')}</ul>`}
+ $('#near').innerHTML=`<ul class="list">${DATA.temples.map(t=>({t,d:o?kmBetween(o,t.ll):300-fame(t)})).sort((a,b)=>a.d-b.d).slice(0,5).map(a=>row(a.t,{km:o?kms(a.d):'',bare:1})).join('')}</ul>`}
 // the next festival on turmeric, or of those going on today the one that began last (of several, the greater one); four others below
 function festival(){const n=ist().d,A=ahead(),on=A.filter(e=>gap(n,day1(e))<=0),e=on.find(e=>day1(e)===day1(on.at(-1)))||A[0],E=A.filter(a=>a!==e),f=$('#fest');f.hidden=!e;$('#next').innerHTML='';if(!e)return;
  const d=day1(e),td=gap(n,d)<=0;f.href='#'+e.t+'-when';f.innerHTML=`<b>${td?far(e):w('next')}: ${X(e.n)}</b><span>${X(T[e.t].m)}, ${esc(!e.on&&e.d2&&(td||gap(d,e.d2)===1)?span2(d,e.d2):fmt(d,{weekday:gap(n,d)<8?'short':undefined,day:'numeric',month:td?'long':'short'}))}${td?'':', '+far(e)}</span><u>${w('see')}</u>`;
@@ -1002,7 +1021,7 @@ async function tale(){const G=DATA.temples.filter(t=>t.guide),n=utc(ist().d)/864
  b.innerHTML=`<div class="wrap"><h2>${w('tale')}</h2><h3>${X(s.t)}</h3><p><span class="kind ${s.k}">${w(s.k)}</span></p><p>${X(s.x)}</p><a class="chip go" href="#${t.id}-stories">${gop()}${X(t.n)}</a></div>`}
 // the weekdays carry the names of the planets, and each planet has its temple
 function today(){const s=DATA.circuits.find(c=>c.id==='graha').st[new Date(utc(ist().d)).getUTCDay()];$('#dayp').innerHTML=`${w('planet',esc(s[1+L]))} <a href="#${s[0]}">${X(T[s[0]].m)}</a>`;
- $('#oN').textContent=w('sums',DATA.temples.length).replace('{m}',DATA.temples.filter(t=>t.guide).length);
+ {const n=DATA.temples.length,m=DATA.temples.filter(t=>t.guide).length;$('#oN').textContent=m===n?w('count',n):w('sums',n).replace('{m}',m)}
  $('#mini').innerHTML||=`<svg viewBox="20 20 880 1190" aria-hidden="true"><radialGradient id="lit"><stop stop-opacity=".55"/><stop offset="1" stop-opacity="0"/></radialGradient><path class="tn" d="${GEO.tn}"/>${[['glow',52],['lamp',15]].map(([c,r])=>DATA.temples.map(t=>`<circle class="${c}" cx="${((t.ll[1]-GEO.lon0)*GEO.sx).toFixed()}" cy="${((GEO.lat1-t.ll[0])*GEO.sy).toFixed()}" r="${r}"/>`).join('')).join('')}</svg>`;
  $('#tT').textContent=fmt(ist().d,{weekday:'long',day:'numeric',month:'long'});near();festival();tale()}
 
@@ -1073,11 +1092,24 @@ const next3=D=>{const A=D.filter(d=>gap(ist().d,d)>=0).slice(0,3);return A.lengt
 // an hour that moves with the day of the week, such as Rahu kalam: seven spans, Sunday first, and today is marked
 const week=W=>{const n=new Date(utc(ist().d)).getUTCDay();return`<dl class="facts week">${W.map((h,i)=>`<div><dt>${esc(fmt('2026-02-0'+(i+1),{weekday:'long'}))}</dt><dd>${whole(range(spans(h)))}${i===n?` <span class="tag">${w('today')}</span>`:''}</dd></div>`).join('')}</dl>`};
 const blocks=A=>`<div class="grid${pk(A)}">${A.map(f=>`<div>${shot(f.img)}<h3>${X(f.t)}</h3><p>${cite(f.x,f.r)}</p>${f.d?next3(f.d):''}${f.w?week(f.w):''}${media(f.m)}</div>`).join('')}</div>`;
+const EAR=()=>`<button class="btn line ear" type="button" data-do="ear">${I.ear}<span>${w('listen')}</span></button>`;
+// Reading aloud, with the voice of the phone. No voice for the language, no button.
+const TTS=window.speechSynthesis;let SAY=null;
+const voice=()=>{const V=(TTS?.getVoices()||[]).filter(v=>v.lang.toLowerCase().startsWith(L?'ta':'en'));return V.find(v=>/in$/i.test(v.lang))||V[0]};
+const ears=()=>document.documentElement.toggleAttribute('data-ear',!!voice());
+if(TTS)TTS.onvoiceschanged=ears;
+function hush(){if(!SAY)return;const b=SAY.b;SAY=null;TTS.cancel();$('span',b).textContent=w('listen');b.innerHTML=b.innerHTML.replace(I.stop,I.ear)}
+function readOut(b){const was=SAY?.b===b;hush();const v=voice();if(was||!v)return;const s=b.closest('.sto'),say=(s?[$('summary>span',s),...$$('.in>p:not(.cap)',s)]:[$('#page h1'),b.previousElementSibling]).map(e=>{const c=e.cloneNode(true);c.querySelectorAll('.ref').forEach(r=>r.remove());return c.textContent.replace(/\u2060/g,'').replace(/\s+/g,' ').trim()});
+ // one sentence or two at a time: some phones fall silent in a long text
+ const A=[];say.forEach(t=>(t.match(/[^.!?]+[.!?]*[’”)]*\s*|[.!?]+/g)||[]).forEach((q,i)=>{if(i&&(A.at(-1)+q).length<160)A[A.length-1]+=q;else A.push(q)}));
+ const me=SAY={b,U:A.map(t=>Object.assign(new SpeechSynthesisUtterance(t),{voice:v,lang:v.lang,rate:.9}))};
+ b.innerHTML=I.stop+`<span>${w('stop')}</span>`;const end=()=>SAY===me&&hush();me.U.at(-1).onend=end;me.U.forEach(u=>{u.onerror=end;TTS.speak(u)})}
+addEventListener('pagehide',hush);
 const facts=A=>A.map(f=>`<div><dt>${X(f.k)}</dt><dd>${cite(f.v,f.r)}</dd></div>`).join('');
 const dates=E=>`<ol class="cal">${E.map(e=>`<li class="${e.big?'big':''}">${when(e)}
   <div><h3>${X(e.n)} <span class="tag">${far(e)}</span></h3>${e.x?`<p>${cite(e.x,e.r)}</p>`:''}${media(e.m)}</div></li>`).join('')}</ol>`;
-const story=(s,i)=>`<details class="sto"${i?'':' open'}><summary><span style="--w:${longest(x(s.t))}">${X(s.t)}</span><span class="kind ${s.k}">${w(s.k)}</span></summary>
-  <div class="in">${s.img?`<img src="${esc(s.img.src)}" width="${s.img.w}" height="${s.img.h}" alt="${X(s.img.alt)}" loading="lazy">`:''}<p>${cite(s.x,s.r)}</p>${s.img?`<p class="cap">${X(s.img.cap)} ${credit(s.img)}</p>`:''}${media(s.m)}
+const story=s=>`<details class="sto" open><summary><span style="--w:${longest(x(s.t))}">${X(s.t)}</span><span class="kind ${s.k}">${w(s.k)}</span></summary>
+  <div class="in">${EAR()}${s.img?`<img src="${esc(s.img.src)}" width="${s.img.w}" height="${s.img.h}" alt="${X(s.img.alt)}" loading="lazy">`:''}<p>${cite(s.x,s.r)}</p>${s.img?`<p class="cap">${X(s.img.cap)} ${credit(s.img)}</p>`:''}${media(s.m)}
   ${s.go.length?`<div class="chips">${s.go.map(i=>`<a class="chip go" href="#${i}">${gop()}${X(T[i].m)}</a>`).join('')}</div>`:''}</div></details>`;
 const trip=(t,r)=>{const name=([s,,n])=>n||(Array.isArray(s)?[s[0],s[1]]:T[s].m),S=r.s.map(([s])=>Array.isArray(s)?[s[2],s[3]]:s===t.id?GUIDE.gate:T[s].ll);return`<div class="trip"><h3>${X(r.n)}</h3><p>${cite(r.x,r.r)}</p>
   <ol class="rail">${r.s.map((s,i)=>`<li class="hot"><span class="km">${i?'+'+kms(s[1]):''}</span><span>${Array.isArray(s[0])||s[0]===t.id?`<b>${X(name(s))}</b>`:`<a href="#${s[0]}">${X(name(s))}</a>`}</span></li>`).join('')}</ol>
@@ -1132,7 +1164,7 @@ function fullPage(t,sec){const G=GUIDE,face=G.photo||t.img,own=G.photo&&G.acts&&
  document.title=x(t.n)+' | Kovil Thunai';actBar(t,G.gate);
  $('#page').innerHTML=`<div class="hero gold${G.photo?.stone?' rock':own?' cut':''}"><div class="view">${pic}</div>
   <div class="txt">${backTo()}${nameOf(t)}<p class="alt">${other(t.n)}</p>
-   <div class="hrs">${hrsLine(t)}${festNow(t)||''}${beenHere(t)}</div>${under(t,G.gate)}<p class="lead">${X(G.lead)}</p></div></div>
+   <div class="hrs">${hrsLine(t)}${festNow(t)||''}${beenHere(t)}</div>${under(t,G.gate)}<p class="lead">${X(G.lead)}</p>${EAR()}</div></div>
  <nav class="secnav" aria-label="${esc(x(t.n))}"><div class="parts">${Object.keys(PARTS).map(k=>`<a href="#${t.id}-${k}" data-k="${k}">${w(k)}</a>`).join('')}</div><div class="jump scroll"></div></nav>
  ${Object.keys(PARTS).map(k=>`<div class="part" data-part="${k}"></div>`).join('')}`;
  if(G.photo?.stone)lamp($('.hero .view'),G.photo);
@@ -1325,7 +1357,7 @@ function stage(at){const p=PL.includes(at);cur=at;if(p)place=at;document.documen
 // the place in a long page, as a section and how far into it: the other language needs more room or less
 const here=()=>{const h=barH(),e=$$('.hero,.pt,.sec').filter(e=>e.getBoundingClientRect().top<=h+1).pop(),r=e?.getBoundingClientRect();return r&&{q:e.id?'#'+e.id:e.matches('.pt')?`.part[data-part=${e.parentElement.dataset.part}] .pt`:'.hero',f:(h-r.top)/r.height}};
 const back=({q,f})=>{const r=$(q).getBoundingClientRect();scrollTo(0,scrollY+r.top+f*r.height-barH())};
-async function route(first){
+async function route(first){hush();
  const h=hash(),{id,sec}=split(h);source(null);if(first!==true&&PL.includes(cur))Y[cur]=scrollY;
  if(!id){const at=placeOf(h),was=cur,c=first!=='lang'&&DATA.circuits.find(c=>'circuit-'+c.id===h);stage(at);$('#page').innerHTML='';document.title=(at==='today'?'':w(at)+' | ')+'Kovil Thunai';
   if(c){S.circ=c.id;S.mon=0;$('#q').value='';$('#mon').value=0;Y.map=Y.list=0}
@@ -1336,11 +1368,19 @@ async function route(first){
   T[id].guide?fullPage(T[id],sec):shortPage(T[id]);if(first==='lang'){at?back(at):0;return}if(!sec){scrollTo(0,0);if(first!==true)$('h1',$('#page')).focus({preventScroll:true})}}
  if(sec){if(T[id].guide&&PARTS[sec])return toPart(sec,first===true);const s=$('#s-'+CSS.escape(sec));s&&s.scrollIntoView({behavior:still.matches||first===true?'auto':'smooth'})}else if(first!=='lang')scrollTo(0,0)}
 // everything that needs no data: shown at once, so that nothing jumps when the data arrives
-function chrome(){document.documentElement.lang=L?'ta':'en';$('#hT').textContent=$('#oT').textContent=w('title');$('#oX').textContent=w('about');$('#aT').textContent=w('abouth');$('#aX').textContent=w('about1');$('#aY').textContent=w('about2');$('#aW').textContent=w('made');$('#aV').hidden=!visits;$('#aV').textContent=w('visits',visits);$('#oM').textContent=w('seemap');$('#mini').setAttribute('aria-label',w('seemap'));$('#oL').textContent=w('seelist');$('#mT').textContent=w('title')+': '+w('map');$('#tT').textContent=fmt(ist().d,{weekday:'long',day:'numeric',month:'long'});$('#nav').setAttribute('aria-label',w('places'));$('#bar').setAttribute('aria-label',w('places'));$('#lQ').textContent=$('#q').placeholder=w('search');$('#lF').textContent=$('#lF2').textContent=w('from');$('#lM').textContent=w('mon');if(!DATA){$('#from').innerHTML=$('#from2').innerHTML=`<option>${w('any')}</option>`;$('#mon').innerHTML=`<option>${w('anym')}</option>`}const b=$('#lang');b.textContent=L?'English':'தமிழ்';b.lang=L?'en':'ta';$('#skip').textContent=w('skip');{const b=$('#dark'),on=document.documentElement.dataset.theme==='dark';b.innerHTML=on?I.today:I.moon;b.setAttribute('aria-label',w(on?'light':'dark'))}$('#foot').innerHTML=`<p>${w('free')}</p><p class="small">${w('credit')} <a href="https://www.openstreetmap.org/copyright"${OUT}>openstreetmap.org/copyright</a></p>`}
+function chrome(){document.documentElement.lang=L?'ta':'en';$('#hT').textContent=$('#oT').textContent=w('title');$('#oX').textContent=w('about');$('#aT').textContent=w('abouth');$('#aX').textContent=w('about1');$('#aY').textContent=w('about2');$('#aW').textContent=w('made');$('#aV').hidden=!visits;$('#aV').textContent=w('visits',visits);$('#oM').textContent=w('seemap');$('#mini').setAttribute('aria-label',w('seemap'));$('#oL').textContent=w('seelist');$('#mT').textContent=w('title')+': '+w('map');$('#tT').textContent=fmt(ist().d,{weekday:'long',day:'numeric',month:'long'});$('#nav').setAttribute('aria-label',w('places'));$('#bar').setAttribute('aria-label',w('places'));$('#lQ').textContent=$('#q').placeholder=w('search');$('#lF').textContent=$('#lF2').textContent=w('from');$('#lM').textContent=w('mon');if(!DATA){$('#from').innerHTML=$('#from2').innerHTML=`<option>${w('any')}</option>`;$('#mon').innerHTML=`<option>${w('anym')}</option>`}const b=$('#lang');b.textContent=L?'English':'தமிழ்';b.lang=L?'en':'ta';$('#skip').textContent=w('skip');{const b=$('#aa');b.innerHTML=L?'அ<b>அ</b>':'A<b>A</b>';b.setAttribute('aria-label',w('look'))}hush();ears();$('#foot').innerHTML=`<p>${w('free')}</p><p class="small">${w('credit')} <a href="https://www.openstreetmap.org/copyright"${OUT}>openstreetmap.org/copyright</a></p>`}
 
 addEventListener('hashchange',()=>DATA&&route());
 $('#lang').onclick=()=>{L=1-L;store.set('kt-lang',L?'ta':'en');chrome();if(!DATA)return stage(cur);const q=$('#q').value;home();$('#q').value=q;q&&apply(false);route('lang')};
-$('#dark').onclick=()=>{const d=document.documentElement.dataset,on=d.theme!=='dark';if(on)d.theme='dark';else delete d.theme;store.set('kt-theme',on?'dark':'light');chrome()};
+// the size of the text, and light or dark: it changes behind the sheet as it is pressed
+const SIZES=[['1','sz1'],['1.15','sz2'],['1.32','sz3']];
+function looks(){const R=document.documentElement,z=R.style.getPropertyValue('--z')||'1',dark=R.dataset.theme==='dark',b=$('#look'),on=v=>`aria-pressed="${v}"`;
+ b.innerHTML=`<h2 id="zT">${w('look')}</h2><div class="size">${SIZES.map(([v,k])=>`<button class="chip" type="button" data-z="${v}" ${on(v===z)}><b>${L?'அ':'A'}</b><span>${w(k)}</span></button>`).join('')}</div>
+ <div class="size pair"><button class="chip" type="button" id="light" ${on(!dark)}>${I.today}${w('light')}</button><button class="chip" type="button" id="dark" ${on(dark)}>${I.moon}${w('dark')}</button></div><div class="btns"><button class="btn" type="button" data-z="">${w('done')}</button></div>`}
+$('#aa').onclick=()=>{looks();$('#look').showModal()};
+$('#look').onclick=e=>{const b=e.target.closest('button'),R=document.documentElement;if(!b)return e.target.id==='look'&&(e.offsetY<0||e.clientY<$('#look').getBoundingClientRect().top)&&$('#look').close();if(b.dataset.z==='')return $('#look').close();
+ if(b.dataset.z){R.style.setProperty('--z',b.dataset.z);store.set('kt-size',b.dataset.z)}else{const d=b.id==='dark';if(d)R.dataset.theme='dark';else delete R.dataset.theme;store.set('kt-theme',d?'dark':'light')}
+ const k=b.id||b.dataset.z;looks();$$('#look .size button').find(b=>(b.id||b.dataset.z)===k).focus()};
 $('#skip').onclick=()=>$('#main').focus();
 $('#q').oninput=()=>{clearTimeout(S.t);S.t=setTimeout(()=>apply(),160)};
 $('#from').onchange=$('#from2').onchange=e=>{const v=e.target.value;if(v==='me'){navigator.geolocation.getCurrentPosition(p=>{S.me=[p.coords.latitude,p.coords.longitude];setFrom('me')},()=>{setFrom('');$('#note').textContent=w('noloc');$('#near').insertAdjacentHTML('afterbegin',`<p class="mute small" role="status">${w('noloc')}</p>`)},{timeout:9000,maximumAge:3e5});return}store.set('kt-from',v);setFrom(v)};
@@ -1352,7 +1392,7 @@ $('#smap').addEventListener('click',e=>{if(e.target.closest('.peek .x'))peek(nul
 $('#rows').addEventListener('pointerover',e=>{const a=e.target.closest('.row');if(a&&e.pointerType==='mouse'&&!$('.peek'))M.select(a.dataset.id)});
 $('#rows').addEventListener('pointerleave',()=>$('.peek')||M?.select(null));
 document.addEventListener('click',e=>{const r=e.target.closest('.ref');if(r)return source(r.dataset.r,r);if(!e.target.closest('#src')||e.target.closest('#src .x'))source(null);
- const d=e.target.closest('[data-do]')?.dataset.do;if(d==='clear'){$('#q').value='';S.mon=0;$('#mon').value=0;apply();$('#q').focus()}if(d==='visit'){const b=e.target.closest('[data-do]');visit(b.closest('[data-v]')?.dataset.v,b.dataset.t)}if(d==='photo')look(BOOK.find(v=>v.id===e.target.closest('[data-v]').dataset.v),+e.target.closest('[data-i]').dataset.i);if(d==='copy')saveCopy();if(d==='again'){if(DATA){cur='';route()}else start(S)}});
+ const d=e.target.closest('[data-do]')?.dataset.do;if(d==='clear'){$('#q').value='';S.mon=0;$('#mon').value=0;apply();$('#q').focus()}if(d==='visit'){const b=e.target.closest('[data-do]');visit(b.closest('[data-v]')?.dataset.v,b.dataset.t)}if(d==='photo')look(BOOK.find(v=>v.id===e.target.closest('[data-v]').dataset.v),+e.target.closest('[data-i]').dataset.i);if(d==='copy')saveCopy();if(d==='ear')readOut(e.target.closest('[data-do]'));if(d==='again'){if(DATA){cur='';route()}else start(S)}});
 // Tab past either end of the source note goes back to the number that opened it
 $('#src').addEventListener('keydown',e=>{if(e.key==='Tab'&&e.target===(e.shiftKey?$('a',$('#src')):$('.x',$('#src')))){e.preventDefault();source(null)}});
 $('#book').onchange=e=>{if(e.target.id==='undo'&&e.target.files[0])bringBack(e.target.files[0]),e.target.value=''};

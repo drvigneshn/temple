@@ -86,7 +86,7 @@ Keep to the measure of the ones that are there: 5 to 9 `facts`, 2 to 4 `tips`, 2
   decides one: the app then says "today or tomorrow", "in 5 or 6 days". With `on`, a list, it comes on each of those days
   and not between them; `d` is the first of them and `d2` the last. `big` is 1 for the great ones and 2 for a day that the
   whole state knows (Azhagar in the Vaigai): of several on one day the front page names the greater, then the one of the
-  better-known temple (`rk`). An event shows its sources only if it has a line of text, `x`. Dates worked out here and not
+  better-known temple (`known` in `data/temples.json`, in order, then `rk`). An event shows its sources only if it has a line of text, `x`. Dates worked out here and not
   announced by the temple are named as such in `festnote`. `year` holds what comes every year, the small feasts together
   in one row, "Also kept".
 - `srcnote` says on what day the pages were read, and which could only be read through web search.

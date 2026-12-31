@@ -4,7 +4,9 @@ Read this before changing anything a person sees. The rules came out of a walk t
 at phone, tablet and desktop widths, in both languages. Each one names the page that showed the need for it, as it was then.
 
 ## What it is
-- **For whom, and when:** a family planning a drive the night before, or someone at a gopuram in the sun with one hand
+- **For whom:** first of all people in their sixties, on a phone, most of them in Tamil. The owner's parents are the
+  measure. Large text, few choices, words on every button, nothing that has to be discovered.
+- **When:** a family planning a drive the night before, or someone at a gopuram in the sun with one hand
   free, asking "where shall we go, is it open, what am I looking at?"
 - **What it is:** a field guide with a few tools in it. Reverent, sure of its ground, local. Not a directory, not a
   travel site.
@@ -47,6 +49,11 @@ reader.
 
 ## Type
 Seven steps, in rem, so that the reader's own text size counts. `--t3` (17 px) is the text.
+
+**On a phone everything is larger.** `--fs` grows from 16 px at 320 px of width to 19 px at 380 px, so the text is about
+20 px, and `--t1` and `--t2` move up (nothing but the number of a source is under 15 px). The table gives the sizes from
+740 px. The button "Aa" in the title bar opens a sheet with three sizes (`--z`: 1, 1.15, 1.32) and light or dark; both are
+kept on the phone.
 
 | Step | Use |
 |---|---|
@@ -112,9 +119,10 @@ One breakpoint, **740 px**: below it one column, from it two, so that the smalle
 
 **Places.** Today is where the app opens. Every place keeps its own scroll position; pressed again, it goes to its top.
 "Back" on a temple's page names the place it goes to.
-- **Today:** first what this is: the name, two sentences, a small map with a lamp for every temple (it opens the map), the
-  count. The top is turmeric and only the map is night, in light and in dark. The rest is bright.
-  Dark mode is a choice, the moon in the title bar; the setting of the phone is not followed. In the right corner, on turmeric, the date, the day's planet with its temple, and the festival (of several, the
+- **Today:** first what this is: the name, two sentences, the count, "Find a temple" and "See the map", a small map with a
+  lamp for every temple (it opens the map). On a phone both buttons fill the width and stand on the first screen, above the
+  day's planet and festival. The top is turmeric and only the map is night, in light and in dark. The rest is bright.
+  Dark mode is a choice, under "Aa" in the title bar; the setting of the phone is not followed. In the right corner, on turmeric, the date; then the day's planet with its temple, and the festival (of several, the
   one that began last; of those that begin together, the greater one, then the one of the better-known temple; on other
   days the next one). Then where from, five temples (the nearest, or the best known), the next four festivals, a story
   that changes every day, and at the bottom what the app is and who made it.
@@ -142,9 +150,13 @@ sight:
 
 The three follow one another on one page, so that scrolling alone leads through all of it. "At the temple" and "Stories"
 begin with their name on red. A press on a name goes there; the name of the part being read is marked. "Back" leaves the
-guide. The jumps to the sections stand at the top of each part on a phone; from 740 px they stand beside the parts, and
+guide. On a phone
+the jumps to the sections stand at the top of each part, in as many rows as they need, never past the edge; from 740 px they stand beside the parts, and
 the one in view is marked. White and tint take turns; red, turmeric and black grounds are for the verse, the bronze and the
 curtain, or the drawing that stands in its place, only. The bronze of Chidambaram rises behind the name without a frame; other guides show a photo there.
+
+Every story stands open. Under the first words of a guide, and in each story, "Listen" reads aloud with the voice of the
+phone, a little slowly and without the numbers of the sources. Without a voice for the language the button is not there.
 
 A guide shows only what it has: no plan, no verse, no drawing is ever hinted at. A walk without a plan is a numbered
 list, the order of worship. A drawing that changes at a press tells one story, needs no words inside it, and stays in
