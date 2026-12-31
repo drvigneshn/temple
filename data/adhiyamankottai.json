@@ -1,0 +1,60 @@
+{
+"id":"adhiyamankottai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.07676, 78.12155],
+"lead":["King Adhiyaman was at war again and again, and could not rest. Build a house for Bhairava, he was told, the guardian of Kasi. So he did. Before every battle he brought his sword here and laid it at the god’s feet, and only then rode out. A sword is still kept beside the god.", "அதியமானுக்குப் போர் மேல் போர்; நிம்மதி இல்லை. ‘காசியைக் காக்கும் பைரவருக்கு ஒரு கோயில் கட்டுங்கள்’ என்றார்கள் சோதிடர்கள். கட்டினார். ஒவ்வொரு போருக்கு முன்பும் வாளை இங்கே கொண்டுவந்து சுவாமி காலடியில் வைப்பார்; பிறகுதான் புறப்படுவார். இன்றும் சுவாமி அருகே ஒரு வாள் இருக்கிறது."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Kalabhairavar, Shiva as the guardian of time", "காலபைரவர்; காலத்தைக் காக்கும் சிவன்"], "r": ["sg"]},
+{"k": ["Also called", "மற்றொரு பெயர்"], "v": ["Dakshina Kasi, the Kasi of the south", "தட்சிண காசி"], "r": ["sg", "an"]},
+{"k": ["The great day", "முக்கிய நாள்"], "v": ["The eighth day of every waning moon", "ஒவ்வொரு மாதமும் தேய்பிறை அஷ்டமி"], "r": ["an"]},
+{"k": ["Said to be", "வயது"], "v": ["1,200 years old. The temple’s friends say so; we found no inscription.", "1,200 ஆண்டு என்கிறார்கள்; கல்வெட்டுச் சான்று எதுவும் எங்களுக்குக் கிடைக்கவில்லை."], "r": ["et"]}
+],
+"tips":[
+{"t": ["Not on the eighth day, if you are frail", "கூட்டம் ஆகாதவர்கள் அஷ்டமியைத் தவிர்க்கவும்"], "x": ["Thousands come on the waning eighth day, and at night a great deal of chilli goes into the fire. If you have asthma, choose an ordinary morning.", "தேய்பிறை அஷ்டமியில் ஆயிரக்கணக்கில் கூட்டம். இரவு யாகத்தில் ஏராளமான மிளகாய்; புகை அதிகம். ஆஸ்துமா உள்ளவர்கள் சாதாரண நாள் காலையில் வாருங்கள்."], "r": ["an", "sg"]},
+{"t": ["The next eighth days", "வரும் அஷ்டமிகள்"], "x": ["In 2027: 29 January, 28 February, 30 March.", "2027-இல்: ஜனவரி 29, பிப்ரவரி 28, மார்ச் 30."], "r": []},
+{"t": ["Two temples, one walk", "இரண்டு கோயில், ஒரே நடை"], "x": ["Chenraya Perumal is half a kilometre away. It is a protected monument. Ask whether it is open before you walk.", "அரை கி.மீ. தூரத்தில் சென்றாயப் பெருமாள் கோயில்; தொல்லியல் துறையின் பாதுகாப்பில் உள்ளது. திறந்திருக்கிறதா என்று கேட்டுவிட்டு நடங்கள்."], "r": ["osm", "eap"]}
+],
+"rahas":{"pair":{"file": "photos/adhiyamankottai", "w": 800, "h": 580, "deep": [-11.4, 261.9, 1200, 870], "glow": [0.275, 0.345, 240]}, "nav": ["The king’s sword", "அரசரின் வாள்"], "t": ["The night before a battle", "போருக்கு முந்தைய இரவு"], "x": ["He is armed, the horse is waiting, and he has no peace. There is one more thing to do before he goes.", "கையில் வாள்; வெளியே குதிரை; மனதில் நிம்மதி இல்லை. போகும் முன் செய்ய வேண்டியது ஒன்று இருக்கிறது."], "b": ["He goes in", "உள்ளே நுழைகிறார்"], "c": ["Outside the temple", "கோயிலுக்கு வெளியே"], "n": ["He laid the sword at Bhairava’s feet and took it back as a gift. The dog beside the god is his mount, and never sleeps. Whatever you are carrying today, this is the place to put it down for a minute.", "வாளைப் பைரவர் காலடியில் வைத்தார்; பிரசாதமாகத் திரும்ப எடுத்துக்கொண்டார். அருகே நிற்கும் நாய்தான் பைரவரின் வாகனம். நீங்கள் எந்தச் சுமையோடு வந்தாலும், ஒரு நிமிடம் அதை இங்கே இறக்கி வையுங்கள்."], "r": ["sg"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Bhairava first, then the painted ceiling down the road.", "முதலில் பைரவர்; பிறகு அருகில் ஓவியக் கூரை."], "r": ["sg", "eap"], "s": [{"n": ["Lamps in a white pumpkin", "பூசணியில் விளக்கு"], "x": ["People cut an ash gourd in two, light a lamp in the hollow and carry it to the god.", "வெண்பூசணியை இரண்டாக வெட்டி, அதற்குள் விளக்கேற்றி சுவாமிக்குக் காட்டுகிறார்கள்."], "r": ["an"]}, {"n": ["The sword", "வாள்"], "x": ["It is a copy of the king’s, the temple says.", "அரசர் வாளின் மாதிரி இது என்கிறது கோயில்."], "r": ["sg"]}, {"n": ["Krishna on the ceiling", "கூரையில் கண்ணன்"], "x": ["At Chenraya Perumal, look up in the hall. In the middle Krishna shows his whole self, with everything that is in the world inside him.", "சென்றாயப் பெருமாள் கோயில் மண்டபத்தில் மேலே பாருங்கள். நடுவில் கண்ணனின் விசுவரூபம்; உலகம் முழுவதும் அவருக்குள்."], "r": ["eap"]}, {"n": ["Two epics, side by side", "இரண்டு இதிகாசங்கள்"], "x": ["On the south bays is the Mahabharata, on the north the Ramayana, down to Rama’s crowning. The captions are in Kannada.", "தெற்குப் பகுதியில் மகாபாரதம்; வடக்கில் இராமாயணம், பட்டாபிஷேகம் வரை. குறிப்புகள் கன்னடத்தில்."], "r": ["eap"]}]},
+"festlead":["Every waning eighth day is a festival. Milk is poured at dawn. The great fire is at half past ten at night. The eighth day of Karthigai is Bhairava’s own birthday.", "ஒவ்வொரு தேய்பிறை அஷ்டமியும் இங்கே திருவிழா. அதிகாலையில் பால் அபிஷேகம்; இரவு பத்தரைக்குப் பெரிய யாகம். கார்த்திகைத் தேய்பிறை அஷ்டமி பைரவரின் பிறந்த நாள்."],
+"festr":["an", "sg"],
+"year":[
+{"k": ["Every month", "மாதந்தோறும்"], "v": ["The waning eighth day", "தேய்பிறை அஷ்டமி"], "r": ["an"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Bhairava’s birthday", "காலபைரவர் ஜெயந்தி"], "r": ["an"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every source but the map and Dinamalar’s page on Dharmapuri were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். வரைபடமும் தர்மபுரி பற்றிய தினமலர் பக்கமும் தவிர, எல்லா ஆதாரங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Pepper, chilli and a fire", "மிளகு, மிளகாய், யாகம்"], "x": ["On one such night the paper counted 1,008 kilos of chilli and 108 of pepper given to the fire, against enemies. The enemies meant are mostly the ones inside us.", "ஒரு அஷ்டமி இரவில் 1,008 கிலோ மிளகாய், 108 கிலோ மிளகு யாகத்தில் போட்டதாகச் செய்தி. எதிரிகளை அழிக்கும் யாகம்; பெரிய எதிரிகள் நமக்குள்தான் இருக்கிறார்கள்."], "r": ["an"]},
+{"t": ["A picture book overhead", "தலைக்கு மேல் ஒரு படக்கதை"], "x": ["The ceiling at Chenraya Perumal is thought to be of the early 17th century. The British Library had it photographed, panel by panel, before it fades.", "சென்றாயப் பெருமாள் கோயிலின் கூரை ஓவியங்கள் 17-ஆம் நூற்றாண்டுத் தொடக்கத்தைச் சேர்ந்தவை என்கிறார்கள். மங்கிப்போகும் முன் பிரிட்டிஷ் நூலகம் ஒவ்வொன்றையும் படமெடுத்து வைத்திருக்கிறது."], "r": ["eap"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A god for any hour", "நேரம் பார்க்காத சுவாமி"], "x": ["For other gods there is a good hour and a bad one. Bhairava is the lord of the hours, so any hour will do. That is what people here say. The door still has its timings.", "மற்ற சுவாமிகளுக்கு நல்ல நேரம், கெட்ட நேரம் பார்க்கிறோம். பைரவர் நேரத்துக்கே அதிபதி; அவரை எப்போதும் வணங்கலாம் என்கிறார்கள் இங்கே. ஆனாலும் கதவுக்கு நேரம் உண்டு."], "r": ["sg"], "go": []}
+],
+"checks":[
+{"c": ["“The Adhiyaman of the gooseberry built this temple.”", "“நெல்லிக்கனி அதியமான் கட்டிய கோயில்.”"], "v": ["The dates do not meet", "காலம் பொருந்தவில்லை"], "k": "open", "x": ["The poet’s king lived in the Sangam age. The temple is said to be of the 9th century. Several kings of the line were called Adhiyaman, so it may be a later one.", "ஔவை பாடிய அரசர் சங்க காலம். கோயில் 9-ஆம் நூற்றாண்டு என்கிறார்கள். அதியமான் என்பது ஒரு குலத்தின் பெயர்; கட்டியவர் பின்னால் வந்த ஒருவராக இருக்கலாம்."], "r": ["sg", "sm", "dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["dharmapuri", "The king’s town, and another Bhairava.", "அரசரின் ஊர்; அங்கும் ஒரு பைரவர்.", "9.2"], ["sirkazhi", "Bhairava high up as Sattainathar.", "உயரத்தில் சட்டைநாதராக பைரவர்.", "272"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["tharamangalam", "Rama and Vali on two pillars.", "இரண்டு தூண்களில் இராமரும் வாலியும்.", "52"], ["sugavaneswarar", "Salem’s Shiva, and his parrot.", "சேலத்துச் சிவனும் ஒரு கிளியும்.", "59"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two for the king, then the carvings", "அதியமானின் ஊர்; பிறகு சிற்பங்கள்"], "km": 61.2, "mode": "driving", "x": ["Start at the fort temple by eight and be at Bhairava’s before eleven. Rest through the heat. Tharamangalam opens at five, on the way to Salem.", "காலை எட்டுக்குள் கோட்டைக் கோயில்; பதினொன்றுக்குள் பைரவர். வெயில் நேரத்தில் ஓய்வு. சேலம் போகும் வழியில் தாரமங்கலம்; மாலை ஐந்துக்குத் திறக்கும்."], "r": ["osm", "dm486"], "s": [["dharmapuri", 0], ["adhiyamankottai", 9.2], ["tharamangalam", 52.0]]}
+],
+"reach":{"rail": {"x": ["Dharmapuri (DPJ), about 7 km by road", "தர்மபுரி (DPJ), சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Dharmapuri bus stand is about 8 km away. Buses towards Salem stop at Adhiyamankottai, a short walk from the temple.", "தர்மபுரி பேருந்து நிலையம் சுமார் 8 கி.மீ. சேலம் பக்கம் போகும் பேருந்துகள் அதியமான்கோட்டையில் நிற்கும்; அங்கிருந்து சிறிது நடை."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Dharmapuri", "தர்மபுரி", 9, "Dharmapuri, Tamil Nadu"], ["Krishnagiri", "கிருஷ்ணகிரி", 54, "Krishnagiri, Tamil Nadu"], ["Salem", "சேலம்", 57, "Salem, Tamil Nadu"], ["Hosur", "ஓசூர்", 85, "Hosur, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 117, "Bengaluru, Karnataka"], ["Tiruvannamalai", "திருவண்ணாமலை", 121, "Tiruvannamalai, Tamil Nadu"], ["Chennai", "சென்னை", 293, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 40 km to Salem airport and 153 km to Bengaluru airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 40 கி.மீ., பெங்களூரு விமான நிலையம் 153 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Worship on the waning eighth day", "தேய்பிறை அஷ்டமி வழிபாடு"], "u": "https://www.youtube.com/watch?v=64aDGnybHlI"},
+{"k": "watch", "t": ["Chenraya Perumal temple", "சென்றாயப் பெருமாள் கோயில்"], "u": "https://www.youtube.com/watch?v=4Z12Kg2p918"}
+],
+"refs":{
+"sg": ["Sri Kalabhairavar Temple, Adhiyamankottai, a page by its devotees", "https://sites.google.com/site/srikalabhairavartemple/", "inst"],
+"an": ["The waning eighth day at the Kalabhairavar temple, Dinamalar", "https://www.dinamalar.com/news/tamil-nadu-district-news-dharmapuri/theipirai-ashtami-festival-at-kalabhairava-temple/4264009", "news"],
+"et": ["Worship at the 1,200-year-old Kalabhairavar temple, ETV Bharat Tamil, 8 August 2023", "https://www.etvbharat.com/tamil/tamil-nadu/videos/other-videos/1200-year-old-adhiyaman-kottai-kalabhairavar-temple-in-dharmapuri/tamil-nadu20230808155241051051682", "news"],
+"eap": ["Adiyamankottai, Chenraya Perumal temple: its murals, British Library, Endangered Archives Programme 692", "https://eap.bl.uk/collection/EAP692-4", "study"],
+"sm": ["Dakshina Kasi Kalabhairava Temple, Srividya Learning Center", "https://srimeru.org/dakshina-kasi-kalabhairava-temple-a-timeless-shrine-of-protection-and-power/", "blog"],
+"dm": ["Mallikarjuneswarar Temple, Dharmapuri, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=630", "press"],
+"dm486": ["Kailasanathar Temple, Tharamangalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=486", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.0768/78.1216", "map"]
+}
+}

@@ -1,0 +1,57 @@
+{
+"id":"denkanikottai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.51611, 77.79861],
+"lead":["A yaksha, a being of great power, had been cursed, and roamed this forest with the head of a tiger on the body of a man. The sage Kanva could not pray for fear of him. He called on the lord of Tirupati. The lord came, but as a hunter with a mace, because one goes after a tiger as a hunter.", "சாபம் பெற்ற ஒரு யட்சன். புலித் தலை, மனித உடல்; இந்தக் காட்டில் திரிந்தான். கண்வ முனிவரால் தவம் செய்ய முடியவில்லை. திருப்பதிப் பெருமாளை நினைத்து அழைத்தார். பெருமாள் வந்தார்; வேடராக, கையில் கதையோடு. புலியைத் தேடிப் போகிறவர் வேடராகத்தானே போக வேண்டும்!"],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Pettairaya Swami, the lord who came to hunt. He stands as at Tirupati.", "பேட்டைராய சுவாமி; வேட்டைக்கு வந்த பெருமாள். திருப்பதியில் போலவே நின்ற கோலம்."], "r": ["dm", "wk"]},
+{"k": ["Goddess", "தாயார்"], "v": ["Soundaryavalli", "சௌந்தர்யவல்லி"], "r": ["dm"]},
+{"k": ["Style", "கட்டடக் கலை"], "v": ["Hoysala work, with a gateway of five storeys and a wall of granite", "ஹொய்சாளர் பாணி; ஐந்து நிலை ராஜகோபுரம்; கருங்கல் மதில்"], "r": ["wk"]},
+{"k": ["Sacred tree", "தல விருட்சம்"], "v": ["Ilandai, the jujube", "இலந்தை"], "r": ["dm"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Swami Pushkarani, beside the temple", "சுவாமி புஷ்கரணி; கோயில் அருகிலேயே"], "r": ["dm", "osm"]}
+],
+"tips":[
+{"t": ["All on level ground", "ஏற்றம் இல்லை"], "x": ["No hill and no climb. The bus stand is about 2 km off, so take an auto.", "மலையும் இல்லை, ஏற்றமும் இல்லை. பேருந்து நிலையம் சுமார் 2 கி.மீ.; ஆட்டோவில் வாருங்கள்."], "r": ["osm"]},
+{"t": ["Ring before you start", "முதலில் ஒரு போன்"], "x": ["We found the hours in one place only. The number below is the temple’s.", "நேரம் ஒரே ஒரு இடத்தில்தான் கிடைத்தது. கோயிலின் எண் இந்தப் பக்கத்தில் இருக்கிறது; கேட்டுவிட்டுப் புறப்படுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/denkanikottai", "w": 800, "h": 580, "deep": [-14.6, 271.4, 1200, 870]}, "nav": ["The tiger and the hunter", "புலியும் வேடரும்"], "t": ["A tiger’s head, a man’s body", "புலித் தலை, மனித உடல்"], "x": ["The sage has shut his eyes to pray. Something breathes behind him.", "முனிவர் கண்ணை மூடித் தவத்தில் அமர்ந்தார். பின்னால் யாரோ மூச்சு விடும் சத்தம்."], "b": ["A hunter steps out", "ஒரு வேடர் வருகிறார்"], "c": ["Before the hunter came", "வேடர் வரும் முன்"], "n": ["The mace was called Denkini, and the town took its name from it. The blow was also the cure. An old curse said he would be free on the day Vishnu’s mace struck him. So the sage and the yaksha both saw the lord that day, and the sage asked him to stay.", "அந்தக் கதையின் பெயர் டெங்கினி; ஊருக்கும் அதுதான் பெயர். அடியே மருந்தானது: திருமாலின் கதை படும் நாளில் சாபம் தீரும் என்பது பழைய வாக்கு. அன்று முனிவர், யட்சன் இருவருக்கும் தரிசனம். ‘இங்கேயே இருங்கள்’ என்று வேண்டினார் முனிவர்."], "r": ["dm", "wk"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["The lord, the two goddesses beside him, then the car.", "பெருமாள், இருபுறமும் தாயார்; பிறகு தேர்."], "r": ["dm"], "s": [{"n": ["A closed lotus and an open one", "மொட்டும் மலரும்"], "x": ["Sridevi and Bhudevi stand on his two sides, and their faces differ. One is like a lotus in bud, the other like a lotus in flower.", "இருபுறமும் ஸ்ரீதேவி, பூதேவி. முகம் ஒன்று போல் இல்லை. ஒருவர் கூம்பிய தாமரை; ஒருவர் மலர்ந்த தாமரை."], "r": ["dm"]}, {"n": ["The Tirupati dome", "திருப்பதி விமானம்"], "x": ["Look up at the tower over the sanctum. It is the Ananda Vimana, as at Tirupati.", "கருவறைக்கு மேல் பாருங்கள். திருப்பதியில் உள்ளது போலவே ஆனந்த விமானம்."], "r": ["dm"]}, {"n": ["Kanva himself", "கண்வ முனிவர்"], "x": ["The sage stands in the great hall with the Alvars and Ramanuja. He is also the Kanva who brought up Shakuntala.", "மகாமண்டபத்தில் ஆழ்வார்கள், இராமானுசரோடு கண்வரும் இருக்கிறார். சகுந்தலையை வளர்த்த அதே கண்வர்."], "r": ["wk", "dm"]}, {"n": ["The car", "தேர்"], "x": ["It is thirty feet high, and thirty more are built on top for the festival, with four doors. It burnt in 1906 and was back by 1909.", "தேர் 30 அடி; விழாவுக்கு அதன் மேல் இன்னும் 30 அடி, நான்கு வாசலோடு. 1906-இல் எரிந்து, 1909-இல் மீண்டும் வந்தது."], "r": ["dm", "wk"]}]},
+"festlead":["The wedding goes on for fifteen days from the Telugu new year. Purattasi Saturdays are full. On Vaikunta Ekadasi the standing lord is dressed so that he seems to sit on his throne in heaven.", "தெலுங்குப் புத்தாண்டிலிருந்து பதினைந்து நாள் கல்யாண உற்சவம். புரட்டாசிச் சனிக்கிழமைகளில் கூட்டம். வைகுண்ட ஏகாதசியில் நின்ற பெருமாளுக்குப் பரமபதத்தில் வீற்றிருப்பது போல அலங்காரம்."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி – சித்திரை"], "v": ["The wedding festival, 15 days, and the car", "15 நாள் கல்யாண உற்சவம்; தேர்"], "r": ["dm", "wk"]},
+{"k": ["July – August", "ஆடி"], "v": ["Ten days for the goddess. The seated Thayar is dressed as Andal, standing.", "தாயாருக்குப் பத்து நாள். அமர்ந்த தாயாருக்கு, நின்ற ஆண்டாள் போல அலங்காரம்."], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["The Saturdays", "சனிக்கிழமைகள்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Twenty days of song, and Vaikunta Ekadasi", "பகல் பத்து, இராப் பத்து; வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Burning what is bad", "தீமையைக் கருக்குதல்"], "x": ["On Vishnu’s day in Karthigai a new cloth is soaked in ghee, hung on a pole from the top of the gateway and set alight. What is bad burns with it.", "விஷ்ணு கார்த்திகை அன்று புதுத் துணியை நெய்யில் நனைத்து, கோபுர உச்சியிலிருந்து கம்பில் தொங்கவிட்டுக் கொளுத்துகிறார்கள். தீமைகளும் அதோடு எரிந்துபோகும். இதற்குக் கொடி கருக்குதல் என்று பெயர்."], "r": ["dm"]},
+{"t": ["Sweet rice from the car", "தேரடிப் பொங்கல்"], "x": ["Couples who want a child eat the sweet pongal offered at the foot of the car. Eat it with faith, and see a doctor too.", "குழந்தை வேண்டுவோர் தேரடியில் படைத்த சர்க்கரைப் பொங்கலை வாங்கிச் சாப்பிடுகிறார்கள். நம்பிக்கையோடு சாப்பிடுங்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["On his back, into the forest", "முதுகில் சுமந்து காட்டுக்குள்"], "x": ["An army was coming. Venkatapathi Dasar walled up the great image where it stood, took the festival image on his back and hid in the forest until it was safe. He brought it home himself. His family were the village officers for generations.", "ஒரு படை வந்துகொண்டிருந்தது. வேங்கடபதி தாசர் மூலவரைக் கல் சுவரால் மறைத்தார்; உற்சவரை முதுகில் சுமந்து காட்டுக்குள் போய்விட்டார். ஆபத்து நீங்கியதும் அவரே திரும்பக் கொண்டுவந்தார். தலைமுறை தலைமுறையாக ஊர் அதிகாரிகள் அவர் வழி வந்தவர்கள்."], "r": ["dm", "wk"], "go": []}
+],
+"checks":[
+{"c": ["“It was Mahmud of Ghazni’s army.”", "“அது கஜினி முகமதுவின் படை.”"], "v": ["Hardly", "வாய்ப்பில்லை"], "k": "no", "x": ["Dinamalar prints that name. Ghazni’s raids were in the north and west of India, long before. Another account says only ‘Muslim rulers’. Which army it was is not known.", "தினமலர் அந்தப் பெயரைத் தருகிறது. கஜினியின் படையெடுப்புகள் வட, மேற்கு இந்தியாவில்; காலமும் வேறு. இன்னொரு ஆதாரம் ‘முஸ்லிம் ஆட்சியாளர்கள்’ என்று மட்டும் சொல்கிறது. எந்தப் படை என்பது தெரியவில்லை."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["hosur", "A god in disguise there too.", "அங்கும் மாறுவேடத்தில் ஒரு கடவுள்.", "27"], ["thirumuruganpoondi", "Shiva as a hunter.", "வேடனாக வந்த சிவன்.", "221"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["penneswaramadam", "Words cut in stone by the river.", "ஆற்றங்கரைக் கல்வெட்டுகள்.", "66"], ["dharmapuri", "A pillar that hangs.", "தொங்கும் தூண்.", "68"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["A hill and a hunter", "ஒரு மலையும் ஒரு வேடரும்"], "km": 27.0, "mode": "driving", "x": ["See Hosur first, in the cool of the morning. Denkanikottai is under an hour away. Both close through the middle of the day.", "காலைக் குளிர்ச்சியில் முதலில் ஓசூர். அங்கிருந்து ஒரு மணி நேரத்துக்குள் தேன்கனிக்கோட்டை. நடுப்பகலில் இரண்டும் சாத்தியிருக்கும்."], "r": ["osm", "dm"], "s": [["hosur", 0], ["denkanikottai", 27.0]]}
+],
+"reach":{"rail": {"x": ["Hosur (HSRA), about 25 km by road", "ஓசூர் (HSRA), சாலை வழி சுமார் 25 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run from Hosur. From Denkanikottai bus stand the temple is about 2 km.", "ஓசூரிலிருந்து பேருந்துகள் உண்டு. தேன்கனிக்கோட்டை நிலையத்திலிருந்து கோயில் சுமார் 2 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Hosur", "ஓசூர்", 27, "Hosur, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 56, "Bengaluru, Karnataka"], ["Krishnagiri", "கிருஷ்ணகிரி", 60, "Krishnagiri, Tamil Nadu"], ["Dharmapuri", "தர்மபுரி", 68, "Dharmapuri, Tamil Nadu"], ["Salem", "சேலம்", 129, "Salem, Tamil Nadu"], ["Chennai", "சென்னை", 313, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 94 km to Bengaluru airport and 112 km to Salem airport.", "சாலை வழி பெங்களூரு விமான நிலையம் சுமார் 94 கி.மீ., சேலம் விமான நிலையம் 112 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to the temple", "கோயிலுக்கு ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=KJj_LhAzQ9U"},
+{"k": "watch", "t": ["A Purattasi news film, in Tamil", "புரட்டாசிச் சிறப்புச் செய்தி"], "u": "https://www.youtube.com/watch?v=czLRaLsqSnw"}
+],
+"refs":{
+"dm": ["Pettairaya Swami Temple, Denkanikottai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=790", "press"],
+"wk": ["Betrayaswamy temple, Wikipedia", "https://en.wikipedia.org/wiki/Betrayaswamy_temple", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.5161/77.7986", "map"]
+}
+}

@@ -1,0 +1,59 @@
+{
+"id":"penneswaramadam",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.39344, 78.2457],
+"lead":["A great gateway stands in a small village by the Thenpennai river, and hardly anybody comes. But the walls are full of writing. From eight hundred years ago kings put their orders here: who dug a canal, who gave a village, who may eat at the monastery, and what will happen to an officer who cheats.", "தென்பெண்ணைக் கரையில் ஒரு சின்னக் கிராமம்; அதற்குள் ஒரு பெரிய கோபுரம். கூட்டம் கிடையாது. ஆனால் சுவரெல்லாம் எழுத்து. எண்ணூறு ஆண்டுகளுக்கு முன்பிருந்து அரசர்களின் ஆணைகள்: யார் கால்வாய் வெட்டினார், யார் ஊர் கொடுத்தார், மடத்தில் யார் சாப்பிடலாம், ஏமாற்றும் அதிகாரிக்கு என்ன தண்டனை."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Penneswarar, lord of the Pennai river", "பென்னேஸ்வரர்; பெண்ணை ஆற்றின் ஈசன்"], "r": ["wk"]},
+{"k": ["Oldest writing", "மிகப் பழைய கல்வெட்டு"], "v": ["1188, in the time of Kulothunga Chola III", "1188; மூன்றாம் குலோத்துங்க சோழன் காலம்"], "r": ["vt", "wk"]},
+{"k": ["Inscriptions", "கல்வெட்டுகள்"], "v": ["About forty: Chola, Hoysala, Vijayanagara", "சுமார் நாற்பது; சோழர், ஹொய்சாளர், விஜயநகரர்"], "r": ["vt", "wk"]},
+{"k": ["Gateway", "கோபுரம்"], "v": ["Seven storeys, the tallest in the district", "ஏழு நிலை; மாவட்டத்திலேயே உயரமானது"], "r": ["wk"]},
+{"k": ["River", "ஆறு"], "v": ["The Thenpennai, close by", "தென்பெண்ணை; மிக அருகில்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["A village temple", "இது கிராமத்துக் கோயில்"], "x": ["The hours come from one visitor’s notes of 2019. If the door is shut, ask in the nearest house for the priest.", "நேரம், 2019-இல் வந்த ஒரு பயணி எழுதிய குறிப்பு. கதவு சாத்தியிருந்தால் பக்கத்து வீட்டில் அர்ச்சகரைக் கேளுங்கள்."], "r": ["vt"]},
+{"t": ["Bring what you need", "தேவையானதைக் கொண்டுவாருங்கள்"], "x": ["The nearest town is Kaveripattinam, about 5 km away. Buy flowers, water and food there.", "அருகிலுள்ள ஊர் காவேரிப்பட்டணம், சுமார் 5 கி.மீ. பூ, தண்ணீர், உணவு எல்லாம் அங்கேயே வாங்கிவிடுங்கள்."], "r": ["osm"]},
+{"t": ["Do not touch the letters", "எழுத்தைத் தொட வேண்டாம்"], "x": ["No oil, no kumkum and no chalk on the writing. Early light from the side is best for reading it.", "கல்வெட்டின் மேல் எண்ணெய், குங்குமம், சுண்ணாம்பு வேண்டாம். காலை வெயில் பக்கவாட்டில் விழும்போது எழுத்து நன்றாகத் தெரியும்."], "r": []}
+],
+"rahas":{"pair":{"file": "photos/penneswaramadam", "w": 800, "h": 580, "deep": [-16.3, 142.0, 1200, 870], "glow": [0.5, 0.598, 300]}, "nav": ["The sun comes in", "உள்ளே வரும் சூரியன்"], "t": ["One day in Masi", "மாசியில் ஒரு நாள்"], "x": ["All year the sanctum is dark, with one small lamp. The village waits in the hall before it is light.", "ஆண்டு முழுவதும் கருவறை இருட்டு; ஒரே ஒரு விளக்கு. விடியும் முன்பே ஊர் மக்கள் மண்டபத்தில் காத்திருக்கிறார்கள்."], "b": ["The sun rises", "சூரியன் உதிக்கிறது"], "c": ["Before sunrise", "விடியும் முன்"], "n": ["On Masi Magam the light comes straight in and falls on the linga. That is what a visitor was told here in 2019. We have not seen it ourselves. If you do, you will have seen something few people have.", "மாசி மகத்தன்று சூரிய ஒளி நேராக உள்ளே வந்து லிங்கத்தின் மேல் விழும். 2019-இல் வந்த ஒரு பயணியிடம் இங்கே சொன்னது இது. நாங்கள் நேரில் பார்க்கவில்லை. நீங்கள் பார்த்தால், மிகச் சிலரே பார்த்த ஒன்றைப் பார்த்தவர் ஆவீர்கள்."], "r": ["vt"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Go round the outside of the sanctum slowly. The walls are the story.", "கருவறையை மெதுவாகச் சுற்றி வாருங்கள். சுவர்கள்தான் இங்கே கதை."], "r": ["vt", "wk"], "s": [{"n": ["The writing", "எழுத்துகள்"], "x": ["Old Tamil letters, line after line, on the wall itself. See how many you can make out.", "சுவர் முழுக்கப் பழைய தமிழ் எழுத்து. எத்தனை எழுத்தைப் படிக்க முடிகிறது என்று பாருங்கள்."], "r": ["vt"]}, {"n": ["The builder", "கட்டியவர்"], "x": ["There is an image said to be of Kulothunga Chola III.", "மூன்றாம் குலோத்துங்க சோழனின் சிலை என்று ஒன்றைக் காட்டுகிறார்கள்."], "r": ["wk"]}, {"n": ["Those who gave themselves", "தங்களையே கொடுத்தவர்கள்"], "x": ["The stones called navakandam show soldiers who offered their own lives for their king to win. There are more of them here than most places have.", "நவகண்டக் கற்கள்: அரசர் வெல்ல வேண்டும் என்று தங்கள் உயிரையே காணிக்கையாகக் கொடுத்த வீரர்கள். வேறெங்கும் இல்லாத அளவுக்கு இங்கே அதிகம் என்கிறார்கள்."], "r": ["wk", "vt"]}, {"n": ["Bhairava", "பைரவர்"], "x": ["He has his puja on the waning eighth day.", "தேய்பிறை அஷ்டமியில் சிறப்புப் பூஜை."], "r": ["vt"]}]},
+"festlead":["A quiet place with few festivals written down. The day worth coming for is Masi Magam, for the light.", "அமைதியான கோயில்; விழாக்கள் பற்றி அதிகம் எழுதப்படவில்லை. மாசி மகத்தன்று அந்த ஒளிக்காக வரலாம்."],
+"festr":["vt"],
+"year":[
+{"k": ["February", "மாசி"], "v": ["The sun on the linga, at Masi Magam", "மாசி மகம்: லிங்கத்தின் மேல் சூரிய ஒளி"], "r": ["vt"]},
+{"k": ["Every month", "மாதந்தோறும்"], "v": ["The waning eighth day, for Bhairava", "தேய்பிறை அஷ்டமி, பைரவருக்கு"], "r": ["vt"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The three blog pages and the Inmathi article were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். மூன்று வலைப்பதிவுகளையும் இன்மதி கட்டுரையையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Madras, far from the sea", "கடலுக்கு வெகு தூரத்தில் மதராஸ்"], "x": ["A line of 1367 here names a port called Madarasapattinam. That is nearly three hundred years before the British built their fort there. Scholars still argue whether it is the same place as Madras.", "1367-ஆம் ஆண்டுக் கல்வெட்டு ஒன்றில் மாதரசபட்டினம் என்ற துறைமுகத்தின் பெயர் வருகிறது. ஆங்கிலேயர் கோட்டை கட்டியதற்குக் கிட்டத்தட்ட முந்நூறு ஆண்டுகளுக்கு முன்! அது சென்னைதானா என்பதில் அறிஞர்கள் இன்னும் விவாதிக்கிறார்கள்."], "r": ["in", "vm"]},
+{"t": ["One of Brahma’s twelve", "பிரம்மா வைத்த பன்னிரண்டில் ஒன்று"], "x": ["Brahma had been cursed to have no temples. He set up twelve lingas and prayed to be forgiven, and this is one of them, they say.", "தனக்குக் கோயிலே இருக்கக்கூடாது என்ற சாபம் பிரம்மாவுக்கு. அது தீரப் பன்னிரண்டு லிங்கங்கள் வைத்து வணங்கினார்; அதில் ஒன்று இது என்கிறார்கள்."], "r": ["vt"]}
+],
+"stories":[
+{"g": "history", "k": "rec", "t": ["The king’s warning", "அரசரின் எச்சரிக்கை"], "x": ["The monastery here fed people from the villages given to it. Officers began to help themselves. So the Hoysala king Vira Ramanatha had an order cut into the wall. As two scholars have translated it, nobody may demand food or gifts here, and the officer who allows it will lose his head.", "இங்கிருந்த மடம், தனக்குக் கொடுத்த ஊர்களின் வருமானத்தில் அன்னதானம் செய்தது. அதிகாரிகள் கை வைக்கத் தொடங்கினார்கள். ஹொய்சாள அரசர் வீர ராமநாதன் சுவரிலேயே ஆணையைப் பொறித்தார்: ‘இங்கே யாரும் சோறோ காசோ கேட்டு வாங்கக்கூடாது; அதை அனுமதிக்கும் அதிகாரியின் தலை போகும்.’ அறிஞர் இருவர் படித்துச் சொன்ன பொருள் இது."], "r": ["mu"], "go": []}
+],
+"checks":[
+{"c": ["“Kulothunga Chola III built it in 1188.”", "“1188-இல் மூன்றாம் குலோத்துங்கன் கட்டினார்.”"], "v": ["It was there by 1188", "1188-இல் இருந்தது உறுதி"], "k": "mid", "x": ["1188 is the oldest inscription found so far. That tells us the temple stood by then, not who began it.", "இதுவரை கிடைத்த மிகப் பழைய கல்வெட்டின் ஆண்டு 1188. அப்போது கோயில் இருந்தது என்பது உறுதி; தொடங்கியவர் யார் என்பதை அது சொல்லவில்லை."], "r": ["vt", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tharamangalam", "There the sun comes in at sunset.", "அங்கே சாயும் சூரியன் உள்ளே வரும்.", "95"], ["karur", "Kings’ orders on those walls too.", "அங்கும் சுவரில் அரசர்களின் ஆணைகள்.", "184"]], "r": ["vt"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["dharmapuri", "A pillar that hangs.", "தொங்கும் தூண்.", "35"], ["hosur", "The emerald goddess.", "மரகத அம்மன்.", "66"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["A river village and a fort town", "ஆற்றங்கரையும் கோட்டையும்"], "km": 34.8, "mode": "driving", "x": ["The quiet one first. Then go down to Dharmapuri for the evening lamps.", "முதலில் அமைதியான கிராமத்துக் கோயில். பிறகு மாலை தீபாராதனைக்குத் தர்மபுரி."], "r": ["osm"], "s": [["penneswaramadam", 0], ["dharmapuri", 34.8]]}
+],
+"reach":{"rail": {"x": ["Dharmapuri (DPJ), about 37 km by road", "தர்மபுரி (DPJ), சாலை வழி சுமார் 37 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses stop at Kaveripattinam. Take an auto from there, about 5 km, and ask the driver to wait.", "காவேரிப்பட்டணம் வரை பேருந்து. அங்கிருந்து சுமார் 5 கி.மீ. ஆட்டோ; திரும்பும் வரை காத்திருக்கச் சொல்லுங்கள்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Krishnagiri", "கிருஷ்ணகிரி", 17, "Krishnagiri, Tamil Nadu"], ["Dharmapuri", "தர்மபுரி", 35, "Dharmapuri, Tamil Nadu"], ["Hosur", "ஓசூர்", 67, "Hosur, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 98, "Bengaluru, Karnataka"], ["Salem", "சேலம்", 100, "Salem, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 102, "Tiruvannamalai, Tamil Nadu"], ["Chennai", "சென்னை", 265, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 83 km to Salem airport and 134 km to Bengaluru airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 83 கி.மீ., பெங்களூரு விமான நிலையம் 134 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple by the river, in Tamil", "ஆற்றங்கரைச் சிவன் கோயில்"], "u": "https://www.youtube.com/watch?v=9kpZrTsVNsU"},
+{"k": "watch", "t": ["A walk round the temple", "கோயிலைச் சுற்றி ஒரு நடை"], "u": "https://www.youtube.com/watch?v=BXkeXTSH-jY"}
+],
+"refs":{
+"wk": ["Penneswaraar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Penneswaraar_Temple", "ency"],
+"vt": ["Penneswaramadam Shiva Temple, Veludharan Temples Visit, September 2019", "https://veludharan.blogspot.com/2019/09/penneswaramadam-shiva-temple.html", "blog"],
+"mu": ["Penneswaramadam Temple inscription: how Vira Ramanatha kept corruption at bay, Muthusamy, 2015", "https://muthusamyphotostream.blogspot.com/2015/09/penneswaramadam-temple-inscription-how.html", "blog"],
+"vm": ["Madarasapattinam: the inscriptions of Penneswaramadam, Veludharan Temples Visit, September 2019", "https://veludharan.blogspot.com/2019/09/madras-madarasapattinam-ignored.html", "blog"],
+"in": ["650 years ago an inscription recorded Madrasapatnam, Inmathi, 29 July 2018", "https://inmathi.com/2018/07/29/650-years-ago-an-inscription-recorded-madrasapatnam-so-the-british-were-just-a-footnote-in-city-history/8210/", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.3934/78.2457", "map"]
+}
+}

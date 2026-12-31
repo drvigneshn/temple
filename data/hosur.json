@@ -1,0 +1,62 @@
+{
+"id":"hosur",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.72579, 77.83638],
+"lead":["Shiva disappeared from Kailasa one day, for fun. Parvati saw a monitor lizard on a tree, shining in nine colours, and ran after it. It ran when she ran and stopped when she stopped. It brought her all the way to this hill. She crept up and touched it, and her whole body turned green as an emerald.", "ஒரு நாள் விளையாட்டாகக் கயிலையில் மறைந்துவிட்டார் சிவன். மரத்தில் ஓர் உடும்பு; நவரத்தினம் போல் மின்னியது. பார்வதி அதைத் துரத்தினாள். அவள் ஓடினால் அதுவும் ஓடும்; நின்றால் நிற்கும். இந்த மலை வரை அழைத்து வந்துவிட்டது. மெல்லப் போய்த் தொட்டாள். அந்த நொடியே அவள் உடல் மரகதம் போல் பச்சையாகிவிட்டது."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Chandrachudeswarar, who wears the moon in his hair", "சந்திரசூடேஸ்வரர்; சடையில் சந்திரனைச் சூடியவர்"], "r": ["sv", "wk"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Maragathambal, the emerald lady", "மரகதாம்பாள்; பச்சை நிற அம்மன்"], "r": ["sv", "wk"]},
+{"k": ["The hill", "மலை"], "v": ["Bhadragiri. There are steps, and a road to the top.", "பத்ரகிரி. படிகளும் உண்டு; மேலே வரை சாலையும் உண்டு."], "r": ["sv", "hb"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["The green tank, Maragatha Sarovaram, at the foot of the hill", "மலையடிவாரத்தில் பச்சைக்குளம்; மரகத சரோவரம்"], "r": ["sv", "th"]},
+{"k": ["Inscriptions", "கல்வெட்டுகள்"], "v": ["Chola, Hoysala and Vijayanagara kings all gave to it", "சோழர், ஹொய்சாளர், விஜயநகர மன்னர்கள் மூவரும் திருப்பணி செய்த கோயில்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["No need to climb", "ஏற வேண்டியதில்லை"], "x": ["A car or an auto can take you up to the temple. That is the easy way for knees.", "கார், ஆட்டோ கோயில் வரை மேலே போகும். மூட்டுவலி உள்ளவர்களுக்கு அதுதான் சௌகரியம்."], "r": ["hb"]},
+{"t": ["Come at half past six", "ஆறரைக்கு வாருங்கள்"], "x": ["The lists give different hours. All of them have it open by half past six in the morning, and from half past four in the evening.", "நேரம் பட்டியலுக்குப் பட்டியல் மாறுகிறது. காலை ஆறரைக்கும் மாலை நாலரைக்கும் திறந்திருக்கும் என்பதில் எல்லாம் ஒத்துப்போகின்றன."], "r": ["yd", "hb"]},
+{"t": ["Warm clothes", "ஒரு சால்வை"], "x": ["Hosur is high and cool. Winter mornings on the hill are cold.", "ஓசூர் உயரமான ஊர்; குளிர்ச்சி அதிகம். மார்கழி, தை காலையில் மலைமேல் குளிரும்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/hosur", "w": 800, "h": 580, "deep": [-12.0, 230.8, 1200, 870], "glow": [0.708, 0.506, 260]}, "nav": ["The shining lizard", "மின்னும் உடும்பு"], "t": ["She has nearly caught it", "இதோ, கைக்கு எட்டும் தூரம்"], "x": ["It is up in the flowering tree at the top of the hill. She stands underneath with her friends, not making a sound.", "மலை உச்சியில் பூத்த மரம்; அதன் மேல் உடும்பு. கீழே தோழிகளோடு பார்வதி; மூச்சுகூடச் சத்தமில்லை."], "b": ["Somebody shouts", "யாரோ கத்திவிட்டார்"], "c": ["Before the shout", "கத்துவதற்கு முன்"], "n": ["A sage saw it and called out to his friend, and the friend answered, and it was gone. She was so angry that she made one of them dumb and the other deaf. Then she was sorry. She sat down and prayed, and where the lizard had been there was a linga. ‘It was only me, playing,’ he said.", "ஒரு முனிவர் அதைப் பார்த்து நண்பரைக் கூப்பிட்டார்; நண்பர் பதில் சொன்னார்; உடும்பைக் காணோம். கோபத்தில் ஒருவரை ஊமையாகவும் மற்றவரைச் செவிடாகவும் சபித்துவிட்டாள். பிறகு வருந்தி, உட்கார்ந்து தியானித்தாள். உடும்பு இருந்த இடத்தில் ஒரு லிங்கம். ‘விளையாடியது நான்தான்’ என்றார் சிவன்."], "r": ["sv"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Shiva, the green goddess, then the view.", "சுவாமி, பச்சை அம்மன், பிறகு ஊரின் காட்சி."], "r": ["sv", "osm"], "s": [{"n": ["The emerald goddess", "மரகத அம்மன்"], "x": ["Maragatham is emerald. She kept the colour, and the name.", "மரகதம் என்றால் பச்சைக் கல். அந்த நிறமும் பெயரும் அவளோடு தங்கிவிட்டன."], "r": ["sv", "wk"]}, {"n": ["The green tank", "பச்சைக்குளம்"], "x": ["Look down to the north-west. She bathed there after the chase, they say, and the water took her colour.", "வடமேற்கே கீழே பாருங்கள். துரத்தி ஓடிய களைப்பில் அவள் நீராடிய குளம் என்கிறார்கள்; தண்ணீருக்கும் அந்த நிறம்."], "r": ["sv", "osm"]}, {"n": ["More than one temple", "மலையில் இன்னும் கோயில்கள்"], "x": ["Kalabhairavar and Kalikambal have temples of their own on the same hill, a few minutes away.", "அதே மலையில் காலபைரவருக்கும் காளிகாம்பாளுக்கும் தனிக் கோயில்கள்; சில நிமிட நடை."], "r": ["osm"]}]},
+"festlead":["On the full moon of March, the day of Holi in the north, the great car is pulled round the foot of the hill. The night before is the wedding. The floats go out on the green tank when it is all over.", "மாசி, பங்குனிப் பௌர்ணமியில் தேர்; வடநாட்டில் ஹோலி கொண்டாடும் நாள். முந்தைய இரவு திருக்கல்யாணம். விழாவின் முடிவில் பச்சைக்குளத்தில் தெப்பம்."],
+"festr":["th", "kn"],
+"year":[
+{"k": ["March", "மாசி – பங்குனி"], "v": ["The wedding, the car and the float", "திருக்கல்யாணம், தேர், தெப்பம்"], "r": ["th", "kn"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The month of the bull. A bath in the bull’s spring pleases Shiva most now.", "ரிஷப மாதம்; ரிஷப தீர்த்தத்தில் நீராடினால் சிவன் எளிதில் மகிழ்வார் என்பது நம்பிக்கை."], "r": ["sv"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Shaivam.org, Wikipedia and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். சைவம் தளம், விக்கிப்பீடியா, வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The bull was made here", "நந்தி உருவான மலை"], "x": ["Dharma, the god of what is right, was always being attacked. He came to this hill and asked Shiva for somewhere safe. Shiva made him a bull and has sat on him ever since. Nobody has troubled him there.", "தருமதேவனுக்கு எப்போதும் தொல்லை. பாதுகாப்பான இடம் ஒன்று வேண்டும் என்று இந்த மலையில் தவம் செய்தார். சிவன் அவரைக் காளையாக்கித் தன் வாகனமாக வைத்துக்கொண்டார். அதன் பிறகு யாரும் தொல்லை தருவதில்லை."], "r": ["sv"]},
+{"t": ["A temple of three languages", "மூன்று மொழிகளின் கோயில்"], "x": ["Tamil Nadu, Karnataka and Andhra meet near here. You will hear Tamil, Kannada and Telugu in one queue.", "தமிழ்நாடு, கர்நாடகம், ஆந்திரம் சந்திக்கும் பகுதி. ஒரே வரிசையில் தமிழ், கன்னடம், தெலுங்கு மூன்றும் கேட்கும்."], "r": ["wk"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["When the curse ended", "சாபம் தீர்ந்த நாள்"], "x": ["The dumb sage and the deaf one went off to be hunters in the forest. Shiva made one promise. The next time you see that lizard, he said, you will be well. So they, at least, had a reason to keep looking.", "ஊமை முனிவரும் செவிட்டு முனிவரும் காட்டில் வேடர்களானார்கள். சிவன் ஒரு வாக்குக் கொடுத்தார்: ‘அந்த உடும்பை மறுபடி பார்க்கும் நாளில் குணமாவீர்கள்.’ அவர்களாவது தேடிக்கொண்டே இருக்க ஒரு காரணம் இருந்தது."], "r": ["sv"], "go": []}
+],
+"checks":[
+{"c": ["“A Hoysala chief built it in 1260.”", "“1260-இல் ஹொய்சாளர் கட்டிய கோயில்.”"], "v": ["Built up, not begun", "புதுப்பித்தது, தொடங்கியது அல்ல"], "k": "mid", "x": ["The same sources speak of Chola inscriptions that are older. The first temple’s date is not recorded.", "அதைவிடப் பழைய சோழர் கல்வெட்டுகளும் உண்டு என்று அதே ஆதாரங்கள் சொல்கின்றன. முதல் கோயில் எப்போது என்பதற்குப் பதிவு இல்லை."], "r": ["wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kapaleeshwarar", "There Parvati became a peahen.", "அங்கே பார்வதி மயிலானாள்.", "302"]], "r": ["sv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["denkanikottai", "Vishnu as a hunter.", "வேடராக வந்த பெருமாள்.", "27"], ["penneswaramadam", "Words cut in stone by the river.", "ஆற்றங்கரைக் கல்வெட்டுகள்.", "66"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["A hill and a hunter", "ஒரு மலையும் ஒரு வேடரும்"], "km": 27.0, "mode": "driving", "x": ["See Hosur first, in the cool of the morning. Denkanikottai is under an hour away. Both close through the middle of the day.", "காலைக் குளிர்ச்சியில் முதலில் ஓசூர். அங்கிருந்து ஒரு மணி நேரத்துக்குள் தேன்கனிக்கோட்டை. நடுப்பகலில் இரண்டும் சாத்தியிருக்கும்."], "r": ["osm", "hrs"], "s": [["hosur", 0], ["denkanikottai", 27.0]]}
+],
+"reach":{"rail": {"x": ["Hosur (HSRA), about 2.3 km by road", "ஓசூர் (HSRA), சாலை வழி சுமார் 2.3 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The bus stand is about 1.9 km from the temple.", "பேருந்து நிலையத்திலிருந்து கோயில் சுமார் 1.9 கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Bengaluru", "பெங்களூரு", 33, "Bengaluru, Karnataka"], ["Krishnagiri", "கிருஷ்ணகிரி", 50, "Krishnagiri, Tamil Nadu"], ["Dharmapuri", "தர்மபுரி", 79, "Dharmapuri, Tamil Nadu"], ["Salem", "சேலம்", 141, "Salem, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 161, "Tiruvannamalai, Tamil Nadu"], ["Chennai", "சென்னை", 302, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 70 km to Bengaluru airport and 124 km to Salem airport.", "சாலை வழி பெங்களூரு விமான நிலையம் சுமார் 70 கி.மீ., சேலம் விமான நிலையம் 124 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The hill temple, in Tamil", "மலைக் கோயிலின் சிறப்புகள்"], "u": "https://www.youtube.com/watch?v=09bozGDa2J8"},
+{"k": "watch", "t": ["A visit up the hill", "மலைக்கு ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=W05e6uIFqHA"}
+],
+"refs":{
+"sv": ["Badragiri, Hosur, Shaivam.org", "https://shaivam.org/hindu-hub/temples/place/473/badragiri-chudeshvarar-temple/", "inst"],
+"wk": ["Chandra Choodeswarar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Chandra_Choodeswarar_Temple", "ency"],
+"hb": ["A visit to Sri Chandrachudeshwarar Temple, Hosur, Sights and Insights, May 2026", "https://gnssharma.blogspot.com/2026/05/on-my-visit-to-sri-chandrashwarar.html", "blog"],
+"th": ["The car festival of Hosur, Daily Thanthi, March 2025", "https://www.dailythanthi.com/devotional/hosur-chandra-choodeswarar-temple-temple-chariot-festival-1147963", "news"],
+"yd": ["Sri Chandra Choodeswarar Temple, YatraDham", "https://temple.yatradham.org/temple/sri-chandra-choodeswarar-temple", "list"],
+"kn": ["Chandra Choodaswarar Temple, Krishnagiri District", "https://krishnagiri.nic.in/tourist-place/chandra-choodaswarar-temple/", "gov"],
+"d6": ["The car of the hill temple at Hosur tomorrow, Dinamalar, March 2026", "https://www.dinamalar.com/news/tamil-nadu-district-news-krishnagiri/hill-temple-procession-to-be-held-in-hosur-tomorrow/4162909", "news"],
+"hrs": ["Pettairaya Swami Temple, Denkanikottai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=790", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.7258/77.8364", "map"]
+}
+}

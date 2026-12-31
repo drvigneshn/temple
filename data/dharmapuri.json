@@ -1,0 +1,63 @@
+{
+"id":"dharmapuri",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.14292, 78.16642],
+"lead":["Dharmapuri is old Thakadur. Its king, Adhiyaman, once climbed a cliff for a gooseberry that gives long life. He did not eat it. He gave it to an old woman, the poet Avvai, because her songs should live longer than he did. In his town stands a temple where a pillar of stone hangs in the air.", "தர்மபுரிதான் பழைய தகடூர். அதன் அரசர் அதியமான். நீண்ட ஆயுள் தரும் நெல்லிக்கனி ஒன்று மலை உச்சியில் கிடைத்தது. அவர் சாப்பிடவில்லை. ஔவைப் பாட்டிக்குக் கொடுத்துவிட்டார்; தன்னைவிட அவர் பாட்டு நீண்ட நாள் வாழ வேண்டும் என்று. அந்த ஊரின் கோயிலில், தரையைத் தொடாமல் தொங்கும் கல் தூண்கள்."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Mallikarjuneswarar, whom Arjuna worshipped with jasmine", "மல்லிகார்ஜுனேசுவரர்; அர்ச்சுனன் மல்லிகையால் பூஜித்தவர்"], "r": ["dm"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Kalyana Kamakshi, in a shrine higher than Shiva’s", "கல்யாண காமாட்சி; சுவாமி சந்நிதியைவிட உயரமான சந்நிதி"], "r": ["dm"]},
+{"k": ["Also called", "மற்றொரு பெயர்"], "v": ["Kottai Kovil, the Fort Temple", "கோட்டைக் கோயில்"], "r": ["wk"]},
+{"k": ["In the Tevaram", "தேவாரத்தில்"], "v": ["Sundarar names Thakadur in a song", "சுந்தரர் பாட்டில் தகடூர் வருகிறது"], "r": ["wk"]},
+{"k": ["Made new", "குடமுழுக்கு"], "v": ["August 2026", "2026 ஆகஸ்ட்"], "r": ["km"]}
+],
+"tips":[
+{"t": ["Eighteen steps to the goddess", "அம்மனுக்குப் பதினெட்டுப் படிகள்"], "x": ["Shiva’s shrine is easy to reach. For Kamakshi there are eighteen steps. Take them slowly, with a hand to hold.", "சுவாமி சந்நிதிக்குச் சிரமம் இல்லை. காமாட்சிக்குப் பதினெட்டுப் படி ஏற வேண்டும். கை பிடித்து மெதுவாக ஏறுங்கள்."], "r": ["dm"]},
+{"t": ["Ask to see the pillar", "தூணைக் காட்டச் சொல்லுங்கள்"], "x": ["It is in the front hall and easy to walk past. Ask the priest, and look at the gap under it.", "முன்மண்டபத்தில் இருக்கிறது; கவனிக்காமல் கடந்துவிடுவீர்கள். அர்ச்சகரிடம் கேளுங்கள்; தூணின் அடியில் உள்ள இடைவெளியைப் பாருங்கள்."], "r": ["dm", "it"]}
+],
+"rahas":{"pair":{"file": "photos/dharmapuri", "w": 800, "h": 580, "deep": [-15.2, 271.5, 1200, 870]}, "nav": ["The gooseberry", "நெல்லிக்கனி"], "t": ["One fruit, long life", "ஒரே ஒரு கனி"], "x": ["It grew in a crack of a high cliff, and he had climbed for it himself. Whoever eats it will not die for a very long time. It is in his hand.", "எட்டாத மலைப் பிளவில் காய்த்தது; அரசரே ஏறிப் பறித்தார். சாப்பிட்டவர் நீண்ட நாள் வாழ்வார். கனி இப்போது அவர் கையில்."], "b": ["What does the king do?", "அரசர் என்ன செய்தார்?"], "c": ["Before he gave it", "கொடுக்கும் முன்"], "n": ["He put it into Avvai’s hand, and only after she had eaten did she learn what it was. Her thanks are in the Purananuru, song 91. We are still reading them, so the fruit did its work after all.", "ஔவையின் கையில் வைத்தார். அவர் சாப்பிட்ட பிறகுதான் அது என்ன கனி என்று தெரிந்தது. அவர் சொன்ன நன்றி புறநானூற்றின் 91-ஆம் பாட்டு. அதை இன்றும் படிக்கிறோம்; கனி வேலை செய்துவிட்டது."], "r": ["pn", "dm"]},
+"walk":{"t": ["What to look for", "எதையெல்லாம் பார்க்கலாம்"], "x": ["Shiva first, then up to the goddess.", "முதலில் சுவாமி; பிறகு படியேறி அம்மன்."], "r": ["dm"], "s": [{"n": ["The hanging pillars", "தொங்கும் தூண்கள்"], "x": ["Two of them, two and a half tonnes, held from above and clear of the floor.", "இரண்டு தூண்கள்; இரண்டரை டன் எடை. மேலே பிடித்திருக்கிறது; கீழே தரையைத் தொடவில்லை."], "r": ["dm", "it"]}, {"n": ["The guardians of the eight directions", "எட்டுத் திசைக் காவலர்"], "x": ["They are carved in the hall before Shiva, with a dancing Shiva among them.", "சுவாமி முன்னுள்ள மண்டபத்தில் எட்டுத் திசைக் காவலர்கள்; நடுவே ஆடும் சிவன்."], "r": ["dm", "wk"]}, {"n": ["Elephants under the goddess", "அம்மனைத் தாங்கும் யானைகள்"], "x": ["Look at the base of Kamakshi’s shrine. It rests on the backs of eighteen stone elephants.", "காமாட்சி சந்நிதியின் அடிப்பகுதியைப் பாருங்கள். பதினெட்டுக் கல் யானைகள் தாங்கி நிற்கின்றன."], "r": ["wk"]}, {"n": ["Bhairava on a wheel", "சக்கரத்தில் பைரவர்"], "x": ["He faces the goddess, carved in low relief on a square of nine parts, with the sun, the moon and flames about him.", "அம்மனுக்கு எதிரே. ஒன்பது கட்ட யந்திரத்தில் புடைப்புச் சிற்பமாகக் காலபைரவர்; சுற்றிலும் சூரியன், சந்திரன், தீச்சுடர்."], "r": ["dm"]}, {"n": ["Durga, but only her face", "துர்க்கையின் முகம் மட்டும்"], "x": ["Sulini Durga is kept covered. You see her face. The rest is shown on one evening of the year.", "சூலினி துர்க்கையை மூடியே வைத்திருக்கிறார்கள்; முகம் மட்டும் தெரியும். முழு உருவமும் ஆண்டில் ஒரே ஒரு மாலை."], "r": ["dm", "wk"]}]},
+"festlead":["Kamakshi’s bangles on Aadi Pooram are the best loved day. On the third Tuesday of Aadi, from a quarter past four to a quarter past nine, Sulini Durga can be seen whole.", "ஆடிப்பூரத்தில் காமாட்சிக்கு வளைகாப்பு; ஊரே கூடும் நாள். ஆடி மூன்றாம் செவ்வாய் மாலை 4.15 முதல் இரவு 9.15 வரை சூலினி துர்க்கையின் முழு உருவமும் தரிசிக்கலாம்."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["The car festival", "தேரோட்டம்"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Durga’s one evening, and the goddess’s bangles", "துர்க்கையின் ஒரு மாலை; அம்மனுக்கு வளைகாப்பு"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Bhairava’s birthday", "காலபைரவர் ஜெயந்தி"], "r": ["dm"]},
+{"k": ["Waning eighth day", "தேய்பிறை அஷ்டமி"], "v": ["Bhairava in gold armour, 10 am to 2 pm", "காலை 10 முதல் 2 வரை பைரவருக்குத் தங்கக் கவசம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The second set of hours, the news of the consecration and the travel page on the pillar were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். இரண்டாவது நேரப் பட்டியல், குடமுழுக்குச் செய்தி, தூண் பற்றிய பயணக் குறிப்பு ஆகியவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The mother stands higher", "தாய்க்கு உயர்ந்த இடம்"], "x": ["Her shrine was raised above his to say what a mother is worth. People keep vows by dressing each of the eighteen steps with flowers, turmeric and a sari.", "தாய்மையின் பெருமையைச் சொல்ல அம்மன் சந்நிதி உயரமாக அமைந்தது என்கிறார்கள். வேண்டுதல் நிறைவேறினால் பதினெட்டுப் படிக்கும் பூ, மஞ்சள், புடவை சாத்திப் படிபூஜை செய்கிறார்கள்."], "r": ["dm"]},
+{"t": ["Jasmine for a blow", "அடித்த கைக்கு மல்லிகை"], "x": ["Arjuna quarrelled with a hunter and hit him with his bow. The hunter was Shiva. Arjuna came here, ashamed, and made his peace with jasmine flowers.", "ஒரு வேடனோடு சண்டையிட்டு வில்லாலேயே அடித்துவிட்டான் அர்ச்சுனன். வேடனாக வந்தவர் சிவன். வெட்கத்தோடு இங்கே வந்து மல்லிகைப் பூவால் பூஜை செய்து மன்னிப்புக் கேட்டான்."], "r": ["dm"]}
+],
+"verse":{"ta": "சிறியிலை நெல்லித் தீங்கனி குறியாது,\nஆதல் நின்னகத்து அடக்கிச்,\nசாதல் நீங்க, எமக்கு ஈத்தனையே.", "en": "The sweet fruit of the small-leaved gooseberry: you did not say what it was. You kept that to yourself, and gave it to me, that I should not die.", "by": ["Avvaiyar to Adhiyaman, Purananuru 91, the last lines. Translated for this guide.", "அதியமானை ஔவையார் பாடியது; புறநானூறு 91, கடைசி வரிகள்."], "r": ["pn"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Saturn’s teacher", "சனியின் குரு"], "x": ["Saturn was the son of a shadow, and nobody respected him. Narada told him to pray to Bhairava. Bhairava made him one of the planets. So people troubled by Saturn come to his teacher.", "நிழலின் மகன் என்று சனியை யாரும் மதிக்கவில்லை. பைரவரை வேண்டச் சொன்னார் நாரதர். பைரவர் அவருக்குக் கிரகப் பதவி கொடுத்தார். அதனால் சனி தோஷம் என்றால் குருவிடம் வந்து முறையிடுகிறார்கள்."], "r": ["dm"], "go": ["adhiyamankottai"]}
+],
+"checks":[
+{"c": ["“Sambandar and Sundarar sang of this temple.”", "“சம்பந்தரும் சுந்தரரும் பாடிய தலம்.”"], "v": ["Named, not sung", "பெயர் மட்டும் வருகிறது"], "k": "mid", "x": ["It is a Vaippu place: Sundarar names Thakadur in passing, in a song about other places. No whole hymn to it has come down to us.", "இது வைப்புத் தலம். வேறு தலத்துப் பாட்டில் சுந்தரர் தகடூரின் பெயரைச் சொல்கிறார். இதற்கென்று தனிப் பதிகம் கிடைக்கவில்லை."], "r": ["wk", "dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["adhiyamankottai", "The same king’s Bhairava.", "அதே அரசரின் பைரவர்.", "9.2"], ["thirumuruganpoondi", "Shiva as a hunter again.", "அங்கும் வேடனாக வந்தார் சிவன்.", "162"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["theerthamalai", "The spring from Rama’s arrow.", "இராமர் அம்பில் வந்த தீர்த்தம்.", "55"], ["penneswaramadam", "Words cut in stone by the river.", "ஆற்றங்கரைக் கல்வெட்டுகள்.", "35"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two for the king, then the carvings", "அதியமானின் ஊர்; பிறகு சிற்பங்கள்"], "km": 61.2, "mode": "driving", "x": ["Start at the fort temple by eight and be at Bhairava’s before eleven. Rest through the heat. Tharamangalam opens at five, on the way to Salem.", "காலை எட்டுக்குள் கோட்டைக் கோயில்; பதினொன்றுக்குள் பைரவர். வெயில் நேரத்தில் ஓய்வு. சேலம் போகும் வழியில் தாரமங்கலம்; மாலை ஐந்துக்குத் திறக்கும்."], "r": ["osm", "dm486"], "s": [["dharmapuri", 0], ["adhiyamankottai", 9.2], ["tharamangalam", 52.0]]},
+{"n": ["A river village and a fort town", "ஆற்றங்கரையும் கோட்டையும்"], "km": 34.8, "mode": "driving", "x": ["The quiet one first. Then go down to Dharmapuri for the evening lamps.", "முதலில் அமைதியான கிராமத்துக் கோயில். பிறகு மாலை தீபாராதனைக்குத் தர்மபுரி."], "r": ["osm"], "s": [["penneswaramadam", 0], ["dharmapuri", 34.8]]}
+],
+"reach":{"rail": {"x": ["Dharmapuri (DPJ), about 2.8 km by road", "தர்மபுரி (DPJ), சாலை வழி சுமார் 2.8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The bus stand is about 1.4 km away. An auto takes a few minutes.", "பேருந்து நிலையம் சுமார் 1.4 கி.மீ. ஆட்டோவில் சில நிமிடம்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Harur", "அரூர்", 40, "Harur, Tamil Nadu"], ["Krishnagiri", "கிருஷ்ணகிரி", 45, "Krishnagiri, Tamil Nadu"], ["Salem", "சேலம்", 66, "Salem, Tamil Nadu"], ["Hosur", "ஓசூர்", 81, "Hosur, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 112, "Tiruvannamalai, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 112, "Bengaluru, Karnataka"], ["Chennai", "சென்னை", 285, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 49 km to Salem airport and 149 km to Bengaluru airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 49 கி.மீ., பெங்களூரு விமான நிலையம் 149 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The hanging pillar", "தொங்கும் தூண்"], "u": "https://www.youtube.com/watch?v=IaiVz30hDxg"},
+{"k": "watch", "t": ["Kamakshi’s shrine", "காமாட்சி அம்மன் சந்நிதி"], "u": "https://www.youtube.com/watch?v=bLeFq-mPvPQ"}
+],
+"refs":{
+"dm": ["Mallikarjuneswarar Temple, Dharmapuri, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=630", "press"],
+"pn": ["Purananuru 91, by Avvaiyar, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0057.html", "book"],
+"wk": ["Mallikarjunar Temple, Dharmapuri, Wikipedia", "https://en.wikipedia.org/wiki/Mallikarjunar_Temple,_Dharmapuri", "ency"],
+"it": ["Mallikarjuneswarar Temple, Dharmapuri, India Temple Tour (in Tamil)", "https://www.indiatempletour.com/sri-mallikarjuneswarar-temple-dharmapuri/", "blog"],
+"km": ["The consecration of the Fort Temple, Dharmapuri, Thagadur Kural, August 2026", "https://www.thagadurkural.com/2026/08/dharmapuri-kottai-mallikarjuneswarar-temple-maha-kumbabishekam%20.html", "news"],
+"dm486": ["Kailasanathar Temple, Tharamangalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=486", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.1429/78.1664", "map"]
+}
+}

@@ -42,7 +42,7 @@ const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
       const ids = await p.$$eval('#rows .row', e => e.map(x => x.dataset.id));
       if (id) ok(ids.includes(id), `search "${q}" finds ${id}; got ${ids.slice(0, 4)}`);
     }
-    await p.fill('#q', 'zzzz'); await p.waitForTimeout(260);
+    await p.fill('#q', 'qxqx'); await p.waitForTimeout(260);
     ok((await p.locator('#rows').innerText()).includes('No temple matches'), 'empty result message');
     await p.fill('#q', ''); await p.waitForTimeout(260);
     for (const c of T.circuits) {

@@ -1,0 +1,59 @@
+{
+"id":"theerthamalai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[12.0983, 78.59292],
+"lead":["Rama was on his way home from the war and stopped here to worship Shiva. Hanuman had been sent to Kasi for water and was late. The hour was passing. So Rama shot an arrow into the rock, and water came out of it. It is still coming, down the same rock, in the driest summer.", "போர் முடிந்து அயோத்திக்குத் திரும்பும் வழி. இராமர் இங்கே நின்று சிவபூஜை செய்ய நினைத்தார். காசியிலிருந்து தீர்த்தம் கொண்டுவரப் போன அனுமனைக் காணோம். நேரம் போய்க்கொண்டிருந்தது. இராமர் பாறையில் ஓர் அம்பு விட்டார். தண்ணீர் பீறிட்டது. எந்தக் கோடையிலும் நிற்காமல் அந்தப் பாறையில் இன்னும் வழிகிறது."],
+"facts":[
+{"k": ["God", "சுவாமி"], "v": ["Theerthagirieeswarar, lord of the hill of holy waters", "தீர்த்தகிரீசுவரர்"], "r": ["dm"]},
+{"k": ["Goddess", "அம்மன்"], "v": ["Vadivambigai", "வடிவாம்பிகை"], "r": ["dm"]},
+{"k": ["The hill", "மலை"], "v": ["The mapped steps are about 1.2 km long and climb about 150 metres", "வரைபடத்தின்படி படிப் பாதை சுமார் 1.2 கி.மீ.; ஏற்றம் சுமார் 150 மீட்டர்"], "r": ["osm"]},
+{"k": ["Sacred tree", "தல விருட்சம்"], "v": ["Pavalamalli, the night jasmine", "பவளமல்லி"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Arunagirinathar", "அருணகிரிநாதர்"], "r": ["dm", "wk"]}
+],
+"tips":[
+{"t": ["It is a real climb", "நிஜமான மலை ஏற்றம்"], "x": ["Start as soon as it opens, carry water and rest often. If your knees, heart or breath trouble you, ask your doctor first, or pray from the foot of the hill.", "கோயில் திறந்ததும் ஏறத் தொடங்குங்கள். கையில் தண்ணீர்; அடிக்கடி உட்கார்ந்து ஏறுங்கள். மூட்டுவலி, இதய நோய், மூச்சுத் திணறல் உள்ளவர்கள் மருத்துவரைக் கேட்டுவிட்டு வாருங்கள்; அடிவாரத்திலிருந்தும் வணங்கலாம்."], "r": ["osm"]},
+{"t": ["Come on a weekday", "வார நாளில் வாருங்கள்"], "x": ["Saturdays and Sundays are crowded. So are the English and Tamil new year days.", "சனி, ஞாயிறு கூட்டம் அதிகம். ஆங்கில, தமிழ்ப் புத்தாண்டு நாட்களிலும் அப்படியே."], "r": ["dm"]},
+{"t": ["Full moon nights", "பௌர்ணமி இரவு"], "x": ["There is a special abhishekam at seven in the evening, and people walk round the hill.", "இரவு ஏழு மணிக்குச் சிறப்பு அபிஷேகம். பக்தர்கள் மலையைச் சுற்றி கிரிவலம் வருகிறார்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/theerthamalai", "w": 800, "h": 580, "deep": [-15.1, 228.2, 1200, 870]}, "nav": ["The arrow and the rock", "அம்பும் பாறையும்"], "t": ["Hanuman is late", "அனுமன் இன்னும் வரவில்லை"], "x": ["The flowers are ready. The hour is passing. There is no water, and nobody on the road from Kasi.", "பூ தயார். நேரம் போகிறது. தண்ணீர் இல்லை. காசிப் பாதையில் யாரையும் காணோம்."], "b": ["Rama lifts his bow", "இராமர் வில்லை எடுக்கிறார்"], "c": ["Go back to the waiting", "காத்திருந்த நேரம்"], "n": ["The arrow struck and the rock ran with water. Then Hanuman came, with the pot from Kasi in his hands, and saw that it was not needed. He threw it away. It fell some 12 km off, beside the Thenpennai, and that place is Hanumantha Theertham. People bathe there first, and here after.", "அம்பு பட்டது; பாறையில் தண்ணீர் பெருகியது. அப்போதுதான் அனுமன் வந்தார், கையில் காசிக் குடத்தோடு. இனி அது தேவையில்லை. வீசி எறிந்துவிட்டார். 12 கி.மீ. தள்ளி, தென்பெண்ணைக் கரையில் விழுந்தது; அதுதான் அனுமந்த தீர்த்தம். முதலில் அங்கே நீராடிவிட்டு, பிறகு இங்கே நீராடுகிறார்கள்."], "r": ["dm", "wk"]},
+"walk":{"t": ["The five waters", "ஐந்து தீர்த்தங்கள்"], "x": ["All five are on the hill. Sprinkle a little on your head at each.", "ஐந்தும் மலைமேல்தான். ஒவ்வொன்றிலும் சிறிது எடுத்துத் தலையில் தெளித்துக்கொள்ளுங்கள்."], "r": ["dm"], "s": [{"n": ["Rama’s", "இராமர் தீர்த்தம்"], "x": ["A thin fall down a rock about 30 feet high. People stand under it saying ‘Rama Jayam’.", "சுமார் 30 அடிப் பாறையிலிருந்து விழும் மெல்லிய அருவி. ‘ராம ஜெயம்’ என்று சொல்லி நீராடுகிறார்கள்."], "r": ["dm", "wk"]}, {"n": ["Kumara’s", "குமார தீர்த்தம்"], "x": ["With this, they say, Murugan was bathed on the day he was made general of the gods.", "தேவர் படைக்குத் தலைவனானபோது முருகனுக்கு அபிஷேகம் செய்த தீர்த்தம் என்கிறார்கள்."], "r": ["dm"]}, {"n": ["Gauri’s", "கௌரி தீர்த்தம்"], "x": ["The goddess worshipped Shiva with this water and married him. Families pray here for a wedding.", "இந்த நீரால் பூஜை செய்துதான் அம்பாள் சிவனை மணந்தாள். திருமணம் கூட வேண்டி வருகிறார்கள்."], "r": ["dm"]}, {"n": ["Agastya’s", "அகத்தியர் தீர்த்தம்"], "x": ["It is said to have cured the sage’s stomach pain. Keep it as a blessing. For a pain that lasts, see a doctor.", "முனிவரின் வயிற்று வலியைத் தீர்த்தது என்பது நம்பிக்கை. பிரசாதமாக எடுத்துக்கொள்ளுங்கள்; வலி தொடர்ந்தால் மருத்துவரைப் பாருங்கள்."], "r": ["dm"]}, {"n": ["Agni’s", "அக்னி தீர்த்தம்"], "x": ["Even the god of fire had something to wash away.", "தீக்கடவுளுக்கும் கழுவ வேண்டிய பாவம் ஒன்று இருந்தது."], "r": ["dm"]}]},
+"festlead":["The ten days of Masi are the great festival, with the wedding and then the car. On the Tamil new year the god is bathed in 365 litres of milk, one for each day.", "மாசியில் பத்து நாள் பெருவிழா; திருக்கல்யாணம், தேர். சித்திரை முதல் நாள் 365 லிட்டர் பாலில் அபிஷேகம்; ஆண்டின் ஒவ்வொரு நாளுக்கும் ஒரு லிட்டர்."],
+"festr":["dm", "wk"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["The great festival, ten days", "பத்து நாள் பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["14 April", "சித்திரை 1"], "v": ["365 litres of milk, at the noon puja", "உச்சிகால பூஜையில் 365 லிட்டர் பால் அபிஷேகம்"], "r": ["dm"]},
+{"k": ["Early August", "ஆடி 18"], "v": ["Aadi Perukku", "ஆடிப்பெருக்கு"], "r": ["dm"]},
+{"k": ["Full moon", "பௌர்ணமி"], "v": ["Abhishekam at 7 pm and the walk round the hill", "இரவு 7 மணி அபிஷேகம், கிரிவலம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The news of the car festival were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தேரோட்டச் செய்தியை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["He did it in two places", "இரண்டே இரண்டு இடங்களில்"], "x": ["Rama set up a linga with his own hands in two places, they say here. One is Rameswaram. The other is this hill.", "இராமர் தன் கையால் சிவலிங்கம் வைத்தது இரண்டே இடங்களில் என்கிறார்கள் இங்கே. ஒன்று இராமேஸ்வரம். இன்னொன்று இந்த மலை."], "r": ["dm"]},
+{"t": ["Water on every side", "சுற்றிலும் தீர்த்தம்"], "x": ["Five springs on the hill, more around its foot to the east, west, north and south, and one of Vasishta’s at the very top.", "மலைமேல் ஐந்து. கீழே நான்கு திசையிலும் இன்னும் சில. மலை உச்சியில் வசிஷ்டர் தீர்த்தம்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The cradle and the anthill", "தொட்டிலும் புற்றும்"], "x": ["Couples who long for a child tie a little cradle here. Others tie a thread at the great anthill, or on the night jasmine, for a marriage that will not come.", "குழந்தை வரம் வேண்டுவோர் சின்னத் தொட்டில் கட்டுகிறார்கள். திருமணம் கூடவில்லை என்று வருவோர் பெரிய புற்றிலும் பவளமல்லி மரத்திலும் கயிறு கட்டுகிறார்கள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“A Chola king rebuilt it in 1041.”", "“1041-இல் சோழ மன்னர் திருப்பணி செய்தார்.”"], "v": ["Which king?", "எந்த மன்னர்?"], "k": "open", "x": ["One source says Kulothunga, another speaks of Rajendra and of a temple already there in the 7th century. The walls do carry Chola inscriptions.", "ஒரு ஆதாரம் குலோத்துங்கன் என்கிறது; இன்னொன்று இராஜேந்திரன் என்கிறது, கோயில் ஏழாம் நூற்றாண்டிலேயே இருந்தது என்றும் சொல்கிறது. சுவர்களில் சோழர் கல்வெட்டுகள் உண்டு."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["rameswaram", "There too Hanuman came late.", "அங்கும் அனுமன் வர நேரமாகிவிட்டது.", "400"], ["namakkal", "Another load Hanuman set down.", "அனுமன் இறக்கி வைத்த இன்னொரு சுமை.", "123"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["dharmapuri", "A pillar that hangs.", "தொங்கும் தூண்.", "55"], ["tiruvannamalai", "The hill that is Shiva.", "மலையே சிவன்.", "66"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two hills", "இரண்டு மலைகள்"], "km": 66.4, "mode": "driving", "x": ["Climb Theerthamalai early, while it is cool. Reach Tiruvannamalai for the evening. The road between them is direct.", "வெயில் ஏறும் முன் தீர்த்தமலை ஏறிவிடுங்கள். மாலைக்குத் திருவண்ணாமலை. இரண்டுக்கும் நேர்ச் சாலை."], "r": ["osm"], "s": [["theerthamalai", 0], ["tiruvannamalai", 66.4]]}
+],
+"reach":{"rail": {"x": ["Morappur, about 28 km by road", "மொரப்பூர், சாலை வழி சுமார் 28 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run from Harur, 16 km away. The steps start near the village.", "16 கி.மீ. தூரத்தில் அரூர்; அங்கிருந்து பேருந்துகள். படிகள் ஊருக்கு அருகிலேயே தொடங்கும்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Harur", "அரூர்", 16, "Harur, Tamil Nadu"], ["Dharmapuri", "தர்மபுரி", 55, "Dharmapuri, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 66, "Tiruvannamalai, Tamil Nadu"], ["Krishnagiri", "கிருஷ்ணகிரி", 70, "Krishnagiri, Tamil Nadu"], ["Salem", "சேலம்", 77, "Salem, Tamil Nadu"], ["Bengaluru", "பெங்களூரு", 152, "Bengaluru, Karnataka"], ["Chennai", "சென்னை", 241, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 81 km to Salem airport and 187 km to Bengaluru airport.", "சாலை வழி சேலம் விமான நிலையம் சுமார் 81 கி.மீ., பெங்களூரு விமான நிலையம் 187 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The hill and the temple", "மலையும் கோயிலும்"], "u": "https://www.youtube.com/watch?v=Dme-hVQVEUg"},
+{"k": "watch", "t": ["Theerthagirieeswarar, in Tamil", "தீர்த்தகிரீசுவரர் கோயில்"], "u": "https://www.youtube.com/watch?v=POF-wRM7Aq8"}
+],
+"refs":{
+"dm": ["Theerthagirieeswarar Temple, Theerthamalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=631", "press"],
+"wk": ["Theerthamalai, Wikipedia", "https://en.wikipedia.org/wiki/Theerthamalai", "ency"],
+"nw": ["The wedding of Theerthagirieeswarar, Dinamalar, March 2026", "https://www.dinamalar.com/news/tamil-nadu-district-news-dharmapuri/the-marriage-ceremony-of-the-tirthagiriswarar/4168155", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/12.0944/78.6007", "map"]
+}
+}

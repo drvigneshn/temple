@@ -56,7 +56,7 @@
 ],
 "links":[
 {"id": "rama", "n": ["In Rama’s steps", "இராமர் சென்ற வழி"], "c": "rama"},
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "Patanjali watched Shiva dance there. Here, they say, he found his release.", "பதஞ்சலி ஆடலைக் கண்டது அங்கே; முக்தி பெற்றது இங்கே என்பர்.", ""], ["srirangam", "Vibhishana lost his Ranganatha there, on the bank of the Kaveri. In the goddess’s enclosure here lies another, set up by him.", "விபீஷணர் தன் ரங்கநாதரை இழந்தது அங்கே, காவிரிக் கரையில். இங்கே அம்மன் பிராகாரத்தில் பள்ளிகொண்டிருப்பவர் அவர் வைத்த மற்றொருவர்.", ""]], "r": ["dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["theerthamalai", "They say Rama set up only two lingas. The other is on that hill.", "இராமர் வைத்த லிங்கங்கள் இரண்டே என்பர்; இன்னொன்று அந்த மலையில்.", ""], ["chidambaram", "Patanjali watched Shiva dance there. Here, they say, he found his release.", "பதஞ்சலி ஆடலைக் கண்டது அங்கே; முக்தி பெற்றது இங்கே என்பர்.", ""], ["srirangam", "Vibhishana lost his Ranganatha there, on the bank of the Kaveri. In the goddess’s enclosure here lies another, set up by him.", "விபீஷணர் தன் ரங்கநாதரை இழந்தது அங்கே, காவிரிக் கரையில். இங்கே அம்மன் பிராகாரத்தில் பள்ளிகொண்டிருப்பவர் அவர் வைத்த மற்றொருவர்.", ""]], "r": ["dm", "dm631"]},
 {"id": "near", "n": ["Nearest", "அருகே"], "p": [["kothandaramar", "Where Rama took in his enemy’s brother.", "எதிரியின் தம்பிக்கு இராமர் அடைக்கலம் தந்த இடம்.", "10.5"], ["thirupullani", "Where he lay on a bed of grass and waited for the sea.", "புல் படுக்கையில் படுத்துக் கடலுக்காகக் காத்திருந்த இடம்.", "57"], ["devipattinam", "Nine stones in the sea.", "கடலுக்குள் ஒன்பது கற்கள்.", "62"], ["uthirakosamangai", "The emerald Nataraja.", "மரகத நடராஜர்.", "68"]], "r": ["osm"]}
 ],
 "trips":[
@@ -70,6 +70,7 @@
 ],
 "refs":{
 "dm": ["Ramanathaswamy Temple, Rameswaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=906", "press"],
+"dm631": ["Theerthagirieeswarar Temple, Theerthamalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=631", "press"],
 "dma": ["Abhaya Anjaneyar Temple, Rameswaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=286", "press"],
 "wp": ["Ramanathaswamy Temple, Wikipedia", "https://en.wikipedia.org/wiki/Ramanathaswamy_Temple", "ency"],
 "ii": ["Sri Ramanathaswamy Temple, Incredible India", "https://www.incredibleindia.gov.in/en/tamil-nadu/rameswaram/sri-ramanathaswamy-temple", "gov"],

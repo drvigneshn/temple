@@ -40,7 +40,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["avudaiyarkoil", "More that a chisel should not be able to do.", "உளியால் முடியாதவை என்று தோன்றும் இன்னும் சில.", "248"], ["madurai", "The same wedding, with the same brother.", "அதே திருமணம்; அதே அண்ணன்.", "227"]], "r": ["vk"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sugavaneswarar", "Salem’s Shiva, and his parrot.", "சேலத்துச் சிவனும் ஒரு கிளியும்.", "24"], ["kottaimariamman", "The door you kneel at.", "மண்டியிட்டு வணங்கும் சந்நிதி.", "24"], ["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "51"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sugavaneswarar", "Salem’s Shiva, and his parrot.", "சேலத்துச் சிவனும் ஒரு கிளியும்.", "24"], ["kottaimariamman", "The door you kneel at.", "மண்டியிட்டு வணங்கும் சந்நிதி.", "24"], ["bhavani", "Where the two rivers meet.", "இரண்டு ஆறுகள் சேரும் இடம்.", "51"], ["adhiyamankottai", "The king who brought his sword to Bhairava.", "பைரவரிடம் வாளைக் கொண்டுவந்த அரசர்.", "52"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Two in Salem, then the sunset", "சேலத்தில் இரண்டு; பிறகு ஒரு மாலை"], "km": 24.2, "mode": "driving", "x": ["Mariamman and the parrot’s Shiva are a short walk apart, so see both before noon. Tharamangalam opens again at five. It faces west, and the low sun is the best light for its carvings.", "மாரியம்மனும் கிளியின் சிவனும் நடந்து போகும் தூரம்; நண்பகலுக்குள் இரண்டையும் பார்த்துவிடலாம். தாரமங்கலம் மாலை ஐந்துக்குத் திறக்கும். மேற்கு பார்த்த கோயில்; சாயும் வெயிலில்தான் சிற்பங்கள் அழகு."], "r": ["osm", "dm486"], "s": [["kottaimariamman", 0], ["sugavaneswarar", 0.5], ["tharamangalam", 23.7]]}
