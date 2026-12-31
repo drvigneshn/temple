@@ -1,0 +1,61 @@
+{
+"id":"thirukannamangai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.79935, 79.5884],
+"lead":["Lakshmi rose from the sea of milk, saw Vishnu, and lost her heart. She came here to pray for him, and here they were married. All the gods came to the wedding and could not bear to go home. So they turned themselves into bees and stayed. The honeycomb is still there, beside her shrine.", "பாற்கடலில் தோன்றிய இலட்சுமி, பெருமாளைப் பார்த்த நொடியே மனதைக் கொடுத்துவிட்டாள். இங்கே வந்து தவம் இருந்தாள்; இங்கேயே திருமணமும் நடந்தது. கல்யாணத்துக்கு வந்த தேவர்களுக்குத் திரும்பிப் போக மனம் வரவில்லை. தேனீக்களாக மாறி இங்கேயே தங்கிவிட்டார்கள். தாயார் சந்நிதி அருகே அந்தத் தேன்கூடு இன்றும் இருக்கிறது."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Bhaktavatsala, also called Pattaravi", "பக்தவத்சலப் பெருமாள், பத்தராவிப் பெருமாள்"], "r": ["dmm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Perumpurakkadal, “the great sea”", "பெரும்புறக்கடல்"], "r": ["dmm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Kannamangai Nayaki, or Abhishekavalli", "கண்ணமங்கை நாயகி, அபிஷேகவல்லி"], "r": ["dmm"]},
+{"k": ["The tank", "திருக்குளம்"], "v": ["Darshana Pushkarini", "தர்ஷன புஷ்கரிணி"], "r": ["dmm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["dmm", "pm"]}
+],
+"tips":[
+{"t": ["Come after eight", "எட்டுக்குப் பிறகு வாருங்கள்"], "x": ["The government page says seven in the morning, Dinamalar says eight. After eight you are safe with both.", "அரசுத் தளம் காலை ஏழு என்கிறது; தினமலர் எட்டு என்கிறது. எட்டுக்குப் பிறகு போனால் இரண்டுக்கும் பொருந்தும்."], "r": ["hm", "dmm"]},
+{"t": ["It is beside Thiruvarur", "திருவாரூருக்குப் பக்கம்"], "x": ["Only about 7 km from Thiruvarur town, on the Kumbakonam road. See it on the way to or from the great temple there.", "திருவாரூர் ஊரிலிருந்து சுமார் 7 கி.மீ.; கும்பகோணம் சாலையில். பெரிய கோயிலுக்குப் போகும்போதோ வரும்போதோ பார்த்துவிடலாம்."], "r": ["osm"]},
+{"t": ["Do not disturb the bees", "தேனீக்களைத் தொந்தரவு செய்யாதீர்கள்"], "x": ["Look at the comb from a distance. No flash, no incense held up to it.", "தேன்கூட்டைத் தள்ளி நின்றே பாருங்கள். ஃப்ளாஷ் வேண்டாம்; ஊதுபத்தியை அருகே காட்ட வேண்டாம்."], "r": ["dmm"]}
+],
+"rahas":{"pair":{"file": "photos/thirukannamangai", "w": 800, "h": 580, "deep": [-13.1, 209.3, 1200, 870], "glow": [0.5, 0.379, 320]}, "nav": ["The bees", "தேனீக்கள்"], "t": ["Who are the bees?", "இந்தத் தேனீக்கள் யார்?"], "x": ["A honeycomb hangs near Lakshmi’s shrine. Nobody knows how old it is, and nobody drives the bees away.", "தாயார் சந்நிதி அருகே ஒரு தேன்கூடு. எத்தனை காலமாக இருக்கிறது என்று யாருக்கும் தெரியாது. யாரும் கலைப்பதும் இல்லை."], "b": ["Look closer", "உற்றுப் பாருங்கள்"], "c": ["Back to the comb", "மீண்டும் தேன்கூடு"], "n": ["They are the wedding guests. The gods came to see Lakshmi marry Vishnu and wished to see it every day. As bees, they can.", "அவர்கள் கல்யாணத்துக்கு வந்தவர்கள்! இந்தத் திருமணக் கோலத்தைத் தினமும் பார்க்க வேண்டும் என்று ஆசைப்பட்ட தேவர்கள், தேனீக்களாக இங்கேயே இருக்கிறார்கள்."], "r": ["dmm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Look out for a wedding party that never left.", "கல்யாண வீட்டிலிருந்து கிளம்பாத விருந்தினர்கள் நிறைய."], "r": ["dmm"], "s": [{"n": ["The honeycomb", "தேன்கூடு"], "x": ["On the north side of the goddess’s shrine.", "தாயார் சந்நிதியின் வடக்குப் பக்கம்."], "r": ["dmm"]}, {"n": ["A very large Garuda", "மிகப் பெரிய கருடன்"], "x": ["People walk round him to ask for a marriage, a child or a job.", "திருமணம், குழந்தை, வேலை வேண்டி இவரைச் சுற்றி வருகிறார்கள்."], "r": ["dmm"]}, {"n": ["The go-between", "கல்யாணத் தூதர்"], "x": ["Vishvaksena, Vishnu’s officer, has four arms everywhere else. Here he has two. He had come to fix the day of the wedding, and came as an ordinary man.", "பெருமாளின் சேனைத் தலைவர் விஷ்வக்சேனருக்கு எங்கும் நான்கு கைகள்; இங்கே இரண்டே. திருமண நாள் குறிக்க வந்தபோது மனிதராக வந்தாராம்."], "r": ["dmm"]}, {"n": ["Four Shivas on guard", "காவலுக்கு நான்கு சிவன்"], "x": ["Shiva is believed to watch over the place in four forms, one in each direction.", "நான்கு திசையிலும் நான்கு வடிவில் சிவன் இந்தத் தலத்தைக் காக்கிறார் என்பது நம்பிக்கை."], "r": ["dmm"]}, {"n": ["The tank that cured the moon", "சந்திரனின் சாபம் தீர்த்த குளம்"], "x": ["When Vishnu’s foot reached the sky, Brahma washed it, and a drop fell here. The moon had only to see this water to be free of his curse.", "உலகளந்த பெருமாளின் திருவடியைப் பிரம்மா நீர் விட்டுக் கழுவினார். அதில் ஒரு துளி விழுந்த இடம். இதைக் கண்டதுமே சந்திரனின் சாபம் தீர்ந்தது என்பார்கள்."], "r": ["dmm"]}]},
+"festlead":["The great festival runs ten days around the full moon of Chithirai. A smaller day in Aani belongs to a man who swept the temple floor all his life.", "சித்திரா பௌர்ணமியை ஒட்டிப் பத்து நாள் உற்சவம். ஆனியில் ஒரு சிறிய விழா: வாழ்நாள் முழுவதும் கோயிலைக் கூட்டிப் பெருக்கிய ஒரு பக்தருக்காக."],
+"festr":["dmm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Ten days around the full moon", "பௌர்ணமியை ஒட்டிப் பத்து நாள்"], "r": ["dmm"]},
+{"k": ["June – July", "ஆனி"], "v": ["Thiruvonam, the day of Thirukkannamangai Andan", "திருவோணம், திருக்கண்ணமங்கை ஆண்டான் திருநாள்"], "r": ["dmm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Stay one night", "ஓர் இரவு தங்கினால்"], "x": ["It is believed that one night spent in this village is enough to bring release.", "இந்த ஊரில் ஓர் இரவு தங்கினாலே முக்தி கிடைக்கும் என்பது நம்பிக்கை."], "r": ["dmm"]},
+{"t": ["He comes as fast as breath", "மூச்சு வேகத்தில் வருபவர்"], "x": ["Aavi means steam, or breath. He rushes to those who call him, so he is Pattaravi, the breath of his devotees.", "பக்தர்கள் கூப்பிட்டால் ஆவி வேகத்தில் ஓடி வருபவர். அதனால் பக்தர் ஆவி; அதுவே பத்தராவி ஆனது."], "r": ["dmm"]}
+],
+"verse":{"ta": "பண்ணி னைப்பண்ணில் நின்றதோர் பான்மையைப்\nபாலுள் நெய்யினை மாலுரு வாய்நின்ற\nவிண்ணி னை,விளங் கும்சுடர்ச் சோதியை\nவேள்வி யைவிளக் கினொளி தன்னை,\nமண்ணி னைமலை யையலை நீரினை\nமாலை மாமதி யைமறை யோர்தங்கள்\nகண்ணி னை,கண்க ளாரள வும்நின்று\nகண்ண மங்கையுள் கண்டுகொண் டேனே", "en": "He is the tune, and what lives inside the tune. He is the butter in the milk, the sky, the blaze of the shining light, the offering and the glow of the lamp. He is earth and hill and the waves of the sea, the great moon in the evening, the very eyes of those who know the Vedas. In Kannamangai I stood until my eyes were full, and I saw him.", "by": ["Thirumangai Alvar, Periya Tirumoli 7.10.9. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 7.10.9."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The bride washed with holy water", "அபிஷேகவல்லி"], "x": ["Vishnu saw that Lakshmi was praying for him and sent Vishvaksena to fix a day. He came out of his sea to marry her, and so he is called the great sea. He bathed her in the water of this tank before the wedding. That gave her the name Abhishekavalli.", "இலட்சுமியின் தவத்தை அறிந்த பெருமாள், நாள் குறிக்க விஷ்வக்சேனரை அனுப்பினார். அவளுக்காகப் பாற்கடலை விட்டு வெளியே வந்தார்; அதனால் ‘பெரும்புறக்கடல்’. இந்தக் குளத்து நீரால் அவளுக்கு அபிஷேகம் செய்து மணந்தார்; அதனால் அவள் ‘அபிஷேகவல்லி’."], "r": ["dmm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The man who swept the floor", "கோயிலைப் பெருக்கியவர்"], "x": ["Andan of Thirukkannamangai was a disciple of Nathamuni. He asked for nothing but to clean the temple. One day, while he was chanting, he took the form of a dog, ran into the sanctum and became a light. Nobody saw him again.", "நாதமுனிகளின் சீடர் திருக்கண்ணமங்கை ஆண்டான். கோயிலைப் பெருக்கிச் சுத்தம் செய்வதைத் தவிர வேறெதுவும் கேட்டதில்லை. ஒரு நாள் வேதம் ஓதிக்கொண்டிருந்தவர், நாய் வடிவெடுத்துக் கருவறைக்குள் ஓடி, ஜோதியாகப் பெருமாளோடு கலந்துவிட்டார்."], "r": ["dmm"], "go": []}
+],
+"checks":[
+{"c": ["“The bees have been here since the wedding.”", "“கல்யாண நாளிலிருந்து தேனீக்கள் இருக்கின்றன.”"], "v": ["A legend", "தலபுராணம்"], "k": "trad", "x": ["The comb is real, and visitors have written about it. How old it is, nobody knows. If the bees are away on the day you come, that too is how bees live.", "தேன்கூடு உண்மை; பார்த்தவர்கள் எழுதியிருக்கிறார்கள். அதன் வயது யாருக்கும் தெரியாது. நீங்கள் போகும் நாளில் தேனீக்கள் இல்லாமலும் இருக்கலாம்; அது இயற்கை."], "r": ["dmm", "bee"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvarur", "The great temple with the great chariot.", "ஆழித்தேர் ஓடும் பெரிய கோயில்.", "6.3"], ["thirucherai", "Vishnu with five consorts.", "ஐந்து தேவியருடன் பெருமாள்.", "20"], ["thirukannapuram", "The Vishnu with long hair.", "கூந்தல் உள்ள பெருமாள்.", "21"]], "r": ["osm"]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["Hair, honey and the great chariot", "கூந்தல், தேன், ஆழித்தேர்"], "km": 27.1, "mode": "driving", "x": ["Be at Thirukannapuram by eight. Thirukannamangai next, before noon. Keep Thiruvarur, the biggest of the three, for the evening.", "எட்டு மணிக்குத் திருக்கண்ணபுரம். நண்பகலுக்குள் திருக்கண்ணமங்கை. மூன்றிலும் பெரிய திருவாரூர் மாலைக்கு."], "r": ["osm", "dmp", "dmm"], "s": [["thirukannapuram", 0], ["thirukannamangai", 20.8], ["thiruvarur", 6.3]]}
+],
+"reach":{"rail": {"x": ["Thiruvarur Junction (TVR), about 8 km by road", "திருவாரூர் சந்திப்பு (TVR), சாலை வழி சுமார் 8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On the Thiruvarur to Kumbakonam road. The stop is a few minutes’ walk east of the temple.", "திருவாரூர் – கும்பகோணம் சாலையில். நிறுத்தத்திலிருந்து கோயில் சில நிமிட நடை."], "r": ["dmm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Thiruvarur", "திருவாரூர்", 7, "Thiruvarur, Tamil Nadu"], ["Mannargudi", "மன்னார்குடி", 29, "Mannargudi, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 31, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 34, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 53, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 110, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 108 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 108 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Thirukannamangai", "திருக்கண்ணமங்கை தரிசனம்"], "u": "https://www.youtube.com/watch?v=FZ7__zjspAE"},
+{"k": "watch", "t": ["Bhaktavatsala Perumal temple", "பக்தவத்சலப் பெருமாள் கோயில்"], "u": "https://www.youtube.com/watch?v=FC3Ggja2tcM"}
+],
+"refs":{
+"hm": ["Bhaktavatsala Perumal Temple, Thirukannamangai, Hindu Religious and Charitable Endowments Department", "https://hrce.tn.gov.in/hrcehome/index_temple.php?tid=14414&action=contact_us", "gov"],
+"dmm": ["Bhaktavatsala Perumal Temple, Thirukannamangai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=335", "press"],
+"dmp": ["Sowriraja Perumal Temple, Thirukannapuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=246", "press"],
+"bee": ["Sriram V., The Gods and the Bees, Tirukkannamangai, 25 April 2014", "https://sriramv.com/2014/04/25/the-gods-and-the-bees-tirukkannamangai/", "blog"],
+"pm": ["Thirumangai Alvar, Periya Tirumoli, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.7995/79.5867", "map"]
+}
+}

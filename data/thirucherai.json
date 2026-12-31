@@ -1,0 +1,62 @@
+{
+"id":"thirucherai",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.87955, 79.45525],
+"lead":["The river Kaveri was sad that everyone praised the Ganga more. She sat by this tank and prayed. Vishnu came as a baby, crawled into her lap and lay there. She told him she wanted more than that. So he stood before her with five goddesses. They stand here still, and so does Kaveri, close at his side.", "எல்லோரும் கங்கையைத்தான் புகழ்கிறார்கள் என்று காவிரிக்கு வருத்தம். இந்தக் குளக்கரையில் தவம் இருந்தாள். பெருமாள் குழந்தையாகத் தவழ்ந்து வந்து அவள் மடியில் படுத்துக்கொண்டார். ‘இது மட்டும் போதாது’ என்றாள் காவிரி. ஐந்து தேவியருடன் காட்சி தந்தார். இன்றும் அதே கோலம்; அருகிலேயே காவிரித்தாயும்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Saranatha, standing, facing east", "சாரநாதப் பெருமாள், நின்ற கோலம், கிழக்கு நோக்கி"], "r": ["dmc"]},
+{"k": ["The goddesses", "தேவியர்"], "v": ["Five: Sridevi, Bhudevi, Mahalakshmi, Saranayaki and Neeladevi", "ஐவர்: ஸ்ரீதேவி, பூதேவி, மகாலட்சுமி, சாரநாயகி, நீலாதேவி"], "r": ["dmc"]},
+{"k": ["The name", "பெயர்"], "v": ["From saram, the richness of its soil", "மண்ணின் ‘சாரம்’ என்பதிலிருந்து திருச்சாரம்; அதுவே திருச்சேறை"], "r": ["dmc"]},
+{"k": ["The tank", "திருக்குளம்"], "v": ["Sara Pushkarini, opposite the temple", "சார புஷ்கரிணி, கோயிலுக்கு எதிரே"], "r": ["dmc"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["dmc", "pm"]}
+],
+"tips":[
+{"t": ["Be there before eleven", "பதினொன்றுக்குள் போங்கள்"], "x": ["It shuts at eleven in the morning, an hour or two before its neighbours, and opens again only at five.", "காலை பதினொன்றுக்கே நடை சாத்தும்; பக்கத்துக் கோயில்களைவிட ஒன்றிரண்டு மணி நேரம் முன்பே. மறுபடி மாலை ஐந்துக்குத்தான்."], "r": ["dmc"]},
+{"t": ["Any Thiruvarur bus will do", "எந்தப் பேருந்தும் நிற்கும்"], "x": ["Every bus between Kumbakonam and Thiruvarur passes through the village.", "கும்பகோணத்துக்கும் திருவாரூருக்கும் இடையே ஓடும் எல்லாப் பேருந்துகளும் இந்த ஊர் வழியே."], "r": ["dmc"]},
+{"t": ["The Shiva temple of debts", "கடன் தீர்க்கும் சிவன்"], "x": ["Half a kilometre away is the temple of Saraparameswarar. In it is a linga called Kadan Nivartheeswarar, to whom people pray to be free of debt.", "அரை கிலோமீட்டரில் சாரபரமேஸ்வரர் கோயில். அங்குள்ள கடன் நிவர்த்தீஸ்வரர் சந்நிதியில், கடன் தீர வேண்டிக்கொள்கிறார்கள்."], "r": ["osm", "fav"]}
+],
+"rahas":{"pair":{"file": "photos/thirucherai", "w": 800, "h": 580, "deep": [-12.8, 254.9, 1200, 870], "glow": [0.533, 0.414, 320]}, "nav": ["In her lap", "காவிரி மடி"], "t": ["What did Kaveri say to the baby?", "குழந்தையிடம் காவிரி என்ன சொன்னாள்?"], "x": ["Vishnu has come to her as a crawling child, and sits in the river’s lap under the peepal tree.", "அரச மரத்தடியில் காவிரி. அவள் மடியில், தவழ்ந்து வந்த குழந்தையாகப் பெருமாள்."], "b": ["‘This is not enough’", "‘இது மட்டும் போதாது’"], "c": ["Back to the baby", "மீண்டும் குழந்தை"], "n": ["Kaveri wanted to see him as he truly is. He rose before her with five goddesses. She asked for one thing more: stay here, just like this. He did, and gave her a place at his own left side.", "முழுமையான வடிவில் பார்க்க ஆசைப்பட்டாள் காவிரி. ஐந்து தேவியருடன் எழுந்து நின்றார். ‘இதே கோலத்தில் இங்கேயே இருக்க வேண்டும்’ என்று இன்னொன்றும் கேட்டாள். சம்மதித்து, தன் இடப்பக்கத்திலேயே அவளுக்கும் இடம் தந்தார்."], "r": ["dmc"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Start at the tank, where the story began, and then go in under the tower.", "கதை தொடங்கிய குளக்கரையில் தொடங்கி, கோபுரம் வழியே உள்ளே போங்கள்."], "r": ["dmc"], "s": [{"n": ["The west bank of the tank", "குளத்தின் மேற்குக் கரை"], "x": ["Small shrines for Kaveri, Brahma and the sage Agastya. This is where she is said to have prayed.", "காவிரி, பிரம்மா, அகத்தியர் ஆகியோருக்குச் சிறு சந்நிதிகள். காவிரி தவம் இருந்த இடம் இதுவே என்பார்கள்."], "r": ["dmc"]}, {"n": ["Count the goddesses", "தேவியரை எண்ணுங்கள்"], "x": ["Most Vishnus have two beside them. Here there are five, and it is said no other Divya Desam has that.", "மற்ற கோயில்களில் பெருமாளுடன் இருவர். இங்கே ஐவர். வேறு எந்தத் திவ்ய தேசத்திலும் இப்படி இல்லை என்பார்கள்."], "r": ["dmc"]}, {"n": ["Two more in the sanctum", "கருவறையில் இன்னும் இருவர்"], "x": ["Kaveri is at his left. At his right is Markandeya, who found his release here.", "பெருமாளின் இடப்பக்கம் காவிரி. வலப்பக்கம், இங்கே முக்தி பெற்ற மார்க்கண்டேயர்."], "r": ["dmc"]}, {"n": ["The Krishna of Mannargudi", "மன்னார்குடிக் கண்ணன்"], "x": ["In the inner court, look for Rajagopala. He is here because of some borrowed stones, and the story is below.", "உள் பிராகாரத்தில் ராஜகோபாலரைத் தேடுங்கள். அவர் இங்கே வந்த கதையில் சில கற்கள் உண்டு; கீழே படியுங்கள்."], "r": ["dmc"]}]},
+"festlead":["Thai Poosam is Murugan’s day almost everywhere. Here it is Vishnu’s, for that was the day he came to Kaveri. The festival runs ten days, and on the last the great chariot is pulled.", "தைப்பூசம் என்றால் முருகன் நினைவுக்கு வருவார். இங்கே அது பெருமாளின் நாள்; காவிரிக்குக் காட்சி தந்த நாள். பத்து நாள் உற்சவம்; கடைசி நாள் தேர்."],
+"festr":["dmc"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, ten days, with the chariot on the tenth", "தைப்பூசம், பத்து நாள்; பத்தாம் நாள் தேர்"], "r": ["dmc"]},
+{"k": ["Once in 12 years", "12 ஆண்டுக்கு ஒரு முறை"], "v": ["When Jupiter stands in Poosam in the month of Thai, a bath in the tank is held equal to the Mahamaham", "தை மாதம் பூசத்தில் குரு இருக்கும்போது இந்தக் குளத்தில் நீராடுவது மகாமகத்துக்குச் சமம் என்பார்கள்"], "r": ["dmc"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A pot of this earth", "இந்த மண்ணில் செய்த குடம்"], "x": ["When the great flood was coming, Brahma took the soil of Thirucherai, made a pot of it, and kept the Vedas safe inside.", "பிரளயம் வரும்முன் வேதங்களைப் பத்திரப்படுத்த ஒரு குடம் வேண்டும். திருச்சேறை மண்ணை எடுத்துக் குடம் செய்து, அதில் வைத்துக் காத்தார் பிரம்மா என்கிறது தலபுராணம்."], "r": ["dmc"]},
+{"t": ["As good as a hundred baths", "நூறு முறை நீராடிய பலன்"], "x": ["To pray here once, they say, is as good as bathing a hundred times in the Kaveri.", "இங்கே ஒரு முறை வழிபட்டால் காவிரியில் நூறு முறை நீராடிய பலன் என்பது நம்பிக்கை."], "r": ["dmc"]}
+],
+"verse":{"ta": "வண்டேந்தும் மலர்ப்புறவில் வண்சேறை\nஎம்பெருமா னடியார் தம்மை,\nகண்டேனுக் கிதுகாணீ ரென்நெஞ்சம்\nகண்ணிணையும் களிக்கு மாறே", "en": "I have seen the people who love the lord of rich Cherai, among its flowers full of bees. Look what it has done to me: how my heart is glad, and both my eyes.", "by": ["Thirumangai Alvar, Periya Tirumoli 7.4.6, the last lines. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 7.4.6, கடைசி வரிகள்."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["One stone from every cart", "வண்டிக்கு ஒரு கல்"], "x": ["The Nayak king was rebuilding the great temple at Mannargudi, and carts of stone went by this village. A devotee here, Narasabhupalan, wanted to mend his own temple. From each cart he took one stone. The king heard and came in anger. The man prayed, and when the king looked in, he saw the Krishna of Mannargudi standing here. He finished this temple as well.", "மன்னார்குடிக் கோயிலைப் புதுப்பிக்க, நாயக்க மன்னர் அனுப்பிய கல் வண்டிகள் இந்த ஊர் வழியே போயின. நம் ஊர்க் கோயிலையும் சரிசெய்ய வேண்டும் என்று ஆசைப்பட்டார் நரசபூபாலன் என்ற பக்தர். வண்டிக்கு ஒரு கல்லாக எடுத்துவைத்தார். செய்தி தெரிந்து மன்னர் கோபத்தோடு வந்தார். பக்தர் பெருமாளை வேண்டினார். மன்னர் எட்டிப் பார்த்தால், மன்னார்குடி ராஜகோபாலர் இங்கே நின்றார்! இந்தக் கோயிலையும் அவரே திருப்பணி செய்து கொடுத்தார்."], "r": ["dmc"], "go": []}
+],
+"checks":[
+{"c": ["“The tower is 120 feet high.”", "“ராஜகோபுரம் 120 அடி.”"], "v": ["Sources differ", "இரண்டு கணக்கு"], "k": "mid", "x": ["Wikipedia says 120 feet. Dinamalar says 90, and gives the temple as 380 feet by 234. We could not find a survey that settles it.", "விக்கிப்பீடியா சொல்வது 120 அடி. தினமலர் சொல்வது 90 அடி; கோயிலின் நீளம் 380, அகலம் 234 அடி. அளந்து சொன்ன ஆய்வு எதுவும் கிடைக்கவில்லை."], "r": ["wk", "dmc"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["oppiliappan", "Where Markandeya gave his daughter away.", "மார்க்கண்டேயர் மகளை மணமுடித்துக் கொடுத்த ஊர்.", "10"]], "r": ["dmo"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nachiyarkovil", "Where the goddess goes first.", "தாயார் முன்னே செல்லும் ஊர்.", "4.5"], ["alangudi", "Guru, the planet Jupiter.", "குரு பகவான் தலம்.", "13"], ["thirukannamangai", "The gods who became bees.", "தேனீக்களான தேவர்கள்.", "20"]], "r": ["osm"]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["Three Vishnus before lunch", "மதியத்துக்குள் மூன்று பெருமாள்"], "km": 10.4, "mode": "driving", "x": ["Thirucherai shuts first, at eleven, so begin there. Nachiyar Kovil is open until half past twelve and Oppiliappan until one.", "திருச்சேறை பதினொன்றுக்கே சாத்தும்; அங்கே தொடங்குங்கள். நாச்சியார் கோயில் பன்னிரண்டரை வரை; ஒப்பிலியப்பன் ஒன்று வரை."], "r": ["osm", "dmc", "dmn", "dmo"], "s": [["thirucherai", 0], ["nachiyarkovil", 4.5], ["oppiliappan", 5.9]]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 13 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 13 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["All buses between Kumbakonam and Thiruvarur come through here. Kumbakonam is about 14 km away.", "கும்பகோணம் – திருவாரூர் பேருந்துகள் எல்லாம் இந்த வழியே. கும்பகோணம் சுமார் 14 கி.மீ."], "r": ["dmc", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 14, "Kumbakonam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 27, "Thiruvarur, Tamil Nadu"], ["Mannargudi", "மன்னார்குடி", 32, "Mannargudi, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 46, "Thanjavur, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 51, "Nagapattinam, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 95, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 94 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 94 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of Thirucherai temple", "திருச்சேறை கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=BnJ0xb3v-Sg"},
+{"k": "watch", "t": ["A visit to Saranatha Perumal", "சாரநாதப் பெருமாள் தரிசனம்"], "u": "https://www.youtube.com/watch?v=YNN4TdnQCyI"}
+],
+"refs":{
+"dmc": ["Saranatha Perumal Temple, Thirucherai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=385", "press"],
+"dmo": ["Oppiliappan Temple, Thirunageswaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=426", "press"],
+"dmn": ["Thirunaraiyur Nambi Temple, Nachiyar Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=375", "press"],
+"wk": ["Saranathan Temple, Wikipedia", "https://en.wikipedia.org/wiki/Saranathan_Temple", "ency"],
+"fav": ["Prayers at Sara Parameswarar Temple, Thirucherai, Tamil Nadu Favtourism", "https://tamilnadu-favtourism.blogspot.com/2020/10/sara-parameswarar-temple-thirucherai-prayers.html", "blog"],
+"pm": ["Thirumangai Alvar, Periya Tirumoli, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.8788/79.4543", "map"]
+}
+}

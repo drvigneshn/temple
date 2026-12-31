@@ -1,0 +1,65 @@
+{
+"id":"oppiliappan",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.96175, 79.43225],
+"lead":["An old man came to a sage’s door and asked to marry his daughter. She is only a child, said the sage, she does not even know how to salt the food. Then I shall eat it without salt, said the old man. He was Vishnu, and he has kept his word. To this day not a grain of salt goes into anything cooked for him here.", "ஒரு முதியவர் முனிவரின் வாசலுக்கு வந்து பெண் கேட்டார். ‘அவள் சின்னப் பெண்; சமையலில் உப்புப் போடக்கூடத் தெரியாது’ என்றார் முனிவர். ‘அப்படியானால் உப்பில்லாமலே சாப்பிடுகிறேன்’ என்றார் முதியவர். அவர் பெருமாள். சொன்ன சொல் இன்றும் மாறவில்லை: இங்கே அவருக்குச் சமைப்பது எதிலும் உப்பு இல்லை."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Oppiliappan, standing. In procession he is Ponnappan", "ஒப்பிலியப்பன், நின்ற கோலம். உற்சவர் பொன்னப்பன்"], "r": ["dmo"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Bhudevi, the earth, the sage’s daughter", "பூமாதேவி; மார்க்கண்டேயர் வளர்த்த மகள்"], "r": ["dmo"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thiruvinnagar", "திருவிண்ணகர்"], "r": ["dmo"]},
+{"k": ["The tank", "திருக்குளம்"], "v": ["Ahoratra Pushkarani, where you may bathe by night as well as by day", "அஹோராத்ர புஷ்கரிணி; இரவிலும் நீராடலாம்"], "r": ["dmo"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Peyalvar, Thirumangai Alvar and Nammalvar", "பேயாழ்வார், திருமங்கையாழ்வார், நம்மாழ்வார்"], "r": ["dmo"]}
+],
+"tips":[
+{"t": ["Leave salty snacks outside", "உப்புப் பண்டம் வேண்டாம்"], "x": ["It is held to be a sin to carry salted food into the temple. If you have tiffin or chips in your bag, leave it in the car.", "உப்புச் சேர்த்த உணவைக் கோயிலுக்குள் கொண்டுபோவது பாவம் என்பார்கள். பையில் டிபன், சிப்ஸ் இருந்தால் வண்டியிலேயே வைத்துவிடுங்கள்."], "r": ["dmo"]},
+{"t": ["See two temples on one trip", "ஒரே நடையில் இரண்டு"], "x": ["Rahu’s temple at Thirunageswaram is in the same village, less than a kilometre away.", "ராகு தலமான திருநாகேஸ்வரம் இதே ஊரில்தான்; ஒரு கிலோமீட்டர்கூட இல்லை."], "r": ["osm"]},
+{"t": ["Come at any hour of the morning", "காலையில் எப்போதும் வரலாம்"], "x": ["It stays open until one, later than most temples around Kumbakonam. So you can leave it for the last of the morning.", "மதியம் ஒன்று வரை நடை திறந்திருக்கும். கும்பகோணம் பக்கம் பல கோயில்கள் அதற்கு முன்பே சாத்திவிடும்; இதைக் காலையின் கடைசியாக வைத்துக்கொள்ளலாம்."], "r": ["ho", "dmo"]}
+],
+"rahas":{"pair":{"file": "photos/oppiliappan", "w": 800, "h": 580, "deep": [-41.4, 251.8, 1200, 870], "glow": [0.35, 0.494, 300]}, "nav": ["The old man", "முதியவர்"], "t": ["Who is the old man at the door?", "வாசலில் நிற்கும் முதியவர் யார்?"], "x": ["He leans on a stick. The sage is trying to be polite. Behind her father, the girl listens.", "ஊன்றுகோலோடு ஒரு முதியவர். என்ன சொல்வது என்று தெரியாமல் முனிவர். அப்பாவின் பின்னால் நின்று கேட்கிறாள் மகள்."], "b": ["‘I will eat it without salt’", "‘உப்பில்லாமல் சாப்பிடுகிறேன்’"], "c": ["Back to the old man", "மீண்டும் முதியவர்"], "n": ["Nobody else would have said that. The sage understood, and Vishnu stood there in his own form. The sage asked for one more promise: never be parted from her. That is why, whenever he goes out in procession, she goes with him.", "வேறு யார் அப்படிச் சொல்வார்கள்? முனிவருக்குப் புரிந்தது; பெருமாள் தன் உருவில் நின்றார். ‘என் மகளை ஒரு கணமும் பிரியக்கூடாது’ என்று இன்னொரு வாக்கும் வாங்கினார் முனிவர். அதனால்தான் பெருமாள் எப்போதும் அவளோடுதான் உலா வருகிறார்."], "r": ["dmo"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A temple with a few things you will not find elsewhere.", "வேறெங்கும் காணாத சில விஷயங்கள் இங்கே உண்டு."], "r": ["dmo"], "s": [{"n": ["The tank by the road", "சாலையோரக் குளம்"], "x": ["Tradition says no bathing in a tank after dark. This one is the exception, and its name means day and night.", "இரவில் குளத்தில் நீராடக்கூடாது என்பது மரபு. இந்தக் குளத்துக்கு மட்டும் விலக்கு. இதன் இன்னொரு பெயர் பகலிராப் பொய்கை."], "r": ["dmo", "osm"]}, {"n": ["What his hand says", "கை சொல்லும் வாக்கு"], "x": ["His right hand points to his feet. On it is written a line from the Gita: come to me alone for shelter.", "பெருமாளின் வலது கை திருவடியைக் காட்டுகிறது. அதில் கீதையின் வாசகம்: ‘என்னை மட்டுமே சரணடை.’"], "r": ["dmo"]}, {"n": ["She is on the other side", "இடம் மாறிய தாயார்"], "x": ["Bhudevi usually stands at Vishnu’s left. Here she is at his right, because this is where they married.", "வழக்கமாகப் பூமாதேவி பெருமாளின் இடப்பக்கம் இருப்பாள். திருமணம் நடந்த இந்தத் தலத்தில் வலப்பக்கம்."], "r": ["dmo"]}, {"n": ["Maniyappan and Ennappan", "மணியப்பன், என்னப்பன்"], "x": ["Nammalvar saw him here in five forms. Two of them have their own shrines on the way round. The shrine of the fifth, Muthappan, is gone.", "நம்மாழ்வாருக்கு ஐந்து வடிவங்களில் காட்சி தந்தார். அவற்றில் இரண்டுக்குப் பிராகாரத்தில் தனிச் சந்நிதி. முத்தப்பன் சந்நிதி மட்டும் இப்போது இல்லை."], "r": ["dmo", "pm"]}]},
+"festlead":["Vishnu came to the door on Panguni Thiruvonam and married her on Aippasi Thiruvonam. So every month, on the day of the Thiruvonam star, great lamps are carried here. People believe the goddess herself is seen in the flame.", "பெண் கேட்டு வந்தது பங்குனித் திருவோணம்; திருமணம் ஐப்பசித் திருவோணம். அதனால் ஒவ்வொரு மாதமும் திருவோண நட்சத்திரத்தன்று இங்கே பெரிய தீபம் ஏற்றுகிறார்கள். அந்தச் சுடரிலேயே தாயார் தெரிவாள் என்பது நம்பிக்கை."],
+"festr":["dmo"],
+"year":[
+{"k": ["Every month", "ஒவ்வொரு மாதமும்"], "v": ["Thiruvonam, the day of the lamps", "திருவோணத்தன்று தீபம்"], "r": ["dmo"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dmo"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Avani Thiruvonam: on Garuda at sunrise, then a bath in the Nattaru river", "ஆவணித் திருவோணம்: விடியலில் கருட சேவை, நாட்டாற்றில் நீராடல்"], "r": ["dmo"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dmo"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["The wedding festival", "திருக்கல்யாண உற்சவம்"], "r": ["dmo"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For husband and wife", "கணவன் மனைவிக்கு"], "x": ["Couples come to ask for peace at home, and for patience with each other. He did, after all, praise a cook who forgot the salt.", "வீட்டில் ஒற்றுமை நிலைக்க, சகிப்புத்தன்மை வளர, தம்பதியராக வந்து வேண்டுகிறார்கள். உப்பில்லாத சமையலையே விரும்பிச் சாப்பிட்டவர் அல்லவா!"], "r": ["dmo"]},
+{"t": ["A long life", "நீண்ட ஆயுள்"], "x": ["Markandeya is the boy who stayed sixteen for ever. Fire offerings for long life are made here in his name. It is faith, and not a reason to miss the doctor.", "என்றும் பதினாறு வயது மார்க்கண்டேயர் வழிபட்ட இடம். அதனால் ஆயுள் ஹோமம் இங்கே விசேஷம். இது நம்பிக்கை; மருத்துவரைப் பார்ப்பதை விட்டுவிடாதீர்கள்."], "r": ["dmo"]},
+{"t": ["A morning song of his own", "தனிச் சுப்ரபாதம்"], "x": ["Like the lord of Tirupati, he is woken with a suprabhatam written for him.", "திருப்பதி வெங்கடாசலபதிக்கு இருப்பதுபோல் இவருக்கும் தனியாக ஒரு சுப்ரபாதம் உண்டு."], "r": ["dmo"]}
+],
+"verse":{"ta": "என்னப்பன் எனக்காயிகுளாய் என்னைப் பெற்றவளாய்,\nபொன்னப்பன் மணியப்பன் முத்தப்பனென் அப்பனுமாய்,\nமின்னப்பொன் மதிள்சூழ்திரு விண்ணகர்ச் சேர்ந்தவப்பன்,\nதன்னொப்பா ரில்லப்பன் தந்தனன்தன தாள்நிழலே.", "en": "My father, the one who nursed me, the mother who bore me; father of gold, father of gems, father of pearls, and father to me; the father who lives in Vinnagar behind its shining walls, the father who has no equal, has given me the shade of his feet.", "by": ["Nammalvar, Tiruvaymoli 6.3.9. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 6.3.9."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The child under the tulsi", "துளசியடியில் கிடைத்த குழந்தை"], "x": ["Lakshmi lives on Vishnu’s heart. Bhudevi, the earth, wished for that place too. Go down and be born as Tulasi, he told her, and it will be yours. The sage Markandeya, who was praying for a daughter, found a little girl under a tulsi plant and took her home. When she married Vishnu here, she won what she had asked for. That, they say, is why every Vishnu wears a garland of tulsi.", "பெருமாளின் மார்பில் இலட்சுமி இருக்கிறாள். பூமாதேவிக்கும் அந்த இடம் வேண்டும் என்று ஆசை. ‘பூமியில் துளசியாகப் பிற; அது உனக்குக் கிடைக்கும்’ என்றார் பெருமாள். மகள் வேண்டித் தவமிருந்த மார்க்கண்டேயர், ஒரு துளசிச் செடியின் கீழ் ஒரு பெண் குழந்தையைக் கண்டு வீட்டுக்கு எடுத்துச் சென்றார். இங்கே திருமணம் நடந்தபோது அவள் ஆசை நிறைவேறியது. எல்லாப் பெருமாளுக்கும் துளசி மாலை சாத்துவது அதனால்தான் என்பார்கள்."], "r": ["dmo"], "go": []}
+],
+"checks":[
+{"c": ["“His name means the god without salt.”", "“உப்பிலியப்பன் என்றால் உப்பில்லாத அப்பன்.”"], "v": ["One of two meanings", "இரண்டு பொருளில் ஒன்று"], "k": "mid", "x": ["Uppili is without salt. Oppili is without equal. The second is the older of the two in writing: Nammalvar’s hymn calls him “the father who has no equal”, and says nothing about salt.", "உப்பிலி என்றால் உப்பு இல்லாதவர்; ஒப்பிலி என்றால் நிகரில்லாதவர். நம்மாழ்வார் பாசுரத்தில் இருப்பது இரண்டாவது: ‘தன்னொப்பாரில்லப்பன்’. அதில் உப்பு பற்றிய பேச்சே இல்லை."], "r": ["dmo", "pm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirucherai", "The same sage stands beside Vishnu there.", "அதே மார்க்கண்டேயர் அங்கே பெருமாள் அருகில்.", "10"]], "r": ["dmc"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirunageswaram", "Rahu, in the same village.", "இதே ஊரில் ராகு பகவான்.", "0.8"], ["nachiyarkovil", "Where the goddess goes first.", "தாயார் முன்னே செல்லும் ஊர்.", "5.9"], ["sarangapani", "A sanctum shaped like a chariot.", "தேர் வடிவச் சந்நிதி.", "6.9"]], "r": ["osm"]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["Three Vishnus before lunch", "மதியத்துக்குள் மூன்று பெருமாள்"], "km": 10.4, "mode": "driving", "x": ["Thirucherai shuts first, at eleven, so begin there. Nachiyar Kovil is open until half past twelve and Oppiliappan until one.", "திருச்சேறை பதினொன்றுக்கே சாத்தும்; அங்கே தொடங்குங்கள். நாச்சியார் கோயில் பன்னிரண்டரை வரை; ஒப்பிலியப்பன் ஒன்று வரை."], "r": ["osm", "dmc", "dmn", "dmo"], "s": [["thirucherai", 0], ["nachiyarkovil", 4.5], ["oppiliappan", 5.9]]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 6 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 6 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run from Kumbakonam, about 6 km away.", "கும்பகோணத்திலிருந்து பேருந்துகள் உண்டு; சுமார் 6 கி.மீ."], "r": ["dmo", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 6, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 32, "Mayiladuthurai, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 37, "Thiruvarur, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 44, "Thanjavur, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 60, "Nagapattinam, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 92, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 91 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 91 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of Oppiliappan temple, in Tamil", "ஒப்பிலியப்பன் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=zRYsShkkOLg"},
+{"k": "watch", "t": ["A visit to Oppiliappan temple", "ஒப்பிலியப்பன் கோயிலுக்கு ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=SmZQgLrT67c"}
+],
+"refs":{
+"ho": ["Venkatachalapathy Temple, Oppiliappan Kovil, Hindu Religious and Charitable Endowments Department", "https://oppiliappanperumal.hrce.tn.gov.in/hrcehome/index_temple.php?tid=17995&action=pooja_info", "gov"],
+"dmo": ["Oppiliappan Temple, Thirunageswaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=426", "press"],
+"dmc": ["Saranatha Perumal Temple, Thirucherai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=385", "press"],
+"dmn": ["Thirunaraiyur Nambi Temple, Nachiyar Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=375", "press"],
+"pm": ["Nammalvar, Tiruvaymoli, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9614/79.4316", "map"]
+}
+}

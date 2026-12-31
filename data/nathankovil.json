@@ -1,0 +1,58 @@
+{
+"id":"nathankovil",
+"checked":"2026-12-31",
+"plan":true,
+"gate":[10.923, 79.37285],
+"lead":["Nandi was in such a hurry to see Vishnu that he ran past the doorkeepers without a word. They cursed him, and his body began to burn. Shiva told him to come here and pray. He was made cool again, and he never left. Look into the sanctum: Shiva’s bull is there, beside Vishnu.", "பெருமாளைப் பார்க்கும் அவசரத்தில், துவாரபாலகர்களிடம் ஒரு வார்த்தைகூடச் சொல்லாமல் ஓடினார் நந்தி. அவர்கள் சபித்தார்கள்; உடல் முழுவதும் எரிந்தது. ‘இந்த இடத்துக்குப் போய்த் தவம் செய்’ என்றார் சிவன். எரிச்சல் தீர்ந்தது; நந்தி இங்கேயே தங்கிவிட்டார். கருவறைக்குள் பாருங்கள்: பெருமாள் அருகில் சிவனின் நந்தி!"],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Jagannatha, seated, facing west", "ஜெகந்நாதப் பெருமாள், அமர்ந்த கோலம், மேற்கு நோக்கி"], "r": ["dmj"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Shenbagavalli", "செண்பகவல்லி"], "r": ["dmj"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Nandipura Vinnagaram, Nandi’s Vishnu temple", "நந்திபுர விண்ணகரம்"], "r": ["dmj", "pm"]},
+{"k": ["In the sanctum", "கருவறையில்"], "v": ["Nandi and Brahma, at worship", "வணங்கும் நந்தியும் பிரம்மாவும்"], "r": ["dmj"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Telephone before you go", "போகும் முன் போன் செய்யுங்கள்"], "x": ["This is a quiet village temple. A call will tell you whether the priest is there.", "அமைதியான கிராமத்துக் கோயில். அர்ச்சகர் இருக்கிறாரா என்று ஒரு போன் செய்து கேட்டுவிட்டுக் கிளம்புங்கள்."], "r": ["dmj"]},
+{"t": ["Take an auto from Kumbakonam", "கும்பகோணத்திலிருந்து ஆட்டோ"], "x": ["It is only about 6 km, but buses come no nearer than Mulaiyur, 2 km away. Ask the auto to wait.", "சுமார் 6 கி.மீ.தான். ஆனால் பேருந்து முளையூர் வரைதான்; அங்கிருந்து 2 கி.மீ. ஆட்டோவைக் காத்திருக்கச் சொல்லுங்கள்."], "r": ["dmj", "osm"]},
+{"t": ["The place for Nandi’s own ailment", "உடல் எரிச்சல் தீர"], "x": ["People with nerve pain and burning in the body pray here. It is a belief: still see a doctor.", "நரம்புக் கோளாறு, உடல் எரிச்சல் தீர வேண்டுகிறார்கள். இது நம்பிக்கை; மருத்துவரையும் பாருங்கள்."], "r": ["dmj"]}
+],
+"rahas":{"pair":{"file": "photos/nathankovil", "w": 800, "h": 580, "deep": [-15.6, 293.4, 1200, 870], "glow": [0.35, 0.598, 300]}, "nav": ["Nandi", "நந்தி"], "t": ["Why is Shiva’s bull on fire?", "சிவனின் நந்தி ஏன் எரிகிறார்?"], "x": ["He ran past the doorkeepers of Vaikuntha without asking leave. This is their curse.", "வைகுண்டத்து வாயிற்காவலர்களைக் கேட்காமலே உள்ளே ஓடினார். இது அவர்கள் கொடுத்த சாபம்."], "b": ["Let him pray", "தவம் செய்யட்டும்"], "c": ["Back to the fire", "மீண்டும் நெருப்பு"], "n": ["Vishnu came to him here and the burning stopped. All he had done wrong was to be too eager. The place was named after him, and he sits in the sanctum still, looking at the one he ran to see.", "பெருமாள் இங்கே காட்சி தந்தார்; எரிச்சல் தீர்ந்தது. அவர் செய்த தவறு, ஆசையின் அவசரம் மட்டுமே. ஊருக்கே அவர் பெயர் வைத்தார்கள். யாரைப் பார்க்க ஓடினாரோ, அவரைப் பார்த்தபடியே இன்றும் கருவறையில்."], "r": ["dmj"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small temple. You can see everything in half an hour.", "சிறிய கோயில். அரை மணி நேரத்தில் எல்லாம் பார்த்துவிடலாம்."], "r": ["dmj"], "s": [{"n": ["A Vishnu who faces west", "மேற்கு நோக்கிய பெருமாள்"], "x": ["He used to face east, says the story. He turned to look at Lakshmi, who was praying opposite him.", "முதலில் கிழக்கு நோக்கித்தான் இருந்தாராம். எதிரே தவம் இருந்த இலட்சுமியைப் பார்ப்பதற்காகத் திரும்பிக்கொண்டார் என்பது கதை."], "r": ["dmj"]}, {"n": ["Shiva’s bull in Vishnu’s room", "பெருமாள் அறையில் நந்தி"], "x": ["One of the few places where Nandi is not looking at Shiva. Brahma is there too.", "சிவனைப் பார்க்காத நந்தி அபூர்வம். பிரம்மாவும் உடன் இருக்கிறார்."], "r": ["dmj"]}, {"n": ["Five weapons", "ஐந்து ஆயுதங்கள்"], "x": ["Sword, bow, disc, mace and conch, all with him.", "வாள், வில், சக்கரம், கதை, சங்கு: ஐந்தும் பெருமாளுடன்."], "r": ["dmj"]}]},
+"festlead":["Lakshmi had always sat at Vishnu’s feet. She came here to pray for a place on his heart, and was given it on a Friday in Aippasi, while the moon was growing. On the Fridays of that month she is bathed, and people bring her their own wishes.", "எப்போதும் பெருமாளின் திருவடியில் இருந்த இலட்சுமி, அவர் மார்பில் இடம் வேண்டி இங்கே தவம் இருந்தாள். ஐப்பசி வளர்பிறை வெள்ளியன்று அது கிடைத்தது. அந்த மாத வெள்ளிக்கிழமைகளில் தாயாருக்கு அபிஷேகம்; வேண்டுதலோடு வருகிறார்கள் பக்தர்கள்."],
+"festr":["dmj"],
+"year":[
+{"k": ["October – November", "ஐப்பசி"], "v": ["Bathing of the goddess on the Fridays", "வெள்ளிக்கிழமைகளில் தாயாருக்கு அபிஷேகம்"], "r": ["dmj"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dmj"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme. The date moves. 2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is in January 2028.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி. 2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரியில்."],
+"srcnote":["{n} sources, in the order they appear. All but Dinamalar, Project Madurai and the map were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினமலர், மதுரைத் திட்டம், வரைபடம் தவிர மற்றவற்றை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For those who live apart", "பிரிந்தவர் சேர"], "x": ["Couples who have parted come to pray here, for Lakshmi and Vishnu came together again in this place.", "இலட்சுமியும் பெருமாளும் மீண்டும் சேர்ந்த இடம். பிரிந்த தம்பதியர் ஒன்று சேர இங்கே வேண்டுகிறார்கள்."], "r": ["dmj"]},
+{"t": ["A queen mother’s jewels", "அரசரின் தாய் தந்த நகைகள்"], "x": ["The mother of the Nayak king Vijayaranga Chokkanatha was ill, prayed here and recovered. She gave the god jewels in thanks.", "நாயக்க மன்னர் விஜயரங்க சொக்கப்பரின் தாயார், நோய் நீங்க இங்கே வேண்டினார். குணமானதும் பெருமாளுக்கு நகைகள் கொடுத்தார்."], "r": ["dmj"]}
+],
+"verse":{"ta": "மந்தமுழ வோசைமழை யாகவெழு கார்மயில்கள்\nஆடுபொழில்சூழ்,\nநந்திபணி செய்தநகர் நந்திபுர விண்ணகரம்\nநண்ணு மனமே", "en": "The deep drums sound, the dark peacocks take them for rain, and all through the groves they rise and dance. In this town Nandi did his service. Go, my heart, to Nandipura Vinnagaram.", "by": ["Thirumangai Alvar, Periya Tirumoli 5.10.7, the last lines. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 5.10.7, கடைசி வரிகள்."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who paid for a dove", "புறாவுக்காக ஒரு மன்னர்"], "x": ["A dove flew to King Sibi for safety, with a hawk close behind. The hawk too must eat, so the king cut flesh from his own body and gave him that. It is said that Vishnu turned to the west here so that this king might see him too.", "பருந்துக்குப் பயந்து ஒரு புறா சிபி மன்னரிடம் அடைக்கலம் வந்தது. பருந்துக்கும் பசிக்குமே! தன் உடலிலிருந்தே சதையை வெட்டிக் கொடுத்தார் மன்னர். அந்த மன்னருக்கும் காட்சி தரவே பெருமாள் இங்கே மேற்கு நோக்கித் திரும்பினார் என்பார்கள்."], "r": ["dmj"], "go": []}
+],
+"checks":[
+{"c": ["“The map puts it beyond Mayiladuthurai.”", "“மயிலாடுதுறைக்கு அப்பால் என்று காட்டுகிறது.”"], "v": ["The wrong village", "அது வேறு ஊர்"], "k": "no", "x": ["The English Wikipedia page carries a map point that is some 50 km away. The temple is south of Kumbakonam. Use the directions button here.", "ஆங்கில விக்கிப்பீடியா பக்கத்தில் உள்ள வரைபடப் புள்ளி சுமார் 50 கி.மீ. தள்ளி இருக்கிறது. கோயில் கும்பகோணத்துக்குத் தெற்கே. இங்கே உள்ள வழிகாட்டிப் பொத்தானைப் பயன்படுத்துங்கள்."], "r": ["wk", "osm"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["darasuram", "The stone chariot of the Cholas.", "சோழர்களின் கல்தேர்.", "5.2"], ["sarangapani", "A sanctum shaped like a chariot.", "தேர் வடிவச் சந்நிதி.", "5.5"], ["nachiyarkovil", "Where the goddess goes first.", "தாயார் முன்னே செல்லும் ஊர்.", "9.3"]], "r": ["osm"]},
+{"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
+],
+"trips":[
+{"n": ["A quiet village, then the town", "அமைதியான கிராமம், பிறகு ஊர்"], "km": 8.5, "mode": "driving", "x": ["Nathan Kovil opens at eight, and few people come. Telephone first. Then the stone chariot of Darasuram, and Sarangapani in the town.", "நாதன் கோயில் எட்டுக்குத் திறக்கும்; கூட்டம் இருக்காது. போகும் முன் போன் செய்யுங்கள். பிறகு தாராசுரத்துக் கல்தேர்; ஊருக்குள் சாரங்கபாணி."], "r": ["osm", "dmj"], "s": [["nathankovil", 0], ["darasuram", 5.2], ["sarangapani", 3.3]]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 6 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 6 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Kumbakonam by way of Patteeswaram stop at Mulaiyur. From there it is 2 km by auto.", "பட்டீஸ்வரம் வழியாகச் செல்லும் கும்பகோணம் பேருந்துகள் முளையூரில் நிற்கும். அங்கிருந்து ஆட்டோவில் 2 கி.மீ."], "r": ["dmj"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 6, "Kumbakonam, Tamil Nadu"], ["Mannargudi", "மன்னார்குடி", 34, "Mannargudi, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 36, "Thanjavur, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 38, "Thiruvarur, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 41, "Mayiladuthurai, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 85, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 84 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 84 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["A visit to Nathan Kovil", "நாதன் கோயில் தரிசனம்"], "u": "https://www.youtube.com/watch?v=AXQvllkY0CU"},
+{"k": "watch", "t": ["Jagannatha Perumal of Nandipura Vinnagaram", "நந்திபுர விண்ணகரம் ஜெகந்நாதர்"], "u": "https://www.youtube.com/watch?v=4Kcxx5616B0"}
+],
+"refs":{
+"dmj": ["Jagannatha Perumal Temple, Nathan Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=353", "press"],
+"wk": ["Nathan Kovil, Wikipedia", "https://en.wikipedia.org/wiki/Nathan_Kovil", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumoli, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.922/79.3724", "map"]
+}
+}

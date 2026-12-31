@@ -55,7 +55,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirunallar", "Another of the seven Thyagarajas.", "ஏழு தியாகராஜர்களில் ஒருவர்.", "33"], ["ekambareswarar", "Sundarar lost his sight. One eye came back there, the other here.", "பார்வை இழந்த சுந்தரருக்கு ஒரு கண் அங்கே, மற்றொன்று இங்கே கிடைத்தது.", ""]], "r": ["tm", "se", "osm"]},
-{"id": "near", "n": ["On the way", "வழியில்"], "p": [["alangudi", "The temple of Jupiter, on the way from Kumbakonam.", "குரு தலம்; கும்பகோணம் செல்லும் வழியில்.", "30"], ["thirunageswaram", "Rahu, near Kumbakonam.", "கும்பகோணம் அருகே ராகு தலம்.", "37"]], "r": ["osm"]}
+{"id": "near", "n": ["On the way", "வழியில்"], "p": [["alangudi", "The temple of Jupiter, on the way from Kumbakonam.", "குரு தலம்; கும்பகோணம் செல்லும் வழியில்.", "30"], ["thirunageswaram", "Rahu, near Kumbakonam.", "கும்பகோணம் அருகே ராகு தலம்.", "37"], ["thirukannamangai", "The gods who became bees.", "தேனீக்களான தேவர்கள்.", "6.3"], ["thirukannapuram", "The Vishnu with long hair.", "கூந்தல் உள்ள பெருமாள்.", "18"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Jupiter, the king and Saturn", "குரு, அரசர், சனி"], "km": 81, "mode": "driving", "x": ["One way, a day through the rice country. Come to Thiruvarur for the evening worship and stay the night, or go on to Thirunallar while it is light.", "ஒரு வழி; நெல் வயல்கள் வழியே ஒரு நாள். மாலைப் பூஜைக்குத் திருவாரூரில் இருந்து அங்கேயே தங்கலாம்; அல்லது வெளிச்சத்திலேயே திருநள்ளாறு செல்லலாம்."], "r": ["osm"], "s": [["kumbeswarar", 0], ["alangudi", 18], ["thiruvarur", 30], ["thirunallar", 33]]},

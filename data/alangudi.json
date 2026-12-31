@@ -52,7 +52,7 @@
 "links":[
 {"id": "graha", "n": ["Nine planets", "நவக்கிரகங்கள்"], "c": "graha"},
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvarur", "From there Sundarar’s image was smuggled home.", "சுந்தரர் சிலை ஒளித்து மீட்கப்பட்ட இடம்.", "30"], ["chidambaram", "Nataraja, who was sent the rice.", "நெல் அனுப்பப்பட்ட நடராஜர்.", "84"], ["swamimalai", "Like this temple, one of the ring round Thiruvidaimarudur.", "இதைப்போலவே திருவிடைமருதூரின் பரிவாரத் தலம்.", "21"]], "r": ["dm", "lc", "wt", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kumbeswarar", "The pot that gave Kumbakonam its name.", "கும்பகோணத்துக்குப் பெயர் தந்த கும்பம்.", "19"], ["thirunageswaram", "Rahu, and milk that is said to turn blue.", "ராகு; நீலமாகும் என்று சொல்லப்படும் பால்.", "19"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kumbeswarar", "The pot that gave Kumbakonam its name.", "கும்பகோணத்துக்குப் பெயர் தந்த கும்பம்.", "19"], ["thirunageswaram", "Rahu, and milk that is said to turn blue.", "ராகு; நீலமாகும் என்று சொல்லப்படும் பால்.", "19"], ["thirucherai", "Vishnu with five goddesses.", "ஐந்து தேவியருடன் பெருமாள்.", "13"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Jupiter, the king and Saturn", "குரு, அரசர், சனி"], "km": 81, "mode": "driving", "x": ["One way, a day through the rice country. Be at Thiruvarur for the evening worship and stay the night, or go on to Thirunallar while it is light.", "ஒரு வழி; நெல் வயல்கள் வழியே ஒரு நாள். மாலைப் பூஜைக்குத் திருவாரூரில் இருந்து அங்கேயே தங்கலாம்; அல்லது வெளிச்சத்திலேயே திருநள்ளாறு செல்லலாம்."], "r": ["osm"], "s": [["kumbeswarar", 0], ["alangudi", 18], ["thiruvarur", 30], ["thirunallar", 33]]},
