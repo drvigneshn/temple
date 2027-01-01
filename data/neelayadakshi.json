@@ -1,0 +1,61 @@
+{
+"id":"neelayadakshi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.7662, 79.8425],
+"lead":["Adhipattar was a fisherman. He threw the first fish of every day back into the sea, for Shiva. Then a time came when there was only one fish a day. He threw that back, and his family went hungry. At last one day’s only fish was made of gold. ‘Keep it!’ his friends begged. He threw it back.", "அதிபத்தர் ஒரு மீனவர். தினமும் முதல் மீனைச் சிவனுக்காகக் கடலிலேயே விட்டுவிடுவார். ஒரு காலத்தில் நாளுக்கு ஒரே ஒரு மீன்தான் கிடைத்தது. அதையும் விட்டார்; வீட்டில் வறுமை. கடைசியில் ஒருநாள் வலையில் வந்தது தங்க மீன். ‘வேண்டாம், வைத்துக்கொள்!’ என்றார்கள் நண்பர்கள். அதையும் கடலில் விட்டார்."],
+"facts":[
+{"k": ["The god", "சிவன்"], "v": ["Kayarohaneswarar", "காயாரோகணேஸ்வரர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Neelayadakshi, the one with blue eyes", "நீலாயதாட்சி; நீலக் கண் உடையவள்"], "r": ["dm"]},
+{"k": ["The dancing Shiva", "தியாகராஜர்"], "v": ["Sundara Vidangar, one of the seven Vidangars", "சுந்தர விடங்கர்; ஏழு விடங்கர்களில் ஒருவர்"], "r": ["dm", "wk"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Mango, with three tastes: sweet, sour and astringent", "மாமரம்; இனிப்பு, புளிப்பு, துவர்ப்பு என மூன்று சுவை"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Pundarika Tirtha", "புண்டரீக தீர்த்தம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Come at pradosham if you can", "முடிந்தால் பிரதோஷத்தில் வாருங்கள்"], "x": ["That evening Vishnu is carried out as the lovely Mohini. She is not shown on any other day.", "அன்று மாலை மோகினி வேடத்தில் பெருமாள் புறப்பாடு. மற்ற நாட்களில் பார்க்க முடியாது."], "r": ["dm"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["It is a little over a kilometre. Ask for Neelayadakshi Amman temple.", "ஒரு கி.மீ.க்குச் சற்று மேல். ‘நீலாயதாட்சி அம்மன் கோயில்’ என்று கேளுங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/neelayadakshi", "w": 800, "h": 580, "deep": [-13.3, 273.7, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The golden fish", "தங்க மீன்"], "t": ["Would you throw it back?", "நீங்கள் விடுவீர்களா?"], "x": ["One fish that day, and it was gold. Everyone in the boat was looking at him.", "அன்று ஒரே ஒரு மீன்; அதுவும் தங்கம். படகில் எல்லோரும் அவரையே பார்த்தார்கள்."], "b": ["He lets it go", "விட்டுவிட்டார்"], "c": ["Back to the net", "மீண்டும் வலை"], "n": ["Shiva came with the goddess and gave him release. The fisherman is one of the 63 saints, and has a shrine in this temple.", "அம்பிகையோடு வந்து முக்தி தந்தார் சிவன். இந்த மீனவர் 63 நாயன்மாரில் ஒருவர்; கோயிலில் அவருக்குச் சந்நிதி உண்டு."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Go to Shiva first, then to her, and stop beside her bull.", "முதலில் சிவன்; பிறகு அம்மன்; அங்குள்ள நந்தி அருகே நில்லுங்கள்."], "r": ["dm"], "s": [{"n": ["The bull that looks both ways", "இரட்டைப் பார்வை நந்தி"], "x": ["Shiva sent him to guard the goddess, but he did not want to lose sight of Shiva. So his neck is turned right round: one eye on her, one on him. People with eye trouble pray here; still see a doctor.", "அம்மனைக் காக்க அனுப்பினார் சிவன். சிவனைப் பார்க்காமல் இருக்க நந்திக்கு மனமில்லை. கழுத்தைத் திருப்பி, ஒரு கண்ணால் சிவனையும் மறு கண்ணால் அம்மனையும் பார்க்கிறார். கண் நோய் தீர வேண்டுவார்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}, {"n": ["Her shrine", "அம்மன் சந்நிதி"], "x": ["It is shaped like a chariot, and has a flagstaff of its own.", "தேர் வடிவம்; தனிக் கொடிமரமும் உண்டு."], "r": ["dm"]}, {"n": ["Planets that face one way", "ஒரே பக்கம் பார்க்கும் நவக்கிரகங்கள்"], "x": ["All of them face west, towards Shiva.", "எல்லோரும் மேற்கே, சிவனைப் பார்த்து நிற்கிறார்கள்."], "r": ["dm"]}]},
+"festlead":["She rides in a chariot of porcelain at Aadi Pooram. In Avani the golden fish goes back to the sea.", "ஆடிப்பூரத்தில் பீங்கான் ரதத்தில் அம்மன். ஆவணியில் தங்க மீன் கடலுக்குத் திரும்பும்."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Visakam: the right hand and foot of Thyagaraja are shown. 20 May in 2027", "விசாகம்: தியாகராஜரின் வலது கையும் பாதமும் தரிசனம். 2027-இல் மே 20"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram, the porcelain chariot: 4 August in 2027", "ஆடிப்பூரம், பீங்கான் ரதம்: 2027-இல் ஆகஸ்ட் 4"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Ayilyam, the golden fish: 30 August in 2027", "ஆயில்யம், தங்க மீன்: 2027-இல் ஆகஸ்ட் 30"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Thiruvathirai: the hand and foot are shown again", "திருவாதிரை: மீண்டும் கை, பாத தரிசனம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["When a fisherman dies", "மீனவர் இறந்தால்"], "x": ["Most temples shut their doors when there is a death nearby. This one does not. The body is set down in front, and Shiva’s own garland and cloth are laid on it, in honour of Adhipattar.", "அருகில் யாராவது இறந்தால் கோயில்களில் நடை சாத்துவது வழக்கம். இங்கே சாத்துவதில்லை. உடலைக் கோயில் முன் வைப்பார்கள். சிவனுக்கு அணிவித்த மாலையும் வஸ்திரமும் சாத்துவார்கள்; அதிபத்தருக்குச் செய்யும் மரியாதை."], "r": ["dm"]},
+{"t": ["A goddess not yet married", "திருமணம் ஆகாத அம்மன்"], "x": ["She is seen here as a girl, before her wedding. That is why Aadi Pooram is so grand.", "திருமணத்துக்கு முந்தைய கன்னிப் பருவத்தில் இருக்கிறாள். அதனால்தான் ஆடிப்பூரம் அத்தனை விமரிசை."], "r": ["dm"]},
+{"t": ["He dances like the waves", "அலை போல நடனம்"], "x": ["Each of the seven Vidangars dances in his own way. This one sways forward and back, like the sea.", "ஏழு விடங்கர்களுக்கும் ஏழு நடனம். இவர் கடலலை போல முன்னும் பின்னும் அசைந்து வருவார்."], "r": ["dm", "wk"]}
+],
+"verse":{"ta": "வினையில் லடியார்கள் விதியால் வழிபட்டுக்\nகனையுங் கடல்நாகைக் காரோ ணத்தானே", "en": "He is in the Karonam of Nagai, where the sea roars, and where those free of old deeds worship him as they should.", "by": ["Sambandar, Tevaram 1.84.1. Translated for this guide.", "திருஞானசம்பந்தர், தேவாரம் 1.84.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who marched on Saturn", "சனியோடு போருக்குப் போன மன்னர்"], "x": ["Dasaratha, Rama’s father, heard that Saturn’s path would bring famine. He set out to fight him. The Sun told him that bowing would do more than war, so he prayed to Shiva here. Saturn was pleased by a king who wanted nothing for himself. There was no famine.", "சனியின் பெயர்ச்சியால் பஞ்சம் வரும் என்று கேள்விப்பட்டார் தசரதர்; போருக்கே புறப்பட்டார். ‘எதிர்ப்பதைவிடப் பணிவது நல்லது’ என்றார் சூரியன். இங்கே சிவனை வணங்கினார். தனக்காக எதுவும் கேட்காத மன்னரைப் பார்த்துச் சனி மகிழ்ந்தார். பஞ்சம் வரவில்லை."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Lifted up with his body", "உடலோடு உயர்ந்தவர்"], "x": ["Shiva took the sage Pundarika to himself, body and all, and set him free. Kaya is body, arohana is going up: Kayarohanam.", "புண்டரீக முனிவரை உடலோடு ஏற்று முக்தி தந்தார் சிவன். காயம் என்றால் உடல்; ஆரோகணம் என்றால் ஏறுதல். அதனால் காயாரோகணம்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“It is from the sixth century.”", "“ஆறாம் நூற்றாண்டுக் கோயில்.”"], "v": ["Old, but the date is not firm", "பழமையானது; ஆண்டு உறுதியில்லை"], "k": "mid", "x": ["Wikipedia gives the sixth century, and also inscriptions from the Pallava king Narasimhavarman II, who ruled around 700. Sambandar had already sung of it.", "ஆறாம் நூற்றாண்டு என்கிறது விக்கிப்பீடியா; கல்வெட்டோ கி.பி. 700 அளவில் ஆண்ட இரண்டாம் நரசிம்ம பல்லவர் காலம். அதற்கு முன்பே பாடியிருக்கிறார் சம்பந்தர்."], "r": ["wk", "pm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvarur", "The first of the seven Vidangars.", "ஏழு விடங்கர்களில் முதல் தலம்.", "25"], ["thirunallar", "Another of the seven, and Saturn’s own temple.", "ஏழில் மற்றொன்று; சனீஸ்வரர் தலம்.", "23"]], "r": ["wk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nagapattinam", "The beautiful Perumal.", "அழகுப் பெருமாள்.", "0.9"], ["sikkal", "Murugan takes the spear.", "முருகன் வேல் வாங்கும் தலம்.", "5.7"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four by the sea, in one morning", "கடலோரம் நான்கு; ஒரே காலையில்"], "km": 11.1, "mode": "driving", "x": ["Begin with Neelayadakshi at seven. The beautiful Perumal opens at half past seven, a kilometre away. Then Sikkal. Be at Kannangudi by eleven, since it shuts at noon.", "ஏழு மணிக்கு நீலாயதாட்சி. ஒரு கி.மீ. தள்ளி சௌந்தரராஜர்; ஏழரைக்குத் திறக்கும். பிறகு சிக்கல். கண்ணங்குடி நண்பகலில் சாத்தும்; பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["neelayadakshi", 0], ["nagapattinam", 0.9], ["sikkal", 4.9], ["kannangudi", 5.3]]}
+],
+"reach":{"rail": {"x": ["Nagapattinam Junction (NGT), about 1.0 km by road", "நாகப்பட்டினம் சந்திப்பு (NGT), சாலை வழி சுமார் 1.0 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["In the middle of the town. A little over a kilometre from the bus stand.", "ஊரின் நடுவில். பேருந்து நிலையத்திலிருந்து ஒரு கி.மீ.க்குச் சற்று மேல்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Karaikal", "காரைக்கால்", 19, "Karaikal, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 24, "Thiruvarur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 64, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 82, "Thanjavur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 137 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 137 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Neelayadakshi temple, Nagapattinam: its story", "நாகை நீலாயதாட்சி கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=3-RwHfAALMY"},
+{"k": "watch", "t": ["The golden fish festival on the beach", "நாகைக் கடற்கரையில் தங்க மீன் விழா"], "u": "https://www.youtube.com/watch?v=8mKjR7J81kc"}
+],
+"refs":{
+"dm": ["Kayarohaneswarar Temple, Nagapattinam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=205", "press"],
+"wk": ["Kayarohanaswami Temple, Nagapattinam, Wikipedia", "https://en.wikipedia.org/wiki/Kayarohanaswami_Temple,_Nagapattinam", "ency"],
+"pm": ["Sambandar, first Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0151.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.7662/79.8425", "map"]
+}
+}

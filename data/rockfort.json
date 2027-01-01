@@ -44,7 +44,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The image that Ganesha put down.", "பிள்ளையார் கீழே வைத்த ரங்கநாதர்.", "5.7"], ["vekkali", "The goddess who cooled Shiva’s anger.", "சிவனின் கோபத்தைத் தணித்த அம்மன்.", "3.2"]], "r": ["dmr", "dmv"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "4.1"], ["vayalur", "Murugan among the paddy fields.", "வயல்களின் நடுவே முருகன்.", "10"], ["samayapuram", "Mariamman across the river.", "ஆற்றுக்கு அக்கரையில் மாரியம்மன்.", "12"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["uraiyur", "The princess found in a lotus.", "தாமரையில் கிடைத்த இளவரசி.", "3.4"], ["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "4.1"], ["vayalur", "Murugan among the paddy fields.", "வயல்களின் நடுவே முருகன்.", "10"], ["samayapuram", "Mariamman across the river.", "ஆற்றுக்கு அக்கரையில் மாரியம்மன்.", "12"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The hill, the fields, the open sky", "மலை, வயல், திறந்த வானம்"], "km": 18.0, "mode": "driving", "x": ["Climb the rock while it is cool. Vayalur is open until one. Vekkali Amman does not shut at midday, so keep her for the last.", "வெயில் ஏறும் முன் மலை ஏறுங்கள். வயலூர் மதியம் ஒன்று வரை திறந்திருக்கும். வெக்காளி அம்மன் நடை நண்பகலிலும் சாத்தாது; கடைசியாகப் போகலாம்."], "r": ["osm", "hr", "hy", "hv"], "s": [["rockfort", 0], ["vayalur", 10.2], ["vekkali", 7.8]]}

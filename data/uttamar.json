@@ -1,0 +1,63 @@
+{
+"id":"uttamar",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.87714, 78.70311],
+"lead":["Brahma once had five heads, like Shiva. Shiva pinched one off, and the skull stuck to his hand. It ate everything that was put in it, and he went hungry from door to door. Here Vishnu turned to Lakshmi and said, ‘You give.’ She gave, and for the first time the bowl was full.", "பிரம்மாவுக்கும் அன்று ஐந்து தலை. ஒன்றைக் கிள்ளினார் சிவன்; அந்தக் கபாலம் கையில் ஒட்டிக்கொண்டது. போட்ட உணவை எல்லாம் அதுவே தின்றது. பசியோடு வாசல் வாசலாக அலைந்தார். இங்கே பெருமாள் இலட்சுமியிடம் ‘நீ போடு’ என்றார். அவள் போட்டாள்; முதல் முறையாகப் பாத்திரம் நிறைந்தது."],
+"facts":[
+{"k": ["Vishnu", "பெருமாள்"], "v": ["Purushothaman, lying down, facing east; with Pooranavalli", "புருஷோத்தமன்; கிழக்கு நோக்கிப் பள்ளிகொண்ட கோலம். தாயார் பூர்ணவல்லி"], "r": ["dm"]},
+{"k": ["Shiva", "சிவன்"], "v": ["Bhikshadanar, behind him, facing west; with Soundarya Parvati", "பிட்சாடனர்; பெருமாளுக்குப் பின்னால், மேற்கு நோக்கி. அம்பாள் சௌந்தர்ய பார்வதி"], "r": ["dm"]},
+{"k": ["Brahma", "பிரம்மா"], "v": ["With Gnana Saraswati", "உடன் ஞான சரஸ்வதி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Plantain", "கதலி (வாழை)"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Kadamba Tirtha, outside the gate", "கதம்ப தீர்த்தம்; வாசலுக்கு வெளியே"], "r": ["dm", "wk"]}
+],
+"tips":[
+{"t": ["Right beside a railway station", "ரயில் நிலையத்துக்குப் பக்கத்திலேயே"], "x": ["Uttamar Kovil station is about 200 metres away. Few trains stop, so most people come by auto or bus from the No. 1 Tollgate.", "உத்தமர் கோவில் நிலையம் சுமார் 200 மீட்டர். நிற்கும் ரயில்கள் குறைவு; ஒன்றாம் எண் டோல்கேட்டிலிருந்து ஆட்டோ, பேருந்து எளிது."], "r": ["osm"]},
+{"t": ["Six shrines, so give it an hour", "ஆறு சந்நிதி; ஒரு மணி நேரம் வையுங்கள்"], "x": ["Each of the three gods has his own shrine, and so has each goddess.", "மூன்று கடவுளருக்கும் தனித்தனிச் சந்நிதி; மூன்று தேவியருக்கும் அப்படியே."], "r": ["wk"]}
+],
+"rahas":{"pair":{"file": "photos/uttamar", "w": 800, "h": 580, "deep": [-14.0, 290.5, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The bowl that ate everything", "நிறையாத பாத்திரம்"], "t": ["Still empty", "இன்னும் காலி"], "x": ["However much people gave, the skull swallowed it. Shiva had nothing to eat.", "எவ்வளவு போட்டாலும் கபாலமே விழுங்கியது. சிவனுக்கு உணவே இல்லை."], "b": ["Lakshmi gives", "இலட்சுமி போடுகிறாள்"], "c": ["Back to hunger", "மீண்டும் பசி"], "n": ["It filled to the brim. She has been called Pooranavalli since then, she who makes full. People pray to her that there may always be food in the house.", "விளிம்பு வரை நிறைந்தது. நிறைவு தந்தவள் என்பதால் பூரணவல்லி. வீட்டில் உணவுக்குப் பஞ்சம் வரக் கூடாது என்று இவளிடம் வேண்டுவார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Three families under one roof.", "ஒரே கோயிலில் மூன்று குடும்பங்கள்."], "r": ["dm"], "s": [{"n": ["A shrine for Brahma", "பிரம்மாவுக்குச் சந்நிதி"], "x": ["He has very few on earth. He is offered curd rice and the leaves of the aathi tree.", "பூமியில் அவருக்குக் கோயில் அரிது. தயிர்சாதமும் ஆத்தி இலையும் படைப்பார்கள்."], "r": ["dm"]}, {"n": ["Saraswati without a veena", "வீணை இல்லாத சரஸ்வதி"], "x": ["She holds a palm-leaf book and prayer beads. Bring children who are starting school.", "கையில் ஓலைச்சுவடியும் ஜெபமாலையும். பள்ளியில் சேரும் குழந்தைகளை அழைத்து வாருங்கள்."], "r": ["dm"]}, {"n": ["Seven teachers", "ஏழு குருக்கள்"], "x": ["Dakshinamurthy, Jupiter, Venus, Murugan and three more are counted as gurus here. All seven are honoured when Jupiter changes sign.", "தட்சிணாமூர்த்தி, வியாழன், சுக்கிரன், முருகன் உட்பட ஏழு குருக்கள். குருப்பெயர்ச்சியில் ஏழு பேருக்கும் சிறப்பு வழிபாடு."], "r": ["dm"]}]},
+"festlead":["Vishnu’s car is in Chithirai and Shiva’s in Vaikasi. In Karthigai the gods go round together.", "சித்திரையில் பெருமாள் தேர்; வைகாசியில் சிவன் தேர். கார்த்திகையில் எல்லோரும் சேர்ந்து உலா."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, Shiva’s bath in the Kollidam: 22 January in 2027", "தைப்பூசம், சிவன் கொள்ளிடத்தில் தீர்த்தவாரி: 2027-இல் ஜனவரி 22"], "r": ["dm"]},
+{"k": ["February – March", "மாசி"], "v": ["Masi Magam, Vishnu’s bath in the Kollidam: 20 February in 2027", "மாசி மகம், பெருமாள் தீர்த்தவாரி: 2027-இல் பிப்ரவரி 20"], "r": ["dm"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Vishnu’s car", "பெருமாள் தேர்"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Shiva’s car", "சிவன் தேர்"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Karthigai Deepam, three bonfires: 11 December in 2027", "கார்த்திகை தீபம், மூன்று சொக்கப்பனை: 2027-இல் டிசம்பர் 11"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The good husbands", "உத்தமர்கள்"], "x": ["Thirumangai Alvar called the god here Uttaman, the best of men. People add: all three gods are here with their wives, so couples come to pray for a happy home.", "இங்குள்ள பெருமாளை ‘உத்தமன்’ என்றார் திருமங்கையாழ்வார். மூவரும் தேவியரோடு இருப்பதால், குடும்பம் சிறக்கத் தம்பதியர் வேண்டுவார்கள்."], "r": ["dm", "pm"]},
+{"t": ["One place, many names", "ஒரே ஊர், பல பெயர்"], "x": ["Karambanur from the kadamba tree, Bhikshandar Kovil from the beggar Shiva, Uttamar Kovil from the Alvar. Bus boards may carry any of them.", "கதம்ப மரத்தால் கரம்பனூர்; பிச்சை எடுத்த சிவனால் பிச்சாண்டார் கோவில்; ஆழ்வாரால் உத்தமர் கோவில். பேருந்துப் பலகையில் எந்தப் பெயரும் இருக்கலாம்."], "r": ["dm"]}
+],
+"verse":{"ta": "கரம்பனூர் உத்தமனை, முத்திலங்கு\nகாரார்த்திண் கடலேழும்\nமலையேழிவ் வுலகேழுண்டும்,\nஅராதென் றிருந்தானைக்\nகண்டதுதென் னரங்கத்தே", "en": "The Uttaman of Karambanur swallowed seven seas, seven mountains and seven worlds, and was still hungry. I saw him in Arangam.", "by": ["Thirumangai Alvar, Periya Tirumozhi 5.6.2. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 5.6.2"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The tree that was Vishnu", "மரமாக நின்ற பெருமாள்"], "x": ["Brahma was sad that he had no temple on earth. Vishnu let him be born here, then hid from him as a kadamba tree. Brahma knew, and worshipped the tree. ‘Stay,’ said Vishnu. ‘Even if you have no temples elsewhere, you will be worshipped here.’", "பூமியில் தனக்குக் கோயில் இல்லையே என்று பிரம்மாவுக்கு வருத்தம். அவரை இங்கே பிறக்கச் செய்தார் பெருமாள்; தானோ கதம்ப மரமாக மறைந்து நின்றார். பிரம்மா கண்டுகொண்டார்; மரத்தையே பூஜித்தார். ‘இங்கேயே இரு. வேறு எங்கும் கோயில் இல்லாவிட்டாலும் இங்கே உனக்கு வழிபாடு உண்டு’ என்றார் பெருமாள்."], "r": ["dm"], "go": ["srirangam"]}
+],
+"checks":[
+{"c": ["“Shiva was freed of the skull here.”", "“சிவனைக் கபாலம் விட்டது இங்கே.”"], "v": ["Kandiyur says so too", "கண்டியூரும் சொல்கிறது"], "k": "diff", "x": ["The same story is told at Kandiyur, near Thanjavur. Here the bowl was filled; there, they say, it fell. Both hold three gods in one place.", "தஞ்சை அருகே கண்டியூரிலும் இதே கதை. இங்கே பாத்திரம் நிறைந்தது; அங்கே விழுந்தது என்பார்கள்."], "r": ["dm", "dmc"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kandiyur", "Where the skull fell.", "கபாலம் விழுந்த இடம்.", "48"], ["anbil", "Shiva went there next.", "அடுத்து சிவன் போன இடம்.", "20"]], "r": ["dmc", "dma"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["srirangam", "Ranganatha on his island.", "தீவில் பள்ளிகொண்ட ரங்கநாதர்.", "4.3"], ["thiruvanaikaval", "The water linga.", "நீர்த் தலம்.", "3.4"], ["samayapuram", "Mariamman.", "மாரியம்மன்.", "7"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The bride’s house, then the groom’s", "மணமகள் வீடு; பிறகு மணமகன் வீடு"], "km": 12.1, "mode": "driving", "x": ["Uraiyur at six, while it is quiet. Srirangam takes the rest of the morning. Uttamar Kovil is just across the Kollidam, for after half past four.", "ஆறு மணிக்கு உறையூர்; அமைதியாக இருக்கும். காலை முழுவதும் திருவரங்கம். கொள்ளிடத்தைத் தாண்டினால் உத்தமர் கோவில்; மாலை நாலரைக்குப் பிறகு."], "s": [["uraiyur", 0], ["srirangam", 7.8], ["uttamar", 4.3]]},
+{"n": ["Four who sleep by the two rivers", "இரு நதிக் கரையில் பள்ளிகொண்ட நால்வர்"], "km": 38.4, "mode": "driving", "x": ["Srirangam and Uttamar Kovil in the morning. Rest at midday. Anbil opens again at four and Koviladi at half past four.", "காலையில் திருவரங்கமும் உத்தமர் கோவிலும். நண்பகலில் ஓய்வு. அன்பில் நாலு மணிக்கு; கோவிலடி நாலரைக்கு."], "s": [["srirangam", 0], ["uttamar", 4.3], ["anbil", 20.2], ["koviladi", 13.9]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 11 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at the No. 1 Tollgate or at Bhikshandar Kovil, on the road north from Tiruchirappalli. From the Tollgate it is about a kilometre.", "திருச்சியிலிருந்து வடக்கே போகும் சாலையில் ஒன்றாம் எண் டோல்கேட்டிலோ பிச்சாண்டார் கோவிலிலோ இறங்குங்கள். டோல்கேட்டிலிருந்து சுமார் ஒரு கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli", "திருச்சிராப்பள்ளி", 11, "Tiruchirappalli, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 55, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 80, "Kumbakonam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 113, "Thiruvarur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 14 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 14 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Uttamar Kovil, the three gods together", "உத்தமர் கோவில்: மும்மூர்த்திகள்"], "u": "https://www.youtube.com/watch?v=PsjMRI5zHqM"},
+{"k": "watch", "t": ["Uttamar temple, Bhikshandar Kovil", "அருள்மிகு உத்தமர் திருக்கோயில்"], "u": "https://www.youtube.com/watch?v=ix7uxds7Xqs"}
+],
+"refs":{
+"dm": ["Uttamar Temple, Bhikshandar Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=169", "press"],
+"wk": ["Uthamar Kovil, Wikipedia", "https://en.wikipedia.org/wiki/Uthamar_Kovil", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.8771/78.7031", "map"],
+"dmc": ["Harasapa Vimochana Perumal Temple, Kandiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=348", "press"],
+"dma": ["Sundararaja Perumal Temple, Anbil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=167", "press"]
+}
+}

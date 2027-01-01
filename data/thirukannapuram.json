@@ -43,7 +43,7 @@
 {"c": ["“Real hair grows on the image.”", "“சிலைக்கு உண்மையான முடி வளர்கிறது.”"], "v": ["A belief", "நம்பிக்கை"], "k": "trad", "x": ["It is the procession image that is seen with hair, at new moon. That is what the temple shows and what the story tells. We found nothing written about it growing.", "அமாவாசை உலாவில் உற்சவர் கூந்தலோடு காட்சி தருவது உண்மை. அது வளர்கிறது என்று எழுதப்பட்ட சான்று எதுவும் கிடைக்கவில்லை."], "r": ["dmp"]}
 ],
 "links":[
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvarur", "The great temple with the great chariot.", "ஆழித்தேர் ஓடும் பெரிய கோயில்.", "18"], ["thirukannamangai", "The gods who became bees.", "தேனீக்களான தேவர்கள்.", "21"]], "r": ["osm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvarur", "The great temple with the great chariot.", "ஆழித்தேர் ஓடும் பெரிய கோயில்.", "18"], ["thirukannamangai", "The gods who became bees.", "தேனீக்களான தேவர்கள்.", "21"], ["kannangudi", "The butter Krishna who ran away.", "ஓடி வந்த வெண்ணெய்க் கண்ணன்.", "22"]], "r": ["osm"]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
 ],
 "trips":[

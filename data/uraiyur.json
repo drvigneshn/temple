@@ -1,0 +1,60 @@
+{
+"id":"uraiyur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.82692, 78.67342],
+"lead":["A Chola king had no child. Out hunting, he found a baby girl lying in a lotus. He named her Kamalavalli and brought her up. One day Ranganatha of Srirangam rode past her on a horse, and that was that. She would marry no one else. This is her house, and here she comes first.", "சோழ மன்னருக்குக் குழந்தை இல்லை. வேட்டைக்குப் போன இடத்தில், தாமரைப் பூவில் ஒரு பெண் குழந்தை! கமலவல்லி என்று பெயரிட்டு வளர்த்தார். ஒருநாள் குதிரையில் வந்தார் திருவரங்கம் ரங்கநாதர். பார்த்ததும் ‘மணந்தால் அவரைத்தான்’ என்றாள். இது அவள் பிறந்த வீடு; இங்கே அவளுக்கே முதல் இடம்."],
+"facts":[
+{"k": ["The goddess", "தாயார்"], "v": ["Kamalavalli Nachiyar", "கமலவல்லி நாச்சியார்"], "r": ["dm"]},
+{"k": ["The god", "பெருமாள்"], "v": ["Azhagiya Manavalan, the handsome bridegroom; both stand, facing north", "அழகிய மணவாளர்; இருவரும் வடக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Kamala Pushkarini", "கமல புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Five storeys", "ஐந்து நிலை"], "r": ["dm"]},
+{"k": ["Born here", "இங்கே பிறந்தவர்"], "v": ["Thiruppan Alvar", "திருப்பாணாழ்வார்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["You will be given sandal paste", "சந்தனப் பிரசாதம்"], "x": ["Most Vishnu temples give kumkum. Here it is sandal.", "மற்ற பெருமாள் கோயில்களில் குங்குமம்; இங்கே சந்தனம்."], "r": ["dm"]},
+{"t": ["Vekkali Amman is round the corner", "அருகிலேயே வெக்காளி அம்மன்"], "x": ["About 600 metres. She does not close at midday, so see this temple first.", "சுமார் 600 மீட்டர். அங்கே நண்பகலிலும் நடை சாத்துவதில்லை; முதலில் இங்கே வாருங்கள்."], "r": ["osm", "dmv"]}
+],
+"rahas":{"pair":{"file": "photos/uraiyur", "w": 800, "h": 580, "deep": [-15.9, 241.8, 1200, 870], "glow": [0.5, 0.54, 330]}, "nav": ["Born in a lotus", "தாமரையில் பிறந்தவள்"], "t": ["What did the king find?", "மன்னர் கண்டது என்ன?"], "x": ["He had gone out to hunt. He came home with a daughter.", "வேட்டைக்குப் போனவர், மகளோடு வீடு திரும்பினார்."], "b": ["Her wedding day", "அவள் திருமண நாள்"], "c": ["Back to the pond", "மீண்டும் குளம்"], "n": ["Ranganatha told the king in a dream that he wished to marry her. She went to Srirangam as a bride and became one with him. Her father built this temple.", "‘உன் மகளை மணக்க விரும்புகிறேன்’ என்று மன்னர் கனவில் சொன்னார் ரங்கநாதர். மணமகளாகத் திருவரங்கம் போனாள்; அவரோடு ஒன்றானாள். அப்பா கட்டியது இந்தக் கோயில்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Everything here is done for her.", "இங்கே எல்லாம் அவளுக்காகவே."], "r": ["dm"], "s": [{"n": ["They face north", "வடக்கே பார்க்கிறார்கள்"], "x": ["That is where Srirangam is, and the one she married.", "அந்தப் பக்கம்தான் திருவரங்கம்; அவள் மணந்தவர் இருக்கும் இடம்."], "r": ["dm"]}, {"n": ["Only her image is carried out", "உற்சவர் அவள் மட்டும்"], "x": ["There is no procession image of Vishnu. Hers comes from Srirangam, once a year.", "பெருமாளுக்கு இங்கே உற்சவர் இல்லை. ஆண்டுக்கு ஒருமுறை திருவரங்கத்திலிருந்து வருவார்."], "r": ["dm", "wk"]}, {"n": ["Old paintings", "பழைய ஓவியங்கள்"], "x": ["On the inner walls of Nammalvar’s shrine. They are from the early 1800s.", "நம்மாழ்வார் சந்நிதியின் உள் சுவரில்; 1800-களின் தொடக்கத்தில் வரைந்தவை."], "r": ["wk"]}]},
+"festlead":["On Ayilyam in Panguni, her birth star, the bridegroom comes from Srirangam for the day.", "பங்குனி ஆயில்யம் அவள் பிறந்த நாள். அன்று திருவரங்கத்திலிருந்து மாப்பிள்ளை வருவார்."],
+"festr":["dm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Gate of heaven, for her alone, on the waning Ekadasi: 4 March in 2027", "தேய்பிறை ஏகாதசி, தாயாருக்கு மட்டும் சொர்க்கவாசல்: 2027-இல் மார்ச் 4"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Ayilyam, the two together: 19 March in 2027", "ஆயில்யம், சேர்த்தி சேவை: 2027-இல் மார்ச் 19"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Thiruppan Alvar’s festival, 10 days", "திருப்பாணாழ்வார் திருவிழா, 10 நாள்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A whole town receives him", "ஊரே வரவேற்கும்"], "x": ["He sets out before dawn in a palanquin. All along the way people tie up banana trees and draw kolams at their doors, as for any bridegroom. He stops at her door and calls her.", "அதிகாலையில் பல்லக்கில் புறப்படுவார். வழியெங்கும் வாழை மரம் கட்டி, வாசலில் கோலம் போட்டு மாப்பிள்ளை வரவேற்பு. சந்நிதி எதிரே நின்று அவளை அழைப்பார்."], "r": ["dm"]},
+{"t": ["Pepper, not chilli", "மிளகாய் இல்லை; மிளகு"], "x": ["Her food is never cooked with chillies.", "அவளுக்குப் படைக்கும் உணவில் மிளகாய் சேர்ப்பதில்லை; மிளகுதான்."], "r": ["dm"]}
+],
+"verse":{"ta": "கோழியும் கூடலும் கோயில் கொண்ட\nகோவல ரேயொப்பர்", "en": "He looks like the cowherd who has made Kozhi and Koodal his temples.", "by": ["Thirumangai Alvar, Periya Tirumozhi 9.2.5. Kozhi is the old name of Uraiyur. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 9.2.5. கோழி என்பது உறையூரின் பழைய பெயர்"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Two weddings in one week", "ஒரே வாரத்தில் இரண்டு சேர்த்தி"], "x": ["He spends Ayilyam with Kamalavalli here. Three days later, on Uthiram, he sits beside Ranganayaki at Srirangam. People try to see both.", "ஆயில்யத்தில் இங்கே கமலவல்லியோடு. மூன்று நாள் கழித்து உத்திரத்தில் திருவரங்கத்தில் ரங்கநாயகியோடு. இரண்டையும் பார்க்க விரும்புவார்கள் பக்தர்கள்."], "r": ["dm"], "go": ["srirangam"]}
+],
+"checks":[
+{"c": ["“The gate of heaven opens on Vaikunta Ekadasi.”", "“வைகுண்ட ஏகாதசியில் சொர்க்கவாசல் திறக்கும்.”"], "v": ["Not here", "இங்கே இல்லை"], "k": "no", "x": ["On that day there is only the usual worship. The gate opens in Masi, and it is the goddess who goes through, alone.", "அன்று வழக்கமான பூஜை மட்டுமே. இங்கே மாசியில் திறக்கும்; தாயார் மட்டும் தனியாகக் கடந்து வருவாள்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The bridegroom’s house.", "மாப்பிள்ளை வீடு.", "7.8"], ["nagapattinam", "The Alvar sang of Uraiyur while looking at the lord there.", "அங்குள்ள பெருமாளைப் பார்த்தபடி உறையூரைப் பாடினார் ஆழ்வார்.", "138"]], "r": ["dm", "pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vekkali", "The goddess with no roof.", "கூரை இல்லாத அம்மன்.", "0.6"], ["rockfort", "Vinayaka on the rock.", "மலைக்கோட்டை விநாயகர்.", "3.4"], ["vayalur", "Murugan among the fields.", "வயல்களுக்கு நடுவே முருகன்.", "8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The bride’s house, then the groom’s", "மணமகள் வீடு; பிறகு மணமகன் வீடு"], "km": 12.1, "mode": "driving", "x": ["Uraiyur at six, while it is quiet. Srirangam takes the rest of the morning. Uttamar Kovil is just across the Kollidam, for after half past four.", "ஆறு மணிக்கு உறையூர்; அமைதியாக இருக்கும். காலை முழுவதும் திருவரங்கம். கொள்ளிடத்தைத் தாண்டினால் உத்தமர் கோவில்; மாலை நாலரைக்குப் பிறகு."], "s": [["uraiyur", 0], ["srirangam", 7.8], ["uttamar", 4.3]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 4 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["City buses stop near the temple. It is about 3 km from Chathiram bus stand.", "நகரப் பேருந்துகள் கோயில் அருகே நிற்கும். சத்திரம் பேருந்து நிலையத்திலிருந்து சுமார் 3 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli", "திருச்சிராப்பள்ளி", 4, "Tiruchirappalli, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 56, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 84, "Kumbakonam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 114, "Thiruvarur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 9 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 9 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The two together at Uraiyur, 2022", "உறையூர் சேர்த்தி சேவை, 2022"], "u": "https://www.youtube.com/watch?v=af7E0pKiwuk"},
+{"k": "watch", "t": ["Kamalavalli Nachiyar temple, Uraiyur", "உறையூர் கமலவல்லி நாச்சியார் கோயில்"], "u": "https://www.youtube.com/watch?v=f3rKv_2Qz4M"}
+],
+"refs":{
+"dm": ["Kamalavalli Nachiyar Temple, Uraiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=168", "press"],
+"wk": ["Azhagiya Manavala Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Azhagiya_Manavala_Perumal_Temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.8269/78.6734", "map"],
+"dmv": ["Vekkali Amman Temple, Uraiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=795", "press"]
+}
+}

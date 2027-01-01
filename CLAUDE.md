@@ -1,9 +1,10 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 154 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
+It grows area by area. All 161 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
 Divya Desams between Kumbakonam and Thiruvarur (Oppiliappan, Nachiyar Kovil, Thirucherai, Thirukannamangai, Thirukannapuram, Nathan Kovil), of
-Tiruchirappalli and the six round it (Rockfort, Thiruvellarai, Thirupattur, Vayalur, Vekkali Amman at Uraiyur and Viralimalai), of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
+the Nagapattinam side (Soundararaja Perumal, Neelayadakshi, Sikkal, Kannangudi), of Tiruchirappalli and the nine round it
+(Rockfort, Thiruvellarai, Thirupattur, Vayalur, Vekkali Amman and Kamalavalli at Uraiyur, Uttamar Kovil, Anbil and Viralimalai), of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
 Vairavanpatti, Thiruppathur, Thirukoshtiyur, Piranmalai, Thirumayam; Avudaiyarkoil,
 Kudumiyanmalai), of Rameswaram and the coast before it (Uthirakosamangai, Thirupullani, Devipattinam, the Kothandaramar
 temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kanyakumari) and the nine Nava Tirupati below Tirunelveli, of the Tenkasi side (Tenkasi, Ilanji, Panpoli,

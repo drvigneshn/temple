@@ -51,7 +51,7 @@
 ],
 "links":[
 {"id": "padai", "n": ["Six houses of Murugan", "அறுபடை வீடு"], "c": "padai"},
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruparankundram", "From here he went to his wedding.", "இங்கே வென்ற பின், திருமணம் அங்கே.", ""], ["tiruttani", "And there his anger cooled.", "கோபம் தணிந்தது அங்கே.", ""], ["alangudi", "Jupiter’s own temple.", "குரு பகவானின் தலம்.", ""]], "r": ["dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sikkal", "The night before, he took his spear there.", "முந்தைய இரவு வேல் வாங்கியது அங்கே.", ""], ["thiruparankundram", "From here he went to his wedding.", "இங்கே வென்ற பின், திருமணம் அங்கே.", ""], ["tiruttani", "And there his anger cooled.", "கோபம் தணிந்தது அங்கே.", ""], ["alangudi", "Jupiter’s own temple.", "குரு பகவானின் தலம்.", ""]], "r": ["dm", "dmsk"]},
 {"id": "near", "n": ["Nearest", "அருகே"], "p": [["nellaiappar", "Two temples joined by a chain.", "சங்கிலியால் இணைந்த இரு கோயில்கள்.", "61"], ["kanyakumari", "The maiden at the end of the land, down the coast road.", "கடற்கரைச் சாலையில் தெற்கே, நிலம் முடியும் இடத்தில் கன்னி.", "89"], ["suchindram", "Three gods in one linga.", "மும்மூர்த்தியும் ஒரே லிங்கம்.", "93"]], "r": ["osm"]}
 ],
 "trips":[
@@ -63,6 +63,7 @@
 {"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருச்செந்தூர்_சுப்பிரமணியசுவாமி_கோயில்"}
 ],
 "refs":{
+"dmsk": ["Navaneetheswarar Temple, Sikkal, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=218", "press"],
 "dm": ["Subramaniya Swamy Temple, Tiruchendur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=967", "press"],
 "tb": ["T. M. Bhaskara Thondaiman, Vengadam to Kumari, vol. 4 (1962): The lord of Senthil, Tamil Wikisource", "https://ta.wikisource.org/wiki/வேங்கடம்_முதல்_குமரி_வரை_4/027-032", "book"],
 "tmp": ["Pattuppattu: Tirumurugatruppadai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0067.html", "book"],

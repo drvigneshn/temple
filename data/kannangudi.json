@@ -1,0 +1,59 @@
+{
+"id":"kannangudi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.75724, 79.76346],
+"lead":["The sage Vasishta made a Krishna out of butter. He loved it so much that it never melted. One day a small boy walked in, picked it up and ate it. ‘Hey! Hey!’ cried the sage, and ran after him. The boy ran all the way to this village.", "வெண்ணெயில் ஒரு கண்ணன் செய்து வழிபட்டார் வசிஷ்டர். அவர் பக்தியால் அது உருகவே இல்லை. ஒருநாள் ஒரு சின்னப் பையன் வந்தான்; வெண்ணெய்க் கண்ணனை எடுத்து வாயில் போட்டுக்கொண்டான்! ‘அடே! அடே!’ என்று விரட்டினார் முனிவர். ஓடி ஓடி இந்த ஊருக்கே வந்துவிட்டான்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Loganathan, also called Syamalameni Perumal", "லோகநாதப் பெருமாள்; சியாமளமேனிப் பெருமாள்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Damodara Narayanan, one hand on his hip", "தாமோதர நாராயணன்; இடுப்பில் கை வைத்த கண்ணன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Loganayaki", "லோகநாயகி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Magizham", "மகிழம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Sravana Pushkarini", "சிரவண புஷ்கரிணி"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Ring before you come", "புறப்படும் முன் பேசுங்கள்"], "x": ["It is a quiet village temple. The same number is printed for Sikkal, so say first that you are asking about Kannangudi.", "அமைதியான கிராமக் கோயில். சிக்கல் கோயிலுக்கும் இதே எண்ணைத் தருகிறார்கள்; ‘கண்ணங்குடி’ என்று முதலிலேயே சொல்லுங்கள்."], "r": ["dm", "dms"]},
+{"t": ["Keep the auto", "ஆட்டோவை நிறுத்தி வையுங்கள்"], "x": ["The bus stop at Azhiyur is a kilometre and a half away. Have it wait for you.", "ஆழியூர் நிறுத்தம் ஒன்றரை கி.மீ. தொலைவு. திரும்பும் வரை காத்திருக்கச் சொல்லுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/kannangudi", "w": 800, "h": 580, "deep": [-13.2, 294.4, 1200, 870], "glow": [0.5, 0.54, 330]}, "nav": ["The butter thief", "வெண்ணெய்த் திருடன்"], "t": ["Who ate the god?", "கண்ணனைத் தின்றது யார்?"], "x": ["The sage looks up from his prayer, and the butter Krishna is in a small boy’s hand.", "கண் திறந்தார் முனிவர். வெண்ணெய்க் கண்ணன் ஒரு பையன் கையில்!"], "b": ["Caught at last", "பிடிபட்டான்"], "c": ["Back to the butter", "மீண்டும் வெண்ணெய்"], "n": ["Sages praying under a magizham tree knew him, and tied him up with the rope of their love. He stood still for them. Vasishta came up panting and fell at his feet.", "மகிழ மரத்தடியில் தவம் இருந்த ரிஷிகள் அடையாளம் கண்டுகொண்டார்கள். பாசக் கயிற்றால் கட்டினார்கள்; கண்ணன் அசையாமல் நின்றான். ஓடி வந்த வசிஷ்டர் காலில் விழுந்தார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Small things, easy to miss.", "சின்னச் சின்ன அதிசயங்கள்."], "r": ["dm"], "s": [{"n": ["Garuda with folded arms", "கை கட்டிய கருடன்"], "x": ["In other temples he joins his palms. Here he stands with his arms crossed, as he does in Vaikuntam.", "மற்ற கோயில்களில் கை கூப்பியிருப்பார். இங்கே வைகுண்டத்தில் இருப்பது போலக் கைகளைக் கட்டியிருக்கிறார்."], "r": ["dm"]}, {"n": ["Two faces alike", "ஒரே முகம்"], "x": ["Compare the goddess in the shrine with her image for processions. The faces are the same.", "மூலவர் தாயாரையும் உற்சவர் தாயாரையும் பாருங்கள். இருவர் முகமும் ஒன்றுபோல இருக்கும்."], "r": ["dm"]}, {"n": ["Krishna’s hand", "கண்ணனின் கை"], "x": ["On his hip, like a child who has been caught.", "இடுப்பில்; பிடிபட்ட குழந்தை போல."], "r": ["dm"]}]},
+"festlead":["Vaikunta Ekadasi, and the strange evening when Vishnu wears sacred ash. The temple announces that date.", "வைகுண்ட ஏகாதசி. பெருமாள் திருநீறு அணியும் விழாவும் உண்டு; நாளைக் கோயில் அறிவிக்கும்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]},
+{"k": ["Ask the temple", "கோயிலில் கேளுங்கள்"], "v": ["Thiruneerani Vizha, the ash festival", "திருநீரணி விழா"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Tied, so it is Kannangudi", "கட்டுண்ட கண்ணன் ஊர்"], "x": ["Kannan was tied here and stood here, they say, and so the village is Kannangudi.", "கண்ணன் கட்டுண்டு நின்ற இடம் என்பதால் கண்ணங்குடி என்பார்கள்."], "r": ["dm"]},
+{"t": ["One of five for Krishna", "பஞ்ச கிருஷ்ணத் தலம்"], "x": ["Dinamalar’s five places of Krishna are Kannamangai, Kannapuram, Kapisthalam, Kovilur and this one.", "திருக்கண்ணமங்கை, திருக்கண்ணபுரம், கபிஸ்தலம், திருக்கோவிலூர், திருக்கண்ணங்குடி ஆகிய ஐந்தும் கிருஷ்ணத் தலங்கள் என்கிறது தினமலர்."], "r": ["dm"]},
+{"t": ["An old saying", "ஒரு பழமொழி"], "x": ["‘The well that will not fill, the tamarind that will not sleep, the case that is never settled: Kannangudi.’", "‘ஊராக் கிணறு, உறங்காப் புளி, தேரா வழக்கு: திருக்கண்ணங்குடி.’"], "r": ["dm"]}
+],
+"verse":{"ta": "துன்னுமா தவியும் சுரபுனைப் பொழிலும்\nசூழ்ந்தெழு செண்பக மலர்வாய்\nதென்னவென் றளிகள் முரன்றிசை பாடும்\nதிருக்கண்ணங் குடியுள்நின் றானே", "en": "He stands in Kannangudi, where the bees hum their tune in the champak flowers that rise among the vines and the groves.", "by": ["Thirumangai Alvar, Periya Tirumozhi 9.1.9. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 9.1.9"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["‘Ask quickly, he is coming!’", "‘சீக்கிரம் கேளுங்கள், வருகிறார்!’"], "x": ["Tied to the sages’ love, Krishna was in a hurry. ‘Vasishta is right behind me. Quick, what do you want?’ They wanted nothing for themselves. ‘Let everyone who comes here see you, as we have.’", "கட்டுண்ட கண்ணனுக்கு அவசரம். ‘வசிஷ்டர் விரட்டி வருகிறார். வேண்டியதைச் சீக்கிரம் கேளுங்கள்!’ ரிஷிகள் தங்களுக்காக எதுவும் கேட்கவில்லை. ‘எங்களுக்குத் தந்த தரிசனத்தை இங்கே வரும் எல்லோருக்கும் தர வேண்டும்’ என்றார்கள்."], "r": ["dm"], "go": ["sikkal"]}
+],
+"checks":[
+{"c": ["“Vishnu wears Shiva’s ash here.”", "“இங்கே பெருமாள் திருநீறு அணிகிறார்.”"], "v": ["Yes, for an hour and a half", "ஆம்; ஒன்றரை மணி நேரம்"], "k": "yes", "x": ["Once a year, for three and three-quarter nazhigai, which is ninety minutes. Everyone who comes wears ash too. It was begun for a king, Uparisaravasu, and Dinamalar calls it a sign of friendship between the followers of Shiva and Vishnu.", "ஆண்டில் ஒருநாள், மூன்றே முக்கால் நாழிகை; அதாவது 90 நிமிடம். வருவோரும் திருநீறு அணிவார்கள். உபரிசரவசு மன்னருக்காகத் தொடங்கிய விழா; சைவ வைணவ ஒற்றுமைக்கு அடையாளம் என்கிறது தினமலர்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sikkal", "Vasishta’s other butter: a linga, which stuck.", "வசிஷ்டரின் மற்றொரு வெண்ணெய்; சிக்கிக்கொண்ட லிங்கம்.", "5.3"], ["thirukannamangai", "Another of the five Krishna places.", "ஐந்து கிருஷ்ணத் தலங்களில் மற்றொன்று.", "23"], ["thirukannapuram", "Another of the five.", "ஐந்தில் இன்னொன்று.", "22"]], "r": ["dm", "dms"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nagapattinam", "The beautiful Perumal.", "அழகுப் பெருமாள்.", "9.6"], ["thiruvarur", "Thyagaraja and the great car.", "தியாகராஜரும் ஆழித்தேரும்.", "16"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four by the sea, in one morning", "கடலோரம் நான்கு; ஒரே காலையில்"], "km": 11.1, "mode": "driving", "x": ["Begin with Neelayadakshi at seven. The beautiful Perumal opens at half past seven, a kilometre away. Then Sikkal. Be at Kannangudi by eleven, since it shuts at noon.", "ஏழு மணிக்கு நீலாயதாட்சி. ஒரு கி.மீ. தள்ளி சௌந்தரராஜர்; ஏழரைக்குத் திறக்கும். பிறகு சிக்கல். கண்ணங்குடி நண்பகலில் சாத்தும்; பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["neelayadakshi", 0], ["nagapattinam", 0.9], ["sikkal", 4.9], ["kannangudi", 5.3]]},
+{"n": ["Two butters and a chariot", "இரண்டு வெண்ணெய்; ஒரு தேர்"], "km": 21.7, "mode": "driving", "x": ["Vasishta made a linga of butter at one and a Krishna of butter at the other. See both before noon. Thiruvarur can have the whole evening.", "வசிஷ்டர் ஓரிடத்தில் வெண்ணெயால் லிங்கம் செய்தார்; மற்றோர் இடத்தில் கண்ணன். இரண்டையும் நண்பகலுக்குள் பாருங்கள். மாலை முழுவதும் திருவாரூருக்கு."], "s": [["sikkal", 0], ["kannangudi", 5.3], ["thiruvarur", 16.4]]}
+],
+"reach":{"rail": {"x": ["Keezhvelur (KVL), for local trains, about 2.5 km by road", "கீழ்வேளூர் (KVL), உள்ளூர் ரயில்கள், சாலை வழி சுமார் 2.5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On a Nagapattinam to Thiruvarur bus, get down at Azhiyur. The temple is about a kilometre and a half to the south.", "நாகப்பட்டினம் – திருவாரூர் பேருந்தில் ஆழியூரில் இறங்குங்கள். தெற்கே சுமார் ஒன்றரை கி.மீ."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Nagapattinam", "நாகப்பட்டினம்", 10, "Nagapattinam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 16, "Thiruvarur, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 24, "Karaikal, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 56, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 128 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 128 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The temple with the unusual Garuda", "விசித்திரக் கருடன் உள்ள கோயில்"], "u": "https://www.youtube.com/watch?v=Cf29lJSXSj8"},
+{"k": "watch", "t": ["The wonders of Thirukannangudi", "திருக்கண்ணங்குடி அதிசயங்கள்"], "u": "https://www.youtube.com/watch?v=33oN3Y2xURc"}
+],
+"refs":{
+"dm": ["Loganatha Perumal Temple, Thirukannangudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=250", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.7572/79.7635", "map"],
+"dms": ["Navaneetheswarar Temple, Sikkal, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=218", "press"]
+}
+}

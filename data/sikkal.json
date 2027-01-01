@@ -1,0 +1,58 @@
+{
+"id":"sikkal",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.75661, 79.79878],
+"lead":["The night before he fights the demon, Murugan comes here to his mother and takes the spear from her hands. They say he is so full of anger that the image itself begins to sweat. In November 2026, said the newspaper, even the walls of his shrine were wet.", "அசுரனோடு போருக்கு முந்தைய இரவு. அம்மாவிடம் வந்து வேல் வாங்குகிறார் முருகன். கோபத்தின் வெப்பத்தில் சிலையே வியர்க்கும் என்கிறார்கள். 2026 நவம்பரில் சந்நிதிச் சுவர்களிலும் வியர்வைத் துளிகள் அரும்பின என்றது செய்தி."],
+"facts":[
+{"k": ["The god", "சிவன்"], "v": ["Navaneetheswarar, the lord of butter", "நவநீதேஸ்வரர்; வெண்ணெய்ப் பெருமான்"], "r": ["dm"]},
+{"k": ["Murugan", "முருகன்"], "v": ["Singaravelar", "சிங்காரவேலர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Velnedunkanni, whose long eyes are like a spear", "வேல்நெடுங்கண்ணி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Parkulam, the tank of milk", "பாற்குளம்"], "r": ["dm"]},
+{"k": ["The plant", "தல விருட்சம்"], "v": ["Jasmine", "மல்லிகை"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Expect some steps", "படிகள் இருக்கும்"], "x": ["The main shrine stands on a raised mound, one of the 72 high temples of the Chola king Kochengat. Go slowly and hold the rail.", "கட்டுமலை மேல் இருக்கும் கோயில்; கோச்செங்கட் சோழனின் 72 மாடக்கோயில்களில் ஒன்று. மெதுவாக, பிடித்துக்கொண்டு ஏறுங்கள்."], "r": ["dm"]},
+{"t": ["If you come for the spear", "வேல் வாங்கும் நாளில் வந்தால்"], "x": ["The crowd is very large, and it is late at night. Stay in Nagapattinam, about six kilometres away.", "கூட்டம் மிக அதிகம்; இரவு நேரம். சுமார் ஆறு கி.மீ. தள்ளி நாகப்பட்டினத்தில் தங்குங்கள்."], "r": ["dn", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/sikkal", "w": 800, "h": 580, "deep": [-12.4, 270.7, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The spear", "அம்மா தந்த வேல்"], "t": ["His hands are empty", "கையில் வேல் இல்லை"], "x": ["Tomorrow he must face Surapadman. Tonight he stands before his mother.", "நாளை சூரபத்மனோடு போர். இன்று இரவு அம்மா முன் நிற்கிறார்."], "b": ["She gives it", "வேல் தருகிறாள்"], "c": ["Before the gift", "கொடுக்கும் முன்"], "n": ["She put all her own power into it. He took it here and won the battle at Tiruchendur: ‘the spear at Sikkal, the victory at Sendur’.", "தன் சக்தி முழுவதையும் வேலாகத் தந்தாள். சிக்கலில் வேல் வாங்கி, செந்தூரில் வென்றார்."], "r": ["dm", "dn"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Shiva, Vishnu, Murugan and Hanuman are all here.", "சிவன், பெருமாள், முருகன், அனுமன் நால்வரும் இங்கே."], "r": ["dm"], "s": [{"n": ["Singaravelar", "சிங்காரவேலர்"], "x": ["He is twin to the Murugans of Ettukudi and Enkan. People say one sculptor made all three.", "எட்டுக்குடி, எண்கண் முருகனும் இவரைப் போலவே. மூவரையும் செய்தது ஒரே சிற்பி என்பார்கள்."], "r": ["dm"]}, {"n": ["The linga of butter", "வெண்ணெய் லிங்கம்"], "x": ["On new-moon and full-moon days it is covered with butter at the midday worship.", "அமாவாசை, பௌர்ணமியில் உச்சிக்கால பூஜையின்போது வெண்ணெய் சாத்துவார்கள்."], "r": ["dm"]}, {"n": ["Kolavamana Perumal", "கோலவாமனப் பெருமாள்"], "x": ["Vishnu prayed to Shiva here before he went to Mahabali as the dwarf.", "வாமனராக மகாபலியிடம் போகும் முன், இங்கே சிவனை வழிபட்டார் பெருமாள்."], "r": ["dm"]}]},
+"festlead":["Kanda Sashti in Aippasi. The car goes round before dawn on the fifth day, and the spear is given that night.", "ஐப்பசியில் கந்த சஷ்டி. ஐந்தாம் நாள் அதிகாலை தேர்; அன்று இரவு வேல் வாங்குதல்."],
+"festr":["dn"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Kanda Sashti. The spear is given on the night before Soorasamharam: 3 November in 2027", "கந்த சஷ்டி. சூரசம்ஹாரத்துக்கு முந்தைய இரவு வேல் வாங்குதல்: 2027-இல் நவம்பர் 3"], "r": ["dm", "dn"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Why Sikkal?", "சிக்கல் என்று ஏன் பெயர்?"], "x": ["The heavenly cow Kamadhenu bathed here, and her milk filled the tank. Butter rose on it. The sage Vasishta shaped the butter into a linga and worshipped it. When he tried to lift it, it would not come. Sikkal means stuck.", "காமதேனு இங்கே நீராடியது; மடியின் பால் குளத்தை நிறைத்தது. பாலிலிருந்து திரண்டது வெண்ணெய். அதில் லிங்கம் செய்து வழிபட்டார் வசிஷ்டர். எடுக்கப் பார்த்தார்; வரவில்லை. சிக்கிக்கொண்டதால் சிக்கல்."], "r": ["dm"]}
+],
+"verse":{"ta": "வேனல்வே ளைவிழித் திட்டவெண் ணெய்ப்பெரு மானடி\nஞானமா கநினை வார்வினை யாயின நையுமே", "en": "He opened his eye on the god of love. He is the lord of butter. Think of his feet with understanding, and your old deeds will wear away.", "by": ["Sambandar, Tevaram 2.8.1. Translated for this guide.", "திருஞானசம்பந்தர், தேவாரம் 2.8.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The cow who became a tiger", "புலியான பசு"], "x": ["In a famine Kamadhenu ate meat. Shiva was angry and turned her into a tiger. She wept, and he told her to bathe in the jasmine forest and pray. That forest was here. She became a cow again, and the milk flowed.", "பஞ்ச காலத்தில் மாமிசம் தின்றுவிட்டது காமதேனு. கோபத்தில் புலியாக்கினார் சிவன். அழுதது புலி. ‘மல்லிகை வனத்தில் நீராடி வழிபடு’ என்றார். அந்த வனம் இதுதான். மீண்டும் பசுவானது; பால் பெருகியது."], "r": ["dm"], "go": ["kannangudi"]}
+],
+"checks":[
+{"c": ["“He takes the spear on the first day of Sashti.”", "“சஷ்டியின் முதல் நாளில் வேல் வாங்குகிறார்.”"], "v": ["On the fifth night", "ஐந்தாம் நாள் இரவு"], "k": "diff", "x": ["Dinamalar’s temple page says the first day. Its news report of November 2026 says the festival began on the 10th and the spear was given on the fifth day, the 13th, at night. We follow the report.", "தினமலர் கோயில் பக்கம் முதல் நாள் என்கிறது. 2026 நவம்பர் செய்தியோ 10-ஆம் தேதி விழா தொடங்கி, ஐந்தாம் நாளான 13-ஆம் தேதி இரவு வேல் வாங்கியதாகச் சொல்கிறது. செய்தியையே பின்பற்றுகிறோம்."], "r": ["dm", "dn"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kannangudi", "Vasishta’s other butter: a Krishna, who ran.", "வசிஷ்டரின் மற்றொரு வெண்ணெய்; ஓடிப்போன கண்ணன்.", "5.3"], ["tiruchendur", "Where the spear was used the next day.", "மறுநாள் அந்த வேல் வென்ற இடம்.", "363"]], "r": ["dm", "dmk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nagapattinam", "The beautiful Perumal.", "அழகுப் பெருமாள்.", "4.9"], ["neelayadakshi", "The fisherman and the golden fish.", "மீனவரும் தங்க மீனும்.", "5.7"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two butters and a chariot", "இரண்டு வெண்ணெய்; ஒரு தேர்"], "km": 21.7, "mode": "driving", "x": ["Vasishta made a linga of butter at one and a Krishna of butter at the other. See both before noon. Thiruvarur can have the whole evening.", "வசிஷ்டர் ஓரிடத்தில் வெண்ணெயால் லிங்கம் செய்தார்; மற்றோர் இடத்தில் கண்ணன். இரண்டையும் நண்பகலுக்குள் பாருங்கள். மாலை முழுவதும் திருவாரூருக்கு."], "s": [["sikkal", 0], ["kannangudi", 5.3], ["thiruvarur", 16.4]]},
+{"n": ["Four by the sea, in one morning", "கடலோரம் நான்கு; ஒரே காலையில்"], "km": 11.1, "mode": "driving", "x": ["Begin with Neelayadakshi at seven. The beautiful Perumal opens at half past seven, a kilometre away. Then Sikkal. Be at Kannangudi by eleven, since it shuts at noon.", "ஏழு மணிக்கு நீலாயதாட்சி. ஒரு கி.மீ. தள்ளி சௌந்தரராஜர்; ஏழரைக்குத் திறக்கும். பிறகு சிக்கல். கண்ணங்குடி நண்பகலில் சாத்தும்; பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["neelayadakshi", 0], ["nagapattinam", 0.9], ["sikkal", 4.9], ["kannangudi", 5.3]]}
+],
+"reach":{"rail": {"x": ["Sikkal (SKK), for local trains, about 0.6 km by road", "சிக்கல் (SKK), உள்ளூர் ரயில்கள், சாலை வழி சுமார் 0.6 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Nagapattinam and Thiruvarur stop at Sikkal. The stop is about 300 metres from the temple.", "நாகப்பட்டினம் – திருவாரூர் பேருந்துகள் சிக்கலில் நிற்கும். நிறுத்தத்திலிருந்து சுமார் 300 மீட்டர்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Nagapattinam", "நாகப்பட்டினம்", 6, "Nagapattinam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 19, "Thiruvarur, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 23, "Karaikal, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 60, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 132 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 132 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The spear-giving at Sikkal", "சிக்கலில் வேல் வாங்கும் விழா"], "u": "https://www.youtube.com/watch?v=aG-Bq1KWpno"},
+{"k": "watch", "t": ["The story of Sikkal Singaravelar", "சிக்கல் சிங்காரவேலர் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=mKZbRbMPlWI"}
+],
+"refs":{
+"dn": ["Murugan sweats at Sikkal as he receives the spear (in Tamil), Dinamalar, 14 November 2026", "https://temple.dinamalar.com/news_detail.php?id=166389", "news"],
+"dm": ["Navaneetheswarar Temple, Sikkal, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=218", "press"],
+"pm": ["Sambandar, second Tirumurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0157.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.7566/79.7988", "map"],
+"dmk": ["Loganatha Perumal Temple, Thirukannangudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=250", "press"]
+}
+}

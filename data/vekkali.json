@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["rockfort", "Where the flowers were stolen, and Shiva turned round.", "பூக்கள் திருடுபோன மலை; திரும்பி நின்ற சிவன்.", "3.2"]], "r": ["dmv"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vayalur", "Murugan among the paddy fields.", "வயல்களின் நடுவே முருகன்.", "7.8"], ["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "6.5"], ["samayapuram", "Mariamman, who also has no midday break.", "மாரியம்மன்; அங்கும் இடைவேளை இல்லை.", "15"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["uraiyur", "The princess found in a lotus.", "தாமரையில் கிடைத்த இளவரசி.", "0.6"], ["vayalur", "Murugan among the paddy fields.", "வயல்களின் நடுவே முருகன்.", "7.8"], ["thiruvanaikaval", "Shiva standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "6.5"], ["samayapuram", "Mariamman, who also has no midday break.", "மாரியம்மன்; அங்கும் இடைவேளை இல்லை.", "15"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The hill, the fields, the open sky", "மலை, வயல், திறந்த வானம்"], "km": 18.0, "mode": "driving", "x": ["Climb the rock while it is cool. Vayalur is open until one. Vekkali Amman does not shut at midday, so keep her for the last.", "வெயில் ஏறும் முன் மலை ஏறுங்கள். வயலூர் மதியம் ஒன்று வரை திறந்திருக்கும். வெக்காளி அம்மன் நடை நண்பகலிலும் சாத்தாது; கடைசியாகப் போகலாம்."], "r": ["osm", "hr", "hy", "hv"], "s": [["rockfort", 0], ["vayalur", 10.2], ["vekkali", 7.8]]}

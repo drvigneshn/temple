@@ -1,0 +1,56 @@
+{
+"id":"anbil",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.86779, 78.88219],
+"lead":["The sage Suthapas could pray on land and under water. He was at the bottom of the pond when Durvasa came to see him, and did not know it. Durvasa waited, lost his temper, and cursed him to live in water for good: as a frog. So the frog went on praying, in this pond.", "சுதபா முனிவரால் நிலத்திலும் தவம் செய்ய முடியும்; நீருக்கடியிலும் முடியும். அவர் குளத்துக்குள் இருந்தபோது துர்வாசர் வந்தார். சுதபாவுக்குத் தெரியவில்லை. காத்திருந்த துர்வாசருக்குக் கோபம். ‘தவளையாகத் தண்ணீரிலேயே இரு!’ என்று சபித்தார். தவளையாகவும் தவத்தை விடவில்லை; இந்தக் குளத்தில்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Sundararajan, lying on the serpent, with Brahma on the lotus", "சுந்தரராஜப் பெருமாள்; பள்ளிகொண்ட கோலம். நாபியில் பிரம்மா"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Vadivazhagiya Nambi", "வடிவழகிய நம்பி"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Azhagiyavalli", "அழகியவல்லி"], "r": ["dm"]},
+{"k": ["The plant", "தல விருட்சம்"], "v": ["Screw pine (thazhampoo)", "தாழம்பூ"], "r": ["dm"]},
+{"k": ["The pond", "தீர்த்தம்"], "v": ["Manduka Tirtha, the frog’s pond", "மண்டூக தீர்த்தம்; தவளையின் குளம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Lalgudi is the last town", "கடைசி ஊர் லால்குடி"], "x": ["It is about eight kilometres before Anbil. Have your coffee and buy water there.", "அன்பிலுக்குச் சுமார் எட்டு கி.மீ. முன்னால். காபி, தண்ணீர் எல்லாம் அங்கேயே வாங்கிக்கொள்ளுங்கள்."], "r": ["osm"]},
+{"t": ["The pond is beside the temple", "குளம் பக்கத்திலேயே"], "x": ["It lies just to the west. Look from the bank, and take care on wet steps.", "கோயிலுக்கு மேற்கே. கரையிலிருந்தே பாருங்கள்; ஈரப் படிகளில் கவனம்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/anbil", "w": 800, "h": 580, "deep": [-14.3, 413.2, 1200, 870], "glow": [0.5, 0.575, 330]}, "nav": ["The frog who prayed", "தவம் செய்த தவளை"], "t": ["A sage in the pond", "குளத்துக்குள் ஒரு முனிவர்"], "x": ["Everyone else saw a frog on a lotus leaf.", "மற்றவர்களுக்குத் தெரிந்தது தாமரை இலையில் ஒரு தவளை."], "b": ["Who knew him?", "அடையாளம் கண்டவர் யார்?"], "c": ["Back to the pond", "மீண்டும் குளம்"], "n": ["Vishnu did. He came as the beautiful Sundararajan, and the frog was a sage again.", "பெருமாள்தான். சுந்தரராஜராக, அழகாக வந்தார். தவளை மீண்டும் முனிவரானது."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Everyone in this temple has something to do with beauty.", "இந்தக் கோயிலில் எல்லாமே அழகின் கதை."], "r": ["dm"], "s": [{"n": ["Andal twice over", "இரண்டு ஆண்டாள்"], "x": ["She stands in her shrine, and sits in her image for processions. It is rare to see both at once. People pray to her for a marriage.", "சந்நிதியில் நின்ற கோலம்; உற்சவர் அமர்ந்த கோலம். இரண்டையும் ஒன்றாகப் பார்ப்பது அரிது. திருமணம் நடக்க வேண்டிக்கொள்வார்கள்."], "r": ["dm"]}, {"n": ["A tower over the god", "கோபுரம் போன்ற விமானம்"], "x": ["The vimana above the sanctum is shaped like a gateway tower.", "கருவறை மேல் உள்ள விமானம் ராஜகோபுரம் போன்ற வடிவம்."], "r": ["dm"]}, {"n": ["Two lions and a flute", "நரசிம்மர் இருவர்; வேணுகோபாலர்"], "x": ["Narasimha alone, Narasimha with Lakshmi, and Krishna with his flute are in the corridor.", "பிராகாரத்தில் நரசிம்மர், லட்சுமி நரசிம்மர், வேணுகோபாலர்."], "r": ["dm"]}]},
+"festlead":["The holy bath in Masi, and Vaikunta Ekadasi.", "மாசியில் தீர்த்தவாரி; மார்கழியில் வைகுண்ட ஏகாதசி."],
+"festr":["dm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Tirthavari, the god’s bath. Ask the temple for the day", "தீர்த்தவாரி. நாளைக் கோயிலில் கேளுங்கள்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Anbil, out of love", "அன்பால் அன்பில்"], "x": ["Anbu means love. Vishnu came here for love of Brahma, they say, and so the village is Anbil.", "பிரம்மா மேல் உள்ள அன்பால் பெருமாள் எழுந்தருளியதால் அன்பில் என்பார்கள்."], "r": ["dm"]},
+{"t": ["She came to stay humble", "கர்வம் வராமல் இருக்க"], "x": ["Urvashi, the loveliest dancer of heaven, prayed here so that she would not grow proud of her looks.", "தன் அழகில் கர்வம் வந்துவிடக் கூடாது என்று இங்கே வேண்டிச் சென்றாளாம் ஊர்வசி."], "r": ["dm"]}
+],
+"verse":{"ta": "நாகத் தணைக்குடந்தை வெஃகா திருவெவ்வுள்,\nநாகத் தணையரங்கம் பேரன்பில்", "en": "On the serpent at Kudandai, at Vehka, at Evvul; on the serpent at Arangam, at Per, at Anbil.", "by": ["Thirumazhisai Alvar, Nanmugan Thiruvandadhi 36: a list of the places where Vishnu sleeps. Translated for this guide.", "திருமழிசையாழ்வார், நான்முகன் திருவந்தாதி 36: பெருமாள் பள்ளிகொண்ட தலங்களின் வரிசை"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The most handsome of all", "எல்லோரிலும் அழகானவர்"], "x": ["Brahma makes every beautiful face, so he decided his must be the best. Vishnu sent him down to earth as a man. Here a stranger walked up to him, and Brahma had never seen anyone so handsome. ‘Beauty does not last,’ said the stranger kindly, ‘and pride destroys.’ Then he lay down on the serpent, and Brahma knew him.", "அழகான முகங்களை எல்லாம் படைப்பவர் பிரம்மா. ‘அப்படியானால் நானே எல்லோரிலும் அழகன்’ என்று கர்வம். மனிதனாகப் பிறக்கச் செய்தார் பெருமாள். இங்கே ஒருவர் எதிரே வந்தார்; அத்தனை அழகைப் பிரம்மா பார்த்ததே இல்லை. ‘அழகு நிலையாது; ஆணவம் அழிக்கும்’ என்றார் அவர் அன்பாக. பாம்பணையில் பள்ளிகொண்டார். அப்போதுதான் புரிந்தது யார் என்று."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Koviladi is two kilometres from Anbil.”", "“அன்பிலிலிருந்து கோவிலடி இரண்டு கி.மீ.”"], "v": ["Only for a bird", "பறவைக்கு மட்டும்"], "k": "no", "x": ["It is about three kilometres in a straight line, but the Kollidam flows between. By road we measured about fourteen.", "நேர்க்கோட்டில் சுமார் மூன்று கி.மீ.; நடுவே கொள்ளிடம். சாலை வழி அளந்தால் சுமார் பதினான்கு கி.மீ."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["uttamar", "Shiva was healed there, and then came here.", "அங்கே தோஷம் தீர்ந்த சிவன், பிறகு இங்கே வந்தார்.", "20"], ["sarangapani", "The Kudandai of the verse.", "பாட்டில் வரும் குடந்தை.", "58"], ["thiruvallur", "The Evvul of the verse.", "பாட்டில் வரும் திருவெவ்வுள்.", "314"]], "r": ["dm", "pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["koviladi", "He sleeps with a pot of appam.", "அப்பக் குடத்தோடு பள்ளிகொண்டவர்.", "14"], ["samayapuram", "Mariamman.", "மாரியம்மன்.", "20"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four who sleep by the two rivers", "இரு நதிக் கரையில் பள்ளிகொண்ட நால்வர்"], "km": 38.4, "mode": "driving", "x": ["Srirangam and Uttamar Kovil in the morning. Rest at midday. Anbil opens again at four and Koviladi at half past four.", "காலையில் திருவரங்கமும் உத்தமர் கோவிலும். நண்பகலில் ஓய்வு. அன்பில் நாலு மணிக்கு; கோவிலடி நாலரைக்கு."], "s": [["srirangam", 0], ["uttamar", 4.3], ["anbil", 20.2], ["koviladi", 13.9]]}
+],
+"reach":{"rail": {"x": ["Lalgudi (LLI), about 8 km by road", "லால்குடி (LLI), சாலை வழி சுமார் 8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run from Chathiram bus stand in Tiruchirappalli and from Lalgudi.", "திருச்சி சத்திரம் பேருந்து நிலையத்திலிருந்தும் லால்குடியிலிருந்தும் பேருந்து உண்டு."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli", "திருச்சிராப்பள்ளி", 30, "Tiruchirappalli, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 36, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 59, "Kumbakonam, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 93, "Thiruvarur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 33 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 33 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Sundararaja Perumal, Thiru Anbil", "திருஅன்பில் சுந்தரராஜப் பெருமாள்"], "u": "https://www.youtube.com/watch?v=Ng9bOVBzlOM"},
+{"k": "watch", "t": ["The bath festival of Anbil and Karambanur", "அன்பில், திருக்கரம்பனூர் பெருமாள் தீர்த்தவாரி"], "u": "https://www.youtube.com/watch?v=VLZ5U6jDnYQ"}
+],
+"refs":{
+"dm": ["Sundararaja Perumal Temple, Anbil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=167", "press"],
+"pm": ["Thirumazhisai Alvar, Nanmugan Thiruvandadhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.8678/78.8822", "map"]
+}
+}

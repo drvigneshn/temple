@@ -39,7 +39,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The third of the five Rangams.", "ஐந்து ரங்கங்களில் மூன்றாவது.", "24"], ["sarangapani", "The fourth, in Kumbakonam.", "நான்காவது; கும்பகோணத்தில்.", "58"], ["indalur", "The fifth, in Mayiladuthurai.", "ஐந்தாவது; மயிலாடுதுறையில்.", "93"]], "r": ["dm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvanaikaval", "Shiva, standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "22"], ["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "26"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["anbil", "The sage who became a frog.", "தவளையான முனிவர்.", "14"], ["thiruvanaikaval", "Shiva, standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "22"], ["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "26"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The first step, then the great temple", "முதல் அடி; பிறகு திருவரங்கம்"], "km": 24.2, "mode": "driving", "x": ["Koviladi opens at half past eight. Stop at Kallanai, the old dam, on the way back. Srirangam can take the whole evening.", "கோவிலடி எட்டரைக்குத் திறக்கும். திரும்பும் வழியில் கல்லணை. மாலை முழுவதும் திருவரங்கத்துக்கு."], "s": [["koviladi", 0], ["srirangam", 24.2]]}

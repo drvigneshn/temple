@@ -1,0 +1,59 @@
+{
+"id":"nagapattinam",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.76057, 79.84007],
+"lead":["Dhruva was a small boy with a huge wish: the whole world must obey him. He prayed here for it, and nothing the gods sent could stop him. Then Vishnu came, on Garuda. He was so beautiful that the boy forgot what he had wanted. ‘Just let me go on looking at you,’ he said.", "துருவன் சின்னப் பையன்; ஆசை மிகப் பெரியது. உலகம் முழுவதும் தனக்கு அடங்க வேண்டும்! அதற்காக இங்கே தவம் இருந்தான். தேவர்களாலும் கலைக்க முடியவில்லை. கருடன்மேல் வந்தார் பெருமாள். அந்த அழகைப் பார்த்ததும் கேட்க வந்ததே மறந்துவிட்டது. ‘உங்களைப் பார்த்துக்கொண்டே இருந்தால் போதும்’ என்றான்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Neelamega Perumal; Soundararajan, the king of beauty, in procession. Standing, facing east", "நீலமேகப் பெருமாள்; உற்சவர் சௌந்தரராஜர். கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Soundaravalli", "சௌந்தரவல்லி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Mango", "மாமரம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Sara Pushkarini", "சார புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["About 90 feet, seven storeys", "சுமார் 90 அடி; ஏழு நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Look at his waist", "இடுப்பைப் பாருங்கள்"], "x": ["He wears a belt of copper plates with the ten avatars on it. Ask the priest to hold the lamp near.", "பத்து அவதாரங்களும் உள்ள செப்புத் தகட்டு மாலை இடுப்பில் இருக்கும். தீபத்தை அருகே காட்டச் சொல்லுங்கள்."], "r": ["dm"]},
+{"t": ["Close to the railway station", "ரயில் நிலையத்துக்கு அருகில்"], "x": ["It is less than a kilometre from the temple. The bus stand is about two, so take an auto from there.", "கோயிலிலிருந்து ஒரு கி.மீ.க்கும் குறைவு. பேருந்து நிலையம் சுமார் இரண்டு கி.மீ.; அங்கிருந்து ஆட்டோ."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/nagapattinam", "w": 800, "h": 580, "deep": [-15.2, 249.5, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The forgotten wish", "மறந்துபோன வரம்"], "t": ["What did he come to ask?", "என்ன கேட்க வந்தான்?"], "x": ["He stood on one foot and would not stop. He wanted the world.", "ஒற்றைக் காலில் நின்றான். வேண்டியது உலகம் முழுவதும்."], "b": ["Vishnu comes", "பெருமாள் வருகிறார்"], "c": ["Back to the boy", "மீண்டும் துருவன்"], "n": ["He asked only to see that beauty always. So Vishnu stayed here, in the very place where the boy had prayed.", "‘இந்த அழகை எப்போதும் பார்க்க வேண்டும்’ என்பதே கேட்ட வரம். அதனால் அவன் தவம் செய்த இடத்திலேயே தங்கினார் பெருமாள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Vishnu is here standing, sitting and lying down.", "நின்றும், அமர்ந்தும், பள்ளிகொண்டும் பெருமாளைப் பார்க்கலாம்."], "r": ["dm"], "s": [{"n": ["Narasimha with eight arms", "எட்டுக் கை நரசிம்மர்"], "x": ["One hand blesses the boy Prahlada. One says do not be afraid. The other six are busy with the demon.", "ஒரு கை பிரகலாதனை ஆசீர்வதிக்கிறது. ஒரு கை ‘பயப்படாதே’ என்கிறது. மற்ற ஆறும் இரணியனோடு."], "r": ["dm"]}, {"n": ["Two brothers in stone", "கல்லில் இரண்டு சகோதரர்கள்"], "x": ["Kandan and Sukandan had done cruel things. They bathed in the tank and were forgiven. Their figures stand by the shrine.", "கண்டன், சுகண்டன்: கொடுமை பல செய்தவர்கள். குளத்தில் மூழ்கியதும் பாவம் தீர்ந்தது. சந்நிதியில் இருவர் சிலையும் உண்டு."], "r": ["dm"]}, {"n": ["A hall on wheels", "சக்கரம் உள்ள மண்டபம்"], "x": ["The Nayak hall is built like a chariot.", "நாயக்கர் மண்டபம் தேர் போலக் கட்டப்பட்டது."], "r": ["wk"]}]},
+"festlead":["Ten days each in Panguni and in Aani. Andal has ten days of her own in Aadi.", "பங்குனியிலும் ஆனியிலும் பத்துப் பத்து நாள். ஆடியில் ஆண்டாளுக்குப் பத்து நாள்."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam, 10 days", "பிரம்மோற்சவம், 10 நாள்"], "r": ["dm"]},
+{"k": ["June – July", "ஆனி"], "v": ["Aani Uthiram festival, 10 days: the star falls on 9 July in 2027", "ஆனி உத்திரம், 10 நாள்: 2027-இல் ஜூலை 9"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram for Andal: 4 August in 2027", "ஆண்டாளுக்கு ஆடிப்பூரம்: 2027-இல் ஆகஸ்ட் 4"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Special worship on the Saturdays", "சனிக்கிழமைகளில் சிறப்புப் பூஜை"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The serpent’s town", "நாகம் தந்த பெயர்"], "x": ["The serpent Adisesha dug the tank and prayed beside it, until Vishnu agreed to take him as his bed. Naga means serpent, and so Nagapattinam.", "ஆதிசேஷன் குளம் வெட்டி, கரையில் தவம் இருந்தார். ‘நீயே என் படுக்கை’ என்றார் பெருமாள். அந்த நாகத்தால் நாகப்பட்டினம்."], "r": ["dm"]},
+{"t": ["Nine verses without a name", "பெயர் சொல்லாத ஒன்பது பாட்டு"], "x": ["Thirumangai Alvar saw him and sang nine verses of pure wonder: ‘Oh, how beautiful he is!’ Only in the tenth does he remember to say where.", "பார்த்ததும் ‘அச்சோ ஒருவர் அழகியவா’ என்று ஒன்பது பாட்டு பாடினார் திருமங்கையாழ்வார். ஊர் பெயர் வருவது பத்தாவது பாட்டில்தான்."], "r": ["dm", "pm"]}
+],
+"verse":{"ta": "அன்னமும் கேழலும் மீனு மாய\nஆதியை நாகை யழகியாரை", "en": "The First One, who became a swan, a boar and a fish: the beautiful one of Nagai.", "by": ["Thirumangai Alvar, Periya Tirumozhi 9.2.10. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 9.2.10"], "r": ["pm"]},
+"stories":[
+{"g": "history", "k": "trad", "t": ["A light for the ships", "கப்பலுக்கு ஒரு விளக்கு"], "x": ["Nagapattinam was a port. They say a Nayak king raised the tall tower here because the Dutch asked for it, and that it served the ships as a lighthouse.", "நாகை ஒரு துறைமுகம். டச்சுக்காரர்கள் கேட்டதால் நாயக்க மன்னர் உயரமான கோபுரம் கட்டினார்; கப்பல்களுக்கு அது கலங்கரை விளக்கமாக இருந்தது என்பார்கள்."], "r": ["wk"], "go": []}
+],
+"checks":[
+{"c": ["“The temple tower was a lighthouse.”", "“கோபுரம் கலங்கரை விளக்கமாக இருந்தது.”"], "v": ["Believed, not proved", "நம்பிக்கை; சான்று இல்லை"], "k": "open", "x": ["Wikipedia tells it as a belief. We found no record of the time. The tower is tall, and the sea is near.", "விக்கிப்பீடியாவும் நம்பிக்கை என்றே சொல்கிறது. அந்தக் கால ஆவணம் கிடைக்கவில்லை. கோபுரம் உயரம்; கடலும் அருகில்."], "r": ["wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["uraiyur", "Singing of Nagai, the Alvar thought of the lord of Uraiyur.", "நாகை அழகரைப் பாடும்போது ஆழ்வார் நினைத்தது உறையூர்ப் பெருமாளை.", "138"]], "r": ["pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["neelayadakshi", "The goddess with sea-blue eyes.", "கடல் நீலக் கண் அம்மன்.", "0.9"], ["sikkal", "Murugan, who sweats as he takes the spear.", "வேல் வாங்கும்போது வியர்க்கும் முருகன்.", "4.9"], ["kannangudi", "The butter Krishna who ran away.", "ஓடி வந்த வெண்ணெய்க் கண்ணன்.", "9.6"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four by the sea, in one morning", "கடலோரம் நான்கு; ஒரே காலையில்"], "km": 11.1, "mode": "driving", "x": ["Begin with Neelayadakshi at seven. The beautiful Perumal opens at half past seven, a kilometre away. Then Sikkal. Be at Kannangudi by eleven, since it shuts at noon.", "ஏழு மணிக்கு நீலாயதாட்சி. ஒரு கி.மீ. தள்ளி சௌந்தரராஜர்; ஏழரைக்குத் திறக்கும். பிறகு சிக்கல். கண்ணங்குடி நண்பகலில் சாத்தும்; பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["neelayadakshi", 0], ["nagapattinam", 0.9], ["sikkal", 4.9], ["kannangudi", 5.3]]}
+],
+"reach":{"rail": {"x": ["Nagapattinam Junction (NGT), about 0.8 km by road", "நாகப்பட்டினம் சந்திப்பு (NGT), சாலை வழி சுமார் 0.8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About a kilometre south of the old bus stand; about two by road from the new one.", "பழைய பேருந்து நிலையத்திலிருந்து தெற்கே ஒரு கி.மீ.; புதிய நிலையத்திலிருந்து சுமார் இரண்டு."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Karaikal", "காரைக்கால்", 20, "Karaikal, Tamil Nadu"], ["Thiruvarur", "திருவாரூர்", 24, "Thiruvarur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 64, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 82, "Thanjavur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 136 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 136 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Soundararaja Perumal, Nagapattinam", "நாகப்பட்டினம் சௌந்தரராஜப் பெருமாள்"], "u": "https://www.youtube.com/watch?v=_jMRrYrjIZs"},
+{"k": "watch", "t": ["Three forms of Vishnu in one temple", "ஒரே கோயிலில் பெருமாளின் மூன்று கோலம்"], "u": "https://www.youtube.com/watch?v=e67JUGuGEWE"}
+],
+"refs":{
+"dm": ["Soundararaja Perumal Temple, Nagapattinam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=249", "press"],
+"wk": ["Soundararajaperumal Temple, Nagapattinam, Wikipedia", "https://en.wikipedia.org/wiki/Soundararajaperumal_Temple,_Nagapattinam", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.7606/79.8401", "map"]
+}
+}

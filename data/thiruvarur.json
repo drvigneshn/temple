@@ -54,7 +54,7 @@
 {"c": ["“That is the hall of a thousand pillars.”", "“அது ஆயிரங்கால் மண்டபம்.”"], "v": ["A hundred, says the study", "நூறு என்கிறது ஆய்வு நூல்"], "k": "no", "x": ["The hall of Devasriyan goes by that name. S. R. Balasubrahmanyam, who studied the temple, counts it among the halls of a hundred pillars.", "தேவாசிரியன் மண்டபத்தை அப்படி அழைப்பர். கோயிலை ஆராய்ந்த எஸ். ஆர். பாலசுப்பிரமணியம் அதை நூற்றுக்கால் மண்டபம் என்கிறார்."], "r": ["sm", "se"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirunallar", "Another of the seven Thyagarajas.", "ஏழு தியாகராஜர்களில் ஒருவர்.", "33"], ["ekambareswarar", "Sundarar lost his sight. One eye came back there, the other here.", "பார்வை இழந்த சுந்தரருக்கு ஒரு கண் அங்கே, மற்றொன்று இங்கே கிடைத்தது.", ""]], "r": ["tm", "se", "osm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirunallar", "Another of the seven Thyagarajas.", "ஏழு தியாகராஜர்களில் ஒருவர்.", "33"], ["neelayadakshi", "Another of the seven, by the sea.", "ஏழில் மற்றொருவர்; கடலோரம்.", "25"], ["ekambareswarar", "Sundarar lost his sight. One eye came back there, the other here.", "பார்வை இழந்த சுந்தரருக்கு ஒரு கண் அங்கே, மற்றொன்று இங்கே கிடைத்தது.", ""]], "r": ["tm", "se", "osm", "dmn"]},
 {"id": "near", "n": ["On the way", "வழியில்"], "p": [["alangudi", "The temple of Jupiter, on the way from Kumbakonam.", "குரு தலம்; கும்பகோணம் செல்லும் வழியில்.", "30"], ["thirunageswaram", "Rahu, near Kumbakonam.", "கும்பகோணம் அருகே ராகு தலம்.", "37"], ["thirukannamangai", "The gods who became bees.", "தேனீக்களான தேவர்கள்.", "6.3"], ["thirukannapuram", "The Vishnu with long hair.", "கூந்தல் உள்ள பெருமாள்.", "18"]], "r": ["osm"]}
 ],
 "trips":[
@@ -67,6 +67,7 @@
 {"k": "read", "t": ["The temple on Tamil Wikipedia", "தமிழ் விக்கிப்பீடியாவில் இக்கோயில்"], "u": "https://ta.wikipedia.org/wiki/திருவாரூர்_தியாகராஜர்_கோயில்"}
 ],
 "refs":{
+"dmn": ["Kayarohaneswarar Temple, Nagapattinam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=205", "press"],
 "tm": ["T. M. Bhaskara Thondaiman, Vengadam to Kumari, vol. 3, Tamil Wikisource", "https://ta.wikisource.org/wiki/வேங்கடம்_முதல்_குமரி_வரை_3/010-033", "book"],
 "wt": ["Thyagaraja Temple, Thiruvarur, Tamil Wikipedia", "https://ta.wikipedia.org/wiki/திருவாரூர்_தியாகராஜர்_கோயில்", "ency"],
 "wp": ["Thyagaraja Temple, Tiruvarur, Wikipedia", "https://en.wikipedia.org/wiki/Thyagaraja_Temple,_Tiruvarur", "ency"],

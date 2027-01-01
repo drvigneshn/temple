@@ -39,6 +39,7 @@
 {"c": ["“The tower has five storeys.”", "“கோபுரம் ஐந்து நிலை.”"], "v": ["Or three. Count it", "மூன்றா? எண்ணிப் பாருங்கள்"], "k": "open", "x": ["The same Wikipedia page says three in one place and five in another. Count when you stand before it.", "ஒரே விக்கிப்பீடியா பக்கம் ஓரிடத்தில் மூன்று என்கிறது; இன்னோர் இடத்தில் ஐந்து. எதிரே நின்று எண்ணிப் பாருங்கள்."], "r": ["wk"]}
 ],
 "links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["uttamar", "There, the skull was filled at last.", "அங்கே கபாலம் கடைசியில் நிறைந்தது.", "48"]], "r": ["dmk"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "4.9"], ["mamanikoil", "The demon who gave Thanjavur its name.", "தஞ்சைக்குப் பெயர் தந்த அசுரன்.", "6.4"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "10"]], "r": ["osm"]}
 ],
 "trips":[
@@ -50,6 +51,7 @@
 {"k": "watch", "t": ["Harasapa Vimochana Perumal, Kandiyur", "கண்டியூர் ஹரசாப விமோசனப் பெருமாள்"], "u": "https://www.youtube.com/watch?v=kxIO3aY5LQw"}
 ],
 "refs":{
+"dmk": ["Uttamar Temple, Bhikshandar Kovil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=169", "press"],
 "dm": ["Harasapa Vimochana Perumal Temple, Kandiyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=348", "press"],
 "wk": ["Hara Saabha Vimocchana Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Hara_Saabha_Vimocchana_Perumal_Temple", "ency"],
 "osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.8602/79.1087", "map"]
