@@ -207,7 +207,6 @@ dialog::backdrop{background:#000a}
 .g .py{stroke-width:.6}
 .g .di{fill:none;stroke:var(--edge);stroke-width:1.2;stroke-linejoin:round}
 .near .g .di{stroke-width:1.8}
-.g .rv{fill:none;stroke:var(--water);stroke-width:1.4;opacity:.75}
 .g .rd,.g .rl{fill:none;stroke:var(--mute);stroke-width:1;opacity:0;transition:opacity .3s}
 .g .rl{stroke-width:1.6;stroke-dasharray:6 4}
 .near .g .rd,.near .g .rl{opacity:.55}
@@ -896,7 +895,7 @@ document.fonts?.ready.then(()=>$$('.nm').forEach(h=>h.style.setProperty('--w',fi
 /* ---------- the state map ---------- */
 function stateMap(box,{pick,ids}={}){
  const pt=ll=>[(ll[1]-GEO.lon0)*GEO.sx,(GEO.lat1-ll[0])*GEO.sy];
- box.innerHTML=`<svg role="img" aria-label="${esc(w('mapl'))}"><g class="g"><path class="far" d="${GEO.far}"/><path class="nb" d="${GEO.nb}"/><path class="lk" d="${GEO.lk}"/><path class="tn" d="${GEO.tn}"/><path class="py" d="${GEO.py}"/><path class="di" d="${GEO.dist}"/><path class="rd" d="${GEO.road}"/><path class="rl" d="${GEO.rail}"/>${Object.values(GEO.rivers).map(d=>`<path class="rv" d="${d}"/>`).join('')}</g><g class="se"></g><g class="ln"></g><g class="pn"></g></svg><div class="mz"><button type="button" data-z="1.700" aria-label="${esc(w('zin'))}">+</button><button type="button" data-z=".588" aria-label="${esc(w('zout'))}">−</button><button type="button" data-z="0" aria-label="${esc(w('zall'))}"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9V3h6M13 3h6v6M19 13v6h-6M9 19H3v-6" fill="none" stroke="currentColor" stroke-width="2.600"/></svg></button></div>`;
+ box.innerHTML=`<svg role="img" aria-label="${esc(w('mapl'))}"><g class="g"><path class="far" d="${GEO.far}"/><path class="nb" d="${GEO.nb}"/><path class="lk" d="${GEO.lk}"/><path class="tn" d="${GEO.tn}"/><path class="py" d="${GEO.py}"/><path class="di" d="${GEO.dist}"/><path class="rd" d="${GEO.road}"/><path class="rl" d="${GEO.rail}"/></g><g class="se"></g><g class="ln"></g><g class="pn"></g></svg><div class="mz"><button type="button" data-z="1.700" aria-label="${esc(w('zin'))}">+</button><button type="button" data-z=".588" aria-label="${esc(w('zout'))}">−</button><button type="button" data-z="0" aria-label="${esc(w('zall'))}"><svg viewBox="0 0 22 22" aria-hidden="true"><path d="M3 9V3h6M13 3h6v6M19 13v6h-6M9 19H3v-6" fill="none" stroke="currentColor" stroke-width="2.600"/></svg></button></div>`;
  const svg=$('svg',box),g=$('.g',svg),ln=$('.ln',svg),pn=$('.pn',svg),sea=$('.se',svg);
  let W0=1,H0=1,k=1,tx=0,ty=0,k0=1,pins=ids||DATA.temples.map(t=>t.id),hot=null,path=[],star=null,steps={},sel=null,raf=0,want=null,back=null,low=0,rest=1,names=[];
  const home=()=>fitBox([70,16,872,1192],12);
