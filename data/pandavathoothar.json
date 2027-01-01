@@ -1,0 +1,58 @@
+{
+"id":"pandavathoothar",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.84269, 79.69725],
+"lead":["Krishna came to ask for peace. Duryodhana gave him a fine seat, with leaves spread under it. Below the leaves was a pit, and in the pit were wrestlers. The seat fell in. Then Krishna began to grow.", "சமாதானம் பேச வந்தார் கண்ணன். அழகான ஆசனம் போட்டான் துரியோதனன். அதன் கீழே பசுந்தழை; தழைக்குக் கீழே குழி; குழிக்குள் மல்லர்கள். ஆசனம் சரிந்தது. கண்ணன் வளரத் தொடங்கினார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Pandava Thoothar: Krishna, messenger of the Pandavas. Seated", "பாண்டவ தூதர்: பாண்டவருக்காகத் தூது போன கண்ணன். அமர்ந்த கோலம்"], "r": ["dm"]},
+{"k": ["His height", "உயரம்"], "v": ["25 feet, seated", "அமர்ந்தபடியே 25 அடி"], "r": ["dm"]},
+{"k": ["The goddesses", "தாயார்"], "v": ["Rukmini and Satyabhama", "ருக்மிணி, சத்யபாமா"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thirupaadagam", "திருப்பாடகம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Look up slowly", "மெல்ல நிமிர்ந்து பாருங்கள்"], "x": ["Your eyes will meet his knees first. Let them get used to the dark, then follow the lamp up to his face.", "முதலில் முழங்கால்தான் கண்ணுக்குத் தெரியும். இருட்டுக்குக் கண் பழகட்டும்; பிறகு தீபத்தோடு முகம் வரை பாருங்கள்."], "r": ["dm"]},
+{"t": ["Close to Ekambareswarar", "ஏகாம்பரநாதர் பக்கம்"], "x": ["A little over a kilometre by road. Come here first: this temple shuts at eleven.", "சாலை வழி ஒரு கி.மீ.க்குச் சற்று மேல். முதலில் இங்கே வாருங்கள்; பதினொன்றுக்கு நடை சாத்தும்."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/pandavathoothar", "w": 800, "h": 580, "deep": [-14.7, 292.6, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The seat over the pit", "குழியின் மேல் ஆசனம்"], "t": ["What did Duryodhana hide?", "துரியோதனன் மறைத்தது என்ன?"], "x": ["A seat of honour, green leaves, and wrestlers waiting below.", "மரியாதையான ஆசனம், பசுந்தழை, கீழே காத்திருக்கும் மல்லர்கள்."], "b": ["Krishna grows", "கண்ணன் வளர்கிறார்"], "c": ["Back to the trap", "மீண்டும் குழி"], "n": ["He destroyed the wrestlers and showed his universal form. That is the Krishna in the sanctum: still seated, and still huge.", "மல்லர்களை அழித்து விஸ்வரூபம் காட்டினார். கருவறையில் இருப்பது அந்தக் கண்ணன்தான்: அமர்ந்தபடியே, அவ்வளவு பெரிதாக."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["One great sight, and two small ones.", "ஒரு பெரிய காட்சி; இரண்டு சிறியவை."], "r": ["dm"], "s": [{"n": ["The giant himself", "பெரிய கண்ணன்"], "x": ["Seated in the sanctum. You will not see a Krishna like this anywhere else.", "கருவறையில் அமர்ந்தபடி. இப்படி ஒரு கண்ணனை வேறெங்கும் பார்க்க முடியாது."], "r": ["dm"]}, {"n": ["The man who argued with Ramanuja", "இராமானுசரோடு வாதிட்டவர்"], "x": ["Yagnamurti debated him for eighteen days, lost, and became his pupil. He is honoured here as Arulala Perumal Emperumanar.", "பதினெட்டு நாள் வாதம் செய்தார் யக்ஞமூர்த்தி. தோற்றார்; சீடரானார். இங்கே அருளாளப் பெருமாள் எம்பெருமானாராக இருக்கிறார்."], "r": ["dm"]}]},
+"festlead":["The teacher who lost the argument has his day in Karthigai.", "வாதத்தில் தோற்றுச் சீடரானவருக்குக் கார்த்திகையில் விழா."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Uthiram: 22 March in 2027", "பங்குனி உத்திரம்: 2027-இல் மார்ச் 22"], "r": ["dm"]},
+{"k": ["August", "ஆவணி"], "v": ["Krishna’s birthday", "கிருஷ்ண ஜெயந்தி"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Arulala Perumal Emperumanar’s day, on the star Bharani", "அருளாளப் பெருமாள் எம்பெருமானார் சாற்றுமுறை, பரணி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["He gave a blind king sight", "பார்வையற்ற அரசருக்குப் பார்வை"], "x": ["Dhritarashtra was blind. Krishna gave him eyes, so that he too could see that form.", "திருதராஷ்டிரருக்குக் கண் தெரியாது. அந்த உருவத்தை அவரும் பார்க்கட்டும் என்று பார்வை தந்தார் கண்ணன்."], "r": ["dm"]},
+{"t": ["For those born under Rohini", "ரோகிணியில் பிறந்தவர்களுக்கு"], "x": ["It is Krishna’s own star. They say Rohini herself still comes each day, unseen, to worship him.", "கண்ணனின் நட்சத்திரம். ரோகிணி தேவியே கண்ணுக்குத் தெரியாமல் தினமும் வந்து வழிபடுகிறாள் என்பார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "நின்றதெந்தை யூரகத் திருந்ததெந்தை பாடகத்து\nஅன்றுவெஃக ணைக்கிடந்த", "en": "My father stood at Ooragam, my father sat at Paadagam, and at Vekka, that day, he lay down.", "by": ["Thirumazhisai Alvar, Tiruchandaviruttam 64. Translated for this guide.", "திருமழிசையாழ்வார், திருச்சந்த விருத்தம் 64"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who was born too late", "பிந்திப் பிறந்த மன்னன்"], "x": ["Long after the war, King Janamejaya was listening to its story. When it came to the pit he stopped the teller. ‘I want to see that.’ The sage told him how. He came to the tank of this temple and sat there in penance, and Krishna showed him the same form, seated as he had been on that day.", "போர் முடிந்து வெகு காலம். பாரதக் கதை கேட்டுக்கொண்டிருந்தான் ஜனமேஜய மன்னன். குழியில் எடுத்த விஸ்வரூபம் வந்ததும், ‘அதை நானும் பார்க்க வேண்டும்’ என்றான். முனிவர் வழி சொன்னார். இந்தக் கோயில் தீர்த்தத்தில் தவம் இருந்தான். அன்று அமர்ந்திருந்த அதே கோலத்தில் காட்சி தந்தார் கண்ணன்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The old inscriptions knew him as the messenger.”", "“தூதர் என்ற பெயர் கல்வெட்டிலேயே உண்டு.”"], "v": ["Yes", "ஆம்"], "k": "rec", "x": ["Dinamalar says the inscriptions call him Dootahari, Vishnu the messenger. Wikipedia lists Chola grants here, one of them for curd offerings every day.", "கல்வெட்டுகளில் தூதஹரி என்று வருகிறது என்கிறது தினமலர். சோழர் காலக் கொடைகளை விக்கிப்பீடியா குறிப்பிடுகிறது; தினமும் தயிர் படைக்கவும் ஒரு கொடை."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["ulagalantha", "He stood there, in the same verse.", "அங்கே நின்றான்: அதே பாட்டு.", "1.1"], ["yathothkari", "And there he lay down.", "அங்கே கிடந்தான்.", "3.3"], ["parthasarathy", "Krishna again, after the war, as the charioteer.", "போருக்குப் பிறகு அதே கண்ணன், தேரோட்டியாக.", "71"]], "r": ["pm", "dmp"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["ekambareswarar", "Shiva under the mango tree, with a Divya Desam inside.", "மாமரத்தடிச் சிவன்; உள்ளே ஒரு திவ்ய தேசம்.", "1.2"], ["kailasanathar", "The oldest temple in the town.", "ஊரின் பழமையான கோயில்.", "1.2"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Eight Divya Desams before noon", "நண்பகலுக்குள் எட்டுத் திவ்ய தேசம்"], "km": 3.8, "mode": "driving", "x": ["Ulagalantha alone holds four. The fifth is inside Kamakshi’s temple. Coral Vishnu opens at eight. Then the giant Krishna, who shuts at eleven. The eighth is inside Ekambareswarar. Take an auto for the round.", "உலகளந்த பெருமாள் கோயிலிலேயே நான்கு. ஐந்தாவது காமாட்சி அம்மன் கோயிலுக்குள். பவளவண்ணர் எட்டு மணிக்குத் திறக்கும். பிறகு பெரிய கண்ணன்; பதினொன்றுக்குச் சாத்தும். எட்டாவது ஏகாம்பரநாதர் கோயிலுக்குள். ஆட்டோ வைத்துக்கொள்ளுங்கள்."], "s": [["ulagalantha", 0], ["kamakshi", 0.3], ["pavalavannar", 0.9], ["pandavathoothar", 1.4], ["ekambareswarar", 1.2, ["Ekambareswarar", "ஏகாம்பரநாதர்"]]], "r": ["osm"]},
+{"n": ["He stood, he sat, he lay down", "நின்றான், இருந்தான், கிடந்தான்"], "km": 4.4, "mode": "driving", "x": ["Thirumazhisai Alvar put three temples of this town into one verse: standing at Ooragam, sitting at Paadagam, lying at Vekka. See them in his order. The last shuts at ten, or wait for five in the evening.", "திருமழிசையாழ்வார் ஒரே பாட்டில் மூன்று கோயிலைப் பாடினார்: ஊரகத்தில் நின்றான்; பாடகத்தில் இருந்தான்; வெஃகாவில் கிடந்தான். அதே வரிசையில் பாருங்கள். கடைசிக் கோயில் பத்து மணிக்குச் சாத்தும்; இல்லையேல் மாலை ஐந்து."], "s": [["ulagalantha", 0], ["pandavathoothar", 1.1], ["yathothkari", 3.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 1.5 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 1.5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About a kilometre and a half north-west of Kanchipuram bus stand.", "காஞ்சிபுரம் பேருந்து நிலையத்திலிருந்து வடமேற்கே சுமார் ஒன்றரை கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 28, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 38, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 67, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 72, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 59 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 59 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Pandava Thoothar temple, Thirupaadagam", "பாண்டவ தூதப் பெருமாள் கோயில், திருப்பாடகம்"], "u": "https://www.youtube.com/watch?v=PmLaHWYxvcg"}
+],
+"refs":{
+"dm": ["Pandava Thoothar Perumal Temple, Thirupaadagam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=231", "press"],
+"wk": ["Pandava Thoothar Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Pandava_Thoothar_Perumal_Temple", "ency"],
+"pm": ["Thirumazhisai Alvar, Tiruchandaviruttam, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html", "book"],
+"dmp": ["Parthasarathy Temple, Chennai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=498", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8427/79.6972", "map"]
+}
+}

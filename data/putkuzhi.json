@@ -1,0 +1,58 @@
+{
+"id":"putkuzhi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.87242, 79.61873],
+"lead":["The old bird Jatayu had fought Ravana to save Sita, and lost. He lived just long enough to tell Rama where she had gone. Then he asked for one thing: ‘Do my last rites yourself.’ Rama laid him on his own thigh, as a son would a father. So he is, in the sanctum here.", "சீதையை மீட்க இராவணனோடு போரிட்டு விழுந்தார் முதிய பறவை ஜடாயு. இராமர் வரும் வரை உயிரைப் பிடித்துக்கொண்டிருந்தார்; சீதை போன வழியைச் சொன்னார். ‘என் ஈமக்கடனை நீயே செய்.’ அதுதான் கடைசி வேண்டுகோள். தந்தைக்கு மகன் போல ஜடாயுவைத் தொடையில் தாங்கினார் இராமர். கருவறையில் இன்றும் அதே கோலம்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Vijayaraghava Perumal, with Jatayu on his thigh", "விஜயராகவப் பெருமாள்; தொடையில் ஜடாயு"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Maragathavalli", "மரகதவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Jatayu Tirtha, opened by Rama’s arrow", "ஜடாயு தீர்த்தம்; இராமர் அம்பால் உண்டானது"], "r": ["dm"]},
+{"k": ["The name", "பெயர்"], "v": ["Pul, a bird; kuzhi, the pit of its last rites", "புள் என்றால் பறவை; குழி, ஈமக்கடன் செய்த இடம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Get down at Baluchetti Chatram", "பாலுசெட்டி சத்திரத்தில் இறங்குங்கள்"], "x": ["It is on the Chennai to Vellore road, 11 km from Kanchipuram. The temple is about a kilometre from the stop.", "சென்னை – வேலூர் சாலையில், காஞ்சிபுரத்திலிருந்து 11 கி.மீ. நிறுத்தத்திலிருந்து கோயில் சுமார் ஒரு கி.மீ."], "r": ["dm", "osm"]},
+{"t": ["Nothing into the tank, please", "குளத்தில் எதையும் போடாதீர்கள்"], "x": ["In October 2026 fish died in it, and the newspaper blamed the plastic and the waste. Carry yours home.", "2026 அக்டோபரில் மீன்கள் செத்து மிதந்தன; பிளாஸ்டிக்கும் குப்பையும்தான் காரணம் என்றது செய்தி. குப்பையைக் கையோடு எடுத்துச் செல்லுங்கள்."], "r": ["nt"]}
+],
+"rahas":{"pair":{"file": "photos/putkuzhi", "w": 800, "h": 580, "deep": [-13.3, 268.6, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Roasted gram that sprouts", "முளைக்கும் வறுத்த பயறு"], "t": ["Can a roasted seed grow?", "வறுத்த பயறு முளைக்குமா?"], "x": ["A woman who longs for a child sleeps with roasted, soaked gram tied in the fold of her sari.", "பிள்ளைக்கு ஏங்கும் பெண், வறுத்து நனைத்த பயறை மடியில் கட்டிக்கொண்டு உறங்குகிறாள்."], "b": ["In the morning", "விடியற்காலையில்"], "c": ["Back to the night", "மீண்டும் இரவு"], "n": ["If it has sprouted, people believe, a child will come. That is the goddess’s name here: she who makes roasted gram sprout. It is a matter of faith. Please see a doctor too.", "முளைத்திருந்தால் பிள்ளை பிறக்கும் என்பது நம்பிக்கை. தாயாரின் பெயரே அதுதான்: வறுத்த பயறை முளைக்க வைக்கும் மரகதவல்லி. இது நம்பிக்கை; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Some things here stand where you would not expect them.", "இங்கே சில அமைப்புகள் வழக்கத்துக்கு மாறானவை."], "r": ["dm"], "s": [{"n": ["A flagstaff outside", "வெளியே கொடிமரம்"], "x": ["A funeral was held here. Out of respect the flagstaff and the altar are kept outside.", "ஈமக்கடன் நடந்த இடம். அந்த மரியாதைக்காகக் கொடிமரமும் பலிபீடமும் கோயிலுக்கு வெளியே."], "r": ["dm"]}, {"n": ["The goddesses changed sides", "இடம் மாறிய தேவியர்"], "x": ["The fire was too hot, they say. So Sridevi moved to his left and Bhudevi to his right.", "தீயின் வெப்பம் தாங்கவில்லையாம். ஸ்ரீதேவி இடப்பக்கமும் பூதேவி வலப்பக்கமும் மாறினார்கள்."], "r": ["dm"]}, {"n": ["The horse that moves", "அசையும் கல் குதிரை"], "x": ["The stone horse of the story below. Ask to see it.", "கீழே உள்ள கதையின் கல் குதிரை. காட்டச் சொல்லிப் பாருங்கள்."], "r": ["dm"]}]},
+"festlead":["Whenever the god goes out in procession, Jatayu is honoured with him.", "பெருமாள் புறப்படும்போதெல்லாம் ஜடாயுவுக்கும் சகல மரியாதை."],
+"festr":["dm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Float on the new moon: 6 February in 2027", "அமாவாசையில் தெப்பம்: 2027-இல் பிப்ரவரி 6"], "r": ["dm"]},
+{"k": ["February – March", "மாசி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Pavitrotsavam", "பவித்ரோற்சவம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A son’s duty, done by Rama", "இராமரே செய்த கடன்"], "x": ["Rama himself did the last rites here. So people come on the new moon to do the same for their own parents, and believe it counts double.", "இராமரே ஈமக்கடன் செய்த இடம். அதனால் அமாவாசையில் பெற்றோருக்கும் முன்னோருக்கும் தர்ப்பணம் செய்ய வருகிறார்கள்; பலன் இரட்டிப்பு என்பது நம்பிக்கை."], "r": ["dm"]},
+{"t": ["Ramanuja’s first teacher", "இராமானுசரின் முதல் ஆசிரியர்"], "x": ["Yadavaprakasa lived in this village. The boy who would outgrow him studied under him.", "யாதவப்பிரகாசர் வாழ்ந்தது இந்த ஊர். பிறகு குருவையே மிஞ்சிய இராமானுசர் அவரிடம் படித்தார்."], "r": ["dm"]}
+],
+"verse":{"ta": "புலங்கெழு பொருநீர்ப் புட்குழி பாடும்", "en": "She sings of Putkuzhi, where the water beats against the fields.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.7.8. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.7.8"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The sculptor who refused", "மறுத்த சிற்பி"], "x": ["A sculptor made this temple a stone horse whose limbs moved like a living one’s. Everyone wanted another. ‘Never again, for anyone,’ he said, and he died keeping his word. The god has not forgotten him. On the eighth day of the festival he goes in procession to the street that bears the sculptor’s name.", "உயிருள்ள குதிரை போலவே உறுப்புகள் அசையும் ஒரு கல் குதிரையை இந்தக் கோயிலுக்குச் செய்தார் ஒரு சிற்பி. ‘இதுபோல இன்னொன்று இனி யாருக்கும் செய்ய மாட்டேன்’ என்றார். உயிர் போகும் வரை அந்தச் சொல்லைக் காத்தார். பெருமாள் அவரை மறக்கவில்லை. விழாவின் எட்டாம் நாள், சிற்பியின் பெயர் கொண்ட தெருவுக்கு அவரே எழுந்தருளுகிறார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Jatayu’s last rites were done here.”", "“ஜடாயுவின் ஈமக்கடன் நடந்தது இங்கேதான்.”"], "v": ["More than one temple says so", "ஒன்றுக்கு மேற்பட்ட கோயில்கள் சொல்வது"], "k": "diff", "x": ["Pullabhoothangudi, near Kumbakonam, tells the same story of itself, and so do other places. It is the Ramayana, held dear in many towns.", "கும்பகோணம் அருகே புள்ளபூதங்குடியும் இதே கதையைச் சொல்கிறது; வேறு ஊர்களும் உண்டு. இராமாயணத்தைப் பல ஊர்கள் தம் கதையாகக் கொண்டாடுகின்றன."], "r": ["dm", "dmb"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pullabhoothangudi", "The same bird, the same last rites.", "அதே பறவை; அதே ஈமக்கடன்.", "235"], ["varadharaja", "What came of Ramanuja and that teacher.", "அந்த ஆசிரியரும் இராமானுசரும்: மீதிக் கதை.", "15"]], "r": ["dmb", "dmr"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kailasanathar", "On the road into Kanchipuram.", "காஞ்சிபுரத்துக்குள் நுழையும் வழி.", "10"], ["ekambareswarar", "Shiva under the mango tree.", "மாமரத்தடிச் சிவன்.", "10"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The bird, the giant, the eight hands", "பறவை, பெரிய கண்ணன், எட்டுக் கைகள்"], "km": 13.3, "mode": "driving", "x": ["Thiruputkuzhi at seven, before the town wakes. Be at the giant Krishna by ten; he shuts at eleven. Ashtabujam is there till noon.", "ஏழு மணிக்கே திருப்புட்குழி. பத்து மணிக்குள் பெரிய கண்ணனிடம் போய்விடுங்கள்; பதினொன்றுக்குச் சாத்தும். அஷ்டபுஜம் நண்பகல் வரை."], "s": [["putkuzhi", 0], ["pandavathoothar", 10.1], ["ashtabujam", 3.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 11 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Get down at Baluchetti Chatram, on the Kanchipuram to Vellore road. The temple is about a kilometre from there.", "காஞ்சிபுரம் – வேலூர் சாலையில் பாலுசெட்டி சத்திரம். அங்கிருந்து கோயில் சுமார் ஒரு கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 30, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 48, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 58, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 80, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 66 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 66 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Vijayaraghava Perumal temple, Thiruputkuzhi", "விஜயராகவப் பெருமாள் கோயில், திருப்புட்குழி"], "u": "https://www.youtube.com/watch?v=D6RGqXsksSk"}
+],
+"refs":{
+"dm": ["Vijayaraghava Perumal Temple, Thiruputkuzhi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=261", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nt": ["Fish dead in the tank at Thiruputkuzhi, 13 October 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=165562", "news"],
+"dmb": ["Valvil Raman Temple, Thirupullabhoothangudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=394", "press"],
+"dmr": ["Varadharaja Perumal Temple, Kanchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=633", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8724/79.6187", "map"]
+}
+}

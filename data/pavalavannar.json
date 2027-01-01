@@ -1,0 +1,59 @@
+{
+"id":"pavalavannar",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.84372, 79.70757],
+"lead":["He is red, like coral. Demons had come to break up Brahma’s sacrifice. Vishnu fought them, and when he turned round he was covered in their blood, and shining. Brahma looked at him and saw coral. That became his name.", "பவளம் போல் சிவப்பு. பிரம்மாவின் வேள்வியைக் கெடுக்க வந்த அரக்கர்களோடு போரிட்டார் பெருமாள். சிதறிய இரத்தத்தோடு திரும்பி நின்றபோது பவளம் போல் ஒளிர்ந்தார். அதுவே பெயரானது: பவளவண்ணர்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Pavalavannar, the coral-coloured; also Pravalavannar", "பவளவண்ணர்; பிரவாளவண்ணர் என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Pavalavalli, or Pravalavalli", "பவளவல்லி; பிரவாளவல்லி"], "r": ["dm"]},
+{"k": ["How he sits", "கோலம்"], "v": ["On the serpent Adisesha, facing west", "ஆதிசேஷன் மேல், மேற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Five tiers", "ஐந்து நிலை"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Ask before you come", "வருமுன் கேளுங்கள்"], "x": ["The temple has been under repair since July 2025. In late 2026 the newspaper said the consecration was planned for February 2027, with no date fixed. Parts may be closed. Ask at another Kanchi temple, or ask your auto driver.", "2025 ஜூலை முதல் திருப்பணி. 2027 பிப்ரவரியில் குடமுழுக்கு நடத்தத் திட்டம் என்று 2026 இறுதியில் செய்தி; தேதி முடிவாகவில்லை. சில பகுதிகள் மூடியிருக்கலாம். பக்கத்துக் கோயிலிலோ ஆட்டோ ஓட்டுநரிடமோ கேளுங்கள்."], "r": ["nk"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["About a kilometre, and less from the railway station.", "சுமார் ஒரு கி.மீ.; ரயில் நிலையத்திலிருந்து இன்னும் குறைவு."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/pavalavannar", "w": 800, "h": 580, "deep": [-14.7, 261.6, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The kick", "ஓர் உதை"], "t": ["Who would kick a god?", "பெருமாளையே உதைத்தவர் யார்?"], "x": ["The sage Bhrigu came to visit. Vishnu went on talking to Lakshmi. The sage lost his temper.", "பார்க்க வந்தார் பிருகு முனிவர். இலட்சுமியோடு பேசிக்கொண்டே இருந்தார் பெருமாள். முனிவருக்குக் கோபம்."], "b": ["The sage is sorry", "வருந்தும் முனிவர்"], "c": ["Back to the kick", "மீண்டும் உதை"], "n": ["‘Did I hurt your foot?’ asked Vishnu, and stroked it. Ashamed, Bhrigu went from temple to temple, and was forgiven here. He is in the sanctum still, praying.", "‘கால் வலிக்கிறதா?’ என்று முனிவரின் பாதத்தை வருடினார் பெருமாள். வெட்கிப்போன பிருகு கோயில் கோயிலாகப் போனார்; மன்னிப்பு கிடைத்தது இங்கே. இன்றும் கருவறையில் வணங்கியபடி இருக்கிறார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["If the repairs allow, look up and look down.", "திருப்பணி இடம் கொடுத்தால் மேலேயும் கீழேயும் பாருங்கள்."], "r": ["dm"], "s": [{"n": ["The round tank", "வட்டக் குளம்"], "x": ["It is shaped like the disc. In the middle of it, they say, he destroyed the demons.", "சக்கரம் போல் வட்டம். இதன் நடுவில்தான் அரக்கர்களை அழித்தார் என்பார்கள்."], "r": ["dm"]}, {"n": ["Eight on the ceiling", "மேற்கூரையில் எட்டுப் பேர்"], "x": ["The guardians of the eight directions, in front of the goddess’s shrine. People with trouble over a house stand below them and pray.", "தாயார் சந்நிதி முன் மண்டபத்தில் எட்டுத் திசைக் காவலர்கள். வீடு கட்டுவதில் தடை உள்ளவர்கள் கீழே நின்று வேண்டுவார்கள்."], "r": ["dm"]}, {"n": ["The green one", "பச்சைவண்ணர்"], "x": ["The coral god has a green companion, Pachaivannar, in a temple across the road.", "பவளத்துக்குத் துணையாகப் பச்சை: எதிர்ப்பக்கம் பச்சைவண்ணர் கோயில்."], "r": ["wk"]}]},
+"festlead":["Ten days in Vaikasi. With the repairs going on, ask whether it will be held.", "வைகாசியில் பத்து நாள். திருப்பணி நடப்பதால் விழா உண்டா என்று கேளுங்கள்."],
+"festr":["dm", "nk"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Brahmotsavam, 10 days", "பிரம்மோற்சவம், 10 நாள்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Pavitrotsavam, 5 days", "பவித்ரோற்சவம், 5 நாள்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspaper’s own site were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளத்தையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A colour for every age", "யுகத்துக்கு ஒரு நிறம்"], "x": ["White as milk in the first age, coral in the second, green in the third, blue in ours. So this is the Vishnu of the second.", "கிருத யுகத்தில் பால் நிறம்; திரேதா யுகத்தில் பவளம்; துவாபர யுகத்தில் பச்சை; கலியுகத்தில் நீலம். இவர் திரேதா யுகத்துப் பெருமாள்."], "r": ["dm"]},
+{"t": ["Face to face with Shiva", "சிவனுக்கு நேர் எதிரே"], "x": ["Ekambareswarar’s temple is to the west, in a straight line. The two gods look at each other across the town.", "நேர் மேற்கே ஏகாம்பரநாதர். ஊருக்கு நடுவே இருவரும் ஒருவரை ஒருவர் பார்த்தபடி இருக்கிறார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "பவள வண்ணா\nஎங்குற்றாய் எம்பெருமான் உன்னை நாடி\nஏழையேன் இங்ஙனமே உழிதரு கேனே", "en": "O coral-coloured one, where are you, my lord? I am poor, and I go about like this, looking for you.", "by": ["Thirumangai Alvar, Tirunedunthandakam 9. Translated for this guide.", "திருமங்கையாழ்வார், திருநெடுந்தாண்டகம் 9"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Why Brahma needed that fire", "பிரம்மா ஏன் வேள்வி செய்தார்?"], "x": ["Brahma and Vishnu once argued over who was greater. ‘Find my foot, or find my head,’ said Shiva. Vishnu searched for the foot, and admitted he could not find it. Brahma said he had seen the head, and it was a lie. So he was to have no temples on earth. This sacrifice was his way of saying sorry. Then he forgot to ask his wife, and that is where all the trouble in Kanchi begins.", "யார் பெரியவர் என்று பிரம்மாவுக்கும் பெருமாளுக்கும் போட்டி. ‘என் அடியையோ முடியையோ காணுங்கள்’ என்றார் சிவன். அடியைக் காண முடியவில்லை என்று ஒப்புக்கொண்டார் பெருமாள். முடியைக் கண்டேன் என்று பொய் சொன்னார் பிரம்மா. அதனால் பூமியில் அவருக்குக் கோயில் இல்லை. அதற்குப் பரிகாரமாகத்தான் இந்த வேள்வி. அதிலும் மனைவியை அழைக்க மறந்தார்; காஞ்சிக் கதைகள் எல்லாம் அங்கேதான் தொடங்குகின்றன."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“In our age Vishnu is blue, in the one before, green.”", "“கலியுகத்தில் நீலம், துவாபரத்தில் பச்சை.”"], "v": ["A belief, as this temple tells it", "இந்தக் கோயிலின் மரபு சொல்வது"], "k": "trad", "x": ["This is the order given for this temple. It explains his colour. It is not something a record can settle.", "இந்தக் கோயிலுக்குச் சொல்லப்படும் வரிசை இது; அவர் நிறத்துக்கான விளக்கம். ஆவணத்தால் முடிவு செய்யும் விஷயம் அல்ல."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["ashtabujam", "The same demons, met with eight arms.", "அதே அரக்கர்கள்; எட்டுக் கைகளோடு.", "2.7"], ["thiruthanka", "The same fire, in the dark.", "அதே வேள்வி; இருட்டில்.", "2.7"]], "r": ["dme", "dml"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["ekambareswarar", "The god he looks at.", "இவர் பார்த்துக்கொண்டிருப்பவர்.", "1.4"], ["kamakshi", "The goddess of Kanchi.", "காஞ்சியின் அம்மன்.", "0.9"], ["ulagalantha", "Four Divya Desams in one.", "ஒரே கோயிலில் நான்கு.", "0.9"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Eight Divya Desams before noon", "நண்பகலுக்குள் எட்டுத் திவ்ய தேசம்"], "km": 3.8, "mode": "driving", "x": ["Ulagalantha alone holds four. The fifth is inside Kamakshi’s temple. Coral Vishnu opens at eight. Then the giant Krishna, who shuts at eleven. The eighth is inside Ekambareswarar. Take an auto for the round.", "உலகளந்த பெருமாள் கோயிலிலேயே நான்கு. ஐந்தாவது காமாட்சி அம்மன் கோயிலுக்குள். பவளவண்ணர் எட்டு மணிக்குத் திறக்கும். பிறகு பெரிய கண்ணன்; பதினொன்றுக்குச் சாத்தும். எட்டாவது ஏகாம்பரநாதர் கோயிலுக்குள். ஆட்டோ வைத்துக்கொள்ளுங்கள்."], "s": [["ulagalantha", 0], ["kamakshi", 0.3], ["pavalavannar", 0.9], ["pandavathoothar", 1.4], ["ekambareswarar", 1.2, ["Ekambareswarar", "ஏகாம்பரநாதர்"]]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 0.8 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 0.8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About a kilometre north of Kanchipuram bus stand.", "காஞ்சிபுரம் பேருந்து நிலையத்துக்கு வடக்கே சுமார் ஒரு கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 28, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 38, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 68, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 71, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 57 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 57 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Pavalavannar temple, Kanchipuram", "பவளவண்ணர் கோயில், காஞ்சிபுரம்"], "u": "https://www.youtube.com/watch?v=5-zMSKsNuwE"}
+],
+"refs":{
+"dm": ["Pavalavannar Temple, Kanchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=241", "press"],
+"wk": ["Pavalavannam Temple, Wikipedia", "https://en.wikipedia.org/wiki/Pavalavannam_Temple", "ency"],
+"pm": ["The third thousand of the Divya Prabandham, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"nk": ["The consecration planned at the Pavalavannar temple, Dinamalar, 2026 (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-kancheepuram/kumbhabhishekam-at-kanchi-pavalavannar-temple/4407905", "news"],
+"dme": ["Ashtabuja Perumal Temple, Kanchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=500", "press"],
+"dml": ["Vilakkoli Perumal Temple, Thooppul, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=270", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8437/79.7076", "map"]
+}
+}

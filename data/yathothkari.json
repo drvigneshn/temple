@@ -1,0 +1,59 @@
+{
+"id":"yathothkari",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.82412, 79.71224],
+"lead":["‘My student has been sent away, and I am going with him. What is there for you here? Roll up your mat and come.’ The poet said it, and the god did it. He rolled up his serpent and walked out. When he came back he lay down the other way round, and he has lain that way ever since.", "‘என் சீடனை ஊரை விட்டு அனுப்பிவிட்டார்கள்; நானும் போகிறேன். உனக்கு இங்கே என்ன வேலை? பாயைச் சுருட்டிக்கொண்டு வா.’ சொன்னார் ஆழ்வார். சொன்னபடியே செய்தார் பெருமாள். திரும்பி வந்து படுத்தபோது பக்கம் மாறிவிட்டது; இன்றும் அப்படியே."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Sonnavannam Seitha Perumal, who did as he was told; in Sanskrit, Yathothkari", "சொன்ன வண்ணம் செய்த பெருமாள்; யதோத்காரி என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Komalavalli", "கோமளவல்லி"], "r": ["dm"]},
+{"k": ["How he lies", "கோலம்"], "v": ["On the serpent, his face to the west", "பாம்பணையில், மேற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thiruvekka", "திருவெஃகா"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Mornings end at ten", "காலை பத்து மணி வரைதான்"], "x": ["The temple closes early. The evening begins at five. Other lists give other hours, so phone first.", "காலையில் சீக்கிரம் நடை சாத்தும்; மாலை ஐந்துக்குத் திறக்கும். வேறு தளங்களில் வேறு நேரம் உள்ளது; போன் செய்துவிட்டு வாருங்கள்."], "r": ["dm"]},
+{"t": ["On the way to Varadharaja", "வரதராஜர் கோயில் வழியில்"], "x": ["It is on the road from Addison Pettai, a little over a kilometre and a half before Varadharaja.", "ஆடிசன் பேட்டையிலிருந்து வரதர் கோயிலுக்குப் போகும் சாலை. வரதருக்கு ஒன்றரை கி.மீ. முன்னால்."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/yathothkari", "w": 800, "h": 580, "deep": [-12.7, 239.9, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The rolled-up mat", "சுருட்டிய பாய்"], "t": ["Would a god leave, if you asked?", "கூப்பிட்டால் பெருமாள் வருவாரா?"], "x": ["He lies on his serpent by the river. A poet comes to say goodbye.", "ஆற்றங்கரையில் பாம்பணையில் படுத்திருக்கிறார். விடைபெற வருகிறார் ஆழ்வார்."], "b": ["‘Roll it up and come’", "‘சுருட்டிக்கொண்டு வா’"], "c": ["Back to his rest", "மீண்டும் உறக்கம்"], "n": ["He went, mat and all. Now look at him in the sanctum: elsewhere Vishnu lies from left to right, and here from right to left. People say it is because he got up once and came back.", "பாயோடு கிளம்பினார். கருவறையில் பாருங்கள்: மற்ற இடங்களில் இடமிருந்து வலமாகச் சயனம்; இங்கே வலமிருந்து இடம். ஒருமுறை எழுந்துபோய்த் திரும்பி வந்ததால் என்பார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["There is a tank too, and an Alvar who was born in it.", "ஒரு குளமும் உண்டு; அதில் ஓர் ஆழ்வார் பிறந்தார்."], "r": ["dm"], "s": [{"n": ["The pond of the golden lotus", "பொற்றாமரைக் குளம்"], "x": ["Poigai means pond. Poigai Alvar, first of the twelve, was found here in a golden lotus.", "பொய்கை என்றால் குளம். பன்னிரு ஆழ்வாரில் முதல்வரான பொய்கை ஆழ்வார் இங்கே பொற்றாமரையில் தோன்றினார்."], "r": ["dm", "np"]}, {"n": ["Rama and his family", "இராமர் சந்நிதி"], "x": ["With Sita, Lakshmana and Hanuman.", "சீதை, இலட்சுமணர், அனுமனோடு."], "r": ["dm"]}]},
+"festlead":["On the full moon of Aadi he goes out on Garuda. In Aippasi the first Alvar has his birthday.", "ஆடிப் பௌர்ணமியில் கருட சேவை. ஐப்பசியில் முதல் ஆழ்வாரின் பிறந்தநாள்."],
+"festr":["ng", "np"],
+"year":[
+{"k": ["July – August", "ஆடி"], "v": ["Garuda Seva on the full moon: 18 July in 2027", "பௌர்ணமியில் கருட சேவை: 2027-இல் ஜூலை 18"], "r": ["ng"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Poigai Alvar’s star, Thiruvonam: 6 November in 2027", "பொய்கை ஆழ்வார் திருநட்சத்திரம், திருவோணம்: 2027-இல் நவம்பர் 6"], "r": ["np"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["He lay down in front of a river", "ஆற்றின் குறுக்கே படுத்தார்"], "x": ["Saraswati came rushing as the river Vegavati to drown Brahma’s sacrifice. Vishnu lay across her path. Vega, speed, became Vekka.", "பிரம்மாவின் வேள்வியை மூழ்கடிக்க வேகவதி ஆறாகப் பாய்ந்தாள் சரஸ்வதி. குறுக்கே படுத்தார் பெருமாள். வேகவதிதான் வெஃகா ஆனது."], "r": ["dm"]},
+{"t": ["In the oldest Tamil books", "பழந்தமிழ் நூலில்"], "x": ["Perumpanatruppadai, a poem far older than the Alvars, already speaks of the god lying at Vekka.", "ஆழ்வார்களுக்கும் முந்தைய பெரும்பாணாற்றுப்படையிலேயே வெஃகாவில் பள்ளிகொண்ட பெருமாள் வருகிறார்."], "r": ["wk"]}
+],
+"verse":{"ta": "வேங்கடமும் விண்ணகரும் வெஃகாவும் அஃகாத\nபூங்கிடங்கில் நீள்கோவல் பொன்னகரும் நான்கிடத்தும்\nநின்றான் இருந்தான் கிடந்தான் நடந்தானே\nஎன்றால் கெடுமாம் இடர்", "en": "At Vengadam, Vinnagaram, Vekka and Kovalur he stood, he sat, he lay, he walked. Say it, and trouble is gone.", "by": ["Poigai Alvar, First Tiruvandadi 77. Translated for this guide.", "பொய்கை ஆழ்வார், முதல் திருவந்தாதி 77"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The old woman and the king", "மூதாட்டியும் மன்னனும்"], "x": ["An old woman swept the poet’s hut every day. He asked what she would like. ‘To be young,’ she said, and so she was. The Pallava king married her. Years went by. He grew old, and she did not. So he sent for the poet’s student and ordered the same gift. ‘It is not for everyone,’ said Kanikannan. And that is how he came to be sent out of the town.", "ஆழ்வாரின் குடிலைத் தினமும் பெருக்கினார் ஒரு மூதாட்டி. ‘என்ன வேண்டும்?’ என்றார் ஆழ்வார். ‘இளமை’ என்றார்; கிடைத்தது. பல்லவ மன்னன் அவரை மணந்தான். காலம் ஓடியது. மன்னனுக்கு முதுமை; அவருக்கு இல்லை. ‘எனக்கும் வேண்டும்’ என்று ஆழ்வாரின் சீடர் கனிகண்ணனைக் கேட்டான். ‘எல்லோருக்கும் தர முடியாது’ என்றார். அதனால்தான் ஊரை விட்டு அனுப்பினான்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“He lies the other way round from every other Vishnu.”", "“மற்றப் பெருமாளுக்கு நேர் மாறாகப் படுத்திருக்கிறார்.”"], "v": ["So the temple says", "கோயில் மரபு சொல்வது"], "k": "trad", "x": ["Dinamalar says he lies from right to left, unlike the others. Wikipedia says he rests on his left arm. Both give the same reason: he came back.", "மற்ற கோயில்களுக்கு மாறாக வலமிருந்து இடமாக என்கிறது தினமலர். இடது கையை ஊன்றி என்கிறது விக்கிப்பீடியா. இருவரும் சொல்லும் காரணம் ஒன்றே: போய்த் திரும்பியதால்."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He sat there and lay here, in the same verse.", "அங்கே இருந்தான், இங்கே கிடந்தான்: ஒரே பாட்டு.", "3.3"], ["varadharaja", "The god for whose sake he stopped the river.", "இவர் ஆற்றைத் தடுத்தது அந்த வேள்விக்காக.", "1.6"]], "r": ["pmt", "dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["ashtabujam", "Almost next door: eight arms, eight weapons.", "அடுத்த வீடு போல: எட்டுக் கை, எட்டு ஆயுதம்.", "0.3"], ["thiruthanka", "The god who came as light.", "ஒளியாக வந்தவர்.", "1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four on foot, before ten", "பத்து மணிக்குள், நடந்தே நான்கு"], "km": 1.7, "mode": "walking", "x": ["Begin at Thiruvekka at half past seven. The temple of light shuts at ten as well, so go there straight after Ashtabujam, which is almost next door. The man-lion is a short walk further on, and is there till eleven. An auto does the same round if walking is hard.", "காலை ஏழரைக்குத் திருவெஃகா. அஷ்டபுஜம் அடுத்த வீடு போலத்தான். திருவெஃகாவும் விளக்கொளியும் பத்து மணிக்கே நடை சாத்தும். அங்கிருந்து சிறு நடை, சிங்கப் பெருமாள்; பதினொன்று வரை. நடக்க முடியாவிட்டால் ஆட்டோவிலேயே சுற்றலாம்."], "s": [["yathothkari", 0], ["ashtabujam", 0.3], ["thiruthanka", 0.9], ["velukkai", 0.5]], "r": ["osm"]},
+{"n": ["He stood, he sat, he lay down", "நின்றான், இருந்தான், கிடந்தான்"], "km": 4.4, "mode": "driving", "x": ["Thirumazhisai Alvar put three temples of this town into one verse: standing at Ooragam, sitting at Paadagam, lying at Vekka. See them in his order. The last shuts at ten, or wait for five in the evening.", "திருமழிசையாழ்வார் ஒரே பாட்டில் மூன்று கோயிலைப் பாடினார்: ஊரகத்தில் நின்றான்; பாடகத்தில் இருந்தான்; வெஃகாவில் கிடந்தான். அதே வரிசையில் பாருங்கள். கடைசிக் கோயில் பத்து மணிக்குச் சாத்தும்; இல்லையேல் மாலை ஐந்து."], "s": [["ulagalantha", 0], ["pandavathoothar", 1.1], ["yathothkari", 3.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 3.4 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 3.4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About two kilometres south-east of Kanchipuram bus stand, on the way to Varadharaja.", "காஞ்சிபுரம் பேருந்து நிலையத்திலிருந்து தென்கிழக்கே சுமார் இரண்டு கி.மீ.; வரதராஜர் கோயில் வழி."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 31, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 35, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 70, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 73, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 59 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 59 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Sonnavannam Seitha Perumal, Thiruvekka", "சொன்ன வண்ணம் செய்த பெருமாள், திருவெஃகா"], "u": "https://www.youtube.com/watch?v=rEhHFMxxK0Q"}
+],
+"refs":{
+"dm": ["Sonnavannam Seitha Perumal Temple, Thiruvekka, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=242", "press"],
+"wk": ["Yathothkari Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Yathothkari_Perumal_Temple", "ency"],
+"pm": ["The third thousand of the Divya Prabandham, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"pmt": ["Thirumazhisai Alvar, Tiruchandaviruttam, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html", "book"],
+"np": ["Poigai Alvar, his life, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=1661", "news"],
+"ng": ["The Garuda Seva of the Aadi full moon at Kanchipuram, 29 July 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=163227", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8241/79.7122", "map"]
+}
+}

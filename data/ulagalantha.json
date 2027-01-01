@@ -1,0 +1,62 @@
+{
+"id":"ulagalantha",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.83905, 79.70495],
+"lead":["King Mahabali gave the dwarf three steps of land. The dwarf grew until he filled the sky, and Bali was pressed down below the earth. There he began to weep. ‘He grew so tall, and I never saw it!’ Vishnu came again, just for him, and that is the giant you see here.", "குள்ளமாக வந்தவருக்கு மூன்றடி நிலம் தந்தார் மகாபலி. வானளவு வளர்ந்தார் பெருமாள்; பாதாளத்துக்குப் போனார் மகாபலி. அங்கே ஒரே வருத்தம்: ‘அவ்வளவு பெரிய உருவத்தை நான் பார்க்கவே இல்லையே!’ அவருக்காக மட்டும் மறுபடி வந்தார். அந்தப் பேருருவம்தான் இங்கே."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Ulagalantha Perumal, who measured the world. Facing west", "உலகளந்த பெருமாள்; மேற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Amudhavalli", "அமுதவல்லி"], "r": ["dmv"]},
+{"k": ["The four in one", "நான்கும் ஒன்றில்"], "v": ["Ooragam, Neeragam, Karagam and Karvanam", "ஊரகம், நீரகம், காரகம், கார்வானம்"], "r": ["dm"]},
+{"k": ["Oldest writing", "பழைய கல்வெட்டு"], "v": ["846, in the reign of the Pallava king Nandivarman III", "கி.பி. 846; மூன்றாம் நந்திவர்ம பல்லவர் காலம்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Ask to be shown all four", "நான்கையும் கேட்டுப் பாருங்கள்"], "x": ["Three of the shrines are small and easy to miss. Tell the priest you have come for the four Divya Desams.", "மூன்று சந்நிதிகள் சிறியவை; கவனிக்காமல் போய்விடலாம். ‘நான்கு திவ்ய தேசமும் பார்க்க வேண்டும்’ என்று அர்ச்சகரிடம் சொல்லுங்கள்."], "r": ["dm"]},
+{"t": ["Near the bus stand", "பேருந்து நிலையம் அருகில்"], "x": ["Half a kilometre, on the way to Kamakshi’s temple. You can walk.", "அரை கி.மீ.; காமாட்சி அம்மன் கோயிலுக்குப் போகும் வழி. நடந்தே போகலாம்."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/ulagalantha", "w": 800, "h": 580, "deep": [-13.6, 253.8, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The giant and the snake", "பேருருவமும் பாம்பும்"], "t": ["Could Bali see him at last?", "மகாபலி முழுதும் பார்த்தாரா?"], "x": ["One foot on the earth, one raised to the sky. Bali looked up from below, and still could not see it all.", "ஒரு கால் மண்ணில்; ஒரு கால் விண்ணில். கீழிருந்து பார்த்தார் மகாபலி; இன்னும் முழுதாகத் தெரியவில்லை."], "b": ["A smaller form", "சிறிய உருவம்"], "c": ["Back to the giant", "மீண்டும் பேருருவம்"], "n": ["So Vishnu sat down beside him in a form he could see: the serpent Adisesha. His shrine is to the left of the giant. Uragam means snake, and became Ooragam.", "அவர் கண்ணுக்குத் தெரியும்படி ஆதிசேஷனாக அருகே அமர்ந்தார் பெருமாள். பேருருவத்துக்கு இடப்பக்கம் அந்தச் சந்நிதி. உரகம் என்றால் பாம்பு; அது ஊரகம் ஆனது."], "r": ["dm"]},
+"walk":{"t": ["The four Divya Desams", "நான்கு திவ்ய தேசங்கள்"], "x": ["You can stand before four of the 108 without leaving this one temple.", "கோயிலை விட்டு வெளியே வராமல் 108-இல் நான்கைப் பார்க்கலாம்."], "r": ["dm"], "s": [{"n": ["Ooragam", "ஊரகம்"], "x": ["The giant, and the serpent beside him. His right foot is down and his left is up.", "பேருருவம்; அருகே ஆதிசேஷன். வலது கால் ஊன்றி, இடது கால் தூக்கியிருக்கிறார்."], "r": ["dm"]}, {"n": ["Neeragam", "நீரகம்"], "x": ["Jagadeesa Perumal and Nilamangai Valli.", "ஜெகதீசப் பெருமாள், நிலமங்கை வல்லி."], "r": ["dmn"]}, {"n": ["Karagam", "காரகம்"], "x": ["Karunakara Perumal and Padmamani.", "கருணாகரப் பெருமாள், பத்மாமணி நாச்சியார்."], "r": ["dmk"]}, {"n": ["Karvanam", "கார்வானம்"], "x": ["Karvana Perumal and Kamalavalli.", "கார்வானப் பெருமாள், கமலவல்லி நாச்சியார்."], "r": ["dmv"]}, {"n": ["Hanuman with four arms", "நான்கு கை ஆஞ்சநேயர்"], "x": ["Opposite the temple. He holds the conch and the disc, as Vishnu does.", "கோயிலுக்கு எதிரே. பெருமாளைப் போலச் சங்கும் சக்கரமும் கையில்."], "r": ["dm"]}]},
+"festlead":["Ten days in Thai, from about the middle of January.", "தை மாதம் பத்து நாள்; ஜனவரி நடுவில் தொடங்கும்."],
+"festr":["nb"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Brahmotsavam, 10 days", "பிரம்மோற்சவம், 10 நாள்"], "r": ["nb"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["‘Where is the third?’", "‘மூன்றாவது அடி எங்கே?’"], "x": ["Look at his hands. Two fingers are up on one side, for the two steps he has taken. One is up on the other: where shall I put this?", "கைகளைப் பாருங்கள். ஒரு கையில் இரண்டு விரல்: அளந்தது இரண்டடி. மறு கையில் ஒரு விரல்: இன்னும் ஓரடி எங்கே?"], "r": ["dmv"]},
+{"t": ["Sweet milk rice for the serpent", "ஆதிசேஷனுக்குப் பாயசம்"], "x": ["Couples hoping for a child offer payasam at the serpent’s shrine. It is a matter of faith; see a doctor too.", "பிள்ளை வரம் வேண்டுவோர் ஆதிசேஷனுக்குப் பாயசம் படைப்பார்கள். இது நம்பிக்கை; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "நீரகத்தாய் நெடுவரையி னுச்சி மேலாய்\nநிலாத்திங்கள் துண்டகத்தாய் நிறைந்த கச்சி\nஊரகத்தாய்", "en": "You in Neeragam, you on the peak of the tall hill, you in Nilathingal Thundam, you in Ooragam in crowded Kanchi.", "by": ["Thirumangai Alvar, Tirunedunthandakam 8. Translated for this guide.", "திருமங்கையாழ்வார், திருநெடுந்தாண்டகம் 8"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["‘But you are so small’", "‘இவ்வளவு சின்னக் காலா?’"], "x": ["Bali was a good king, and a little too proud of his giving. ‘Three steps, with those feet?’ he laughed. ‘What use is that?’ His teacher saw who the boy was and told him to refuse. Bali would not take back his word. Two steps covered everything. He bent his head for the third.", "நல்ல அரசர் மகாபலி; தானம் செய்வதில் கொஞ்சம் கர்வம். ‘இந்தச் சின்னக் காலுக்கு மூன்றடியா? அதனால் என்ன பயன்?’ என்று சிரித்தார். வந்தவர் யார் என்று குருவுக்குத் தெரிந்தது; ‘கொடுக்காதே’ என்றார். சொன்ன சொல்லை மகாபலி மாற்றவில்லை. இரண்டடியில் எல்லாம் முடிந்தது. மூன்றாவதற்குத் தலையைக் குனிந்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The image is thirty-five feet tall.”", "“சிலையின் உயரம் 35 அடி.”"], "v": ["Very large; the number is not measured", "மிகப் பெரியது; அளவு உறுதியில்லை"], "k": "open", "x": ["Videos give this figure. Dinamalar says only that no other of the 108 is so huge. We found no measured height.", "வீடியோக்கள் சொல்லும் அளவு இது. 108-இல் இவ்வளவு பெரிய உருவம் வேறில்லை என்று மட்டும் சொல்கிறது தினமலர். அளந்த கணக்கு கிடைக்கவில்லை."], "r": ["dm"]},
+{"c": ["“All four were always here.”", "“நான்கும் ஆதியிலிருந்தே இங்கேதான்.”"], "v": ["Three came from elsewhere, it is said", "மூன்று வேறிடத்திலிருந்து வந்தவை என்பார்கள்"], "k": "mid", "x": ["Only Ooragam belongs to this spot. The other three stood somewhere else and were brought here later. Nobody can now say where they were.", "ஊரகம் மட்டுமே இந்த இடத்துக்கு உரியது. மற்ற மூன்றும் வேறிடங்களில் இருந்து பிறகு வந்தவை. எங்கே இருந்தன என்று இன்று யாருக்கும் தெரியாது."], "r": ["dm", "dmv"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He stood here and sat there, in the same verse.", "இங்கே நின்றான், அங்கே இருந்தான்: ஒரே பாட்டு.", "1.1"], ["yathothkari", "And there he lay down.", "அங்கே கிடந்தான்.", "2.3"], ["ekambareswarar", "Nilathingal Thundam, of the same song, is inside.", "அதே பாட்டின் நிலாத்திங்கள் துண்டம் இதற்குள்.", "1.7"]], "r": ["pmt", "pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kamakshi", "The goddess, with Kalvar Perumal inside.", "அம்மன்; உள்ளே கள்வர் பெருமாள்.", "0.3"], ["vaikuntaperumal", "Vishnu on three floors.", "மூன்று தளங்களில் பெருமாள்.", "0.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Eight Divya Desams before noon", "நண்பகலுக்குள் எட்டுத் திவ்ய தேசம்"], "km": 3.8, "mode": "driving", "x": ["Ulagalantha alone holds four. The fifth is inside Kamakshi’s temple. Coral Vishnu opens at eight. Then the giant Krishna, who shuts at eleven. The eighth is inside Ekambareswarar. Take an auto for the round.", "உலகளந்த பெருமாள் கோயிலிலேயே நான்கு. ஐந்தாவது காமாட்சி அம்மன் கோயிலுக்குள். பவளவண்ணர் எட்டு மணிக்குத் திறக்கும். பிறகு பெரிய கண்ணன்; பதினொன்றுக்குச் சாத்தும். எட்டாவது ஏகாம்பரநாதர் கோயிலுக்குள். ஆட்டோ வைத்துக்கொள்ளுங்கள்."], "s": [["ulagalantha", 0], ["kamakshi", 0.3], ["pavalavannar", 0.9], ["pandavathoothar", 1.4], ["ekambareswarar", 1.2, ["Ekambareswarar", "ஏகாம்பரநாதர்"]]], "r": ["osm"]},
+{"n": ["He stood, he sat, he lay down", "நின்றான், இருந்தான், கிடந்தான்"], "km": 4.4, "mode": "driving", "x": ["Thirumazhisai Alvar put three temples of this town into one verse: standing at Ooragam, sitting at Paadagam, lying at Vekka. See them in his order. The last shuts at ten, or wait for five in the evening.", "திருமழிசையாழ்வார் ஒரே பாட்டில் மூன்று கோயிலைப் பாடினார்: ஊரகத்தில் நின்றான்; பாடகத்தில் இருந்தான்; வெஃகாவில் கிடந்தான். அதே வரிசையில் பாருங்கள். கடைசிக் கோயில் பத்து மணிக்குச் சாத்தும்; இல்லையேல் மாலை ஐந்து."], "s": [["ulagalantha", 0], ["pandavathoothar", 1.1], ["yathothkari", 3.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 1.2 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 1.2 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Half a kilometre north of Kanchipuram bus stand.", "காஞ்சிபுரம் பேருந்து நிலையத்துக்கு வடக்கே அரை கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 29, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 37, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 68, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 72, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 58 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 58 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Four Divya Desams in one temple", "ஒரே கோயிலில் நான்கு திவ்ய தேசம்"], "u": "https://www.youtube.com/watch?v=8uvjS4_Zx_Y"}
+],
+"refs":{
+"dm": ["Ulagalantha Perumal Temple: Ooragam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1079", "press"],
+"wk": ["Ulagalantha Perumal Temple, Kanchipuram, Wikipedia", "https://en.wikipedia.org/wiki/Ulagalantha_Perumal_Temple,_Kanchipuram", "ency"],
+"pm": ["The third thousand of the Divya Prabandham, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"pmt": ["Thirumazhisai Alvar, Tiruchandaviruttam, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html", "book"],
+"dmn": ["Ulagalantha Perumal Temple: Neeragam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1076", "press"],
+"dmk": ["Ulagalantha Perumal Temple: Karagam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1077", "press"],
+"dmv": ["Ulagalantha Perumal Temple: Karvanam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1078", "press"],
+"nb": ["The Brahmotsavam of Ulagalantha Perumal, January 2019, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=88319", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8391/79.705", "map"]
+}
+}

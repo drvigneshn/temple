@@ -1,0 +1,60 @@
+{
+"id":"ashtabujam",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.823, 79.7111],
+"lead":["Brahma lit a great fire for a sacrifice, and did not ask his wife. Saraswati was hurt. She sent demons to put the fire out. Brahma called for help, and Vishnu came with eight hands, one for every weapon he would need.", "பிரம்மா பெரிய வேள்வி தொடங்கினார்; மனைவியை அழைக்கவில்லை. வருத்தத்தில் சரஸ்வதி அரக்கர்களை அனுப்பினாள். ‘காப்பாற்றுங்கள்!’ என்றார் பிரம்மா. வந்தார் பெருமாள், எட்டுக் கைகளோடு; ஒவ்வொன்றிலும் ஓர் ஆயுதம்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Ashtabuja Perumal, the one with eight arms; also Adikesava. Standing, facing west", "அஷ்டபுஜப் பெருமாள்; ஆதிகேசவர் என்றும் பெயர். மேற்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Alamelmangai, Padmasani", "அலமேல்மங்கை, பத்மாசனி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Gajendra Pushkarini", "கஜேந்திர புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Attabuyakaram", "அட்டபுயகரம்"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Count with the priest", "அர்ச்சகரோடு சேர்ந்து எண்ணுங்கள்"], "x": ["On his right: disc, sword, flower, arrow. On his left: conch, bow, shield, mace. Ask for the lamp to be raised on each side.", "வலப்பக்கம்: சக்கரம், கத்தி, மலர், அம்பு. இடப்பக்கம்: சங்கு, வில், கேடயம், கதை. இரண்டு பக்கமும் தீபம் காட்டச் சொல்லுங்கள்."], "r": ["dm"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["About two kilometres, in Little Kanchipuram. Say ‘Ashtabuja Perumal Kovil’ to the auto driver.", "சுமார் இரண்டு கி.மீ.; சின்ன காஞ்சிபுரம். ஆட்டோவில் ‘அஷ்டபுஜப் பெருமாள் கோயில்’ என்று சொல்லுங்கள்."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/ashtabujam", "w": 800, "h": 580, "deep": [-13.9, 229.7, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Eight hands", "எட்டுக் கைகள்"], "t": ["Who will save the fire?", "வேள்வியைக் காப்பது யார்?"], "x": ["Demons on every side, and Brahma alone beside his fire.", "நாலாப் பக்கமும் அரக்கர்கள். வேள்வித் தீ அருகே பிரம்மா தனியே."], "b": ["Vishnu comes", "பெருமாள் வருகிறார்"], "c": ["Back to the demons", "மீண்டும் அரக்கர்கள்"], "n": ["He drove them away, and the sacrifice was finished. The people say he was Adikesava here before that day, and became known for his eight arms afterwards.", "அரக்கர்கள் அழிந்தார்கள்; வேள்வி நிறைவேறியது. அதற்கு முன்பே ஆதிகேசவராக இங்கே இருந்தார்; எட்டுக் கைகளால் புகழ் பெற்றது பிறகுதான் என்பார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["It is a small temple. Do not hurry.", "சின்னக் கோயில்தான். அவசரப்பட வேண்டாம்."], "r": ["dm"], "s": [{"n": ["Two gates, one direction", "இரண்டு வாசல், ஒரே திசை"], "x": ["The gate of heaven is usually on another side from the main one. Here both face north.", "சொர்க்கவாசலும் முன்வாசலும் வேறு வேறு திசையில் இருப்பதே வழக்கம். இங்கே இரண்டுமே வடக்கு."], "r": ["dm"]}, {"n": ["The elephant’s pond", "யானையின் குளம்"], "x": ["This is the tank of the story below, where the elephant picked his flowers.", "கீழே உள்ள கதையின் குளம் இதுதான்; யானை பூப் பறித்த இடம்."], "r": ["dm"]}]},
+"festlead":["Ten days in Chithirai, with the chariot on the seventh. On Vaikunta Ekadasi the whole town comes here.", "சித்திரையில் பத்து நாள்; ஏழாம் நாள் தேர். வைகுண்ட ஏகாதசிக்கு ஊரே இங்குதான்."],
+"festr":["nc", "nv"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam, 10 days", "பிரம்மோற்சவம், 10 நாள்"], "r": ["nc"]},
+{"k": ["April", "சித்திரை"], "v": ["Rama Navami: 15 April in 2027", "இராம நவமி: 2027-இல் ஏப்ரல் 15"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The one gate of heaven in Kanchipuram", "காஞ்சியின் ஒரே சொர்க்கவாசல்"], "x": ["So says the newspaper that reports it each year. On 20 December 2026 it was opened at 5.48 in the morning, and the crowd had begun gathering long before.", "ஆண்டுதோறும் செய்தி வெளியிடும் நாளிதழ் சொல்வது இது. 2026 டிசம்பர் 20 அன்று காலை 5.48-க்குத் திறந்தார்கள். அதற்கு வெகு முன்பே கூட்டம்."], "r": ["nv"]},
+{"t": ["People who buy land come here", "நிலம் வாங்குவோர் வரும் கோயில்"], "x": ["He saved the Earth from a demon here. So families about to buy a field or build a house come to ask him first.", "பூமாதேவியை அரக்கனிடமிருந்து காத்தவர். அதனால் நிலம் வாங்கவும் வீடு கட்டவும் தொடங்குமுன் இவரிடம் வருவார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "அலைகடல் போன்றிவ ரார்க்கொலென்ன\nஅட்ட புயகரத் தேனென்றாரே", "en": "He was like the sea with its waves. ‘Who can this be?’ I asked. ‘I am the one at Attabuyakaram,’ he said.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.8.5. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.8.5"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Fourteen thousand flowers", "பதினாலாயிரம் பூக்கள்"], "x": ["A yogi once looked so long at elephants that he became one. Far away, bathing in a holy river, he remembered who he had been. He was sent to Kanchi to pray. Every day he brought this god fourteen thousand flowers. One day he could find none, and went to another pond, where a crocodile caught his foot. He cried out, and Vishnu came on Garuda and cut off its head.", "யானைகளின் அழகில் மயங்கிய யோகி ஒருவர் தாமே யானை ஆனார். பிறகு புனித நீராடியபோது பழைய நினைவு வந்தது. ‘காஞ்சிக்குப் போ’ என்றார் ஒரு முனிவர். தினமும் பதினாலாயிரம் பூக்கள் கொண்டுவந்து வழிபட்டது யானை. ஒருநாள் பூ கிடைக்கவில்லை; வேறு குளத்துக்குப் போனது. காலைக் கவ்வியது முதலை. ‘ஆதிமூலமே!’ என்று கூப்பிட்டது. கருடன்மேல் வந்து முதலையின் தலையை வெட்டினார் பெருமாள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Nowhere else has Vishnu eight arms.”", "“வேறெங்கும் பெருமாளுக்கு எட்டுக் கை இல்லை.”"], "v": ["True only of the main shrine", "மூலவருக்கு மட்டும் பொருந்தும்"], "k": "mid", "x": ["Dinamalar says that among the 108 only the main image here has eight arms. Carvings and smaller images with eight arms do exist: there is a Narasimha at Nagapattinam.", "108 தலங்களில் இங்கே மட்டும்தான் மூலவருக்கு எட்டுக் கை என்கிறது தினமலர். எட்டுக் கைச் சிற்பங்களும் உற்சவர்களும் வேறிடங்களில் உண்டு: நாகப்பட்டினத்தில் நரசிம்மர்."], "r": ["dm", "dmn"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["yathothkari", "For the same fire, he lay down in front of a river.", "இதே வேள்விக்காக ஆற்றின் குறுக்கே படுத்தவர்.", "0.3"], ["thiruthanka", "For the same fire, he became a lamp.", "இதே வேள்விக்காக விளக்கானவர்.", "0.9"], ["nagapattinam", "Narasimha with eight arms.", "எட்டுக் கை நரசிம்மர்.", "270"]], "r": ["dm", "dmn"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["velukkai", "The man-lion who became calm.", "அமைதியான சிங்கப் பெருமாள்.", "0.9"], ["varadharaja", "The great temple on the hill.", "அத்திகிரி வரதர்.", "1.6"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four on foot, before ten", "பத்து மணிக்குள், நடந்தே நான்கு"], "km": 1.7, "mode": "walking", "x": ["Begin at Thiruvekka at half past seven. The temple of light shuts at ten as well, so go there straight after Ashtabujam, which is almost next door. The man-lion is a short walk further on, and is there till eleven. An auto does the same round if walking is hard.", "காலை ஏழரைக்குத் திருவெஃகா. அஷ்டபுஜம் அடுத்த வீடு போலத்தான். திருவெஃகாவும் விளக்கொளியும் பத்து மணிக்கே நடை சாத்தும். அங்கிருந்து சிறு நடை, சிங்கப் பெருமாள்; பதினொன்று வரை. நடக்க முடியாவிட்டால் ஆட்டோவிலேயே சுற்றலாம்."], "s": [["yathothkari", 0], ["ashtabujam", 0.3], ["thiruthanka", 0.9], ["velukkai", 0.5]], "r": ["osm"]},
+{"n": ["The bird, the giant, the eight hands", "பறவை, பெரிய கண்ணன், எட்டுக் கைகள்"], "km": 13.3, "mode": "driving", "x": ["Thiruputkuzhi at seven, before the town wakes. Be at the giant Krishna by ten; he shuts at eleven. Ashtabujam is there till noon.", "ஏழு மணிக்கே திருப்புட்குழி. பத்து மணிக்குள் பெரிய கண்ணனிடம் போய்விடுங்கள்; பதினொன்றுக்குச் சாத்தும். அஷ்டபுஜம் நண்பகல் வரை."], "s": [["putkuzhi", 0], ["pandavathoothar", 10.1], ["ashtabujam", 3.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 3.4 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 3.4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About two kilometres south-east of Kanchipuram bus stand.", "காஞ்சிபுரம் பேருந்து நிலையத்திலிருந்து தென்கிழக்கே சுமார் இரண்டு கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 31, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 35, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 70, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 73, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 59 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 59 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Ashtabujakaram, the eight-armed Vishnu of Kanchipuram (in English)", "அஷ்டபுஜப் பெருமாள், காஞ்சிபுரம் (ஆங்கிலம்)"], "u": "https://www.youtube.com/watch?v=Yvca8esbruo"}
+],
+"refs":{
+"dm": ["Ashtabuja Perumal Temple, Kanchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=500", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nc": ["The chariot of Ashtabuja Perumal, 7 May 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=160725", "news"],
+"nv": ["The gate of heaven at Ashtabuja Perumal, 20 December 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=167478", "news"],
+"dmn": ["Soundararaja Perumal Temple, Nagapattinam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=249", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.823/79.7111", "map"]
+}
+}

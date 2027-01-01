@@ -1,0 +1,57 @@
+{
+"id":"velukkai",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.8222, 79.7065],
+"lead":["The man-lion had killed the demon Hiranya, and his rage would not cool. He wanted only a quiet place. This one pleased him, so he sat down here. Vel means wish, irukkai a seat: the seat he wished for. Velirukkai became Velukkai.", "இரணியனை வதம் செய்த பிறகும் நரசிம்மரின் கோபம் தணியவில்லை. அவர் தேடியது அமைதியான ஓரிடம். இந்த இடம் பிடித்துப்போனது; அமர்ந்துவிட்டார். வேள் என்றால் ஆசை; இருக்கை என்றால் இடம். வேளிருக்கை நாளடைவில் வேளுக்கை ஆனது."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Azhagiya Singar, the beautiful lion; also Mukunda Nayakan", "அழகிய சிங்கர்; முகுந்த நாயகன் என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Velukkai Valli", "வேளுக்கை வல்லி"], "r": ["dm"]},
+{"k": ["How he sits", "கோலம்"], "v": ["In yoga, facing west", "யோக நிலையில், மேற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The tanks", "தீர்த்தங்கள்"], "v": ["Kanaka Saras, Hema Saras", "கனக சரஸ், ஹேம சரஸ்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["It was under repair", "திருப்பணி நடந்த கோயில்"], "x": ["Repairs began in July 2025, and in 2026 the newspaper said they were nearly over. We could not find whether the consecration has been held. Phone before you come.", "2025 ஜூலையில் திருப்பணி தொடங்கியது; முடியும் நிலை என்று 2026-இல் செய்தி. குடமுழுக்கு நடந்துவிட்டதா என்று தெரியவில்லை. போன் செய்துவிட்டு வாருங்கள்."], "r": ["nk"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["About two kilometres. Say ‘Velukkai, Singaperumal Kovil’.", "சுமார் இரண்டு கி.மீ. ‘வேளுக்கை, சிங்கப் பெருமாள் கோயில்’ என்று சொல்லுங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/velukkai", "w": 800, "h": 580, "deep": [-12.3, 315.4, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The lion grows calm", "அமைதியான சிங்கம்"], "t": ["Who can go near him?", "அருகே யார் போவார்?"], "x": ["Even the demons who came to spoil Brahma’s fire ran from that face.", "பிரம்மாவின் வேள்வியைக் கெடுக்க வந்த அரக்கர்களும் அந்த முகம் கண்டு ஓடினார்கள்."], "b": ["He sits down", "அமர்கிறார்"], "c": ["Back to the anger", "மீண்டும் கோபம்"], "n": ["The demons vanished at this spot, and he sat down in yoga. Look at Garuda opposite: his head is still tilted back a little, in fear.", "இந்த இடத்தில் அரக்கர்கள் மறைந்தார்கள்; யோகத்தில் அமர்ந்தார். எதிரே கருடனைப் பாருங்கள்: பயத்தில் இன்னும் தலை சாய்ந்திருக்கிறது."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Three shrines and a court. A quiet half hour.", "மூன்று சந்நிதி, ஒரு பிராகாரம். அமைதியான அரை மணி நேரம்."], "r": ["dm", "wk"], "s": [{"n": ["The frightened Garuda", "பயந்த கருடன்"], "x": ["Opposite the man-lion, his head turned aside. It is not seen in other temples.", "நரசிம்மருக்கு எதிரே, தலையைச் சாய்த்தபடி. மற்ற கோயில்களில் பார்க்க முடியாத அமைப்பு."], "r": ["dm"]}, {"n": ["The wheel as a god", "சக்கரத்தாழ்வார்"], "x": ["Sudarshana has a shrine of his own in the court.", "பிராகாரத்தில் தனிச் சந்நிதி."], "r": ["dm"]}]},
+"festlead":["A small temple with a small calendar. Come on any ordinary day.", "சின்னக் கோயில்; திருவிழாவும் குறைவு. சாதாரண நாளிலேயே வாருங்கள்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspaper’s own site were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளத்தையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Eight verses by Desika", "தேசிகர் பாடிய எட்டு"], "x": ["Vedanta Desika, who was born ten minutes’ walk away, praised this lion in the Kamasikashtakam. Many say it daily for courage.", "நடை தூரத்தில் பிறந்த வேதாந்த தேசிகர் இவர்மேல் காமாஸிகாஷ்டகம் பாடினார். தைரியம் வேண்டிப் பலர் தினமும் சொல்வார்கள்."], "r": ["dm"]},
+{"t": ["The smallest of the town’s fourteen", "பதினான்கில் மிகச் சிறியது"], "x": ["So Wikipedia says of it. Yet Peyalvar put it beside Tirupati, Srirangam and Kumbakonam in one verse.", "விக்கிப்பீடியா சொல்வது இது. ஆனால் திருப்பதி, திருவரங்கம், குடந்தை என்ற வரிசையில் இதையும் வைத்துப் பாடினார் பேயாழ்வார்."], "r": ["wk", "pm"]}
+],
+"verse":{"ta": "அன்றிவ் வுலகம் அளந்த அசைவேகொல்\nநின்றிருந்து வேளுக்கை நீணகர்வாய்", "en": "Were you tired from measuring the world that day? Is that why you stood, and then sat, in the great town of Velukkai?", "by": ["Peyalvar, Third Tiruvandadi 34. Translated for this guide.", "பேயாழ்வார், மூன்றாம் திருவந்தாதி 34"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["What Bhrigu saw", "பிருகு கண்ட கோலம்"], "x": ["Bhrigu saw him differently. When the sage prayed here, the old story says, Vishnu was standing, and looked to the east. Now he sits, and looks west. Only the tower over him has kept its name: Kanaka Vimana, the golden one.", "பிருகு முனிவர் கண்டது வேறு கோலம். அவர் வழிபட்டபோது கிழக்கு நோக்கி நின்று காட்சி தந்தாராம் பெருமாள். இன்று மேற்கு நோக்கி அமர்ந்திருக்கிறார். விமானத்தின் பெயர் மட்டும் மாறவில்லை: கனக விமானம், அதாவது பொன் விமானம்."], "r": ["dm", "wk"], "go": []}
+],
+"checks":[
+{"c": ["“It is an eighth-century temple.”", "“எட்டாம் நூற்றாண்டுக் கோயில்.”"], "v": ["Sung of early; the building is less sure", "பாடல் பழமை; கட்டடம் உறுதியில்லை"], "k": "mid", "x": ["Wikipedia says the Pallavas are believed to have built it in the late eighth century. The inscriptions it lists are later, of the Cholas.", "எட்டாம் நூற்றாண்டின் இறுதியில் பல்லவர் கட்டியதாக நம்பிக்கை என்கிறது விக்கிப்பீடியா. அது குறிப்பிடும் கல்வெட்டுகள் பிற்காலச் சோழர் காலம்."], "r": ["wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruthanka", "Desika’s birthplace, and the lamp in the dark.", "தேசிகர் பிறந்த இடம்; இருட்டில் விளக்கு.", "0.5"], ["sholinghur", "Another man-lion seated in yoga, high on a hill.", "மலைமேல் யோக நரசிம்மர்.", "52"]], "r": ["dm", "dmt", "dms"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["ashtabujam", "Eight arms, eight weapons.", "எட்டுக் கை, எட்டு ஆயுதம்.", "0.9"], ["yathothkari", "The god who rolled up his mat.", "பாயைச் சுருட்டிய பெருமாள்.", "1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four on foot, before ten", "பத்து மணிக்குள், நடந்தே நான்கு"], "km": 1.7, "mode": "walking", "x": ["Begin at Thiruvekka at half past seven. The temple of light shuts at ten as well, so go there straight after Ashtabujam, which is almost next door. The man-lion is a short walk further on, and is there till eleven. An auto does the same round if walking is hard.", "காலை ஏழரைக்குத் திருவெஃகா. அஷ்டபுஜம் அடுத்த வீடு போலத்தான். திருவெஃகாவும் விளக்கொளியும் பத்து மணிக்கே நடை சாத்தும். அங்கிருந்து சிறு நடை, சிங்கப் பெருமாள்; பதினொன்று வரை. நடக்க முடியாவிட்டால் ஆட்டோவிலேயே சுற்றலாம்."], "s": [["yathothkari", 0], ["ashtabujam", 0.3], ["thiruthanka", 0.9], ["velukkai", 0.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 3.4 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 3.4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["About two kilometres south of Kanchipuram bus stand, near the Vilakkoli Perumal temple.", "காஞ்சிபுரம் பேருந்து நிலையத்துக்குத் தெற்கே சுமார் இரண்டு கி.மீ.; விளக்கொளிப் பெருமாள் கோயில் அருகே."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 31, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 36, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 70, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 74, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 60 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 60 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Azhagiya Singar temple, Thiruvelukkai", "அழகிய சிங்கப் பெருமாள் கோயில், திருவேளுக்கை"], "u": "https://www.youtube.com/watch?v=8gfhHfmucI8"}
+],
+"refs":{
+"dm": ["Azhagiya Singar Temple, Velukkai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=264", "press"],
+"wk": ["Tiruvelukkai, Wikipedia", "https://en.wikipedia.org/wiki/Tiruvelukkai", "ency"],
+"pm": ["The third thousand of the Divya Prabandham, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"nk": ["Work before the consecration at the Azhagiya Singar temple, Dinamalar, 2026 (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-kancheepuram/work-in-full-swing-ahead-of-kumbabhishekam-at-the-beautiful-sinhaperumal-temple-in-kanchi/4260096", "news"],
+"dmt": ["Vilakkoli Perumal Temple, Thooppul, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=270", "press"],
+"dms": ["Yoga Narasimha Temple, Sholinghur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=542", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8222/79.7065", "map"]
+}
+}

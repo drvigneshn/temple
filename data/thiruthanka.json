@@ -1,0 +1,60 @@
+{
+"id":"thiruthanka",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.82435, 79.70545],
+"lead":["‘Let it be dark!’ said Saraswati. Her husband Brahma had begun a great sacrifice and left her out. Every light died. Brahma prayed in the dark, and Vishnu himself came as the light. Later he made peace between husband and wife.", "‘எல்லாம் இருண்டு போகட்டும்!’ என்றாள் சரஸ்வதி. அவளை அழைக்காமல் பெரிய வேள்வி தொடங்கியிருந்தார் பிரம்மா. விளக்குகள் அணைந்தன. இருட்டில் வேண்டினார் பிரம்மா. பெருமாளே ஒளியாக வந்தார். பிறகு கணவன் மனைவியைச் சமாதானமும் செய்தார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Vilakkoli Perumal, the light of the lamp; in Sanskrit, Deepaprakasar", "விளக்கொளிப் பெருமாள்; தீபப்பிரகாசர் என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Maragathavalli", "மரகதவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Saraswati Tirtha", "சரஸ்வதி தீர்த்தம்"], "r": ["dm"]},
+{"k": ["The place", "ஊர்"], "v": ["Thooppul, the clean grass: a forest of darbha grass once grew here", "தூப்புல்; தர்ப்பைப் புல் வளர்ந்த காடு"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Come before ten", "பத்து மணிக்குள் வாருங்கள்"], "x": ["It shuts at ten in the morning, earlier than its neighbours, and is there again from five to seven.", "காலை பத்துக்கே நடை சாத்தும்; அக்கம் பக்கத்துக் கோயில்களைவிட முன்னதாக. மாலை ஐந்து முதல் ஏழு வரை மீண்டும்."], "r": ["dm"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["Under two kilometres. Say ‘Thooppul, Vilakkoli Perumal Kovil’.", "இரண்டு கி.மீ.க்கும் குறைவு. ‘தூப்புல், விளக்கொளிப் பெருமாள் கோயில்’ என்று சொல்லுங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruthanka", "w": 800, "h": 580, "deep": [-12.1, 195.3, 1200, 870]}, "nav": ["The lamp", "விளக்கு"], "t": ["Who will bring a light?", "ஒளி தருவது யார்?"], "x": ["The fire is out. Brahma and his priest sit in the dark.", "தீ அணைந்துவிட்டது. இருட்டில் பிரம்மாவும் வேள்வி செய்பவரும்."], "b": ["He comes as light", "ஒளியாக வருகிறார்"], "c": ["Back to the dark", "மீண்டும் இருட்டு"], "n": ["The sacrifice went on by his light. The Alvar calls him just that in his song: the light of the lamp.", "அந்த வெளிச்சத்தில் வேள்வி தொடர்ந்தது. ஆழ்வார் பாட்டிலும் அவர் பெயர் அதுதான்: விளக்கொளி."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["After the lamp, see the teacher.", "விளக்கொளிக்குப் பிறகு ஆசாரியர்."], "r": ["dm"], "s": [{"n": ["Vedanta Desika", "வேதாந்த தேசிகர்"], "x": ["The great teacher was born in this quarter in 1268. His shrine is beside the goddess’s.", "1268-இல் இந்தத் தூப்புலில் பிறந்தவர். தாயார் சந்நிதி அருகே அவர் சந்நிதி."], "r": ["dm"]}, {"n": ["Hayagriva", "ஹயக்ரீவர்"], "x": ["The horse-faced god of learning, with Lakshmi. It is the very image Desika worshipped. Families bring children before exams.", "குதிரை முகம் கொண்ட கல்விக் கடவுள்; இலட்சுமியோடு. தேசிகர் பூஜித்த அதே மூர்த்தி. படிப்பு வேண்டிப் பிள்ளைகளோடு வருவார்கள்."], "r": ["dm"]}, {"n": ["Desika’s own temple", "தேசிகர் கோயில்"], "x": ["It stands close by. Ask, and someone will point.", "பக்கத்திலேயே தனிக் கோயில். கேட்டால் காட்டுவார்கள்."], "r": ["nd", "osm"]}]},
+"festlead":["Varadharaja leaves his great temple and comes here to see his poet. That is the sight of the year.", "பெரிய கோயிலிலிருந்து வரதராஜரே தம் கவிஞரைப் பார்க்க வருவார். ஆண்டின் பெரிய காட்சி அதுதான்."],
+"festr":["dm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Full moon: Varadharaja comes to honour Desika. 20 April in 2027", "பௌர்ணமி: தேசிகருக்கு மரியாதை செய்ய வரதர் வருகை. 2027-இல் ஏப்ரல் 20"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Varadharaja comes riding on Garuda", "கருட வாகனத்தில் வரதர் வருகை"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Desika’s festival, 11 days, with a chariot. His star falls on 10 October in 2027", "தேசிகர் உற்சவம், 11 நாள்; தேரும் உண்டு. திருவோணம் 2027-இல் அக்டோபர் 10"], "r": ["nd"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["The float, on the star Thiruvonam: 3 December in 2027", "திருவோணத்தில் தெப்பம்: 2027-இல் டிசம்பர் 3"], "r": ["nf"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The newspaper’s own site were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். நாளிதழ்த் தளத்தை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A hundred years of writing", "நூறாண்டு வாழ்ந்தவர்"], "x": ["Desika lived from 1268 to 1369 and wrote in Tamil and in Sanskrit. His son, they say, finished building this temple.", "1268 முதல் 1369 வரை வாழ்ந்தார் தேசிகர்; தமிழிலும் வடமொழியிலும் எழுதினார். இந்தக் கோயிலை முழுமையாகக் கட்டியவர் அவர் மகன் என்பார்கள்."], "r": ["dm"]},
+{"t": ["A rain of gold", "பொன் மழை"], "x": ["A poor young student came to him for help. Desika had nothing himself. He stood before the goddess in Varadharaja’s temple and sang, and gold rained down for the boy.", "உதவி கேட்டு வந்தார் ஓர் ஏழை இளைஞர். தேசிகரிடமும் பணமில்லை. வரதர் கோயில் தாயார் முன் நின்று பாடினார்; பொன் மழை பெய்தது."], "r": ["ds"]}
+],
+"verse":{"ta": "விளக்கொளியை மரகதத்தைத் திருத்தண் காவில்\nவெஃகாவில் திருமாலைப் பாடக் கேட்டு", "en": "Hearing her parrot sing of the light of the lamp, the emerald, in Thiruthanka, and of the lord in Vekka.", "by": ["Thirumangai Alvar, Tirunedunthandakam 14. Translated for this guide.", "திருமங்கையாழ்வார், திருநெடுந்தாண்டகம் 14"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The bell of Tirupati", "திருப்பதி மணி"], "x": ["Desika’s mother prayed to the lord of Tirupati for a child. He had nothing at hand but his bell, they say, so he gave her that, and it was born as her son. That is why, people tell you, no bell is rung at his worship there.", "பிள்ளை வேண்டித் திருப்பதிப் பெருமாளிடம் வேண்டினார் தேசிகரின் தாய். தம் கையிலிருந்த மணியையே மகனாகத் தந்தார் பெருமாள். அதனால்தான் திருப்பதிப் பூஜையில் மணி அடிப்பதில்லை என்பார்கள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Desika lived for a hundred and one years.”", "“தேசிகர் நூற்றொரு ஆண்டு வாழ்ந்தார்.”"], "v": ["The tradition’s own dates", "மரபு சொல்லும் ஆண்டுகள்"], "k": "trad", "x": ["The dates 1268 and 1369 are those kept by his followers, and the newspaper repeats them. We did not find a record from his own time.", "1268, 1369 என்பவை அவர் மரபினர் சொல்லும் ஆண்டுகள்; நாளிதழும் அதையே தருகிறது. அவர் காலத்து ஆவணம் நமக்குக் கிடைக்கவில்லை."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["varadharaja", "The god born from Brahma’s fire, and Desika’s best-loved lord.", "பிரம்மாவின் வேள்வியில் தோன்றியவர்; தேசிகரின் மனம் கவர்ந்தவர்.", "2.4"], ["velukkai", "Desika wrote eight verses for him.", "இவருக்காகத் தேசிகர் பாடியது எட்டு சுலோகம்.", "0.5"]], "r": ["dm", "dmv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["ashtabujam", "Eight arms, eight weapons.", "எட்டுக் கை, எட்டு ஆயுதம்.", "0.9"], ["yathothkari", "The god who rolled up his mat.", "பாயைச் சுருட்டிய பெருமாள்.", "1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Four on foot, before ten", "பத்து மணிக்குள், நடந்தே நான்கு"], "km": 1.7, "mode": "walking", "x": ["Begin at Thiruvekka at half past seven. The temple of light shuts at ten as well, so go there straight after Ashtabujam, which is almost next door. The man-lion is a short walk further on, and is there till eleven. An auto does the same round if walking is hard.", "காலை ஏழரைக்குத் திருவெஃகா. அஷ்டபுஜம் அடுத்த வீடு போலத்தான். திருவெஃகாவும் விளக்கொளியும் பத்து மணிக்கே நடை சாத்தும். அங்கிருந்து சிறு நடை, சிங்கப் பெருமாள்; பதினொன்று வரை. நடக்க முடியாவிட்டால் ஆட்டோவிலேயே சுற்றலாம்."], "s": [["yathothkari", 0], ["ashtabujam", 0.3], ["thiruthanka", 0.9], ["velukkai", 0.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kanchipuram (CJ), about 3.0 km by road", "காஞ்சிபுரம் (CJ), சாலை வழி சுமார் 3.0 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["South of Kanchipuram bus stand, at Thooppul; under two kilometres.", "காஞ்சிபுரம் பேருந்து நிலையத்துக்குத் தெற்கே, தூப்புல்; இரண்டு கி.மீ.க்கும் குறைவு."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Arakkonam", "அரக்கோணம்", 30, "Arakkonam, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 36, "Chengalpattu, Tamil Nadu"], ["Vellore", "வேலூர்", 69, "Vellore, Tamil Nadu"], ["Chennai", "சென்னை", 73, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 60 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 60 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Vilakkoli Perumal temple, Thooppul", "தூப்புல் விளக்கொளிப் பெருமாள் கோயில்"], "u": "https://www.youtube.com/watch?v=veYE9nsTsjo"}
+],
+"refs":{
+"dm": ["Vilakkoli Perumal Temple, Thooppul, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=270", "press"],
+"pm": ["The third thousand of the Divya Prabandham, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"ds": ["Vedanta Desika, his life, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=1808", "news"],
+"nd": ["Tomorrow’s chariot at the Vedanta Desika temple, Dinamalar, September 2026 (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-kancheepuram/chariot-race-at-vedanta-desikar-temple-tomorrow/4325174", "news"],
+"nf": ["Vilakkoli Perumal on the float, Dinamalar photograph (in Tamil)", "https://www.dinamalar.com/photos/today-photos/502826", "news"],
+"dmv": ["Azhagiya Singar Temple, Velukkai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=264", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.8244/79.7055", "map"]
+}
+}
