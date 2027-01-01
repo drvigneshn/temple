@@ -52,7 +52,7 @@
 ],
 "links":[
 {"id": "graha", "n": ["Nine planets", "நவக்கிரகங்கள்"], "c": "graha"},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["suriyanar", "The Sun, and the other eight around him.", "சூரியன்; சுற்றிலும் மற்ற எட்டுப் பேர்.", "6.3"], ["thirunageswaram", "Rahu in human form.", "மனித வடிவில் ராகு.", "17"], ["gangaikonda", "Rajendra’s great temple, across the Kollidam.", "கொள்ளிடத்தைத் தாண்டி இராசேந்திரனின் பெருங்கோயில்.", "22"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["velliyangudi", "Where Venus got his sight back.", "சுக்கிரன் பார்வை பெற்ற தலம்.", "9.3"], ["suriyanar", "The Sun, and the other eight around him.", "சூரியன்; சுற்றிலும் மற்ற எட்டுப் பேர்.", "6.3"], ["thirunageswaram", "Rahu in human form.", "மனித வடிவில் ராகு.", "17"], ["gangaikonda", "Rajendra’s great temple, across the Kollidam.", "கொள்ளிடத்தைத் தாண்டி இராசேந்திரனின் பெருங்கோயில்.", "22"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Three temples from Aduthurai station", "ஆடுதுறை நிலையத்திலிருந்து மூன்று கோயில்கள்"], "km": 19, "mode": "driving", "x": ["Half a day. Shiva at Thirumangalakudi first, as custom has it, then the Sun, then Venus, and back to the train.", "அரை நாள் போதும். முறைப்படி முதலில் திருமங்கலக்குடிச் சிவன், பிறகு சூரியன், அடுத்து சுக்கிரன்; திரும்ப நிலையத்துக்கு."], "r": ["osm", "wtm"], "s": [[["Aduthurai station", "ஆடுதுறை நிலையம்", 11.0091, 79.47843], 0], [["Thirumangalakudi", "திருமங்கலக்குடி", 11.02417, 79.47056], 2.9], ["suriyanar", 1.4], ["kanjanur", 6.3], [["Aduthurai station", "ஆடுதுறை நிலையம்", 11.0091, 79.47843], 8.2]]},

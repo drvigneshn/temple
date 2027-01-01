@@ -1,0 +1,58 @@
+{
+"id":"koodalur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.92524, 79.20343],
+"lead":["A parrot lived in this temple. Every day it picked a jamun fruit, laid it before Vishnu, said ‘Hari, Hari’ and flew off. One day a hunter shot it on the way. It fell, still saying ‘Hari, Hari’. The hunter heard, and ran away in fear. Vishnu came to the parrot himself.", "இந்தக் கோயிலில் ஒரு கிளி இருந்தது. தினமும் ஒரு நாவல் பழம் பறித்து வந்து பெருமாள் முன் வைக்கும்; ‘ஹரி ஹரி’ என்று சொல்லிவிட்டுப் பறந்துவிடும். ஒருநாள் வேடன் அம்பு விட்டான். விழும்போதும் ‘ஹரி ஹரி’ என்றது. அதைக் கேட்ட வேடன் பயந்து ஓடினான். கிளியிடம் பெருமாளே வந்தார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Vaiyam Katha Perumal, who saved the world; standing", "வையம் காத்த பெருமாள்; நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Jagathrakshakan: the same name in Sanskrit", "ஜெகத்ரட்சகன்; அதே பெயர் வடமொழியில்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Padmasanavalli", "பத்மாசனவல்லி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Jackfruit", "பலா"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Three storeys", "மூன்று நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["We found no temple telephone", "கோயிலுக்குத் தொலைபேசி எண் கிடைக்கவில்லை"], "x": ["Only private mobile numbers are printed, and we do not repeat those. Come in the middle of the hours shown, not at the edge.", "தனிநபர் கைபேசி எண்கள் மட்டுமே கிடைத்தன; அவற்றை இங்கே தரவில்லை. திறக்கும் நேரத்தின் நடுவில் வாருங்கள்; ஓரத்தில் வேண்டாம்."], "r": ["dm"]},
+{"t": ["Ask for Aduthurai Perumal Koil", "ஆடுதுறைப் பெருமாள் கோயில் என்று கேளுங்கள்"], "x": ["People here call it that. It is not the Aduthurai near Kumbakonam with the railway station, so tell your driver Koodalur, near Kapisthalam.", "உள்ளூரில் அப்படித்தான் சொல்வார்கள். ரயில் நிலையம் உள்ள ஆடுதுறை வேறு. ஓட்டுநரிடம் ‘கபிஸ்தலம் அருகே கூடலூர்’ என்று சொல்லுங்கள்."], "r": ["wk", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/koodalur", "w": 800, "h": 580, "deep": [-13.8, 239.1, 1200, 870], "glow": [0.633, 0.494, 330]}, "nav": ["The parrot’s fruit", "கிளியின் பழம்"], "t": ["The fruit never arrived", "பழம் வந்து சேரவில்லை"], "x": ["It had brought one every day. The hunter did not know that.", "தினமும் ஒரு பழம் கொண்டு வரும். வேடனுக்கு அது தெரியாது."], "b": ["See who came", "யார் வந்தார்?"], "c": ["Back to the tree", "மீண்டும் மரம்"], "n": ["It had been a proud scholar in its last life, Vishnu told it. In this one it had learnt a single word, and that was enough.", "‘போன பிறவியில் படித்த கர்வம் உனக்கு. இந்தப் பிறவியில் என் பெயர் ஒன்றைத்தான் சொன்னாய்’ என்று சாபம் தீர்த்தார் பெருமாள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Look at his hand first, then go round to the back.", "முதலில் அவர் கையைப் பாருங்கள்; பிறகு பின்னால் போங்கள்."], "r": ["dm"], "s": [{"n": ["The disc, ready to fly", "புறப்படத் தயாரான சக்கரம்"], "x": ["In most images it rests in his hand. Here he holds it as if about to throw.", "மற்ற இடங்களில் கையில் ஓய்வாக இருக்கும். இங்கே வீசத் தயாராக இருக்கிறது."], "r": ["dm"]}, {"n": ["The conch in the tree", "மரத்தில் ஒரு சங்கு"], "x": ["Behind the sanctum is an old jackfruit tree. A conch shape has formed on it by itself.", "கருவறைக்குப் பின்னால் பலா மரம். அதில் சங்கு வடிவம் தானாகத் தோன்றியிருக்கிறது."], "r": ["dm"]}, {"n": ["The middle of the earth", "பூமியின் நடு"], "x": ["They say the space between his two feet is the centre of the world.", "பெருமாளின் இரண்டு பாதங்களுக்கு இடையே உள்ள இடம்தான் பூமியின் மையம் என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["The ten-day festival comes in Vaikasi, round the star Visakam.", "வைகாசி விசாகத்தை ஒட்டிப் பத்து நாள் திருவிழா."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Ten-day festival round Visakam: 20 May in 2027", "விசாகத்தை ஒட்டிப் பத்து நாள்: 2027-இல் மே 20"], "r": ["dm"]},
+{"k": ["Every full moon", "ஒவ்வொரு பௌர்ணமி"], "v": ["A fire offering with 108 lotuses", "108 தாமரைகளோடு ஹோமம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["He went in here", "உள்ளே போன இடம்"], "x": ["A demon had carried the earth under the sea. Vishnu became a boar and dived after it. He went down here, they say, and came up with the earth at Srimushnam.", "பூமியைக் கடலுக்கு அடியில் ஒளித்தான் அசுரன். வராகமாக மாறிப் பாய்ந்தார் பெருமாள். புகுந்த இடம் இது; பூமியோடு வெளியே வந்த இடம் ஸ்ரீமுஷ்ணம் என்பார்கள்."], "r": ["dm"]},
+{"t": ["Where the Kaveri washed", "காவிரியே கழுவிய பாவம்"], "x": ["All rivers leave their sins in the Kaveri, people say. And where does she leave hers? Brahma sent her here.", "எல்லா நதிகளும் தங்கள் பாவத்தைக் காவிரியில் விடுமாம். காவிரி எங்கே விடுவாள்? பிரம்மா அவளை அனுப்பியது இங்கே."], "r": ["dm"]}
+],
+"verse":{"ta": "பிள்ளை யுருவாய்த் தயிருண்டு, அடியேன்\nஉள்ளம் புகுந்த வொருவ ரூர்போல்,\nகள்ள நாரை வயலுள், கயல்மீன்\nகொள்ளை கொள்ளும் கூட லூரே", "en": "As a small boy he ate up the curds, and then he slipped into my heart. This is his town: Koodalur, where the sly heron stands in the rice and loots the fish.", "by": ["Thirumangai Alvar, Periya Tirumozhi 5.2.3. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 5.2.3"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The disc that chased a sage", "முனிவரை விரட்டிய சக்கரம்"], "x": ["King Ambarisha was deep in his Ekadasi fast when the sage Durvasa called. He did not notice him. Durvasa cursed him. Vishnu let the disc go, and it chased the sage until he begged to be forgiven. The king built this temple in thanks.", "அம்பரீஷ மன்னர் ஏகாதசி விரதத்தில் மூழ்கியிருந்தார். வந்த துர்வாசரைக் கவனிக்கவில்லை. சபித்தார் முனிவர். சக்கரத்தை ஏவினார் பெருமாள்; மன்னிப்புக் கேட்கும் வரை அது விரட்டியது. நன்றிக்காக மன்னர் கட்டியது இந்தக் கோயில்."], "r": ["dm"], "go": ["indalur"]}
+],
+"checks":[
+{"c": ["“King Ambarisha’s story happened here.”", "“அம்பரீஷர் கதை நடந்தது இங்கே.”"], "v": ["Indalur says so too", "இந்தளூரும் சொல்கிறது"], "k": "diff", "x": ["The fasting king and the angry sage are told at Parimala Ranganathar’s temple in Mayiladuthurai as well. Enjoy it at both.", "விரதம் இருந்த மன்னர், கோபக்கார முனிவர் கதையை மயிலாடுதுறைப் பரிமள ரங்கநாதர் கோயிலிலும் சொல்வார்கள். இரண்டு இடத்திலும் கேளுங்கள்."], "r": ["dm", "dmi"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kapisthalam", "The elephant who called for help.", "ஆதிமூலமே என்று அழைத்த யானை.", "6.7"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "9.9"]], "r": ["osm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srimushnam", "Where the boar came up with the earth.", "வராகர் பூமியோடு வெளியே வந்த இடம்.", "68"]], "r": ["dm"]}
+],
+"trips":[
+{"n": ["Up the Kaveri, six in a day", "காவிரிக் கரையில் ஆறு கோயில்கள்"], "km": 37.0, "mode": "driving", "x": ["Be at Adhanur by seven. The first four can all be seen before noon. Rest in Thiruvaiyaru. Kandiyur reopens at half past four, and Thanjavur comes last.", "ஏழு மணிக்கு ஆதனூர். முதல் நான்கையும் நண்பகலுக்குள் பார்த்துவிடலாம். திருவையாற்றில் ஓய்வு. கண்டியூர் மாலை நாலரைக்கு; கடைசியில் தஞ்சை."], "s": [["adhanur", 0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6], ["koodalur", 6.7], ["kandiyur", 14.9], ["mamanikoil", 6.4]]}
+],
+"reach":{"rail": {"x": ["Papanasam (PML), about 10 km by road", "பாபநாசம் (PML), சாலை வழி சுமார் 10 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["It is on the road from Kumbakonam to Thiruvaiyaru, past Kapisthalam. The stop is called Aduthurai Perumal Koil.", "கும்பகோணம் – திருவையாறு சாலையில், கபிஸ்தலத்தைத் தாண்டி. நிறுத்தத்தின் பெயர் ஆடுதுறைப் பெருமாள் கோயில்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Thanjavur", "தஞ்சாவூர்", 20, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 21, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 56, "Mayiladuthurai, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 65, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 64 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 64 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Vaiyam Katha Perumal, Koodalur", "கூடலூர் வையம் காத்த பெருமாள்"], "u": "https://www.youtube.com/watch?v=9GcjM2TiiW0"},
+{"k": "watch", "t": ["Aduthurai Perumal Koil, Koodalur", "கூடலூர் ஆடுதுறைப் பெருமாள் கோயில்"], "u": "https://www.youtube.com/watch?v=gGCZrRrdUxk"}
+],
+"refs":{
+"dm": ["Vaiyam Katha Perumal Temple, Koodalur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=383", "press"],
+"wk": ["Jakath Rakshaka Perumal temple, Wikipedia", "https://en.wikipedia.org/wiki/Jakath_Rakshaka_Perumal_temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9252/79.2034", "map"],
+"dmi": ["Parimala Ranganathar Temple, Mayiladuthurai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=316", "press"]
+}
+}

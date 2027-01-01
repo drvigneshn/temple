@@ -1,0 +1,58 @@
+{
+"id":"koviladi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.83944, 78.8894],
+"lead":["King Upamanyu had to feed a hundred thousand people to be rid of a curse. One day an old man walked in, sat down, and ate everything that had been cooked. ‘What more can I bring you?’ asked the king. ‘A pot of appam,’ said the old man. He was Vishnu. He has kept his arm round that pot ever since.", "சாபம் தீர லட்சம் பேருக்கு அன்னம் போட்டார் உபமன்யு மன்னர். ஒருநாள் ஒரு முதியவர் வந்து, சமைத்தது முழுவதையும் சாப்பிட்டுவிட்டார். ‘இன்னும் என்ன வேண்டும்?’ என்றார் மன்னர். ‘ஒரு குடம் அப்பம்’ என்றார் அவர். வந்தவர் பெருமாள். அந்தக் குடத்தை இன்னும் அணைத்தபடியே இருக்கிறார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Appakudathan, lying down, facing west", "அப்பக்குடத்தான்; மேற்கு நோக்கிப் பள்ளிகொண்ட கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Indira Devi, also called Kamalavalli; she faces east", "இந்திரா தேவி; கமலவல்லி. கிழக்கு நோக்கியவர்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Indra Pushkarini", "இந்திர புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["The climb", "ஏற்றம்"], "v": ["21 steps", "21 படிகள்"], "r": ["wk"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Three storeys", "மூன்று நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["There are 21 steps", "21 படிகள் உண்டு"], "x": ["The temple stands on a mound. Go slowly, hold on to someone, and rest half way.", "மேடான இடத்தில் கோயில். மெதுவாக, ஒருவரைப் பிடித்துக்கொண்டு ஏறுங்கள்; பாதியில் நில்லுங்கள்."], "r": ["wk"]},
+{"t": ["Ask for the appam", "அப்பம் கேளுங்கள்"], "x": ["Appam is made for him every night. Ask the priest if any is left as prasadam.", "தினமும் இரவில் அவருக்கு அப்பம் செய்வார்கள். பிரசாதம் இருக்கிறதா என்று அர்ச்சகரைக் கேளுங்கள்."], "r": ["dm"]},
+{"t": ["Stop at Kallanai", "கல்லணையில் நில்லுங்கள்"], "x": ["The old dam across the Kaveri is about 8 km away, on the road from Tiruchirappalli.", "திருச்சியிலிருந்து வரும் வழியில், காவிரியின் பழைய அணை; இங்கிருந்து சுமார் 8 கி.மீ."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/koviladi", "w": 800, "h": 580, "deep": [-12.6, 491.9, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["A pot of appam", "ஒரு குடம் அப்பம்"], "t": ["The guest who was still hungry", "பசி அடங்காத விருந்தாளி"], "x": ["The pots are empty. The king is holding out the last one.", "பானைகள் காலி. கடைசிக் குடத்தை நீட்டுகிறார் மன்னர்."], "b": ["He takes the pot", "குடத்தை வாங்கினார்"], "c": ["Back to the meal", "மீண்டும் பந்தி"], "n": ["The moment he took it, the curse was gone. He lay down to sleep, and did not let go of the pot.", "குடத்தை வாங்கியதும் சாபம் தீர்ந்தது. படுத்துக்கொண்டார்; குடத்தை மட்டும் விடவில்லை."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Climb, bow to Ganesha, and go in.", "ஏறுங்கள்; பிள்ளையாரை வணங்குங்கள்; உள்ளே போங்கள்."], "r": ["dm"], "s": [{"n": ["The pot under his right arm", "வலது கைக்குள் குடம்"], "x": ["Look past the flowers. His arm goes right round it.", "பூக்களுக்கு நடுவே பாருங்கள். கை குடத்தை அணைத்திருக்கும்."], "r": ["dm"]}, {"n": ["The Ganesha who shows the way", "வழிகாட்டி விநாயகர்"], "x": ["That is his name here.", "இங்கே அவர் பெயரே அதுதான்."], "r": ["dm"]}, {"n": ["The writing on the walls", "சுவர்க் கல்வெட்டு"], "x": ["Old inscriptions are cut into the stone, one of them from the 18th year of a Chola king named Aditya.", "கல்லில் பழைய எழுத்துகள். ஒன்று ஆதித்த சோழனின் 18-ஆம் ஆட்சி ஆண்டைச் சேர்ந்தது."], "r": ["wk"]}]},
+"festlead":["The chariot runs in Panguni, and children climb for the pots at Krishna’s uriyadi.", "பங்குனியில் தேர். கிருஷ்ண ஜெயந்தியில் உறியடி."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Uthiram, with the chariot: 22 March in 2027", "பங்குனி உத்திரம், தேர்: 2027-இல் மார்ச் 22"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Krishna’s birthday, with uriyadi", "கிருஷ்ண ஜெயந்தி, உறியடி"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The first step of Srirangam", "திருவரங்கத்தின் முதல் அடி"], "x": ["There are five Rangams along the Kaveri, and this one comes second, before Srirangam. So people say the great temple took its first step here: koil, temple, and adi, foot.", "காவிரிக் கரையின் ஐந்து ரங்கங்களில் இது இரண்டாவது; திருவரங்கத்துக்கும் முன். பெரிய கோயில் முதல் அடி வைத்த இடம் என்பதால் கோவிலடி என்பார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "பேரே யுறைகின்ற பிரான் இன்று வந்து\nபேரேனென் றென்னெஞ்சு நிறையப் புகுந்தான்", "en": "The Lord who lives at Per came today, and filled my heart, and said: I will not leave.", "by": ["Nammalvar, Tiruvaymozhi 10.8.2. Per is the old name of Koviladi. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 10.8.2. பேர் என்பது கோவிலடியின் பழைய பெயர்"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The last temple he sang", "கடைசியாகப் பாடிய கோயில்"], "x": ["Nammalvar sang of many temples. This, they say, was the last. After it he went to Vishnu’s own world.", "பல கோயில்களைப் பாடினார் நம்மாழ்வார். கடைசியாகப் பாடியது இந்தப் பெருமாளை என்பார்கள். அதன்பின் மோட்சம் அடைந்தார்."], "r": ["dm"], "go": ["alwarthirunagari"]}
+],
+"checks":[
+{"c": ["“It is older than Srirangam.”", "“திருவரங்கத்தை விடப் பழமையானது.”"], "v": ["A tradition", "மரபுச் செய்தி"], "k": "trad", "x": ["The Chola inscription shows it is very old. Nothing we read can show which of the two came first.", "மிகப் பழமையான கோயில் என்பதைச் சோழர் கல்வெட்டு காட்டுகிறது. இரண்டில் எது முதல் என்பதற்குச் சான்று எதுவும் கிடைக்கவில்லை."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The third of the five Rangams.", "ஐந்து ரங்கங்களில் மூன்றாவது.", "24"], ["sarangapani", "The fourth, in Kumbakonam.", "நான்காவது; கும்பகோணத்தில்.", "58"], ["indalur", "The fifth, in Mayiladuthurai.", "ஐந்தாவது; மயிலாடுதுறையில்.", "93"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvanaikaval", "Shiva, standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "22"], ["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "26"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The first step, then the great temple", "முதல் அடி; பிறகு திருவரங்கம்"], "km": 24.2, "mode": "driving", "x": ["Koviladi opens at half past eight. Stop at Kallanai, the old dam, on the way back. Srirangam can take the whole evening.", "கோவிலடி எட்டரைக்குத் திறக்கும். திரும்பும் வழியில் கல்லணை. மாலை முழுவதும் திருவரங்கத்துக்கு."], "s": [["koviladi", 0], ["srirangam", 24.2]]}
+],
+"reach":{"rail": {"x": ["Tiruchirappalli Junction (TPJ), about 27 km by road", "திருச்சி சந்திப்பு (TPJ), சாலை வழி சுமார் 27 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From Tiruchirappalli take the bus to Thirukattupalli that goes over Kallanai. It passes Koviladi.", "திருச்சியிலிருந்து கல்லணை வழியாகத் திருக்காட்டுப்பள்ளி போகும் பேருந்து கோவிலடி வழியே செல்லும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchirappalli", "திருச்சிராப்பள்ளி", 27, "Tiruchirappalli, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 34, "Thanjavur, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 59, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 26 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 26 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Appakudathan, Koviladi", "கோவிலடி அப்பக்குடத்தான்"], "u": "https://www.youtube.com/watch?v=9BCJR31e6bI"},
+{"k": "watch", "t": ["The temple at Koviladi", "கோவிலடிக் கோயில்"], "u": "https://www.youtube.com/watch?v=JgPbLeHdqcE"}
+],
+"refs":{
+"dm": ["Appakudathan Temple, Koviladi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=349", "press"],
+"wk": ["Appakkudathaan Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Appakkudathaan_Perumal_Temple", "ency"],
+"pm": ["Nammalvar, Tiruvaymozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.8394/78.8894", "map"]
+}
+}

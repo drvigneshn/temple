@@ -96,7 +96,7 @@ for (const t of list.temples.filter(t => t.guide)) {
   src(g, f); list.events.filter(e => e.t === t.id).forEach(e => src(e, `event ${e.n[0]}`));
   for (const r in g.refs) { const [n, u, k] = g.refs[r]; ok(used.has(r), `${f}: source ${r} is never used`); ok(/^https:\/\//.test(u), `${f}: source ${r} needs an https link`); ok(n && type.has(k), `${f}: source ${r} has unknown type ${k}`); }
   const need = (v, at) => v.forEach((s, i) => ok(s.r?.length, `${f}: ${at} ${i + 1} has no source`));
-  need(g.facts, 'fact'); need(g.year || [], 'festival of the year'); need(g.special, 'special'); need(g.stories || [], 'story'); need(g.checks || [], 'check');
+  need(g.facts, 'fact'); need(g.year || [], 'festival of the year'); need(g.special, 'special'); ok((g.stories || []).length, `${f}: needs at least one story, or its heading stands over nothing`); need(g.stories || [], 'story'); need(g.checks || [], 'check');
   for (const s of g.stories || []) { ok(['legend', 'history'].includes(s.g) && ['trad', 'rec', 'diff'].includes(s.k), `${f}: story ${s.t[0]} needs g legend|history and k trad|rec|diff`); (s.go || []).forEach(i => ok(ids.has(i), `${f}: story links to ${i}`)); }
   for (const l of g.links || []) { ok(l.c ? circ.has(l.c) : l.p?.length, `${f}: connected group ${l.id}`); (l.p || []).forEach(p => ok(ids.has(p[0]), `${f}: connected temple ${p[0]}`)); }
   // a walk is drawn on the plan along its path, or it is a list, the order of worship, with a source

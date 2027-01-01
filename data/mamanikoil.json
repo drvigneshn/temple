@@ -1,0 +1,57 @@
+{
+"id":"mamanikoil",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.81561, 79.13901],
+"lead":["Who was Thanjavur named after? A demon. Thanjakan took the shape of an elephant and charged. Vishnu became the lion, threw him down and laid him across his lap. The touch was enough: the anger went out of the demon, and he had one last wish. ‘Stay here, and let this place carry my name.’", "தஞ்சாவூர் யார் பெயர்? ஓர் அசுரனின் பெயர். யானையாக மாறிப் பாய்ந்தான் தஞ்சகன். நரசிம்மராகி அவனை வீழ்த்தி மடியில் கிடத்தினார் பெருமாள். அந்தத் தொடுதலே போதும்; அசுர குணம் போய்விட்டது. கடைசியாக ஒன்று கேட்டான்: ‘இங்கேயே இருங்கள்; இந்த ஊர் என் பெயரில் இருக்கட்டும்.’"],
+"facts":[
+{"k": ["The gods", "பெருமாள்"], "v": ["Three: Veera Narasimha, Neelamega Perumal and Manikundra Perumal", "மூவர்: வீர நரசிம்மர், நீலமேகப் பெருமாள், மணிக்குன்றப் பெருமாள்"], "r": ["dm"]},
+{"k": ["The goddesses", "தாயார்"], "v": ["Thanjai Nayaki, Sengamalavalli and Ambujavalli", "தஞ்சை நாயகி, செங்கமலவல்லி, அம்புஜவல்லி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Magizham", "மகிழம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Amrita Tirtha, the pool of nectar", "அமிர்த தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Looked after by", "நிர்வாகம்"], "v": ["Thanjavur Palace Devasthanam", "தஞ்சை அரண்மனை தேவஸ்தானம்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Start at Veera Narasimha", "வீர நரசிம்மரில் தொடங்குங்கள்"], "x": ["The map pin is his temple. Ask the priest there whether the other two are open, and who has the key. Neelamega Perumal is about half a kilometre away.", "வரைபடக் குறி இவர் கோயிலில். மற்ற இரண்டும் திறந்திருக்கின்றனவா, சாவி யாரிடம் என்று இங்கே அர்ச்சகரைக் கேளுங்கள். நீலமேகர் கோயில் சுமார் அரை கி.மீ."], "r": ["dm", "osm"]},
+{"t": ["Easy from the Big Temple", "பெரிய கோயிலிலிருந்து எளிது"], "x": ["It is a little over four kilometres by auto, on the north side of the town.", "ஆட்டோவில் நான்கு கி.மீ.க்குச் சற்று மேல்; ஊரின் வடக்கே."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/mamanikoil", "w": 800, "h": 580, "deep": [-13.7, 346.8, 1200, 870], "glow": [0.533, 0.494, 330]}, "nav": ["The elephant demon", "யானை அசுரன்"], "t": ["Can a demon change?", "அசுரன் திருந்துவானா?"], "x": ["Thanjakan had drunk from the pool of nectar. Every time he was killed, he got up again.", "அமிர்தக் குளத்து நீரைக் குடித்தவன் தஞ்சகன். எத்தனை முறை கொன்றாலும் எழுந்துவிடுவான்."], "b": ["On the lion’s lap", "நரசிம்மரின் மடியில்"], "c": ["Back to the charge", "மீண்டும் பாய்ச்சல்"], "n": ["He was laid on that lap to be killed. Wisdom came first.", "கொல்வதற்காகக் கிடத்திய மடி அது. அதற்குள் ஞானம் வந்துவிட்டது."], "r": ["dm"]},
+"walk":{"t": ["Three temples, one visit", "மூன்று கோயில், ஒரு தரிசனம்"], "x": ["The Alvars sang of them together, so all three are counted as one Divya Desam.", "ஆழ்வார்கள் சேர்த்துப் பாடியதால் மூன்றும் ஒரே திவ்ய தேசம்."], "r": ["dm"], "s": [{"n": ["The Vishnu who strokes an elephant", "யானையைத் தடவிக்கொடுக்கும் பெருமாள்"], "x": ["In Veera Narasimha’s temple Vishnu himself stands inside the disc. One hand rests on an elephant: that is the demon, forgiven.", "வீர நரசிம்மர் கோயிலில், சக்கரத்துக்குள் பெருமாளே நிற்கிறார். ஒரு கை யானையின்மேல்; அதுதான் மன்னிக்கப்பட்ட அசுரன்."], "r": ["dm"]}, {"n": ["Lakshmi on the other side", "இடம் மாறிய இலட்சுமி"], "x": ["In Neelamega’s temple she sits on Narasimha’s right, not on his left. She keeps her distance from anger, they say.", "நீலமேகர் கோயிலில் நரசிம்மரின் வலப்பக்கம் அமர்ந்திருக்கிறாள் இலட்சுமி; வழக்கமான இடப்பக்கம் இல்லை. கோபம் இருக்கும் இடத்தில் அவள் தங்க மாட்டாள் என்பார்கள்."], "r": ["dm"]}, {"n": ["Hayagriva, for students", "மாணவர்களுக்கு ஹயக்ரீவர்"], "x": ["The horse-faced lord of learning is here with Lakshmi. People bring him garlands of cardamom.", "குதிரை முகத்துக் கல்விக் கடவுள், இலட்சுமியுடன். ஏலக்காய் மாலை சாத்துவார்கள்."], "r": ["dm"]}]},
+"festlead":["In Vaikasi the Vishnus of Thanjavur come out together, eighteen of them, each on a Garuda.", "வைகாசியில் தஞ்சைப் பெருமாள்கள் பதினெட்டுப் பேர், ஒரே நாளில் கருட வாகனத்தில் வருவார்கள்."],
+"festr":["dm", "wk"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Eighteen Garudas in one procession. Ask the temple for the day", "18 கருட சேவை. நாளைக் கோயிலில் கேளுங்கள்"], "r": ["dm", "wk"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The temple announces the day of the eighteen Garudas each year.", "18 கருட சேவை நாளை ஆண்டுதோறும் கோயில் அறிவிக்கும்."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Nectar in the river", "ஆற்றில் அமிர்தம்"], "x": ["The sage Parasara had put nectar from the ocean of milk into the water here. Three demons drank it: Thanjakan, Thandakan and Tharakan. Killing them took three forms of Vishnu and Kali besides.", "பாற்கடல் அமிர்தத்தை இங்குள்ள நீரில் சேர்த்தார் பராசர முனிவர். தஞ்சகன், தண்டகன், தாரகன் என்ற மூன்று அசுரர்கள் அதைக் குடித்தார்கள். அவர்களை அடக்கப் பெருமாளும் காளியும் வர வேண்டியிருந்தது."], "r": ["dm"]}
+],
+"verse":{"ta": "வம்புலாஞ் சோலை மாமதிள் தஞ்சை\nமாமணிக் கோயிலே வணங்கி,\nநம்பிகாள் உய்ய நான்கண்டு கொண்டேன்\nநாராயணா வென்னும் நாமம்", "en": "I bowed at the great jewelled temple of Thanjavur, among fragrant groves and high walls. Good people, I have found the name that saves us: Narayana.", "by": ["Thirumangai Alvar, Periya Tirumozhi 1.1.6. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 1.1.6"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The robber’s first song", "திருடரின் முதல் பாட்டு"], "x": ["Thirumangai Alvar had been a robber until the night a bridegroom whispered eight letters to him. This temple comes in the very first hymn he sang afterwards, the one where he says ‘I have found it’.", "ஒரு மாப்பிள்ளை காதில் எட்டெழுத்து சொல்லும் வரை திருமங்கையாழ்வார் வழிப்பறிக்காரர். அதன்பின் பாடிய முதல் பதிகத்திலேயே இந்தக் கோயில் வருகிறது. ‘கண்டு கொண்டேன்’ என்று பாடியது அப்போதுதான்."], "r": ["pm"], "go": ["thirunagari"]}
+],
+"checks":[
+{"c": ["“It is one temple.”", "“இது ஒரு கோயில்.”"], "v": ["Three", "மூன்று"], "k": "no", "x": ["Three separate temples near one another are counted as one. If you have seen only one, you have not finished.", "அருகருகே உள்ள மூன்று தனிக் கோயில்கள்; கணக்கில் மட்டும் ஒன்று. ஒன்றை மட்டும் பார்த்துவிட்டுத் திரும்பிவிடாதீர்கள்."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "4.4"], ["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "6.4"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "11"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Beyond the Big Temple", "பெரிய கோயிலைத் தாண்டி"], "km": 10.8, "mode": "driving", "x": ["See the Big Temple early, then the lion on the river bank. Kandiyur shuts at noon.", "காலையில் பெரிய கோயில்; பிறகு ஆற்றங்கரை நரசிம்மர். கண்டியூர் நண்பகலில் சாத்தும்."], "s": [["thanjavur", 0], ["mamanikoil", 4.4], ["kandiyur", 6.4]]},
+{"n": ["Up the Kaveri, six in a day", "காவிரிக் கரையில் ஆறு கோயில்கள்"], "km": 37.0, "mode": "driving", "x": ["Be at Adhanur by seven. The first four can all be seen before noon. Rest in Thiruvaiyaru. Kandiyur reopens at half past four, and Thanjavur comes last.", "ஏழு மணிக்கு ஆதனூர். முதல் நான்கையும் நண்பகலுக்குள் பார்த்துவிடலாம். திருவையாற்றில் ஓய்வு. கண்டியூர் மாலை நாலரைக்கு; கடைசியில் தஞ்சை."], "s": [["adhanur", 0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6], ["koodalur", 6.7], ["kandiyur", 14.9], ["mamanikoil", 6.4]]}
+],
+"reach":{"rail": {"x": ["Thanjavur Junction (TJ), about 2.2 km by road", "தஞ்சாவூர் சந்திப்பு (TJ), சாலை வழி சுமார் 2.2 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Dinamalar calls it Singaperumal Koil, 3 km from the old bus stand on the Kumbakonam road. Ask the conductor for that name, or take an auto.", "பழைய பேருந்து நிலையத்திலிருந்து கும்பகோணம் சாலையில் 3 கி.மீ.; சிங்கப்பெருமாள் கோயில் என்கிறது தினமலர். நடத்துநரிடம் அந்தப் பெயரைச் சொல்லுங்கள்; அல்லது ஆட்டோ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 36, "Kumbakonam, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 57, "Tiruchirappalli, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 71, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 91, "Karaikal, Tamil Nadu"]]}, "air": {"x": ["By road it is about 56 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 56 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thanjai Mamani Koil, the three temples", "தஞ்சை மாமணிக் கோயில்: மூன்று கோயில்கள்"], "u": "https://www.youtube.com/watch?v=xLj6FUADaOw"},
+{"k": "watch", "t": ["Veera Narasimha and his neighbours", "வீர நரசிம்மரும் அருகிலுள்ளவர்களும்"], "u": "https://www.youtube.com/watch?v=Wr3qj1UuCxg"}
+],
+"refs":{
+"dm": ["Neelamega Perumal and Veera Narasimha Temples, Thanjavur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=351", "press"],
+"wk": ["Thanjai Mamani Koil, Wikipedia", "https://en.wikipedia.org/wiki/Thanjai_Mamani_Koil", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.8156/79.139", "map"]
+}
+}

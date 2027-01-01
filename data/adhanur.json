@@ -1,0 +1,57 @@
+{
+"id":"adhanur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.97645, 79.31358],
+"lead":["Thirumangai Alvar was rebuilding Srirangam and had run out of money for wages. A merchant in a turban turned up with a grain measure and filled it with sand for each man. In the hands of those who had worked, the sand was gold. In the hands of the idle it stayed sand. They chased him, and he ran all the way to Adhanur.", "திருவரங்கத் திருப்பணியில் கூலி கொடுக்கப் பணம் தீர்ந்துவிட்டது திருமங்கையாழ்வாருக்கு. தலைப்பாகையோடு வந்தார் ஒரு வணிகர். ஒவ்வொருவருக்கும் மரக்காலால் மணல் அளந்தார். உழைத்தவர் கையில் அது பொன்; ஏமாற்றியவர் கையில் மணலாகவே இருந்தது. கோபத்தில் துரத்தினார்கள். அவர் ஓடி வந்து நின்ற இடம் ஆதனூர்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Andalakkum Aiyan, the lord who measured; lying down", "ஆண்டளக்கும் ஐயன்; பள்ளிகொண்ட கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Ranganathar", "ரங்கநாதர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Bhargavi", "பார்கவி"], "r": ["dm"]},
+{"k": ["The trees", "தல விருட்சம்"], "v": ["Punnai and padiri", "புன்னை, பாதிரி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Three storeys", "மூன்று நிலை"], "r": ["dm", "wk"]}
+],
+"tips":[
+{"t": ["Two temples, one auto", "ஒரே ஆட்டோவில் இரண்டு"], "x": ["Pullabhoothangudi, where Rama sleeps, is a kilometre and a half away. Swamimalai is four.", "இராமர் பள்ளிகொண்ட புள்ளம்பூதங்குடி ஒன்றரை கி.மீ.; சுவாமிமலை நான்கு கி.மீ."], "r": ["osm"]},
+{"t": ["It opens early", "காலையில் சீக்கிரம் திறக்கும்"], "x": ["Seven in the morning. Make it your first stop.", "ஏழு மணிக்கே. முதலில் இங்கே வாருங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/adhanur", "w": 800, "h": 580, "deep": [-17.1, 248.4, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Sand or gold", "மணலா, பொன்னா?"], "t": ["Who is this merchant?", "யார் இந்த வணிகர்?"], "x": ["He pours out sand and calls it wages. The men are getting angry.", "மணலை அளந்து கூலி என்கிறார். வேலையாட்களுக்குக் கோபம் வருகிறது."], "b": ["Follow him home", "அவர் பின்னால் போங்கள்"], "c": ["Back to the wages", "மீண்டும் கூலி"], "n": ["‘Who are you?’ the Alvar panted. He found out. The merchant still has the measure under his head, and the palm-leaf book in his hand.", "‘யார் நீர்?’ என்றார் மூச்சிரைத்த ஆழ்வார். பதில் கிடைத்தது. மரக்கால் இன்னும் அவர் தலைமாட்டில்; கையில் ஓலைச் சுவடி."], "r": ["dm"]},
+"walk":{"t": ["Look at his hands and head", "கையையும் தலையையும் பாருங்கள்"], "x": ["He still has his merchant’s things with him.", "வணிகராக வந்தபோது கொண்டு வந்தவை இன்னும் அவரிடம்."], "r": ["dm"], "s": [{"n": ["The measure for a pillow", "தலையணையாக மரக்கால்"], "x": ["His head rests on the marakkal, the old wooden grain measure.", "தலை வைத்திருப்பது நெல் அளக்கும் மரக்காலில்."], "r": ["dm"]}, {"n": ["The leaf and the stylus", "ஏடும் எழுத்தாணியும்"], "x": ["In his left hand are the book and the iron pen of a man who keeps accounts.", "இடது கையில் கணக்குப் பிள்ளையின் ஏடும் எழுத்தாணியும்."], "r": ["dm"]}, {"n": ["The cow at his feet", "காலடியில் காமதேனு"], "x": ["Kamadhenu, the wishing cow, did penance here. Aa is cow, and that is the first letter of Adhanur.", "காமதேனு தவம் செய்த ஊர். ஆ என்றால் பசு; ஆ-தன்-ஊர்."], "r": ["dm"]}, {"n": ["Two pillars, as in Srirangam", "திருவரங்கம் போல இரண்டு தூண்"], "x": ["They stand in front of him. To hold them and look at him is said to bring release.", "பெருமாளின் முன் இருக்கின்றன. இவற்றைப் பிடித்தபடி தரிசித்தால் மோட்சம் என்பது நம்பிக்கை."], "r": ["dm"]}]},
+"festlead":["The ten-day festival comes in Vaikasi.", "வைகாசியில் பத்து நாள் திருவிழா."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Ten-day festival", "பத்து நாள் திருவிழா"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["Telephone the temple for the days of the Vaikasi festival.", "வைகாசித் திருவிழா நாட்களைக் கோயிலில் போன் செய்து கேளுங்கள்."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["For a house where food is never short", "சாப்பாட்டுக்குக் குறை வராமல்"], "x": ["He measures out the daily grain for the whole world, they say, so people ask him for a full kitchen and good schooling.", "உலகுக்கே படியளக்கும் பெருமாள். வீட்டில் வளமும் பிள்ளைகளுக்குப் படிப்பும் வேண்டிக்கொள்வார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "அன்னவனை ஆதனூர் ஆண்டளக்கும் ஐயனை,\nநென்னலை யின்றினை நாளையை", "en": "The lord of Adhanur who rules and measures; the one who is yesterday, and today, and tomorrow.", "by": ["Thirumangai Alvar, Periya Thirumadal. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமடல்"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The garland under the elephant’s foot", "யானை மிதித்த மாலை"], "x": ["Lakshmi gave the sage Bhrigu a garland, and he gave it to Indra. Indra hung it on his elephant, which trampled it. Bhrigu cursed him to be born as a man. Lakshmi promised to mend things: she was born as Bhrigu’s daughter, Bhargavi, and married Vishnu here. Indra came to the wedding place, bowed to them both, and was free.", "பிருகு முனிவருக்கு இலட்சுமி தந்த மாலை இந்திரனிடம் போனது. அவன் அதை யானைமேல் வைத்தான்; யானை மிதித்தது. மனிதனாகப் பிறக்கும்படி சபித்தார் பிருகு. அவர் மகளாகப் பிறந்தாள் இலட்சுமி; அதனால் பார்கவி. இங்கே பெருமாளை மணந்தாள். இருவரையும் வணங்கிய இந்திரனுக்குச் சாபம் தீர்ந்தது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The statue on the roof is growing.”", "“விமானத்தில் உள்ள சிலை வளர்கிறது.”"], "v": ["So they say", "அப்படிச் சொல்கிறார்கள்"], "k": "open", "x": ["A small Vishnu stands among seven dwarfs on the tower over the sanctum. We found no measurement, old or new.", "கருவறை விமானத்தில், ஏழு பூதகணங்களின் நடுவே பெருமாள் சிலை. அளந்து பார்த்த குறிப்பு எதுவும் எங்களுக்குக் கிடைக்கவில்லை."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The temple he was helping to build.", "திருப்பணி நடந்த கோயில்.", "76"], ["thirunagari", "The home of the Alvar who ran after him.", "துரத்தி வந்த ஆழ்வாரின் ஊர்.", "69"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["pullabhoothangudi", "Rama, asleep.", "பள்ளிகொண்ட இராமர்.", "1.4"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "4"], ["darasuram", "The Chola temple shaped like a chariot.", "தேர் வடிவச் சோழர் கோயில்.", "8.7"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three sleeping gods near Swamimalai", "சுவாமிமலை அருகே பள்ளிகொண்ட மூவர்"], "km": 13.0, "mode": "driving", "x": ["One sleeps with a grain measure, one is Rama himself, and one came for an elephant. Start from Swamimalai at seven and you will finish before the heat.", "மரக்காலோடு ஒருவர்; இராமராகவே ஒருவர்; யானைக்காக வந்தவர் ஒருவர். சுவாமிமலையிலிருந்து ஏழு மணிக்குப் புறப்பட்டால் வெயிலுக்கு முன் முடித்துவிடலாம்."], "s": [["swamimalai", 0], ["adhanur", 4.0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6]]},
+{"n": ["Up the Kaveri, six in a day", "காவிரிக் கரையில் ஆறு கோயில்கள்"], "km": 37.0, "mode": "driving", "x": ["Be at Adhanur by seven. The first four can all be seen before noon. Rest in Thiruvaiyaru. Kandiyur reopens at half past four, and Thanjavur comes last.", "ஏழு மணிக்கு ஆதனூர். முதல் நான்கையும் நண்பகலுக்குள் பார்த்துவிடலாம். திருவையாற்றில் ஓய்வு. கண்டியூர் மாலை நாலரைக்கு; கடைசியில் தஞ்சை."], "s": [["adhanur", 0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6], ["koodalur", 6.7], ["kandiyur", 14.9], ["mamanikoil", 6.4]]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 12 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 12 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Take a bus from Kumbakonam to Swamimalai, and an auto from there, about 4 km.", "கும்பகோணத்திலிருந்து சுவாமிமலைக்குப் பேருந்து; அங்கிருந்து ஆட்டோவில் சுமார் 4 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 10, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 34, "Thanjavur, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 44, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 66, "Karaikal, Tamil Nadu"]]}, "air": {"x": ["By road it is about 79 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 79 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Andalakkum Aiyan, Adhanur", "ஆதனூர் ஆண்டளக்கும் ஐயன்"], "u": "https://www.youtube.com/watch?v=6ehAOwhjYGQ"},
+{"k": "watch", "t": ["The temple at Adhanur", "ஆதனூர்க் கோயில்"], "u": "https://www.youtube.com/watch?v=dUrXwFqDuZ4"}
+],
+"refs":{
+"dm": ["Andalakkum Aiyan Temple, Adhanur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=345", "press"],
+"wk": ["Thiru Aadanoor Temple, Wikipedia", "https://en.wikipedia.org/wiki/Thiru_Aadanoor_Temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Thirumadal, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9765/79.3136", "map"]
+}
+}

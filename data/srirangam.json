@@ -60,7 +60,7 @@
 ],
 "links":[
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
-{"id": "tale", "n": ["Tied to Srirangam", "அரங்கத்தின் உறவுகள்"], "p": [["srivilliputhur", "Andal’s town. She came here in a palanquin, as his bride.", "ஆண்டாளின் ஊர். பல்லக்கில் இங்கு வந்து பெருமாளை மணந்தார்.", "220"], ["samayapuram", "Her image, the story goes, set out from here.", "அம்மன் சிலை இங்கிருந்து சென்றது என்பது கதை.", "9.9"], ["thiruvanaikaval", "A cook of this temple became a poet there.", "இக்கோயில் சமையற்காரர் கவிஞரானது அங்கே.", "1.7"]], "r": ["wpa", "wts", "wtk", "osm"]},
+{"id": "tale", "n": ["Tied to Srirangam", "அரங்கத்தின் உறவுகள்"], "p": [["koviladi", "The first step of Srirangam, and a pot of appam.", "திருவரங்கத்தின் முதல் அடி; ஒரு குடம் அப்பம்.", "24"], ["srivilliputhur", "Andal’s town. She came here in a palanquin, as his bride.", "ஆண்டாளின் ஊர். பல்லக்கில் இங்கு வந்து பெருமாளை மணந்தார்.", "220"], ["samayapuram", "Her image, the story goes, set out from here.", "அம்மன் சிலை இங்கிருந்து சென்றது என்பது கதை.", "9.9"], ["thiruvanaikaval", "A cook of this temple became a poet there.", "இக்கோயில் சமையற்காரர் கவிஞரானது அங்கே.", "1.7"]], "r": ["wpa", "wts", "wtk", "osm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvanaikaval", "Shiva, standing in a spring.", "ஊற்று நீரில் நிற்கும் சிவன்.", "1.7"], ["samayapuram", "Mariamman, across the Kollidam.", "கொள்ளிடத்துக்கு அப்பால் மாரியம்மன்.", "9.9"], ["rockfort", "Ganesha on the peak across the river.", "ஆற்றுக்கு அப்பால், மலை உச்சியில் பிள்ளையார்.", "5.7"], ["thiruvellarai", "The lotus-eyed Vishnu on a white rock.", "வெள்ளைப் பாறைமேல் செந்தாமரைக் கண்ணன்.", "16"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "55"]], "r": ["osm"]}
 ],
 "trips":[

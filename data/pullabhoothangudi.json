@@ -1,0 +1,57 @@
+{
+"id":"pullabhoothangudi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.9716, 79.30363],
+"lead":["The old eagle Jatayu fought Ravana alone to save Sita, and lost. Rama found him dying. He had not been able to light his own father’s pyre, so he lit this one, as a son would. In most temples Rama stands with his bow. Here he lies asleep.", "சீதையைக் காப்பாற்ற இராவணனோடு தனியாகப் போரிட்டார் முதிய சடாயு; தோற்றார். சாகும் நேரத்தில் கண்டார் இராமர். தந்தைக்குச் செய்ய முடியாத இறுதிக் கடனை, மகனாக இவருக்குச் செய்தார். மற்ற கோயில்களில் வில்லோடு நிற்பவர், இங்கே பள்ளிகொண்டிருக்கிறார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Valvil Raman, Rama of the strong bow, lying on the serpent with conch and disc", "வல்வில் ராமன்; சங்கு சக்கரத்தோடு பாம்பணையில் பள்ளிகொண்ட கோலம்"], "r": ["dm", "wk"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Potramaraiyal, also called Hemambujavalli", "பொற்றாமரையாள்; ஹேமாம்புஜவல்லி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Punnai", "புன்னை"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Jatayu Tirtha", "சடாயு தீர்த்தம்"], "r": ["dm"]},
+{"k": ["Looked after by", "நிர்வாகம்"], "v": ["Ahobila Mutt", "அகோபில மடம்"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["We found no temple telephone", "கோயிலுக்குத் தொலைபேசி எண் கிடைக்கவில்லை"], "x": ["Only private mobile numbers are printed, and we do not repeat those. Come in the middle of the hours shown, not at the edge.", "தனிநபர் கைபேசி எண்கள் மட்டுமே கிடைத்தன; அவற்றை இங்கே தரவில்லை. திறக்கும் நேரத்தின் நடுவில் வாருங்கள்; ஓரத்தில் வேண்டாம்."], "r": ["dm"]},
+{"t": ["Adhanur is next door", "பக்கத்திலேயே ஆதனூர்"], "x": ["It is about a kilometre and a half away. Keep the auto and see both.", "ஒன்றரை கி.மீ.தான். அதே ஆட்டோவில் இரண்டையும் பாருங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/pullabhoothangudi", "w": 800, "h": 580, "deep": [-13.8, 279.2, 1200, 870], "glow": [0.5, 0.54, 330]}, "nav": ["The old eagle", "முதிய கழுகு"], "t": ["He waited for Rama", "இராமருக்காகக் காத்திருந்தார்"], "x": ["With his wings cut, Jatayu held on to his breath just long enough to say which way Sita was taken.", "சிறகு வெட்டப்பட்டது. சீதை போன திசையைச் சொல்லும் வரை உயிரைப் பிடித்துக்கொண்டிருந்தார் சடாயு."], "b": ["The last rites", "இறுதிக் கடன்"], "c": ["Back to the eagle", "மீண்டும் சடாயு"], "n": ["A wife must stand beside the one who lights the pyre, and Sita was gone. He thought of her, and the Earth goddess, who is Sita’s other self, came and stood there.", "கடன் செய்யும்போது மனைவி அருகில் இருக்க வேண்டும்; சீதை இல்லை. மனத்தால் நினைத்தார். சீதையின் மறு வடிவான பூமாதேவி வந்து நின்றாள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small temple on a quiet road.", "அமைதியான சாலையில் சிறிய கோயில்."], "r": ["dm"], "s": [{"n": ["Rama with conch and disc", "சங்கு சக்கரத்தோடு இராமர்"], "x": ["Rama usually carries only a bow. Here he shows who he is.", "வழக்கமாகக் கையில் வில் மட்டுமே. இங்கே தான் யார் என்று காட்டுகிறார்."], "r": ["dm"]}, {"n": ["Yoga Narasimha", "யோக நரசிம்மர்"], "x": ["People who are looking for work stop at his shrine.", "வேலை தேடுவோர் இவர் சந்நிதியில் வேண்டிக்கொள்வார்கள்."], "r": ["dm"]}]},
+"festlead":["Vaikunta Ekadasi is the big day.", "பெரிய நாள் வைகுண்ட ஏகாதசி."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The village of the bird", "பறவையின் ஊர்"], "x": ["Pul means bird. The place where the bird was given his release is Pullam-boothan-gudi.", "புள் என்றால் பறவை. அந்தப் பறவைக்கு மோட்சம் கிடைத்த இடம் புள்ளம்பூதங்குடி."], "r": ["dm"]}
+],
+"verse":{"ta": "நறிய மலர்மேல் சுரும்பார்க்க\nஎழிலார் மஞ்ஞை நடமாட,\nபொறிகொள் சிறைவண் டிசைபாடும்\nபுள்ளம் பூதங் குடிதானே", "en": "Bees crowd the sweet flowers, the lovely peacock dances, and spotted beetles sing for it. This is Pullambootangudi.", "by": ["Thirumangai Alvar, Periya Tirumozhi 5.1.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 5.1.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The poet who walked past", "கவனிக்காமல் போன ஆழ்வார்"], "x": ["Thirumangai Alvar came this way, took it for the temple of some other god, and walked on. A great light sprang up behind him. In it stood Rama, with the conch and the disc. He turned back, sorry, and sang ten verses.", "இவ்வழியே வந்த திருமங்கையாழ்வார், வேறு ஏதோ தெய்வத்தின் கோயில் என்று நினைத்து நடந்தார். பெரிய ஒளி தோன்றியது; அதில் சங்கு சக்கரத்தோடு இராமர். ‘அறியாமல் போனேனே’ என்று திரும்பி வந்து பத்துப் பாசுரம் பாடினார்."], "r": ["dm"], "go": ["thirunagari"]}
+],
+"checks":[
+{"c": ["“Jatayu’s pyre was lit here.”", "“சடாயுவின் சிதை இங்கேதான்.”"], "v": ["Vaitheeswaran Kovil says so too", "வைத்தீஸ்வரன் கோயிலும் சொல்கிறது"], "k": "diff", "x": ["That temple shows a pit called Jatayu Kundam, with ash in it. Both places keep the same story.", "அங்கே சடாயு குண்டம் என்ற குழியும், அதில் சாம்பலும் காட்டுவார்கள். ஒரே கதையை இரண்டு ஊர்களும் சொல்கின்றன."], "r": ["dm", "dmv"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vaitheeswaran", "Jatayu is remembered there as well.", "அங்கேயும் சடாயுவின் நினைவு.", "59"]], "r": ["dmv"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["adhanur", "The god who measured out gold.", "மரக்காலால் பொன் அளந்தவர்.", "1.4"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "5.3"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three sleeping gods near Swamimalai", "சுவாமிமலை அருகே பள்ளிகொண்ட மூவர்"], "km": 13.0, "mode": "driving", "x": ["One sleeps with a grain measure, one is Rama himself, and one came for an elephant. Start from Swamimalai at seven and you will finish before the heat.", "மரக்காலோடு ஒருவர்; இராமராகவே ஒருவர்; யானைக்காக வந்தவர் ஒருவர். சுவாமிமலையிலிருந்து ஏழு மணிக்குப் புறப்பட்டால் வெயிலுக்கு முன் முடித்துவிடலாம்."], "s": [["swamimalai", 0], ["adhanur", 4.0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6]]},
+{"n": ["Up the Kaveri, six in a day", "காவிரிக் கரையில் ஆறு கோயில்கள்"], "km": 37.0, "mode": "driving", "x": ["Be at Adhanur by seven. The first four can all be seen before noon. Rest in Thiruvaiyaru. Kandiyur reopens at half past four, and Thanjavur comes last.", "ஏழு மணிக்கு ஆதனூர். முதல் நான்கையும் நண்பகலுக்குள் பார்த்துவிடலாம். திருவையாற்றில் ஓய்வு. கண்டியூர் மாலை நாலரைக்கு; கடைசியில் தஞ்சை."], "s": [["adhanur", 0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6], ["koodalur", 6.7], ["kandiyur", 14.9], ["mamanikoil", 6.4]]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 13 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 13 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Take a bus from Kumbakonam to Swamimalai, and an auto from there, about 5 km.", "கும்பகோணத்திலிருந்து சுவாமிமலைக்குப் பேருந்து; அங்கிருந்து ஆட்டோவில் சுமார் 5 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 12, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 33, "Thanjavur, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 46, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 67, "Karaikal, Tamil Nadu"]]}, "air": {"x": ["By road it is about 77 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 77 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Valvil Raman, Pullabhoothangudi", "புள்ளம்பூதங்குடி வல்வில் ராமன்"], "u": "https://www.youtube.com/watch?v=thHSRhmez5M"},
+{"k": "watch", "t": ["The temple at Pullabhoothangudi", "புள்ளம்பூதங்குடிக் கோயில்"], "u": "https://www.youtube.com/watch?v=zcHVDEKSs-o"}
+],
+"refs":{
+"dm": ["Valvil Raman Temple, Thirupullabhoothangudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=394", "press"],
+"wk": ["Thirupullabhoothangudi Temple, Wikipedia", "https://en.wikipedia.org/wiki/Thirupullabhoothangudi_Temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9716/79.3036", "map"],
+"dmv": ["Vaidyanathaswamy Temple, Vaitheeswaran Koil, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=584", "press"]
+}
+}

@@ -1,0 +1,58 @@
+{
+"id":"sirupuliyur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.9906, 79.66953],
+"lead":["Of the 108 Divya Desams only two face south. One is Srirangam, where Vishnu lies full length, as big as a hillside. The other is this small temple, and here he is a little child, fast asleep on the serpent. Come quietly.", "108 திவ்ய தேசங்களில் தெற்கு நோக்கியவை இரண்டே இரண்டு. ஒன்று திருவரங்கம்; அங்கே மிகப் பெரிய உருவில் பள்ளிகொண்டிருக்கிறார். மற்றொன்று இந்தச் சிறிய கோயில். இங்கே அவர் ஒரு குழந்தை; பாம்பணையில் உறங்குகிறார். மெதுவாக வாருங்கள்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Salasayana Perumal, a child asleep, facing south; the Alvar calls him Arumakadal Amudhu", "சலசயனப் பெருமாள்; தெற்கு நோக்கி உறங்கும் பாலகன். ஆழ்வார் சொல்லும் பெயர் அருமாகடல் அமுது"], "r": ["dm", "wk", "pm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Kirupa Samudra Perumal, the ocean of kindness", "கிருபா சமுத்திரப் பெருமாள்; அருட்கடல்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Thirumamagal Nachiyar", "திருமாமகள் நாச்சியார்"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Bilva", "வில்வம்"], "r": ["dm"]},
+{"k": ["The tanks", "தீர்த்தம்"], "v": ["Ananta and Manasa", "அனந்த தீர்த்தம், மானச தீர்த்தம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["It opens late in the evening", "மாலையில் தாமதமாகத் திறக்கும்"], "x": ["The evening hours are only from half past five to eight. Mornings are easier: seven to noon.", "மாலையில் ஐந்தரை முதல் எட்டு வரை மட்டுமே. காலை ஏழு முதல் நண்பகல் வரை வருவது எளிது."], "r": ["dm"]},
+{"t": ["Get down at Kollumangudi", "கொல்லுமாங்குடியில் இறங்குங்கள்"], "x": ["The bus stop on the main road is about two kilometres from the temple. Take an auto from there.", "பெரிய சாலையின் பேருந்து நிறுத்தத்திலிருந்து கோயில் சுமார் இரண்டு கி.மீ. அங்கிருந்து ஆட்டோ."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/sirupuliyur", "w": 800, "h": 580, "deep": [-12.2, 220.6, 1200, 870], "glow": [0.5, 0.54, 330]}, "nav": ["The old enemies", "பழைய பகைவர்"], "t": ["Who made the peace?", "சமாதானம் யாரால்?"], "x": ["The serpent and the eagle had hated each other for ages.", "பாம்புக்கும் கருடனுக்கும் காலம் காலமாகப் பகை."], "b": ["See the child", "குழந்தையைப் பாருங்கள்"], "c": ["Back to the quarrel", "மீண்டும் பகை"], "n": ["The serpent Adisesha prayed here for the quarrel to end. Vishnu came as a child, and went to sleep in his coils. Who could shout after that?", "பகை தீர வேண்டி இங்கே தவம் இருந்தார் ஆதிசேஷன். பெருமாள் குழந்தையாக வந்து அவர்மேலேயே உறங்கிவிட்டார். அதற்குப் பிறகு யார் சத்தம் போடுவது?"], "r": ["dm"]},
+"walk":{"t": ["Two sages in the same room", "கருவறையில் இரண்டு முனிவர்கள்"], "x": ["They belong to Nataraja’s dance at Chidambaram. Here they sit beside Vishnu.", "சிதம்பரத்தில் நடராஜரின் நடனம் கண்டவர்கள். இங்கே பெருமாளின் பக்கத்தில்."], "r": ["dm"], "s": [{"n": ["Vyaghrapada, the tiger-footed", "வியாக்கிரபாதர்; புலிக்கால் முனிவர்"], "x": ["Look for his tiger’s feet. The village is named after him: puli is tiger.", "புலிக்கால் முனிவர் வழிபட்டதால் ஊருக்குப் புலியூர் என்று பெயர்."], "r": ["dm"]}, {"n": ["Patanjali, the serpent", "பதஞ்சலி; பாம்பு வடிவினர்"], "x": ["He is Adisesha himself, born as a sage.", "முனிவராகப் பிறந்த ஆதிசேஷன்."], "r": ["dm"]}, {"n": ["A shrine for the bed itself", "படுக்கைக்கே ஒரு சந்நிதி"], "x": ["Adisesha, on whom Vishnu sleeps, has his own shrine here.", "பெருமாள் உறங்கும் ஆதிசேஷனுக்குத் தனிச் சந்நிதி."], "r": ["dm"]}]},
+"festlead":["The serpent was shown the child on the bright Ekadasi of Masi. The ten-day festival comes in Vaikasi.", "மாசி வளர்பிறை ஏகாதசியில் ஆதிசேஷனுக்குக் காட்சி கிடைத்தது. பத்து நாள் திருவிழா வைகாசியில்."],
+"festr":["dm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Bright Ekadasi, the day of the vision: 17 February in 2027", "வளர்பிறை ஏகாதசி; காட்சி கிடைத்த நாள்: 2027-இல் பிப்ரவரி 17"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram: 4 August in 2027", "ஆடிப்பூரம்: 2027-இல் ஆகஸ்ட் 4"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["People ask him for a child", "குழந்தை வேண்டுவோர்"], "x": ["Couples who long for a baby come to the baby. It is a prayer, not a treatment: see your doctor too.", "குழந்தைக்காக ஏங்குவோர் இந்தக் குழந்தையிடம் வருகிறார்கள். இது பிரார்த்தனை; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "கருமாமுகி லுருவா.கன லுருவா.புன லுருவா,\nபெருமால்வரை யுருவா.பிற வுருவா.நின துருவா,\nதிருமாமகள் மருவும்சிறு புலியூர்ச்சல சயனத்து,\nஅருமாகட லமுதே.உன தடியேசர ணாமே", "en": "You are the dark cloud, you are fire, you are water; you are the great mountain, and all else, and your own self. Nectar of the deep sea, asleep at Siru Puliyur where Lakshmi lives: your feet are my shelter.", "by": ["Thirumangai Alvar, Periya Tirumozhi 7.9.9. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 7.9.9"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["One god sends him to another", "ஒரு கடவுள் இன்னொருவரிடம் அனுப்பினார்"], "x": ["Vyaghrapada had prayed at Chidambaram for years. He wanted only to be free of birth. Nataraja told him to go to Siru Puliyur and ask Vishnu. He came and asked, and Vishnu gave it. He also gave him a place at his side, in the sanctum itself.", "சிதம்பரத்தில் பல்லாண்டு தவம் இருந்தார் வியாக்கிரபாதர். வேண்டியது முக்தி மட்டுமே. ‘சிறுபுலியூர் போய்ப் பெருமாளைக் கேள்’ என்றார் நடராஜர். வந்து கேட்டார்; முக்தி கிடைத்தது. கருவறையிலேயே பெருமாளின் பக்கத்தில் ஓர் இடமும் கிடைத்தது."], "r": ["dm"], "go": ["chidambaram"]}
+],
+"checks":[
+{"c": ["“It is 35 km from Mayiladuthurai.”", "“மயிலாடுதுறையிலிருந்து 35 கி.மீ.”"], "v": ["About half that", "அதில் பாதிதான்"], "k": "diff", "x": ["Dinamalar gives 35 km. Measured along the road on the map it is about 17.", "தினமலர் 35 கி.மீ. என்கிறது. வரைபடத்தில் சாலை வழியே அளந்தால் சுமார் 17."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The other one that faces south.", "தெற்கு நோக்கிய மற்றொரு தலம்.", "117"], ["chidambaram", "Where the two sages watched the dance.", "இரண்டு முனிவர்களும் நடனம் கண்ட இடம்.", "57"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirunallar", "The temple of Saturn.", "சனீஸ்வரன் தலம்.", "19"], ["thirukannapuram", "The dark Lord with a tuft of hair.", "சௌரிராஜப் பெருமாள்.", "19"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three round Mayiladuthurai", "மயிலாடுதுறையைச் சுற்றி மூன்று"], "km": 34.5, "mode": "driving", "x": ["A herdsman, a sleeping child and the fragrant Ranganatha. The first two in the morning. Rest in Mayiladuthurai and see Indalur after five.", "மாடு மேய்த்தவர்; உறங்கும் குழந்தை; நறுமண ரங்கநாதர். முதல் இரண்டும் காலையில். மயிலாடுதுறையில் ஓய்வு; ஐந்து மணிக்குப் பிறகு இந்தளூர்."], "s": [["therazhundur", 0], ["sirupuliyur", 17.2], ["indalur", 17.3]]}
+],
+"reach":{"rail": {"x": ["Peralam Junction (PEM), about 5 km by road", "பேரளம் சந்திப்பு (PEM), சாலை வழி சுமார் 5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Take the Peralam bus from Mayiladuthurai, get down at Kollumangudi, and go the last two kilometres by auto.", "மயிலாடுதுறையிலிருந்து பேரளம் பேருந்தில் கொல்லுமாங்குடியில் இறங்குங்கள்; கடைசி இரண்டு கி.மீ.க்கு ஆட்டோ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Mayiladuthurai", "மயிலாடுதுறை", 17, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 23, "Karaikal, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 35, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 74, "Thanjavur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 120 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 120 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Siru Puliyur, the child who sleeps", "சிறுபுலியூர் சலசயனப் பெருமாள்"], "u": "https://www.youtube.com/watch?v=Ka6WKUULHUY"},
+{"k": "watch", "t": ["A visit to Siru Puliyur", "சிறுபுலியூர்: ஒரு பயணம்"], "u": "https://www.youtube.com/watch?v=JqGNgntQVOg"}
+],
+"refs":{
+"dm": ["Arumakadal Temple, Siru Puliyur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=600", "press"],
+"wk": ["Sthalasayana Perumal Temple, Tirusirupuliyur, Wikipedia", "https://en.wikipedia.org/wiki/Sthalasayana_Perumal_Temple,_Tirusirupuliyur", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9906/79.6695", "map"]
+}
+}

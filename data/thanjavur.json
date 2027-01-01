@@ -55,7 +55,7 @@
 "links":[
 {"id": "chola", "n": ["Chola temples", "சோழர் கோயில்கள்"], "c": "chola"},
 {"id": "tale", "n": ["The 108 poses of dance", "108 கரணங்கள்"], "p": [["chidambaram", "All 108, in the gateways of the towers.", "கோபுர வாயில்களில் 108-உம்.", "103"], ["sarangapani", "On the great tower, with labels.", "பெரிய கோபுரத்தில், பெயர்களுடன்.", "39"]], "r": ["sbv", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "15"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "34"], ["alangudi", "The temple of Jupiter.", "குரு தலம்.", "35"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mamanikoil", "The demon who gave the town its name.", "ஊருக்குப் பெயர் தந்த அசுரன்.", "4.4"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "15"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "34"], ["alangudi", "The temple of Jupiter.", "குரு தலம்.", "35"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The three great Chola temples", "மூன்று சோழப் பெருங்கோயில்கள்"], "km": 71, "mode": "driving", "x": ["One way. All three are on UNESCO’s World Heritage list. From the last it is 39 km to Chidambaram.", "ஒரு வழி. மூன்றும் யுனெஸ்கோ உலகப் பாரம்பரியச் சின்னங்கள். கடைசிக் கோயிலிலிருந்து சிதம்பரம் 39 கி.மீ."], "r": ["osm", "wp"], "s": [["thanjavur", 0], ["darasuram", 36], ["gangaikonda", 35]]},

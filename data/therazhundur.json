@@ -1,0 +1,56 @@
+{
+"id":"therazhundur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.04635, 79.5799],
+"lead":["Vishnu and Shiva sat down to a game of dice, and Parvati kept the score. There was a quarrel over one throw. She gave it to Vishnu, and Shiva told her to go and be a cow. Lakshmi and Saraswati turned into cows to keep her company. Vishnu came too, as their herdsman. He has looked after them here ever since.", "பெருமாளும் சிவனும் சொக்கட்டான் ஆடினார்கள்; நடுவர் பார்வதி. ஓர் ஆட்டத்தில் சண்டை வந்தது. அவள் பெருமாள் பக்கம் சொன்னாள். ‘நீ பசுவாகப் போ’ என்றார் சிவன். துணைக்கு இலட்சுமியும் சரஸ்வதியும் பசுவானார்கள். மேய்க்க வந்தவர் பெருமாள். அன்றிலிருந்து இங்கே அவர் ஆமருவியப்பன்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Devathirajan, standing, facing east; 13 feet tall", "தேவாதிராஜன்; கிழக்கு நோக்கி நின்ற கோலம்; 13 அடி உயரம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Amaruviappan, the lord among the cows", "ஆமருவியப்பன்; பசுக்களோடு இருப்பவர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Sengamalavalli", "செங்கமலவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Darsana Pushkarini", "தர்சன புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Five storeys", "ஐந்து நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Come before noon", "நண்பகலுக்கு முன் வாருங்கள்"], "x": ["Dinamalar says it opens at half past seven, Wikipedia an hour earlier. Both shut it at noon. In the evening come after five.", "காலை ஏழரைக்கு என்கிறது தினமலர்; ஆறரைக்கு என்கிறது விக்கிப்பீடியா. நண்பகலில் சாத்தும் என்று இரண்டும் சொல்கின்றன. மாலையில் ஐந்துக்குப் பிறகு."], "r": ["dm", "wk"]},
+{"t": ["Walk across to the dice hall", "எதிரே சொக்கட்டான் மண்டபம்"], "x": ["The Shiva temple stands directly opposite and looks back at this one. They say the game was played in its hall.", "நேர் எதிரே, இந்தக் கோயிலைப் பார்த்தபடி சிவன் கோயில். சொக்கட்டான் ஆடிய மண்டபம் அங்கேதான் என்பார்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/therazhundur", "w": 800, "h": 580, "deep": [-13.8, 278.4, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The dice game", "சொக்கட்டான்"], "t": ["Who won the throw?", "ஆட்டம் யாருக்கு?"], "x": ["Both of them say they won. Both of them look at Parvati.", "இருவரும் ‘எனக்கே’ என்கிறார்கள். இருவரும் பார்வதியைப் பார்க்கிறார்கள்."], "b": ["Hear her answer", "அவள் தீர்ப்பு"], "c": ["Back to the game", "மீண்டும் ஆட்டம்"], "n": ["She chose Vishnu, and paid for it. But look who came to mind the cows.", "பெருமாளுக்கே என்றாள்; அதற்குப் பசுவானாள். ஆனால் மேய்க்க வந்தவர் யார் என்று பாருங்கள்."], "r": ["dm"]},
+"walk":{"t": ["Who stands in the sanctum", "கருவறையில் யார் யார்"], "x": ["The great figure is not alone. Look round him.", "பெருமாள் தனியாக இல்லை. சுற்றிலும் பாருங்கள்."], "r": ["dm"], "s": [{"n": ["The cow", "பசு"], "x": ["Parvati, still in the form she was given.", "சாபத்தால் பசுவான பார்வதி."], "r": ["dm"]}, {"n": ["Garuda at his side", "பக்கத்திலேயே கருடன்"], "x": ["In most temples he waits outside, facing the god. Here he was allowed in.", "மற்ற கோயில்களில் எதிரே நிற்பார். இங்கே அருகிலேயே இடம் கிடைத்தது."], "r": ["dm"]}, {"n": ["Prahlada and Markandeya", "பிரகலாதன், மார்க்கண்டேயர்"], "x": ["The boy no demon could harm, and the boy who escaped Death.", "அசுரனால் ஒன்றும் செய்ய முடியாத சிறுவன்; எமனிடமிருந்து தப்பிய சிறுவன்."], "r": ["dm"]}]},
+"festlead":["The ten-day festival comes in Vaikasi, round the star Thiruvonam.", "வைகாசித் திருவோணத்தை ஒட்டிப் பத்து நாள் திருவிழா."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Brahmotsavam, round the star Thiruvonam: 26 May in 2027", "பிரம்மோற்சவம், திருவோணத்தை ஒட்டி: 2027-இல் மே 26"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Krishna’s birthday", "கோகுலாஷ்டமி"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A crown for one, a roof for the other", "ஒருவருக்குக் கிரீடம்; ஒருவருக்கு விமானம்"], "x": ["Indra gave Garuda a diamond crown and a tower, to give where they suited best. The crown went to Melkote in Karnataka. The tower came here.", "வைரமுடியையும் ஒரு விமானத்தையும் கருடனிடம் கொடுத்தார் இந்திரன். முடி கர்நாடகத்தின் திருநாராயணபுரத்துக்குப் போனது. விமானம் இங்கே வந்தது."], "r": ["dm"]}
+],
+"verse":{"ta": "ஏடி லங்கு தாமரைபோல்\nசெவ்வாய் முறுவல் செய்தருளி,\nமாடு வந்தென் மனம்புகுந்து\nநின்றார்", "en": "He smiled, with lips red as a lotus in full petal; he came close, and walked into my heart, and there he stood.", "by": ["Thirumangai Alvar, Periya Tirumozhi 7.5.6. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 7.5.6"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A chariot went down here", "தேர் அழுந்திய ஊர்"], "x": ["King Uparisravas had a flying chariot whose shadow burnt whatever it touched. It fell on Krishna’s cows. Krishna put one foot on the shadow and pressed. The chariot sank into the ground, and the pride of the king with it.", "உபரிசரவசு மன்னனின் தேர் வானில் பறக்கும்; நிழல் பட்ட இடம் கருகும். அது கண்ணனின் பசுக்கள்மேல் பட்டது. நிழலைக் காலால் அழுத்தினார் கண்ணன். தேர் அழுந்தியது; மன்னனின் செருக்கும். அதனால் தேரழுந்தூர்."], "r": ["dm", "wk"], "go": []}
+],
+"checks":[
+{"c": ["“Kamban was born here.”", "“கம்பர் பிறந்தது இங்கேதான்.”"], "v": ["So tradition says", "மரபு அப்படித்தான்"], "k": "trad", "x": ["Dinamalar and Wikipedia both say it. We have not seen a record from his own time, so we tell it as a tradition.", "தினமலரும் விக்கிப்பீடியாவும் சொல்கின்றன. அவர் காலத்துச் சான்று எதையும் நாங்கள் பார்க்கவில்லை; மரபாகவே சொல்கிறோம்."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kanjanur", "The temple of Venus.", "சுக்கிரன் தலம்.", "13"], ["indalur", "The fragrant Ranganatha.", "நறுமண ரங்கநாதர்.", "13"], ["suriyanar", "The Sun, with all nine planets.", "சூரியன்; நவக்கிரகங்களும்.", "14"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three round Mayiladuthurai", "மயிலாடுதுறையைச் சுற்றி மூன்று"], "km": 34.5, "mode": "driving", "x": ["A herdsman, a sleeping child and the fragrant Ranganatha. The first two in the morning. Rest in Mayiladuthurai and see Indalur after five.", "மாடு மேய்த்தவர்; உறங்கும் குழந்தை; நறுமண ரங்கநாதர். முதல் இரண்டும் காலையில். மயிலாடுதுறையில் ஓய்வு; ஐந்து மணிக்குப் பிறகு இந்தளூர்."], "s": [["therazhundur", 0], ["sirupuliyur", 17.2], ["indalur", 17.3]]}
+],
+"reach":{"rail": {"x": ["Kuthalam (KTM), about 5 km by road", "குத்தாலம் (KTM), சாலை வழி சுமார் 5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Kuthalam, on the road from Mayiladuthurai to Kumbakonam, is the nearest town. Ask there for a bus to Therazhundur, or take an auto for the last five kilometres.", "மயிலாடுதுறை – கும்பகோணம் சாலையில் உள்ள குத்தாலம்தான் பக்கத்து ஊர். தேரழுந்தூர் பேருந்தை அங்கே கேளுங்கள்; அல்லது கடைசி ஐந்து கி.மீ.க்கு ஆட்டோ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Mayiladuthurai", "மயிலாடுதுறை", 14, "Mayiladuthurai, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 25, "Kumbakonam, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 38, "Karaikal, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 64, "Thanjavur, Tamil Nadu"]]}, "air": {"x": ["By road it is about 110 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 110 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Amaruviappan temple, Therazhundur", "தேரழுந்தூர் ஆமருவியப்பன் கோயில்"], "u": "https://www.youtube.com/watch?v=_ROYRL_FLSU"},
+{"k": "watch", "t": ["The temple car, filmed in 2010", "தேரோட்டம், 2010-இல் எடுத்தது"], "u": "https://www.youtube.com/watch?v=E8at1pFz94M"}
+],
+"refs":{
+"dm": ["Devathirajan Temple, Therazhundur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=272", "press"],
+"wk": ["Devaadi Raja Perumal temple, Wikipedia", "https://en.wikipedia.org/wiki/Devaadi_Raja_Perumal_temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.0464/79.5799", "map"]
+}
+}

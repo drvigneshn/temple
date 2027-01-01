@@ -42,7 +42,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The most famous of the five Rangams.", "பஞ்சரங்கத்தில் புகழ்பெற்றது.", "116"], ["thalachangadu", "Where the Moon went next.", "சந்திரன் அடுத்துப் போன தலம்.", "17"]], "r": ["dm", "wp"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppunkur", "Nandi moved aside here for Nandanar.", "நந்தனாருக்காக நந்தி விலகிய தலம்.", "11"], ["vaitheeswaran", "Shiva the doctor, and the Mars temple.", "வைத்தியராகச் சிவன்; செவ்வாய்த் தலம்.", "14"], ["kanjanur", "The temple of Venus.", "சுக்கிரன் தலம்.", "20"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["therazhundur", "A game of dice, and a herd of cows.", "ஒரு சொக்கட்டான் ஆட்டமும் பசுக்களும்.", "13"], ["thiruppunkur", "Nandi moved aside here for Nandanar.", "நந்தனாருக்காக நந்தி விலகிய தலம்.", "11"], ["vaitheeswaran", "Shiva the doctor, and the Mars temple.", "வைத்தியராகச் சிவன்; செவ்வாய்த் தலம்.", "14"], ["kanjanur", "The temple of Venus.", "சுக்கிரன் தலம்.", "20"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The road the Moon took", "சந்திரன் போன வழி"], "km": 26.3, "mode": "driving", "x": ["Three of the temples where he prayed to get well. Start at half past six at Indalur; the other two shut at eleven.", "குணமாக வேண்டி அவன் வணங்கிய தலங்களில் மூன்று. ஆறரைக்கு இந்தளூரில் தொடங்குங்கள்; மற்ற இரண்டும் பதினொன்றுக்குச் சாத்தும்."], "s": [["indalur", 0], ["thalachangadu", 17.4], ["manikkoodam", 8.9]]},

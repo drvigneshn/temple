@@ -1,0 +1,58 @@
+{
+"id":"kapisthalam",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[10.94687, 79.25664],
+"lead":["An elephant stepped into a pond to pick a lotus for Vishnu, and a crocodile caught him by the leg. He pulled for as long as he had strength. When it was gone he lifted his trunk and cried out one word: ‘Adimoolame!’ You who were there before everything! Vishnu did not wait to be asked twice.", "பெருமாளுக்குத் தாமரை பறிக்கக் குளத்தில் இறங்கியது ஒரு யானை. முதலை காலைக் கவ்வியது. பலம் உள்ள வரை இழுத்தது. பலம் போனதும் தும்பிக்கையை உயர்த்தி ஒரே ஒரு வார்த்தை சொன்னது: ‘ஆதிமூலமே!’ மறுபடி அழைக்கும் வரை பெருமாள் காத்திருக்கவில்லை."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Gajendra Varadar, lying down, facing east", "கஜேந்திர வரதர்; கிழக்கு நோக்கிப் பள்ளிகொண்ட கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Ramamanivalli, also called Potramaraiyal", "ரமாமணிவல்லி; பொற்றாமரையாள்"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Magizham", "மகிழம்"], "r": ["dm"]},
+{"k": ["The waters", "தீர்த்தம்"], "v": ["Gajendra Pushkarini and Kapila Tirtha", "கஜேந்திர புஷ்கரிணி, கபில தீர்த்தம்"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Five storeys", "ஐந்து நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Near the bus stop", "பேருந்து நிறுத்தம் அருகிலேயே"], "x": ["The temple is about half a kilometre from the Kapisthalam stop, and the walk is flat.", "கபிஸ்தலம் நிறுத்தத்திலிருந்து சுமார் அரை கி.மீ.; சமதரை."], "r": ["osm"]},
+{"t": ["It shuts early at night", "இரவில் சீக்கிரம் சாத்தும்"], "x": ["Half past seven. Come by half past six.", "ஏழரைக்கு. ஆறரைக்குள் வந்துவிடுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/kapisthalam", "w": 800, "h": 580, "deep": [-13.5, 292.9, 1200, 870], "glow": [0.467, 0.494, 330]}, "nav": ["One word", "ஒரே ஒரு வார்த்தை"], "t": ["‘Adimoolame!’", "‘ஆதிமூலமே!’"], "x": ["The crocodile would not let go, and there was no one else left to call.", "முதலை விடவில்லை. கூப்பிட வேறு யாரும் இல்லை."], "b": ["Call him", "அழையுங்கள்"], "c": ["Back to the pond", "மீண்டும் குளம்"], "n": ["He came on Garuda, and the disc came faster. The elephant still had the lotus, and gave it to him.", "கருடன்மேல் வந்தார்; அவருக்கு முன்பே சக்கரம் வந்தது. கையில் இருந்த தாமரையை யானை அவருக்கே கொடுத்தது."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A temple of animals.", "விலங்குகளின் கோயில்."], "r": ["dm"], "s": [{"n": ["The river-bank Krishna", "ஆற்றங்கரைக் கண்ணன்"], "x": ["He reclines on the serpent, yet people call him Krishna, because an Alvar did.", "பாம்பணையில் பள்ளிகொண்டிருப்பவரைக் கண்ணன் என்கிறார்கள்; ஆழ்வார் அப்படி அழைத்ததால்."], "r": ["dm", "pm"]}, {"n": ["The pond of the elephant", "யானையின் குளம்"], "x": ["The Gajendra Pushkarini keeps his name.", "கஜேந்திர புஷ்கரிணி; யானையின் பெயர் இன்னும் நிலைத்திருக்கிறது."], "r": ["dm"]}]},
+"festlead":["The elephant’s rescue is acted out on the full moon of Aadi. The chariot runs at Vaikasi Visakam.", "ஆடிப் பௌர்ணமியில் கஜேந்திர மோட்சம். வைகாசி விசாகத்தில் தேர்."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Visakam, with the chariot: 20 May in 2027", "விசாகம், தேர்: 2027-இல் மே 20"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Gajendra Moksham on the full moon of Aadi: 18 July in 2027", "ஆடிப் பௌர்ணமி, கஜேந்திர மோட்சம்: 2027-இல் ஜூலை 18"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The monkey’s place", "குரங்கின் தலம்"], "x": ["Kapi means monkey. Hanuman prayed here, and the town took its name from him.", "கபி என்றால் குரங்கு. அனுமன் வழிபட்டதால் கபிஸ்தலம்."], "r": ["dm"]},
+{"t": ["One of five for Krishna", "பஞ்ச கிருஷ்ணத் தலம்"], "x": ["Dinamalar lists five places of Krishna: Kannamangai, Kannapuram, Kapisthalam, Kovilur and Kannangudi.", "திருக்கண்ணமங்கை, திருக்கண்ணபுரம், கபிஸ்தலம், திருக்கோவிலூர், திருக்கண்ணங்குடி ஆகிய ஐந்தும் கிருஷ்ணத் தலங்கள் என்கிறது தினமலர்."], "r": ["dm"]}
+],
+"verse":{"ta": "ஆற்றங் கரைக்கிடக்கும் கண்ணன்\nகடல்கிடக்கும், மாயன்\nஉரைக்கிடக்கு முள்ளத் தெனக்கு", "en": "Krishna who lies on the river bank, the wonder-worker who lies on the sea: what he said lies here, in my heart.", "by": ["Thirumazhisai Alvar, Nanmugan Thiruvandadhi 50. Translated for this guide.", "திருமழிசையாழ்வார், நான்முகன் திருவந்தாதி 50"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Who they were before", "முன்பு அவர்கள் யார்?"], "x": ["The elephant was King Indradyumna. He was so deep in prayer that he did not see the sage Durvasa standing before him, and was cursed. The crocodile was Koohu, who used to pull bathers under by the leg, until he caught the sage Agastya. Both were set free that day.", "யானை முன்பு இந்திரஜும்ன மன்னர். பூஜையில் மூழ்கி, எதிரே நின்ற துர்வாசரைக் கவனிக்காததால் சாபம். முதலை முன்பு கூஹூ; குளிப்பவர் காலை இழுப்பவன்; அகத்தியர் காலைப் பிடித்துச் சாபம் பெற்றான். இருவருக்கும் அன்றே விடுதலை."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The god here is Krishna.”", "“இங்கே இருப்பவர் கண்ணன்.”"], "v": ["By a poet’s word", "ஆழ்வார் சொன்னபடி"], "k": "trad", "x": ["The image is Vishnu on his serpent, who saved the elephant. The name Krishna comes from the Alvar’s verse, and has stayed.", "திருமேனி பாம்பணையில் பள்ளிகொண்ட கஜேந்திர வரதர். கண்ணன் என்ற பெயர் ஆழ்வார் பாட்டிலிருந்து வந்து நிலைத்துவிட்டது."], "r": ["dm", "pm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukannamangai", "Another of the five Krishna places.", "ஐந்து கிருஷ்ணத் தலங்களில் மற்றொன்று.", "44"], ["thirukannapuram", "Another of the five.", "ஐந்தில் இன்னொன்று.", "56"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["koodalur", "The parrot and its fruit.", "கிளியும் நாவல் பழமும்.", "6.7"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "8.3"], ["darasuram", "The Chola temple shaped like a chariot.", "தேர் வடிவச் சோழர் கோயில்.", "13"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three sleeping gods near Swamimalai", "சுவாமிமலை அருகே பள்ளிகொண்ட மூவர்"], "km": 13.0, "mode": "driving", "x": ["One sleeps with a grain measure, one is Rama himself, and one came for an elephant. Start from Swamimalai at seven and you will finish before the heat.", "மரக்காலோடு ஒருவர்; இராமராகவே ஒருவர்; யானைக்காக வந்தவர் ஒருவர். சுவாமிமலையிலிருந்து ஏழு மணிக்குப் புறப்பட்டால் வெயிலுக்கு முன் முடித்துவிடலாம்."], "s": [["swamimalai", 0], ["adhanur", 4.0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6]]},
+{"n": ["Up the Kaveri, six in a day", "காவிரிக் கரையில் ஆறு கோயில்கள்"], "km": 37.0, "mode": "driving", "x": ["Be at Adhanur by seven. The first four can all be seen before noon. Rest in Thiruvaiyaru. Kandiyur reopens at half past four, and Thanjavur comes last.", "ஏழு மணிக்கு ஆதனூர். முதல் நான்கையும் நண்பகலுக்குள் பார்த்துவிடலாம். திருவையாற்றில் ஓய்வு. கண்டியூர் மாலை நாலரைக்கு; கடைசியில் தஞ்சை."], "s": [["adhanur", 0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6], ["koodalur", 6.7], ["kandiyur", 14.9], ["mamanikoil", 6.4]]}
+],
+"reach":{"rail": {"x": ["Papanasam (PML), about 3.9 km by road", "பாபநாசம் (PML), சாலை வழி சுமார் 3.9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Kumbakonam to Thiruvaiyaru stop at Kapisthalam.", "கும்பகோணம் – திருவையாறு பேருந்துகள் கபிஸ்தலத்தில் நிற்கும்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 15, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 26, "Thanjavur, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 50, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 70, "Karaikal, Tamil Nadu"]]}, "air": {"x": ["By road it is about 70 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 70 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Gajendra Varadar temple, Kapisthalam", "கபிஸ்தலம் கஜேந்திர வரதர் கோயில்"], "u": "https://www.youtube.com/watch?v=0Um7vEenhYc"},
+{"k": "watch", "t": ["The elephant and the crocodile of Kapisthalam", "கபிஸ்தலம்: யானையும் முதலையும்"], "u": "https://www.youtube.com/watch?v=5t8aqBSjLwQ"}
+],
+"refs":{
+"dm": ["Gajendra Varadar Temple, Kapisthalam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=347", "press"],
+"wk": ["Gajendra Varadha Temple, Wikipedia", "https://en.wikipedia.org/wiki/Gajendra_Varadha_Temple", "ency"],
+"pm": ["Thirumazhisai Alvar, Nanmugan Thiruvandadhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/10.9469/79.2566", "map"]
+}
+}

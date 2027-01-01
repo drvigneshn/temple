@@ -1,0 +1,58 @@
+{
+"id":"velliyangudi",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.05673, 79.44315],
+"lead":["Maya, the builder of the demons, prayed until Vishnu appeared in all his glory, conch in one hand and disc in the other. Maya shook his head. ‘Not like this. I want to see Rama.’ So Vishnu gave his conch and disc to Garuda to hold, and picked up a bow. Garuda is holding them still.", "அசுரர்களின் சிற்பி மயன் தவம் செய்தான். சங்கு சக்கரத்தோடு வந்தார் பெருமாள். மயன் தலையை ஆட்டினான்: ‘இப்படி வேண்டாம்; இராமராகப் பார்க்க வேண்டும்.’ சங்கையும் சக்கரத்தையும் கருடனிடம் கொடுத்துவிட்டு வில்லை எடுத்தார். கருடன் இன்னும் அவற்றைப் பிடித்தபடியே நிற்கிறார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Kolavilli Ramar, Rama of the beautiful bow, lying down, in painted colours", "கோலவில்லி ராமர்; பள்ளிகொண்ட கோலம்; வண்ணம் தீட்டிய திருமேனி"], "r": ["dm", "wk"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Sringara Sundarar", "சிருங்கார சுந்தரர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Maragathavalli", "மரகதவல்லி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["A red plantain", "செங்கதலி வாழை"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Three storeys", "மூன்று நிலை"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["The hours are short", "குறைந்த நேரமே திறந்திருக்கும்"], "x": ["Eight to noon and five to seven. Telephone before you come from far.", "காலை எட்டு முதல் பன்னிரண்டு; மாலை ஐந்து முதல் ஏழு. தூரத்திலிருந்து வருவோர் முதலில் போன் செய்யுங்கள்."], "r": ["dm"]},
+{"t": ["No big town near it", "அருகே பெரிய ஊர் இல்லை"], "x": ["Carry water, and eat in Kumbakonam or Aduthurai before you start.", "தண்ணீர் எடுத்துக்கொள்ளுங்கள். கும்பகோணத்திலோ ஆடுதுறையிலோ சாப்பிட்டுவிட்டுப் புறப்படுங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/velliyangudi", "w": 800, "h": 580, "deep": [-13.9, 220.9, 1200, 870], "glow": [0.392, 0.494, 330]}, "nav": ["What Maya asked", "மயன் கேட்டது"], "t": ["‘Show me Rama’", "‘இராமராக வேண்டும்’"], "x": ["Vishnu stands before him with the conch and the disc. Garuda sits with folded hands.", "சங்கு சக்கரத்தோடு நிற்கிறார் பெருமாள். கை கூப்பி அமர்ந்திருக்கிறார் கருடன்."], "b": ["Hold these for me", "இதைக் கொஞ்சம் பிடி"], "c": ["Back to Vishnu", "மீண்டும் பெருமாள்"], "n": ["So Garuda has four arms here, two of them to hold these. Dinamalar says he is seen this way in no other of the 108.", "இவற்றைப் பிடிக்கவே இங்கே கருடனுக்கு நான்கு கைகள். 108 தலங்களில் கருடனை இப்படிப் பார்ப்பது இங்கே மட்டும்தான் என்கிறது தினமலர்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Three small wonders.", "மூன்று சின்ன அதிசயங்கள்."], "r": ["dm"], "s": [{"n": ["Garuda with four arms", "நான்கு கைக் கருடன்"], "x": ["The conch and the disc are Vishnu’s. He has only been asked to hold them.", "சங்கும் சக்கரமும் பெருமாளுடையவை. இவர் பிடித்துக்கொண்டிருக்கிறார்."], "r": ["dm"]}, {"n": ["The plantain in the stone", "கல்லில் முளைத்த வாழை"], "x": ["A red plantain comes up through the granite floor and gives one bunch a year.", "கருங்கல் தரையைப் பிளந்து வளரும் செங்கதலி. ஆண்டுக்கு ஒரு தார்."], "r": ["dm"]}, {"n": ["The lamp that never goes out", "அணையா விளக்கு"], "x": ["They say it is Venus himself, saying thank you for his sight.", "பார்வை கிடைத்த நன்றிக்காகச் சுக்கிரனே விளக்காக எரிகிறார் என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["Rama’s birthday is the day to come.", "வர வேண்டிய நாள் ராம நவமி."],
+"festr":["dm"],
+"year":[
+{"k": ["April", "சித்திரை"], "v": ["Rama Navami: 15 April in 2027", "ராம நவமி: 2027-இல் ஏப்ரல் 15"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Krishna’s birthday", "கோகுலாஷ்டமி"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Karthigai Deepam: 11 December in 2027", "கார்த்திகை தீபம்: 2027-இல் டிசம்பர் 11"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["How Venus lost an eye", "சுக்கிரன் கண்ணை இழந்த கதை"], "x": ["Vishnu came as the dwarf Vamana to ask King Mahabali for three steps of land. Venus, the king’s teacher, saw through it. He turned into a beetle and blocked the spout of the water pot, so the gift could not be sealed. Vamana cleared the spout with a stick. Venus got his sight back here, so the place is Velli-yan-gudi: velli is Venus.", "வாமனராக வந்து மகாபலியிடம் மூன்றடி மண் கேட்டார் பெருமாள். குரு சுக்கிராச்சாரியாருக்குப் புரிந்துவிட்டது. வண்டாக மாறிச் செம்பின் வாயை அடைத்தார். குச்சியால் குத்தினார் வாமனர்; ஒரு கண் போனது. பல தலங்கள் சுற்றி, பார்வை கிடைத்தது இங்கே. வெள்ளி என்றால் சுக்கிரன்; அதனால் வெள்ளியங்குடி."], "r": ["dm"]}
+],
+"verse":{"ta": "பூநீரைச் செருந்தி புன்னைமுத் தரும்பிப் பொதும்பிடை வரிவண்டு மிண்டி,\nதேனிரைத் துண்டங் கின்னிசை முரலும் திருவெள்ளி யங்குடி யதுவே", "en": "The punnai trees put out buds like pearls; striped bees crowd the groves, drink their fill of honey, and hum sweetly. That is Thiruvelliyangudi.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.10.2. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.10.2"], "r": ["pm"]},
+"stories":[
+{"g": "history", "k": "rec", "t": ["The saint who stayed to help", "உதவ வந்து தங்கிய பெரியவர்"], "x": ["The Kanchi Periyavar stayed here for a time, and helped the repairs of the temple along.", "காஞ்சிப் பெரியவர் இங்கே தங்கியிருந்து, கோயில் திருப்பணிக்கு உதவினார்."], "r": ["wk"], "go": []}
+],
+"checks":[
+{"c": ["“Praying here heals the eyes.”", "“இங்கே வேண்டினால் கண் குணமாகும்.”"], "v": ["A matter of faith", "நம்பிக்கை"], "k": "trad", "x": ["People come because Venus got his sight back here. Pray, and still see an eye doctor. Do not wait with a red or dim eye.", "சுக்கிரனுக்குப் பார்வை கிடைத்த இடம் என்பதால் வருகிறார்கள். வேண்டிக்கொள்ளுங்கள்; கண் மருத்துவரையும் பாருங்கள். கண் சிவந்தாலோ மங்கினாலோ தாமதிக்க வேண்டாம்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kanjanur", "The temple of Venus himself.", "சுக்கிரனுக்கே உரிய தலம்.", "9.3"], ["thadalan", "Where Vamana’s great stride is worshipped.", "ஓங்கி உலகளந்த பெருமாள்.", "45"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["suriyanar", "The Sun, with all nine planets.", "சூரியன்; நவக்கிரகங்களும்.", "7.1"], ["thirunageswaram", "Rahu in human form.", "மனித வடிவில் ராகு.", "14"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Two temples of Venus", "சுக்கிரனின் இரண்டு கோயில்கள்"], "km": 9.3, "mode": "driving", "x": ["Venus got his sight back at Velliyangudi, and has his own temple at Kanjanur. Go to Velliyangudi at eight. Both shut at noon.", "சுக்கிரன் பார்வை பெற்றது வெள்ளியங்குடி; அவருக்கே உரிய தலம் கஞ்சனூர். எட்டு மணிக்கு வெள்ளியங்குடி. இரண்டும் நண்பகலில் சாத்தும்."], "s": [["velliyangudi", 0], ["kanjanur", 9.3]]}
+],
+"reach":{"rail": {"x": ["Aduthurai (ADT), about 9 km by road", "ஆடுதுறை (ADT), சாலை வழி சுமார் 9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From Kumbakonam take an Anaikarai bus to Cholapuram, and go on from there by auto, about 8 km. Ask for town bus number 2 as well.", "கும்பகோணத்திலிருந்து அணைக்கரை பேருந்தில் சோழபுரம்; அங்கிருந்து ஆட்டோவில் சுமார் 8 கி.மீ. நகரப் பேருந்து எண் 2 பற்றியும் கேளுங்கள்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 15, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 28, "Mayiladuthurai, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 52, "Thanjavur, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 53, "Karaikal, Tamil Nadu"]]}, "air": {"x": ["By road it is about 97 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 97 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Kolavilli Ramar, Velliyangudi", "வெள்ளியங்குடி கோலவில்லி ராமர்"], "u": "https://www.youtube.com/watch?v=zwkJQrA-CHo"},
+{"k": "watch", "t": ["The temple at Velliyangudi", "வெள்ளியங்குடிக் கோயில்"], "u": "https://www.youtube.com/watch?v=YuYpcmGykoI"}
+],
+"refs":{
+"dm": ["Kolavilli Ramar Temple, Velliyangudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=374", "press"],
+"wk": ["Kola Valvill Ramar Temple, Tiruvelliyangudi, Wikipedia", "https://en.wikipedia.org/wiki/Kola_Valvill_Ramar_Temple,_Tiruvelliyangudi", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.0567/79.4431", "map"]
+}
+}
