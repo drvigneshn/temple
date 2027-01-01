@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["ekambareswarar", "Where he married her, under a mango tree.", "மாமரத்தடியில் கல்யாணம் நடந்த இடம்.", "53"], ["kamakshi", "Kamakshi, after the fire.", "தவம் முடித்த காமாட்சி.", "53"]], "r": ["dmm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "5.6"], ["vadapalani", "Murugan of the palm-leaf hut.", "ஓலைக் கொட்டகையில் வந்த முருகன்.", "13"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "5.6"], ["vadapalani", "Murugan of the palm-leaf hut.", "ஓலைக் கொட்டகையில் வந்த முருகன்.", "13"], ["thiruneermalai", "Four Vishnus on one hill.", "ஒரே மலையில் நான்கு பெருமாள்.", "10"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Two mothers in one morning", "ஒரே காலையில் இரண்டு அம்மன்கள்"], "km": 5.6, "mode": "driving", "x": ["On most days Mangadu shuts at half past one, so go there first. Thiruverkadu stays open right through the day.", "மாங்காடு பெரும்பாலான நாட்களில் மதியம் ஒன்றரைக்குச் சாத்தும்; முதலில் அங்கே. திருவேற்காடு நாள் முழுவதும் திறந்திருக்கும்."], "r": ["osm", "hk", "hm"], "s": [["mangadu", 0], ["thiruverkadu", 5.6]]}

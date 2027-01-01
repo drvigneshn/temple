@@ -38,7 +38,7 @@
 {"c": ["“Vishnu wears Shiva’s ash here.”", "“இங்கே பெருமாள் திருநீறு அணிகிறார்.”"], "v": ["Yes, for an hour and a half", "ஆம்; ஒன்றரை மணி நேரம்"], "k": "yes", "x": ["Once a year, for three and three-quarter nazhigai, which is ninety minutes. Everyone who comes wears ash too. It was begun for a king, Uparisaravasu, and Dinamalar calls it a sign of friendship between the followers of Shiva and Vishnu.", "ஆண்டில் ஒருநாள், மூன்றே முக்கால் நாழிகை; அதாவது 90 நிமிடம். வருவோரும் திருநீறு அணிவார்கள். உபரிசரவசு மன்னருக்காகத் தொடங்கிய விழா; சைவ வைணவ ஒற்றுமைக்கு அடையாளம் என்கிறது தினமலர்."], "r": ["dm"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sikkal", "Vasishta’s other butter: a linga, which stuck.", "வசிஷ்டரின் மற்றொரு வெண்ணெய்; சிக்கிக்கொண்ட லிங்கம்.", "5.3"], ["thirukannamangai", "Another of the five Krishna places.", "ஐந்து கிருஷ்ணத் தலங்களில் மற்றொன்று.", "23"], ["thirukannapuram", "Another of the five.", "ஐந்தில் இன்னொன்று.", "22"]], "r": ["dm", "dms"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sikkal", "Vasishta’s other butter: a linga, which stuck.", "வசிஷ்டரின் மற்றொரு வெண்ணெய்; சிக்கிக்கொண்ட லிங்கம்.", "5.3"], ["thirukannamangai", "Another of the five Krishna places.", "ஐந்து கிருஷ்ணத் தலங்களில் மற்றொன்று.", "23"], ["thirukannapuram", "Another of the five.", "ஐந்தில் இன்னொன்று.", "22"], ["thirukovilur", "The first of the five.", "ஐந்தில் முதலாவது.", ""]], "r": ["dm", "dms"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["nagapattinam", "The beautiful Perumal.", "அழகுப் பெருமாள்.", "9.6"], ["thiruvarur", "Thyagaraja and the great car.", "தியாகராஜரும் ஆழித்தேரும்.", "16"]], "r": ["osm"]}
 ],
 "trips":[

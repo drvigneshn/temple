@@ -39,7 +39,7 @@
 {"c": ["“Sambandar and Thirumangai met here.”", "“சம்பந்தரும் திருமங்கையும் சந்தித்தார்கள்.”"], "v": ["A loved story", "மரபுக் கதை"], "k": "trad", "x": ["The temple tells it, and the Alvar’s spear is shown as proof. Scholars do not even agree when he lived: their dates run from the seventh century to the ninth.", "கோயில் மரபு சொல்வது; சான்று ஆழ்வார் கையிலுள்ள வேல். அவர் காலத்திலேயே ஆய்வாளர்களுக்கு ஒருமித்த கருத்து இல்லை; ஏழு முதல் ஒன்பதாம் நூற்றாண்டு வரை சொல்கிறார்கள்."], "r": ["dm", "wt"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sirkazhi", "The home of Sambandar, who gave the spear.", "வேல் கொடுத்த சம்பந்தரின் ஊர்.", "1.5"], ["thirunagari", "The Alvar’s own village.", "ஆழ்வாரின் சொந்த ஊர்.", "12"], ["srivilliputhur", "The home of Andal.", "ஆண்டாளின் ஊர்.", "332"]], "r": ["dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sirkazhi", "The home of Sambandar, who gave the spear.", "வேல் கொடுத்த சம்பந்தரின் ஊர்.", "1.5"], ["thirunagari", "The Alvar’s own village.", "ஆழ்வாரின் சொந்த ஊர்.", "12"], ["srivilliputhur", "The home of Andal.", "ஆண்டாளின் ஊர்.", "332"], ["thirukovilur", "The same giant, in wood.", "இதே பேருருவம், மரத்தில்.", ""]], "r": ["dm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["vaitheeswaran", "Shiva the doctor, and the Mars temple.", "வைத்தியராகச் சிவன்; செவ்வாய்த் தலம்.", "7.3"], ["annankovil", "The elder brother of Tirupati.", "திருப்பதிப் பெருமாளுக்கு அண்ணன்.", "8.8"]], "r": ["osm"]}
 ],
 "trips":[

@@ -42,7 +42,7 @@
 "links":[
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vadalur", "The house of light that Vallalar built.", "வள்ளலார் கட்டிய ஒளிக் கோயில்.", "200"]], "r": ["wk"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvalangadu", "Where Shiva won the dance.", "ஆட்டத்தில் சிவன் ஜெயித்த இடம்.", "18"], ["mangadu", "She stood on one foot in the fire.", "நெருப்பில் ஒற்றைக்காலில் நின்றவள்.", "27"], ["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "29"], ["tiruttani", "Murugan, calm on his hill.", "மலைமேல் அமைதியான முருகன்.", "38"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruninravur", "Lakshmi came here in anger.", "கோபித்து வந்த மகாலட்சுமி.", "16"], ["thiruvalangadu", "Where Shiva won the dance.", "ஆட்டத்தில் சிவன் ஜெயித்த இடம்.", "18"], ["mangadu", "She stood on one foot in the fire.", "நெருப்பில் ஒற்றைக்காலில் நின்றவள்.", "27"], ["thiruverkadu", "The goddess of the anthill.", "புற்றில் கிடைத்த கருமாரி.", "29"], ["tiruttani", "Murugan, calm on his hill.", "மலைமேல் அமைதியான முருகன்.", "38"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The sleeper, the dancer, the hill", "பள்ளிகொண்டவர், ஆடியவர், மலைமேல் முருகன்"], "km": 43.9, "mode": "driving", "x": ["Vishnu lying down, Shiva with his foot in the air, and Murugan at rest after war. At Tiruttani a motor road goes to the top. See the first two before noon.", "படுத்திருக்கும் பெருமாள்; காலைத் தூக்கி ஆடும் சிவன்; போர் முடித்து அமைதியான முருகன். திருத்தணியில் உச்சி வரை வண்டிச் சாலை. முதல் இரண்டையும் நண்பகலுக்குள் பாருங்கள்."], "r": ["osm"], "s": [["thiruvallur", 0], ["thiruvalangadu", 18.2], ["tiruttani", 25.7]]}

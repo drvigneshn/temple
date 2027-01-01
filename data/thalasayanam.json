@@ -1,0 +1,62 @@
+{
+"id":"thalasayanam",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.61742, 80.19299],
+"lead":["A sage wanted to lay a basket of lotuses at Vishnu’s feet, far out on the ocean of milk. The sea was in the way. So he began to empty it, with his hands. An old man came by, hungry, and said it could never be done. While the sage went to fetch him food, the old man put on the lotuses and lay down on the bare ground. It was Vishnu, come to save him the journey.", "தாமரைப் பூக்களைப் பாற்கடல் பெருமாளின் பாதத்தில் வைக்க விரும்பினார் புண்டரீக முனிவர். நடுவே கடல். கையாலேயே நீரை இறைக்கத் தொடங்கினார்! ‘நடக்கிற காரியமா? பசிக்கிறது, சோறு கொடு’ என்றார் வழியே வந்த முதியவர். முனிவர் உணவு எடுத்து வருவதற்குள், அந்தப் பூக்களைச் சூடிக்கொண்டு வெறும் தரையில் படுத்துக்கொண்டார் அவர். பெருமாளேதான்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Sthalasayana Perumal, who sleeps on the ground", "தலசயனப் பெருமாள்: தரையில் பள்ளிகொண்டவர்"], "r": ["dm"]},
+{"k": ["The festival image", "உற்சவர்"], "v": ["Ulaguyya Nindran, who stood so that the world might live", "உலகுய்ய நின்றான்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Nilamangai, the lady of the Earth", "நிலமங்கைத் தாயார்"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thirukkadalmallai", "திருக்கடல்மல்லை"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["The living temple", "பூஜை நடக்கும் கோயில்"], "x": ["People come to Mamallapuram for the old stones by the sea, and walk past this one. It is beside the bus stand. No ticket, no climb, and a god who is worshipped every day.", "கல் சிற்பங்களைப் பார்க்க ஆயிரம் பேர் வருவார்கள்; இந்தக் கோயிலைத் தாண்டிப் போய்விடுவார்கள். பேருந்து நிலையத்தின் பக்கத்திலேயே. மலையேற வேண்டாம். தினமும் பூஜை நடக்கும் பெருமாள்."], "r": ["dm", "osm"]},
+{"t": ["Come before noon", "நண்பகலுக்குள்"], "x": ["It shuts at noon and is there again from three. See him first, and the monuments after.", "பன்னிரண்டுக்குச் சாத்தும்; மூன்று மணிக்கு மீண்டும். முதலில் பெருமாள்; பிறகு சிற்பங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thalasayanam", "w": 800, "h": 580, "deep": [-11.5, 264.9, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Emptying the sea", "கடலை இறைத்தவர்"], "t": ["Can the sea be emptied?", "கடலை வற்ற வைக்க முடியுமா?"], "x": ["A sage, a basket of lotuses, and the whole sea to be emptied by hand.", "ஒரு முனிவர்; ஒரு கூடை தாமரை; கையாலேயே இறைக்க ஒரு கடல்."], "b": ["The old man lies down", "முதியவர் படுக்கிறார்"], "c": ["Back to the sea", "மீண்டும் கடல்"], "n": ["Everywhere else he lies on his serpent. Here he was in a hurry to please a friend, and lay down on the earth itself.", "மற்ற ஊர்களில் பாம்பணை. இங்கே அன்பருக்காக அவசரமாக வந்தவர்; வெறும் மண்ணிலேயே படுத்துவிட்டார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A quiet half hour.", "அமைதியாக அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The hand on his chest", "மார்பில் ஒரு கை"], "x": ["His right hand rests on his own chest, as if he were saying: I am here.", "வலது கையைத் தம் மார்பில் வைத்திருக்கிறார்; ‘நான் இருக்கிறேன்’ என்பது போல."], "r": ["dm"]}, {"n": ["The lotus bud", "தாமரை மொட்டு"], "x": ["Among all the 108, only this festival image holds a lotus bud, they say. He is about to lay the sage’s flower at the feet of the lord inside.", "108 தலங்களில் கையில் தாமரை மொட்டு வைத்திருக்கும் உற்சவர் இவர் மட்டுமே என்பார்கள். முனிவரின் பூவை மூலவரின் பாதத்தில் சேர்ப்பதற்காக."], "r": ["dm"]}, {"n": ["Bhoothath Alvar", "பூதத்தாழ்வார்"], "x": ["The second of the twelve poets was found in a flower in the garden near by. He has a shrine here.", "பன்னிரு ஆழ்வார்களில் இரண்டாமவர். பக்கத்து நந்தவனத்தில் குருக்கத்திப் பூவில் தோன்றியவர். இங்கே அவருக்குச் சந்நிதி."], "r": ["nb"]}]},
+"festlead":["Once a year he leaves the land for the water: first the tank, next morning the sea.", "ஆண்டுக்கு ஒருமுறை தண்ணீருக்கு வருகிறார்: முதல் நாள் தெப்பக்குளம்; மறுநாள் கடல்."],
+"festr":["nm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Masi Magam: the float in the tank, and the next day the bath in the sea. 20 February in 2027", "மாசி மகம்: குளத்தில் தெப்பம்; மறுநாள் கடலில் தீர்த்தவாரி. 2027-இல் பிப்ரவரி 20"], "r": ["nm"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam. In 2026 the flag went up on 24 April", "பிரம்மோற்சவம். 2026-இல் கொடியேற்றம் ஏப்ரல் 24"], "r": ["nc"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Bhoothath Alvar’s festival, 10 days; his star, Avittam, is on 7 November in 2027", "பூதத்தாழ்வார் உற்சவம், 10 நாள்; அவிட்டம் 2027-இல் நவம்பர் 7"], "r": ["nb"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். நாளிதழ்த் தளங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Moved away from the waves", "அலையிலிருந்து விலகி"], "x": ["The sea took most of the old temples on the shore. In the fourteenth century a Vijayanagara chief called Parankusa built this one inside the town, and brought the god here.", "கரையில் இருந்த பழைய கோயில்கள் பலவற்றைக் கடல் கொண்டது. பதினான்காம் நூற்றாண்டில் விஜயநகர அரசர் பராங்குசர் ஊருக்குள் இந்தக் கோயிலைக் கட்டிப் பெருமாளை இங்கே எழுந்தருளச் செய்தார்."], "r": ["dm"]},
+{"t": ["Twenty-six years between two consecrations", "இருபத்தாறு ஆண்டு இடைவெளி"], "x": ["It should be done every twelve years. Here it was last done in 1998, and then only in 2024.", "பன்னிரண்டு ஆண்டுக்கு ஒருமுறை குடமுழுக்கு நடக்க வேண்டும். இங்கே 1998-க்குப் பிறகு 2024-இல்தான் நடந்தது."], "r": ["nk", "nh"]}
+],
+"verse":{"ta": "காரானை யிடர்க்கடிந்த கற்பகத்தைக்\nகண்டதுநான் கடல்மல்லைத் தலசயனத்தே", "en": "The tree that grants every wish, who freed the dark elephant from his pain: I have seen him at Talasayanam in Kadalmallai.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.5.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.5.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The one who asked for a place", "இடம் கேட்ட முனிவர்"], "x": ["The sage came back with the food and saw who had been carrying his basket. ‘I made you hold my flowers!’ he wept. ‘Forgive me, and let me sit at your feet always.’ He is there still, they say, close beside the sleeping lord.", "உணவோடு திரும்பிய முனிவர் திகைத்தார். ‘உங்களையா பூக்கூடையைச் சுமக்க வைத்தேன்! மன்னித்து, என்றும் உங்கள் பாதத்தருகே இருக்க அருளுங்கள்’ என்று அழுதார். இன்றும் பெருமாளின் திருவடியருகே அவர் இருக்கிறார் என்பார்கள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Why does he lie here?”", "“இவர் ஏன் இங்கே படுத்திருக்கிறார்?”"], "v": ["Two stories are told", "இரண்டு கதைகள் உண்டு"], "k": "diff", "x": ["One is of the sage who tried to empty the sea. The other is of a king who rode to Thiruvidanthai every day, until Vishnu came here to spare him the road. Both end with him asleep on the ground.", "கடலை இறைத்த முனிவருக்காக வந்தார் என்பது ஒன்று. தினமும் திருவிடந்தைக்குப் போன அரசருக்காக இங்கேயே வந்தார் என்பது இன்னொன்று. இரண்டிலும் முடிவு ஒன்றே: வெறும் தரையில் பள்ளி."], "r": ["dm", "wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvidanthai", "The king’s other temple, where there is a wedding every day.", "அரசர் தினமும் போன கோயில்; தினமும் திருக்கல்யாணம்.", "18"], ["thiruninravur", "That god came here to ask for a song.", "பாட்டுக் கேட்டு அந்தப் பெருமாள் வந்த இடம் இது.", "72"], ["yathothkari", "Where Poigai Alvar, his fellow poet, was born.", "இவரோடு பாடிய பொய்கையார் பிறந்த இடம்.", "64"]], "r": ["dm", "wk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Shore Temple and the carved rocks.", "கடற்கரைக் கோயிலும் சிற்பங்களும்.", "1.3"], ["thirukazhukundram", "The hill of the eagles.", "கழுகுகள் வந்த குன்றம்.", "16"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Down the sea road", "கடற்கரைச் சாலையில்"], "km": 44.5, "mode": "driving", "x": ["Shiva the healer early. Varaha and his bride by ten. The lord who sleeps on the ground is there till noon. After lunch the Shore Temple is a short way off.", "காலையில் மருந்தீசர். பத்து மணிக்குள் வராகரும் தேவியும். தரையில் பள்ளிகொண்டவரை நண்பகல் வரை பார்க்கலாம். சாப்பிட்ட பிறகு கடற்கரைக் கோயில், பக்கத்திலேயே."], "s": [["thiruvanmiyur", 0], ["thiruvidanthai", 25.6], ["thalasayanam", 17.6], ["mahabalipuram", 1.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Chengalpattu (CGL), about 29 km by road", "செங்கல்பட்டு (CGL), சாலை வழி சுமார் 29 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Mamallapuram bus stand is next to the temple. Buses from Chennai, Chengalpattu and Puducherry.", "மாமல்லபுரம் பேருந்து நிலையம் கோயிலின் பக்கத்திலேயே. சென்னை, செங்கல்பட்டு, புதுச்சேரியிலிருந்து பேருந்துகள்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Chengalpattu", "செங்கல்பட்டு", 30, "Chengalpattu, Tamil Nadu"], ["Chennai", "சென்னை", 56, "Chennai, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 66, "Kanchipuram, Tamil Nadu"]]}, "air": {"x": ["By road it is about 51 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 51 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Sthalasayana Perumal temple, Mamallapuram", "தலசயனப் பெருமாள் கோயில், மாமல்லபுரம்"], "u": "https://www.youtube.com/watch?v=qcO08RfYQR8"}
+],
+"refs":{
+"dm": ["Sthalasayana Perumal Temple, Mamallapuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=649", "press"],
+"wk": ["Thirukadalmallai, Wikipedia", "https://en.wikipedia.org/wiki/Thirukadalmallai", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nc": ["The Chithirai festival begins at Mamallapuram, April 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=160285", "news"],
+"nb": ["The festival of Bhoothath Alvar, November 2021, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=118265", "news"],
+"nm": ["The float festival at Mamallapuram, Dinamalar, 2026 (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-chengalpattu/theppa-festival-in-mamallaya/4155211", "news"],
+"nk": ["A date for the consecration of Sthalasayana Perumal temple, Dinamalar (in Tamil)", "https://m.dinamalar.com/paytm/detail.php?id=3490928", "news"],
+"nh": ["The gate of heaven put back at Sthalasayana Perumal temple, Dinamalar (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-chengalpattu/removed-heaven-gate-restored-in-sthalasayanar-temple/4398543", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.6174/80.193", "map"]
+}
+}

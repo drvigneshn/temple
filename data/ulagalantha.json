@@ -37,7 +37,7 @@
 {"c": ["“All four were always here.”", "“நான்கும் ஆதியிலிருந்தே இங்கேதான்.”"], "v": ["Three came from elsewhere, it is said", "மூன்று வேறிடத்திலிருந்து வந்தவை என்பார்கள்"], "k": "mid", "x": ["Only Ooragam belongs to this spot. The other three stood somewhere else and were brought here later. Nobody can now say where they were.", "ஊரகம் மட்டுமே இந்த இடத்துக்கு உரியது. மற்ற மூன்றும் வேறிடங்களில் இருந்து பிறகு வந்தவை. எங்கே இருந்தன என்று இன்று யாருக்கும் தெரியாது."], "r": ["dm", "dmv"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He stood here and sat there, in the same verse.", "இங்கே நின்றான், அங்கே இருந்தான்: ஒரே பாட்டு.", "1.1"], ["yathothkari", "And there he lay down.", "அங்கே கிடந்தான்.", "2.3"], ["ekambareswarar", "Nilathingal Thundam, of the same song, is inside.", "அதே பாட்டின் நிலாத்திங்கள் துண்டம் இதற்குள்.", "1.7"]], "r": ["pmt", "pm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He stood here and sat there, in the same verse.", "இங்கே நின்றான், அங்கே இருந்தான்: ஒரே பாட்டு.", "1.1"], ["yathothkari", "And there he lay down.", "அங்கே கிடந்தான்.", "2.3"], ["ekambareswarar", "Nilathingal Thundam, of the same song, is inside.", "அதே பாட்டின் நிலாத்திங்கள் துண்டம் இதற்குள்.", "1.7"], ["thirukovilur", "The same giant, in wood.", "இதே பேருருவம், மரத்தில்.", ""]], "r": ["pmt", "pm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["kamakshi", "The goddess, with Kalvar Perumal inside.", "அம்மன்; உள்ளே கள்வர் பெருமாள்.", "0.3"], ["vaikuntaperumal", "Vishnu on three floors.", "மூன்று தளங்களில் பெருமாள்.", "0.8"]], "r": ["osm"]}
 ],
 "trips":[

@@ -1,0 +1,61 @@
+{
+"id":"thiruneermalai",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.96262, 80.11368],
+"lead":["In the rains this hill used to stand in the middle of the water. A poet came to sing of the god on top and could not cross. He sat down on the next hill and waited till the water went. Then the lord showed himself four ways: standing, sitting, lying down and walking.", "மழைக்காலத்தில் இந்த மலையைச் சுற்றி நீர் சூழ்ந்திருக்கும். பெருமாளைப் பாட வந்த திருமங்கையாழ்வாரால் கடக்க முடியவில்லை. எதிர் மலையில் தங்கினார்; நீர் வடியும் வரை காத்திருந்தார். அவருக்கு நான்கு கோலம் காட்டினார் பெருமாள்: நின்றார், இருந்தார், கிடந்தார், நடந்தார்."],
+"facts":[
+{"k": ["Standing", "நின்ற கோலம்"], "v": ["Neervannar, the colour of water. He is in the temple below", "நீர்வண்ணர்; அடிவாரக் கோயில்"], "r": ["dm"]},
+{"k": ["Sitting", "இருந்த கோலம்"], "v": ["Narasimha, here a gentle child. On the hill", "பால நரசிம்மர்; மலைமேல்"], "r": ["dm"]},
+{"k": ["Lying down", "கிடந்த கோலம்"], "v": ["Ranganatha, on the hill", "ரங்கநாதர்; மலைமேல்"], "r": ["dm"]},
+{"k": ["Walking", "நடந்த கோலம்"], "v": ["Ulagalantha, on the hill", "உலகளந்த பெருமாள்; மலைமேல்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Animamalar Mangai below; Ranganayaki above", "அணிமாமலர் மங்கை, கீழே; ரங்கநாயகி, மேலே"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["If steps are hard", "படி ஏற முடியாவிட்டால்"], "x": ["The temple at the foot of the hill needs no climb. Neervannar is there, and Rama, and the festival image of Ranganatha. See them in peace while the others go up.", "அடிவாரக் கோயிலுக்குப் படி ஏற வேண்டாம். நீர்வண்ணரும் இராமரும் ரங்கநாதரின் உற்சவரும் அங்கேயே. மற்றவர்கள் மேலே போய்வரும் வரை நிதானமாகச் சேவிக்கலாம்."], "r": ["dm"]},
+{"t": ["The steps", "மலைப்படி"], "x": ["About two hundred, all of one height, says one paper; others count up to three hundred. Go at eight, before the stone is hot, and carry water.", "ஒரே உயரத்தில் சுமார் இருநூறு படி என்கிறது ஒரு நாளிதழ்; முந்நூறு வரை சொல்வோரும் உண்டு. வெயில் ஏறுமுன் எட்டு மணிக்கே ஏறுங்கள்; தண்ணீர் எடுத்துச் செல்லுங்கள்."], "r": ["mm"]},
+{"t": ["From the station", "ரயில் நிலையத்திலிருந்து"], "x": ["Chromepet and Pallavaram stations are five or six kilometres away. Say ‘Thiruneermalai Perumal Kovil’ to the auto driver.", "குரோம்பேட்டை, பல்லாவரம் நிலையங்களிலிருந்து ஐந்தாறு கி.மீ. ஆட்டோவில் ‘திருநீர்மலை பெருமாள் கோயில்’ என்று சொல்லுங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruneermalai", "w": 800, "h": 580, "deep": [-13.0, 174.6, 1200, 870], "glow": [0.5, 0.46, 330]}, "nav": ["The water hill", "நீர் சூழ்ந்த மலை"], "t": ["How will he cross?", "எப்படிக் கடப்பார்?"], "x": ["The hill stands in a lake. The poet waits on the other side.", "நீருக்கு நடுவே மலை. மறுகரையில் காத்திருக்கிறார் ஆழ்வார்."], "b": ["The water goes down", "நீர் வடிகிறது"], "c": ["Back to the rains", "மீண்டும் மழைக்காலம்"], "n": ["Four gods for one patient man: standing, sitting, lying down, walking. He put all four into one line of his song.", "பொறுமையாகக் காத்திருந்தவருக்கு நான்கு கோலம். அந்த நான்கையும் ஒரே வரியில் பாடினார் அவர்."], "r": ["dm", "pm"]},
+"walk":{"t": ["First below, then above", "முதலில் கீழே, பிறகு மேலே"], "x": ["Two temples, an hour and a half in all if you climb.", "இரண்டு கோயில்; மலை ஏறினால் மொத்தம் ஒன்றரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The tank", "தெப்பக்குளம்"], "x": ["Three acres, with a pillared hall in the middle. Four holy waters are said to meet in it.", "மூன்று ஏக்கர்; நடுவே நீராழி மண்டபம். நான்கு தீர்த்தங்கள் இதில் சேர்வதாக ஐதீகம்."], "r": ["dm"]}, {"n": ["Tower here, flagpole there", "கோபுரம் ஒருவருக்கு, கொடிமரம் ஒருவருக்கு"], "x": ["Usually they stand in one line. Here the tower faces Rama’s shrine and the flagpole faces Neervannar, so that neither is left out.", "வழக்கமாக இரண்டும் ஒரே வரிசையில் இருக்கும். இங்கே கோபுரம் இராமருக்கு எதிரே; கொடிமரம் நீர்வண்ணருக்கு எதிரே. இருவருக்கும் சம மரியாதை."], "r": ["dm"]}, {"n": ["Valmiki with folded hands", "கைகூப்பிய வால்மீகி"], "x": ["The poet of the Ramayana prayed here to see Rama as a bridegroom. He stands in Rama’s shrine still.", "இராமரைத் திருமணக் கோலத்தில் காண வேண்டினார் வால்மீகி. இன்றும் இராமர் சந்நிதியில் வணங்கி நிற்கிறார்."], "r": ["dm"]}, {"n": ["The child Narasimha", "பால நரசிம்மர்"], "x": ["Prahlada was frightened by the angry man-lion. So he made himself a child like him. Behind him is a second Narasimha, with only two hands and one finger raised.", "உக்கிர நரசிம்மரைக் கண்டு பயந்தான் பிரகலாதன். அவனைப் போலவே குழந்தையானார் பெருமாள். பின்னால் இன்னொரு நரசிம்மர்: இரண்டே கை; ஒரு விரலை உயர்த்தியபடி."], "r": ["dm"]}]},
+"festlead":["Two Brahmotsavams a year: Chithirai for the lord above, Panguni for the lord below.", "ஆண்டுக்கு இரண்டு பிரம்மோற்சவம்: மேலே இருப்பவருக்குச் சித்திரை; கீழே இருப்பவருக்குப் பங்குனி."],
+"festr":["dm"],
+"year":[
+{"k": ["February", "தை – மாசி"], "v": ["Ratha Saptami: seven mounts in one day, from before sunrise. 13 February in 2027", "ரத சப்தமி: ஒரே நாளில் ஏழு வாகனம்; சூரிய உதயத்துக்கு முன்பே தொடக்கம். 2027-இல் பிப்ரவரி 13"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Neervannar’s festival. On Uthiram, 22 March in 2027, Ranganatha’s wedding on the hill", "நீர்வண்ணர் பிரம்மோற்சவம். உத்திரத்தில், 2027-இல் மார்ச் 22, மலைமேல் ரங்கநாதர் திருக்கல்யாணம்"], "r": ["dm", "ng"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Ranganatha’s festival, 10 days", "ரங்கநாதர் பிரம்மோற்சவம், 10 நாள்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். நாளிதழ்த் தளங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["One of eight", "எட்டில் ஒன்று"], "x": ["Eight places are honoured because Vishnu appeared there by himself. Srirangam, Srimushnam, Tirupati and this hill are four of them.", "பெருமாள் தானாகத் தோன்றிய தலங்கள் எட்டு. திருவரங்கம், ஸ்ரீமுஷ்ணம், திருப்பதி, திருநீர்மலை அவற்றில் நான்கு."], "r": ["dm"]},
+{"t": ["Walking round a Vishnu hill", "பெருமாள் மலைக்கும் கிரிவலம்"], "x": ["On full-moon days people walk round the hill, as they do at Tiruvannamalai. It is a much shorter walk.", "பௌர்ணமி தோறும் இங்கேயும் கிரிவலம்; திருவண்ணாமலையை விட மிகச் சிறிய சுற்று."], "r": ["dm", "osm"]}
+],
+"verse":{"ta": "நின்றா னிருந்தான் கிடந்தான் நடந்தாற்கு\nஇடம்மாமலை யாவது நீர்மலையே", "en": "He stood, he sat, he lay down, he walked. His place is the great hill, Neermalai.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.4.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.4.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Four towns in one hill", "நான்கு ஊர், ஒரு மலை"], "x": ["The poet names four towns in the same verse: Naraiyur, Thiruvali, Kudandai and Kovalur. Put them beside his four words and they fit: he stands at the first, sits at the second, lies at the third and walks at the fourth. Those four are days apart. Here, says the verse, you have them all on one hill.", "அதே பாட்டில் நான்கு ஊர்களைச் சொல்கிறார் ஆழ்வார்: நறையூர், திருவாலி, குடந்தை, கோவலூர். நான்கு சொல்லோடு சேர்த்துப் பாருங்கள்: முதலில் நின்றார்; இரண்டில் இருந்தார்; மூன்றில் கிடந்தார்; நான்கில் நடந்தார். அந்த நான்கு ஊரையும் பார்க்கப் பல நாள் வேண்டும். இங்கே ஒரே மலையில் கிடைக்கும்."], "r": ["pm"], "go": ["nachiyarkovil", "thiruvali", "sarangapani", "thirukovilur"]}
+],
+"checks":[
+{"c": ["“There is a rope car now.”", "“இப்போது ரோப் கார் இருக்கிறது.”"], "v": ["We could not confirm it", "உறுதி செய்ய முடியவில்லை"], "k": "open", "x": ["One list of the temples department’s work names a rope car here. But we found no report of it carrying people. Ask the temple by phone, and plan on walking up.", "அறநிலையத் துறைப் பணிகளின் பட்டியல் ஒன்றில் திருநீர்மலை ரோப் கார் இடம்பெற்றுள்ளது. ஆனால் மக்கள் ஏறிச் செல்வதாக எந்தச் செய்தியும் கிடைக்கவில்லை. கோயிலுக்கு அழைத்துக் கேளுங்கள்; படியேறும் எண்ணத்தோடே போங்கள்."], "r": ["dt"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["nachiyarkovil", "Naraiyur: he stands.", "நறையூர்: நின்றார்.", "278"], ["thiruvali", "He sits.", "இருந்தார்.", "230"], ["sarangapani", "Kudandai: he lies down.", "குடந்தை: கிடந்தார்.", "256"], ["thirukovilur", "Kovalur: he walks.", "கோவலூர்: நடந்தார்.", "173"]], "r": ["pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mangadu", "Kamakshi, who stood on fire.", "நெருப்பில் தவம் செய்த காமாட்சி.", "9.9"], ["vadapalani", "Murugan of the city.", "நகரத்து முருகன்.", "18"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The hill, the goddess, the runaway", "மலை, அம்மன், கோபித்து வந்த தாயார்"], "km": 26.1, "mode": "driving", "x": ["Neermalai opens at eight; begin there. Kamakshi of Mangadu is on the way. Be at Thiruninravur by eleven, for it shuts at half past.", "திருநீர்மலை எட்டு மணிக்குத் திறக்கும்; அங்கிருந்து தொடங்குங்கள். வழியில் மாங்காடு காமாட்சி. திருநின்றவூருக்குப் பதினொரு மணிக்குள் போய்விடுங்கள்; பதினொன்றரைக்குச் சாத்தும்."], "s": [["thiruneermalai", 0], ["mangadu", 9.9], ["thiruninravur", 16.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Chromepet (CMP), about 5 km by road", "குரோம்பேட்டை (CMP), சாலை வழி சுமார் 5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["City buses run from Pallavaram, on the main road, about five kilometres away.", "பல்லாவரத்திலிருந்து மாநகரப் பேருந்துகள்; சுமார் ஐந்து கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tambaram", "தாம்பரம்", 5, "Tambaram, Tamil Nadu"], ["Chennai", "சென்னை", 25, "Chennai, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 36, "Chengalpattu, Tamil Nadu"]]}, "air": {"x": ["By road it is about 7 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 7 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The history of Thiruneermalai", "திருநீர்மலை நீர்வண்ணப் பெருமாள் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=7sKRLvW7zCA"}
+],
+"refs":{
+"dm": ["Neervanna Perumal Temple, Thiruneermalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=497", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"ng": ["Neervannar on Garuda, April 2018, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=78801", "news"],
+"mm": ["Thiruneermalai Ranganatha Perumal temple, Maalaimalar, March 2022 (in Tamil)", "https://www.maalaimalar.com/devotional/temples/2022/03/26111352/3615926/Thiruneermalai-Perumal-Temple-Neervanna-Perumal-Temple.vpf", "news"],
+"dt": ["The temples department on its work, DT Next", "https://www.dtnext.in/news/tamilnadu/hrce-dept-creates-history-under-cm-stalins-dravidian-model-governance-834622", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.9626/80.1137", "map"]
+}
+}

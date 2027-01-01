@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukkadaiyur", "Where Markandeya was saved from Death.", "மார்க்கண்டேயனை எமனிடமிருந்து காத்த இடம்.", "234"], ["tiruvannamalai", "The other hill to walk round.", "கிரிவலம் போகும் இன்னொரு மலை.", "133"]], "r": ["dmz"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Pallava rocks by the sea.", "கடலோரப் பல்லவச் சிற்பங்கள்.", "17"], ["thiruporur", "Murugan from under a palm tree.", "பனைமரத்தடியில் கிடைத்த முருகன்.", "21"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Pallava rocks by the sea.", "கடலோரப் பல்லவச் சிற்பங்கள்.", "17"], ["thiruporur", "Murugan from under a palm tree.", "பனைமரத்தடியில் கிடைத்த முருகன்.", "21"], ["thalasayanam", "He lay down on the bare ground.", "வெறும் தரையில் பள்ளிகொண்ட பெருமாள்.", "16"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The hill, the palm grove, the sea", "மலை, பனங்காடு, கடல்"], "km": 37.6, "mode": "driving", "x": ["Climb early, before the steps are hot. Thiruporur is open until half past twelve. The carved rocks by the sea are best when the day cools.", "படி சூடாகும் முன் காலையிலேயே மலை ஏறுங்கள். திருப்போரூர் பன்னிரண்டரை வரை திறந்திருக்கும். கடற்கரைச் சிற்பங்களுக்கு மாலை வெயில் நல்லது."], "r": ["osm", "hz", "hp"], "s": [["thirukazhukundram", 0], ["thiruporur", 21.3], ["mahabalipuram", 16.3]]}

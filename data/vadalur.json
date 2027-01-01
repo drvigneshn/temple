@@ -43,7 +43,7 @@
 ],
 "links":[
 {"id": "story", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "Where the baby saw the lamp.", "குழந்தை தீபம் கண்ட இடம்.", "29"], ["tiruttani", "Among the temples where he worshipped.", "அவர் வழிபட்ட கோயில்களில் ஒன்று.", ""]], "r": ["wr", "dm", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["srimushnam", "Vishnu as the boar.", "வராகப் பெருமாள்.", "33"], ["thirunaraiyur", "Nambi, who saved the Thevaram.", "தேவாரத்தை மீட்ட நம்பியின் ஊர்.", "37"]], "r": ["osm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvahindrapuram", "Hayagriva on the hill.", "குன்றின் மேல் ஹயக்ரீவர்.", "34"], ["srimushnam", "Vishnu as the boar.", "வராகப் பெருமாள்.", "33"], ["thirunaraiyur", "Nambi, who saved the Thevaram.", "தேவாரத்தை மீட்ட நம்பியின் ஊர்.", "37"]], "r": ["osm"]},
 {"id": "stories", "n": ["Story trail", "கதைத் தடம்"], "c": "stories"}
 ],
 "trips":[

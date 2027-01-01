@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruparankundram", "He won the war on land there.", "நிலத்தில் போரை வென்ற இடம்.", "420"], ["tiruchendur", "He won the war at sea there.", "கடலில் போரை வென்ற இடம்.", "585"], ["madurai", "The mother who sent the poet.", "சுவாமிகளை அனுப்பிய மீனாட்சி.", "413"]], "r": ["dmp", "dnc"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["mahabalipuram", "The Pallava rocks by the sea.", "கடலோரப் பல்லவச் சிற்பங்கள்.", "16"], ["thirukazhukundram", "The hill of the eagles.", "கழுகுகள் வந்த குன்றம்.", "21"], ["thiruvanmiyur", "Shiva the physician.", "மருந்து சொன்ன சிவன்.", "32"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvidanthai", "There is a wedding here every day.", "தினமும் திருக்கல்யாணம் நடக்கும் கோயில்.", "11"], ["mahabalipuram", "The Pallava rocks by the sea.", "கடலோரப் பல்லவச் சிற்பங்கள்.", "16"], ["thirukazhukundram", "The hill of the eagles.", "கழுகுகள் வந்த குன்றம்.", "21"], ["thiruvanmiyur", "Shiva the physician.", "மருந்து சொன்ன சிவன்.", "32"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The hill, the palm grove, the sea", "மலை, பனங்காடு, கடல்"], "km": 37.6, "mode": "driving", "x": ["Climb early, before the steps are hot. Thiruporur is open until half past twelve. The carved rocks by the sea are best when the day cools.", "படி சூடாகும் முன் காலையிலேயே மலை ஏறுங்கள். திருப்போரூர் பன்னிரண்டரை வரை திறந்திருக்கும். கடற்கரைச் சிற்பங்களுக்கு மாலை வெயில் நல்லது."], "r": ["osm", "hz", "hp"], "s": [["thirukazhukundram", 0], ["thiruporur", 21.3], ["mahabalipuram", 16.3]]}

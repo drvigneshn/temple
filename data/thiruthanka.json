@@ -38,7 +38,7 @@
 {"c": ["“Desika lived for a hundred and one years.”", "“தேசிகர் நூற்றொரு ஆண்டு வாழ்ந்தார்.”"], "v": ["The tradition’s own dates", "மரபு சொல்லும் ஆண்டுகள்"], "k": "trad", "x": ["The dates 1268 and 1369 are those kept by his followers, and the newspaper repeats them. We did not find a record from his own time.", "1268, 1369 என்பவை அவர் மரபினர் சொல்லும் ஆண்டுகள்; நாளிதழும் அதையே தருகிறது. அவர் காலத்து ஆவணம் நமக்குக் கிடைக்கவில்லை."], "r": ["dm"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["varadharaja", "The god born from Brahma’s fire, and Desika’s best-loved lord.", "பிரம்மாவின் வேள்வியில் தோன்றியவர்; தேசிகரின் மனம் கவர்ந்தவர்.", "2.4"], ["velukkai", "Desika wrote eight verses for him.", "இவருக்காகத் தேசிகர் பாடியது எட்டு சுலோகம்.", "0.5"]], "r": ["dm", "dmv"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["varadharaja", "The god born from Brahma’s fire, and Desika’s best-loved lord.", "பிரம்மாவின் வேள்வியில் தோன்றியவர்; தேசிகரின் மனம் கவர்ந்தவர்.", "2.4"], ["velukkai", "Desika wrote eight verses for him.", "இவருக்காகத் தேசிகர் பாடியது எட்டு சுலோகம்.", "0.5"], ["thiruvahindrapuram", "Desika lived there for forty years.", "தேசிகர் நாற்பது ஆண்டு வாழ்ந்த ஊர்.", ""]], "r": ["dm", "dmv"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["ashtabujam", "Eight arms, eight weapons.", "எட்டுக் கை, எட்டு ஆயுதம்.", "0.9"], ["yathothkari", "The god who rolled up his mat.", "பாயைச் சுருட்டிய பெருமாள்.", "1"]], "r": ["osm"]}
 ],
 "trips":[

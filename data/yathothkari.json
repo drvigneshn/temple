@@ -36,7 +36,7 @@
 {"c": ["“He lies the other way round from every other Vishnu.”", "“மற்றப் பெருமாளுக்கு நேர் மாறாகப் படுத்திருக்கிறார்.”"], "v": ["So the temple says", "கோயில் மரபு சொல்வது"], "k": "trad", "x": ["Dinamalar says he lies from right to left, unlike the others. Wikipedia says he rests on his left arm. Both give the same reason: he came back.", "மற்ற கோயில்களுக்கு மாறாக வலமிருந்து இடமாக என்கிறது தினமலர். இடது கையை ஊன்றி என்கிறது விக்கிப்பீடியா. இருவரும் சொல்லும் காரணம் ஒன்றே: போய்த் திரும்பியதால்."], "r": ["dm", "wk"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He sat there and lay here, in the same verse.", "அங்கே இருந்தான், இங்கே கிடந்தான்: ஒரே பாட்டு.", "3.3"], ["varadharaja", "The god for whose sake he stopped the river.", "இவர் ஆற்றைத் தடுத்தது அந்த வேள்விக்காக.", "1.6"]], "r": ["pmt", "dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["pandavathoothar", "He sat there and lay here, in the same verse.", "அங்கே இருந்தான், இங்கே கிடந்தான்: ஒரே பாட்டு.", "3.3"], ["varadharaja", "The god for whose sake he stopped the river.", "இவர் ஆற்றைத் தடுத்தது அந்த வேள்விக்காக.", "1.6"], ["thirukovilur", "Where Poigai Alvar first sang.", "பொய்கை ஆழ்வார் முதலில் பாடிய இடம்.", ""]], "r": ["pmt", "dm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["ashtabujam", "Almost next door: eight arms, eight weapons.", "அடுத்த வீடு போல: எட்டுக் கை, எட்டு ஆயுதம்.", "0.3"], ["thiruthanka", "The god who came as light.", "ஒளியாக வந்தவர்.", "1"]], "r": ["osm"]}
 ],
 "trips":[

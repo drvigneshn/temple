@@ -1,0 +1,59 @@
+{
+"id":"thiruvidanthai",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[12.76331, 80.24204],
+"lead":["A sage had three hundred and sixty daughters, and prayed that Vishnu would marry them. One day a handsome young pilgrim came by. He married one each day for a whole year. On the last day he showed who he was, made all the brides into one, and sat her on his left side.", "காலவ முனிவருக்கு 360 பெண்கள். ‘பெருமாளே இவர்களை ஏற்க வேண்டும்’ என்று தவம் செய்தார். ஒருநாள் அழகான இளைஞன் ஒருவன் யாத்திரை வந்தான். தினமும் ஒருத்தியாக ஓராண்டு முழுவதும் மணந்தான். கடைசி நாளில் தம் உருவைக் காட்டினார் பெருமாள்; 360 பேரையும் ஒருத்தியாக்கி இடப்பக்கம் அமர்த்திக்கொண்டார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Nithya Kalyana Perumal, the bridegroom of every day, in the form of Varaha the boar", "நித்ய கல்யாணப் பெருமாள்; வராக மூர்த்தி"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Komalavalli in her own shrine; Akilavalli on his left thigh", "தனிச் சந்நிதியில் கோமளவல்லி; மடியில் அகிலவல்லி"], "r": ["dm"]},
+{"k": ["The tanks", "தீர்த்தம்"], "v": ["Kalyana Tirtha, Varaha Tirtha", "கல்யாண தீர்த்தம், வராக தீர்த்தம்"], "r": ["dm"]},
+{"k": ["The name", "ஊர்ப் பெயர்"], "v": ["Tiru-ida-vendai: he took Lakshmi on his left, idam", "திரு இட எந்தை: திருமகளை இடப்பக்கம் ஏற்ற பெருமான்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["For a wedding in the family", "கல்யாணம் கைகூட"], "x": ["Buy two garlands outside. Both are offered, and one is given back to the son or daughter, who wears it and walks round nine times. Keep it at home. After the wedding the couple come back with the old garland.", "வாசலில் இரண்டு மாலை வாங்குங்கள். அர்ச்சனைக்குப் பிறகு ஒரு மாலை திரும்பக் கிடைக்கும். அதை அணிந்து ஒன்பது முறை வலம் வர வேண்டும். மாலையை வீட்டில் பத்திரமாக வையுங்கள். திருமணம் முடிந்ததும் அந்த மாலையோடு தம்பதியாக வாருங்கள்."], "r": ["mm"]},
+{"t": ["Get down at Thiruvidanthai", "திருவிடந்தை நிறுத்தம்"], "x": ["It is on the East Coast Road, three kilometres south of Kovalam. Not every fast bus stops: ask when you get in. The temple is a few minutes’ walk.", "கிழக்குக் கடற்கரைச் சாலையில், கோவளத்துக்குத் தெற்கே மூன்று கி.மீ. எல்லா விரைவுப் பேருந்தும் நிற்காது; ஏறும்போதே கேளுங்கள். நிறுத்தத்திலிருந்து சில நிமிட நடை."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvidanthai", "w": 800, "h": 580, "deep": [-12.2, 265.4, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["360 brides", "360 மணமகள்"], "t": ["How many brides?", "எத்தனை மணமகள்?"], "x": ["The sage stands with his daughters. There are 360 of them; we could carve only a few.", "மகள்களோடு காலவ முனிவர். மொத்தம் 360 பேர்; செதுக்க முடிந்தது சிலரை மட்டும்."], "b": ["All become one", "எல்லோரும் ஒருத்தி"], "c": ["Back to the sisters", "மீண்டும் சகோதரிகள்"], "n": ["Look inside for just this: the boar-faced lord, one foot on the serpent king, with his bride on his left thigh, close to his face.", "உள்ளே இதைத்தான் பார்ப்பீர்கள்: வராக முகம்; ஒரு திருவடி ஆதிசேஷன் மேல்; இடது தொடையில் தேவி."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["The sea is close, and there is almost always a breeze.", "கடல் பக்கத்திலேயே; எப்போதும் காற்று வீசும்."], "r": ["osm"], "s": [{"n": ["The spot on his chin", "தாடையில் ஒரு பொட்டு"], "x": ["Like the black dot a mother puts on her child against the evil eye. They say it is in the stone itself. Ask for the lamp to be held near.", "குழந்தைக்குத் தாய் வைக்கும் திருஷ்டிப் பொட்டு போல. கல்லிலேயே இயற்கையாக அமைந்தது என்பார்கள். தீபத்தை அருகே காட்டச் சொல்லுங்கள்."], "r": ["dm"]}, {"n": ["The serpent and his wife", "ஆதிசேஷனும் மனைவியும்"], "x": ["His raised foot rests on the heads of both.", "தூக்கிய திருவடி இருவர் தலைமேலும்."], "r": ["dm"]}]},
+"festlead":["There is a wedding here every day of the year. The great festival is ten days in Chithirai.", "ஆண்டு முழுவதும் தினமும் திருக்கல்யாணம். பெரிய விழா சித்திரையில் பத்து நாள்."],
+"festr":["dm", "nc"],
+"year":[
+{"k": ["Every day", "தினமும்"], "v": ["The wedding of the god", "பெருமாள் திருக்கல்யாணம்"], "r": ["dm"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam, 10 days: Garuda on the fifth, the chariot on the seventh, the float at the end", "பிரம்மோற்சவம், 10 நாள்: ஐந்தாம் நாள் கருட சேவை, ஏழாம் நாள் தேர், நிறைவில் தெப்பம்"], "r": ["nc", "nt"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["We do not yet have the 2027 dates of the Chithirai festival. Ask the temple in March.", "2027 சித்திரை விழாத் தேதிகள் இன்னும் கிடைக்கவில்லை. மார்ச் மாதம் கோயிலில் கேளுங்கள்."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The teaching behind the weddings", "திருமணங்களின் உட்பொருள்"], "x": ["All of us are the brides, they say here, and there is only one bridegroom.", "நாம் எல்லோரும் நாயகி; பெருமாள் ஒருவரே நாயகன். இதுவே இந்தக் கோயில் சொல்வது."], "r": ["dm"]},
+{"t": ["A monument, and a living temple", "தொல்லியல் சின்னம், ஆனால் உயிருள்ள கோயில்"], "x": ["The Archaeological Survey looks after the old building and the temples department the worship.", "பழைய கட்டடத்தைத் தொல்லியல் துறை காக்கிறது; வழிபாட்டை அறநிலையத் துறை நடத்துகிறது."], "r": ["nc"]}
+],
+"verse":{"ta": "இவளைஉன் மனத்தால் என்நினைந் திருந்தாய்\nஇடவெந்தை எந்தை பிரானே", "en": "What have you in your heart for this girl of mine, O lord of Idavendai?", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.7.1: a mother speaks for her lovesick daughter. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.7.1; காதலில் வாடும் மகளுக்காகத் தாய் கேட்பது"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who came every day", "தினமும் வந்த அரசர்"], "x": ["A king at Mamallapuram, they say, rode here every single day to see this god, and wished he could live beside him. The lord was touched, and went to the king’s own town instead. That is how he came to lie down at Sthalasayanam.", "மாமல்லபுரத்து அரசர் ஒருவர் தினமும் இங்கே வருவார். ‘இவர் பக்கத்திலேயே இருக்க முடியாதா?’ என்று ஏங்கினார். மனமிரங்கிய பெருமாள் அரசரின் ஊருக்கே போனார். அவரே தலசயனப் பெருமாள் என்பார்கள்."], "r": ["wm"], "go": ["thalasayanam"]}
+],
+"checks":[
+{"c": ["“Three hundred and sixty, or three hundred and sixty-five?”", "“360-ஆ? 365-ஆ?”"], "v": ["Both are told", "இரண்டும் சொல்வார்கள்"], "k": "trad", "x": ["The sage of the legend had 360 daughters. The temple holds the wedding on all 365 days. Perhaps the story counts an old year of twelve months of thirty days.", "கதையில் முனிவரின் மகள்கள் 360 பேர். கோயிலில் திருக்கல்யாணம் 365 நாளும். மாதத்துக்கு முப்பது நாள் என்ற பழைய ஆண்டுக் கணக்காக இருக்கலாம்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thalasayanam", "He went there for the sake of a king.", "அரசருக்காக இவர் போன இடம்.", "18"], ["srimushnam", "Varaha again, the boar who lifted the Earth.", "பூமியைத் தூக்கிய வராகர்.", "200"]], "r": ["wm", "dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruporur", "Murugan from under a palm tree.", "பனைமரத்தடியில் கிடைத்த முருகன்.", "11"], ["thiruvanmiyur", "Shiva the physician.", "மருந்து சொன்ன சிவன்.", "26"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Down the sea road", "கடற்கரைச் சாலையில்"], "km": 44.5, "mode": "driving", "x": ["Shiva the healer early. Varaha and his bride by ten. The lord who sleeps on the ground is there till noon. After lunch the Shore Temple is a short way off.", "காலையில் மருந்தீசர். பத்து மணிக்குள் வராகரும் தேவியும். தரையில் பள்ளிகொண்டவரை நண்பகல் வரை பார்க்கலாம். சாப்பிட்ட பிறகு கடற்கரைக் கோயில், பக்கத்திலேயே."], "s": [["thiruvanmiyur", 0], ["thiruvidanthai", 25.6], ["thalasayanam", 17.6], ["mahabalipuram", 1.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tambaram (TBM), about 30 km by road", "தாம்பரம் (TBM), சாலை வழி சுமார் 30 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Chennai to Mamallapuram and Puducherry by the East Coast Road.", "சென்னையிலிருந்து கிழக்குக் கடற்கரைச் சாலை வழியாக மாமல்லபுரம், புதுச்சேரி செல்லும் பேருந்துகள்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tambaram", "தாம்பரம்", 31, "Tambaram, Tamil Nadu"], ["Chengalpattu", "செங்கல்பட்டு", 37, "Chengalpattu, Tamil Nadu"], ["Chennai", "சென்னை", 39, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 34 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 34 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["What to do here for a wedding in the family", "திருவிடந்தை: திருமண வேண்டுதல் முறை"], "u": "https://www.youtube.com/watch?v=c2GUTVaNDVs"}
+],
+"refs":{
+"dm": ["Nithya Kalyana Perumal Temple, Thiruvidanthai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=263", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nc": ["The Chithirai festival begins at Thiruvidanthai, April 2025, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=151375", "news"],
+"nt": ["The chariot of Thiruvidanthai, Daily Thanthi, May 2026 (in Tamil)", "https://www.dailythanthi.com/devotional/therottam-at-thiruvidanthai-nithya-kalyana-perumal-temple", "news"],
+"mm": ["Nithya Kalyana Perumal, who blesses weddings, Maalaimalar (in Tamil)", "https://www.maalaimalar.com/spirituality/nithya-kalyana-perumal-temple", "news"],
+"wm": ["Thirukadalmallai, Wikipedia", "https://en.wikipedia.org/wiki/Thirukadalmallai", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.7633/80.242", "map"]
+}
+}

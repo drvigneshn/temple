@@ -1,0 +1,69 @@
+{
+"id":"thirukovilur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.96707, 79.20203],
+"lead":["It was night, and raining hard. A traveller found a dark passage by a house, just long enough to lie down in. A second man knocked. ‘One can lie, two can sit,’ said the first. Then came a third. ‘Two can sit, three can stand.’ They stood there in the dark, strangers, squeezed together. And then they felt a fourth.", "இரவு. கனமழை. ஒரு வீட்டின் இருண்ட இடைகழியில் ஒதுங்கினார் ஒருவர். இன்னொருவர் வந்தார். ‘ஒருவர் படுக்கலாம்; இருவர் அமரலாம்’ என்றார் முதல்வர். மூன்றாமவரும் வந்தார். ‘மூவர் நிற்கலாம்.’ முன்பின் தெரியாத மூவரும் இருட்டில் நெருக்கி நின்றார்கள். அப்போது நான்காவதாக யாரோ நெருக்குவது போல இருந்தது."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Trivikrama, who measured the worlds. Carved in wood, about 21 feet tall", "திரிவிக்கிரமர், உலகளந்த பெருமாள். மரத்தால் ஆன திருமேனி; சுமார் 21 அடி"], "r": ["dm", "mm"]},
+{"k": ["The festival image", "உற்சவர்"], "v": ["Ayanar, the cowherd; also Dehaleesa, lord of the passage", "ஆயனார், கோவலன்; தேகளீசர், இடைகழியின் தலைவர்"], "r": ["dm", "nj"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Poongoval Nachiyar; also Pushpavalli", "பூங்கோவல் நாச்சியார்; புஷ்பவல்லி"], "r": ["dm", "nj"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Kovalur, the town of cowherds", "கோவலூர்: இடையர்களின் ஊர்"], "r": ["dm", "pf"]}
+],
+"tips":[
+{"t": ["Newly done", "புதுப் பொலிவு"], "x": ["The temple was repaired and consecrated on 5 July 2026, after 13 years. The towers and shrines are freshly finished.", "13 ஆண்டுக்குப் பிறகு, 2026 ஜூலை 5 அன்று குடமுழுக்கு நடந்தது. கோபுரங்களும் சந்நிதிகளும் புதுப் பொலிவோடு இருக்கின்றன."], "r": ["nk", "ny"]},
+{"t": ["Krishna first", "முதலில் கண்ணன்"], "x": ["To the right of the entrance is Krishna, carved from salagrama stone. The custom is to see him before the great lord inside.", "நுழைவாயிலின் வலப்பக்கம் சாளக்கிராமத்தால் ஆன கண்ணன். அவரைச் சேவித்த பிறகே மூலவர் என்பது மரபு."], "r": ["dm"]},
+{"t": ["From the bus stand", "பேருந்து நிலையத்திலிருந்து"], "x": ["About half a kilometre. The railway station is across the river, over three kilometres away.", "அரை கி.மீ. ரயில் நிலையம் ஆற்றுக்கு அக்கரையில், மூன்று கி.மீ.க்கு மேல்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thirukovilur", "w": 800, "h": 580, "deep": [-15.3, 261.7, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The dark passage", "இருண்ட இடைகழி"], "t": ["Who is the fourth?", "நான்காவது யார்?"], "x": ["Three men in a dark passage, out of the rain. There is no room for one more.", "மழைக்கு ஒதுங்கிய மூவர்; இருண்ட இடைகழி. இன்னொருவருக்கு இடமே இல்லை."], "b": ["A light is lit", "ஒளி தெரிகிறது"], "c": ["Back to the dark", "மீண்டும் இருட்டு"], "n": ["They lit no lamp of oil. One made the Earth his lamp, one made love his lamp, and the third saw him and sang. Those were the first songs of the Alvars.", "எண்ணெய் விளக்கு இல்லை. ஒருவர் வையத்தையே விளக்காக்கினார்; ஒருவர் அன்பையே விளக்காக்கினார்; மூன்றாமவர் ‘கண்டேன்!’ என்று பாடினார். ஆழ்வார்களின் முதல் பாடல்கள் அவை."], "r": ["dm", "pf"]},
+"walk":{"t": ["Look up, and take your time", "நிமிர்ந்து பாருங்கள்"], "x": ["The great lord stands in half-dark. Give your eyes a minute.", "மூலவர் இருப்பது மங்கலான வெளிச்சத்தில். கண் பழக ஒரு நிமிடம் கொடுங்கள்."], "r": ["dm"], "s": [{"n": ["The tower in the street", "தெருவில் ஒரு கோபுரம்"], "x": ["Eleven storeys, 192 feet. Walk through it and you are still in a street, with people’s houses on both sides.", "பதினொரு நிலை; 192 அடி. அதைத் தாண்டி உள்ளே போனாலும் தெருவும் வீடுகளும்தான்."], "r": ["dm"]}, {"n": ["Hands the wrong way round", "கை மாறிய சங்கும் சக்கரமும்"], "x": ["He holds the conch in his right hand and the disc in his left. He was so happy to have won Mahabali, they say, that he forgot which was which.", "வலது கையில் சங்கு; இடது கையில் சக்கரம். மகாபலியை ஆட்கொண்ட மகிழ்ச்சியில் கை மாறிவிட்டது என்பார்கள்."], "r": ["dm"]}, {"n": ["The raised foot", "தூக்கிய திருவடி"], "x": ["His right leg is up in the sky, and Brahma is worshipping the foot. One hand asks: where shall I put the third step?", "வலது கால் வானத்தில்; அந்தப் பாதத்தைப் பூஜிக்கிறார் பிரம்மா. ‘மூன்றாவது அடி எங்கே?’ என்று கேட்கிறது ஒரு கை."], "r": ["dm"]}, {"n": ["Durga, close to her brother", "அண்ணன் அருகே துர்க்கை"], "x": ["She is nearly always in Shiva’s temples. Here she stands beside Vishnu, and you can see both from one place. Praying here, they say, keeps brothers and sisters close.", "துர்க்கை பெரும்பாலும் சிவன் கோயில்களில்தான். இங்கே அண்ணன் சந்நிதிக்குப் பக்கத்தில். ஒரே இடத்தில் நின்று இருவரையும் பார்க்கலாம். இங்கே வேண்டினால் உடன்பிறந்தோர் உறவு பலப்படும் என்பார்கள்."], "r": ["dm"]}, {"n": ["Garuda’s pillar", "கருடன் தூண்"], "x": ["Forty feet, one stone, with a tiny shrine on top.", "நாற்பது அடி உயரம்; ஒரே கல். உச்சியில் சின்னஞ்சிறு கோயில்."], "r": ["dm"]}]},
+"festlead":["Fifteen days in Panguni, with the chariot. And in Aippasi, the stars of the three poets, one after another.", "பங்குனியில் பதினைந்து நாள்; தேரும் உண்டு. ஐப்பசியில் மூன்று ஆழ்வார்களின் திருநட்சத்திரம், அடுத்தடுத்து மூன்று நாள்."],
+"festr":["dm", "nt"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Masi Magam: he is carried on men’s shoulders all the way to the sea at Cuddalore. 20 February in 2027", "மாசி மகம்: தோளிலேயே கடலூர் வரை எழுந்தருள்வார். 2027-இல் பிப்ரவரி 20"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam, 15 days, with the chariot", "பிரம்மோற்சவம், 15 நாள்; தேரோட்டம்"], "r": ["dm", "nt"]},
+{"k": ["July – August", "ஆடி"], "v": ["On a Friday of Aadi the goddess goes round in her little chariot", "ஆடி வெள்ளியில் தாயார் கோரதத்தில்"], "r": ["nj"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["The three Alvars: 6, 7 and 8 November in 2027", "முதலாழ்வார்கள்: 2027-இல் நவம்பர் 6, 7, 8"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். நாளிதழ்த் தளங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Where the Alvars’ songs begin", "ஆழ்வார் பாடல்கள் தொடங்கிய இடம்"], "x": ["The four thousand songs that every Vishnu temple sings are said to have begun in that passage, with three hundred verses by three men.", "எல்லாப் பெருமாள் கோயிலிலும் ஒலிக்கும் நாலாயிரம் பாடல்களும் அந்த இடைகழியில்தான் தொடங்கின என்பார்கள்; மூவர் பாடிய முந்நூறு வெண்பாக்கள்."], "r": ["dm", "pf"]},
+{"t": ["The first of five", "ஐந்தில் முதலாவது"], "x": ["There are five Krishna places. The other four are Thirukannapuram, Thirukannangudi, Thirukannamangai and Kapisthalam.", "பஞ்ச கிருஷ்ண தலங்களில் முதலாவது. மற்றவை: திருக்கண்ணபுரம், திருக்கண்ணங்குடி, திருக்கண்ணமங்கை, கபிஸ்தலம்."], "r": ["dm"]}
+],
+"verse":{"ta": "வாயில் கடைகழியா வுள்புகாக் காமர்பூங் கோவல்\nஇடைகழியே பற்றி யினி", "en": "You neither went out at the door nor came in. In lovely Kovalur you chose to stay in the passage.", "by": ["Poigai Alvar, First Tiruvandadi 86. Translated for this guide.", "பொய்கை ஆழ்வார், முதல் திருவந்தாதி 86"], "r": ["pf"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The empty pot", "காலிப் பாத்திரம்"], "x": ["The sage Mrikandu and his wife Mitravati lived here and fed every guest. They wanted to see the giant who had measured the worlds. One day an old man asked for food, and there was not a grain in the house. She took an empty pot, thought of Vishnu, and it filled with rice. The old man smiled, and began to grow.", "மிருகண்டு முனிவரும் மனைவி மித்ராவதியும் வந்தோர்க்கெல்லாம் உணவளித்து வாழ்ந்தார்கள். உலகளந்த கோலத்தைக் காண வேண்டும் என்பதே அவர்கள் ஆசை. ஒருநாள் முதியவர் ஒருவர் சோறு கேட்டார்; வீட்டில் ஒரு மணி நெல் இல்லை. காலிப் பாத்திரத்தை எடுத்துப் பெருமாளை நினைத்தாள்; சோறு நிரம்பியது. முதியவர் சிரித்தார்; வளரத் தொடங்கினார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“It is the third tallest temple tower in Tamil Nadu.”", "“தமிழ்நாட்டின் மூன்றாவது உயரமான கோபுரம்.”"], "v": ["Third only if Tiruvannamalai is left out", "அண்ணாமலையை விட்டால்தான் மூன்றாவது"], "k": "no", "x": ["The newspaper puts Srirangam first and Srivilliputhur second, and this one, at 192 feet, third. But the great tower of Tiruvannamalai is 217 feet. So this is the fourth at best, and still one of the tallest anywhere.", "முதலில் திருவரங்கம், அடுத்து திருவில்லிபுத்தூர், மூன்றாவது 192 அடியில் இது என்கிறது நாளிதழ். ஆனால் திருவண்ணாமலை ராஜகோபுரம் 217 அடி. ஆகவே நான்காவது என்பதே சரி; இருந்தாலும் மிக உயரமான கோபுரங்களில் ஒன்று."], "r": ["dm", "dt"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["yathothkari", "Where the first of the three was born.", "மூவரில் முதல்வர் பிறந்த இடம்.", "127"], ["thalasayanam", "Where the second was born.", "இரண்டாமவர் பிறந்த இடம்.", "155"], ["ulagalantha", "The same giant, in Kanchipuram.", "காஞ்சியிலும் இதே பேருருவம்.", "128"], ["thadalan", "And at Sirkazhi.", "சீர்காழியிலும்.", "125"]], "r": ["dm", "nb", "dmu"]},
+{"id": "krishna", "n": ["The five Krishna places", "பஞ்ச கிருஷ்ண தலங்கள்"], "p": [["thirukannapuram", "", "", ""], ["kannangudi", "", "", ""], ["thirukannamangai", "", "", ""], ["kapisthalam", "", "", ""]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["tiruvannamalai", "Shiva as a mountain of fire.", "நெருப்பு மலையாக நின்ற சிவன்.", "36"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Across the town, then the fire hill", "ஊரின் மறுகோடி, பிறகு அண்ணாமலை"], "km": 37.8, "mode": "driving", "x": ["Trivikrama by half past six. Veerateswarar is at the other end of the town, near the river: one of the eight places where Shiva fought. Then an hour’s road to Tiruvannamalai.", "ஆறரைக்கு உலகளந்தார். ஊரின் மறுகோடியில், ஆற்றருகே வீரட்டேசுவரர்: சிவனின் எட்டு வீரட்டத் தலங்களில் ஒன்று. பிறகு திருவண்ணாமலை, சுமார் ஒரு மணி நேரப் பயணம்."], "s": [["thirukovilur", 0], [["Veerateswarar, by the river", "வீரட்டேசுவரர், ஆற்றங்கரை", 11.97139, 79.21093], 1.6], ["tiruvannamalai", 36.2]], "r": ["osm", "dv"]},
+{"n": ["The two of the middle country", "நடுநாட்டின் இரண்டு திவ்ய தேசம்"], "km": 65.9, "mode": "driving", "x": ["Between the Chola land and the Tondai land lay the Nadu Naadu, the middle country. Only two of the 108 are in it. See Devanathan in the morning, rest at noon, and be at Thirukovilur after four.", "சோழ நாட்டுக்கும் தொண்டை நாட்டுக்கும் நடுவே நடுநாடு. 108-இல் இரண்டுதான் இங்கே. காலையில் தேவநாதர்; மதியம் ஓய்வு; நான்கு மணிக்குப் பிறகு திருக்கோவிலூர்."], "s": [["thiruvahindrapuram", 0], ["thirukovilur", 65.9]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tirukoilur (TRK), about 3.3 km by road", "திருக்கோயிலூர் (TRK), சாலை வழி சுமார் 3.3 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Villupuram and Tiruvannamalai. The bus stand is about half a kilometre from the temple.", "விழுப்புரம், திருவண்ணாமலையிலிருந்து பேருந்துகள். பேருந்து நிலையத்திலிருந்து அரை கி.மீ."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruvannamalai", "திருவண்ணாமலை", 35, "Tiruvannamalai, Tamil Nadu"], ["Villupuram", "விழுப்புரம்", 38, "Villupuram, Tamil Nadu"], ["Puducherry", "புதுச்சேரி", 75, "Puducherry"], ["Chennai", "சென்னை", 194, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 176 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 176 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Trivikrama of Thirukovilur", "திருக்கோவிலூர் உலகளந்த பெருமாள்"], "u": "https://www.youtube.com/watch?v=Z6Xi0DDpanQ"}
+],
+"refs":{
+"dm": ["Ulagalantha Perumal Temple, Thirukovilur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=605", "press"],
+"pf": ["Poigai Alvar, First Tiruvandadi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"mm": ["Ulagalantha Perumal temple, Thirukovilur, Maalaimalar, August 2017 (in Tamil)", "https://www.maalaimalar.com/devotional/temples/2017/08/06145535/1100827/thirukovilur-ulagalanda-perumal-temple.vpf", "news"],
+"nk": ["The consecration at Thirukovilur, 5 July 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=162491", "news"],
+"ny": ["The consecration of Ulagalantha Perumal temple, Thirukovilur, Daily Thanthi, July 2026 (in Tamil)", "https://www.dailythanthi.com/devotional/consecration-of-the-ulagalanda-perumal-temple-in-tirukkovilur-devotees-chants-of-govinda-rent-the-air", "news"],
+"nt": ["The chariot of Thirukovilur, April 2023, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=133927", "news"],
+"nj": ["The goddess in her little chariot, July 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=163342", "news"],
+"nb": ["The festival of Bhoothath Alvar, November 2021, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=118265", "news"],
+"dmu": ["Ulagalantha Perumal Temple, Kanchipuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1079", "press"],
+"dv": ["Veerateswarar Temple, Thirukovilur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=161", "press"],
+"dt": ["Arunachaleswarar Temple, Tiruvannamalai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=22", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/11.9671/79.202", "map"]
+}
+}

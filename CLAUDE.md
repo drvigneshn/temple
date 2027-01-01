@@ -1,7 +1,7 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 169 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
+It grows area by area. All 175 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
 Divya Desams between Kumbakonam and Thiruvarur (Oppiliappan, Nachiyar Kovil, Thirucherai, Thirukannamangai, Thirukannapuram, Nathan Kovil), of
 the Nagapattinam side (Soundararaja Perumal, Neelayadakshi, Sikkal, Kannangudi), of Tiruchirappalli and the nine round it
 (Rockfort, Thiruvellarai, Thirupattur, Vayalur, Vekkali Amman and Kamalavalli at Uraiyur, Uttamar Kovil, Anbil and Viralimalai), of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
@@ -213,7 +213,7 @@ Krishnapuram, Tenkasi, Ilanji, Uvari, Thiruvadavur, Thirupunavasal,
 Marudamalai, Avinashi, Thirumuruganpoondi, Uppur and Sethukarai are only named in
 trips so far.
 Good temples of Chennai and Kanchipuram that the app does not have yet: Kumarakottam;
-Thiruvottiyur, Thirupporur, Thiruvidanthai, Thiruninravur.
+Thiruvottiyur, Thirupporur.
 
 Pages that proved good for this: the Dinamalar temple directory (custom, festivals, legends), Tamil and English Wikipedia,
 the district sites, S. R. Balasubrahmanyam's books on the Chola temples at wisdomlib.org (inscriptions), Project Madurai

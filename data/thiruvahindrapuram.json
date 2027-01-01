@@ -1,0 +1,65 @@
+{
+"id":"thiruvahindrapuram",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.74509, 79.7092],
+"lead":["On the small hill across from this temple a young man sat and prayed. Garuda came first, and taught him a prayer. Then came Hayagriva, the god of learning, who has the face of a horse. The young man was Vedanta Desika. He became one of the great teachers of the Tamil country, and lived here for about forty years.", "கோயிலுக்கு எதிரே ஒரு சிறிய குன்று. அங்கே அமர்ந்து தவம் செய்தார் ஓர் இளைஞர். முதலில் கருடன் வந்து மந்திரம் சொல்லித் தந்தார். பிறகு குதிரை முகத்தோடு வந்தார் கல்விக் கடவுள் ஹயக்ரீவர். அந்த இளைஞர்தான் வேதாந்த தேசிகர். சுமார் நாற்பது ஆண்டு இங்கேயே வாழ்ந்தார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Devanathan, lord of the gods; the festival image is Achyuta", "தேவநாதர்; உற்சவர் அச்சுதன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Sengamalam, the red lotus", "செங்கமலத் தாயார்"], "r": ["dm"]},
+{"k": ["The water", "தீர்த்தம்"], "v": ["The serpent’s well inside; Garuda’s river, the Gadilam, outside", "உள்ளே சேஷ தீர்த்தக் கிணறு; வெளியே கருட நதி, கெடிலம்"], "r": ["dm"]},
+{"k": ["The name", "ஊர்ப் பெயர்"], "v": ["Ahindra is the king of serpents. Adisesha made this town", "அஹீந்திரன் என்றால் ஆதிசேஷன்; அவர் அமைத்த ஊர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Look at the wedding calendar", "முகூர்த்த நாள் பாருங்கள்"], "x": ["This is a town of weddings. On one lucky day there were 120. On such mornings the road and the temple are packed. Choose a plain weekday for a calm darshan.", "கல்யாணங்களின் ஊர் இது. ஒரே முகூர்த்த நாளில் 120 திருமணம்! அந்தக் காலைகளில் சாலையும் கோயிலும் நிரம்பி வழியும். நிம்மதியாகச் சேவிக்கச் சாதாரண நாளில் வாருங்கள்."], "r": ["nw"]},
+{"t": ["Come by ten", "பத்து மணிக்குள்"], "x": ["One list says it shuts at eleven, another at noon. Come by ten and you will have time for both the temple and the hill.", "பதினொன்றுக்குச் சாத்தும் என்கிறது ஒரு பட்டியல்; பன்னிரண்டு என்கிறது இன்னொன்று. பத்துக்குள் வந்தால் கோயில், குன்று இரண்டுக்கும் நேரம் கிடைக்கும்."], "r": ["dm", "mm"]},
+{"t": ["The hill has steps", "குன்றுக்குப் படி உண்டு"], "x": ["Hayagriva is on top of a small hill, just across the road. We have not found a count of the steps. If climbing is hard, Desika’s shrine and the well are in the temple below.", "சாலைக்கு எதிரே சிறிய குன்று; மேலே ஹயக்ரீவர். எத்தனை படி என்ற கணக்கு கிடைக்கவில்லை. ஏற முடியாவிட்டால், தேசிகரும் கிணறும் கீழே கோயிலிலேயே."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvahindrapuram", "w": 800, "h": 580, "deep": [-11.8, 277.9, 1200, 870], "glow": [0.5, 0.46, 330]}, "nav": ["On the hill", "குன்றின் மேல்"], "t": ["Who is coming?", "யார் வருகிறார்?"], "x": ["A young man prays alone on the medicine hill.", "மருந்து மலையில் தனியே தவம் செய்கிறார் ஓர் இளைஞர்."], "b": ["Hayagriva appears", "ஹயக்ரீவர் வருகிறார்"], "c": ["Back to the prayer", "மீண்டும் தவம்"], "n": ["He is the god of learning. Bring the grandchildren up here to him.", "கல்வி தரும் கடவுள். பேரப்பிள்ளைகளையும் இந்தக் குன்றுக்கு அழைத்து வாருங்கள்."], "r": ["dm", "nl"]},
+"walk":{"t": ["The temple, then the hill", "கோயில், பிறகு குன்று"], "x": ["An hour and a half for both.", "இரண்டுக்கும் ஒன்றரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Three gods in one", "மூவரும் ஒருவரே"], "x": ["In his own body he once showed the gods Brahma and Shiva. The poet sings of him as ‘the one who is three’.", "தம் திருமேனியிலேயே பிரம்மாவையும் சிவனையும் காட்டியவர். ‘மூவராகிய ஒருவன்’ என்று பாடினார் ஆழ்வார்."], "r": ["dm"]}, {"n": ["The serpent’s well", "சேஷ தீர்த்தம்"], "x": ["Vishnu was thirsty and sent Garuda for water. Garuda was slow. So Adisesha struck the ground with his tail, and water rose. It is in the south walk. People drop in salt, pepper and jaggery and pray for health. Pray, and see your doctor as well.", "பெருமாளுக்குத் தாகம். தண்ணீர் கொண்டுவரப் போனார் கருடன்; தாமதமானது. ஆதிசேஷன் வாலால் தரையை அடித்தார்; நீர் பொங்கியது. தெற்குப் பிராகாரத்தில் உள்ளது. உப்பு, மிளகு, வெல்லம் போட்டு உடல்நலம் வேண்டுவார்கள். வேண்டுங்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}, {"n": ["Lakshmi on the right", "வலப்பக்கம் லட்சுமி"], "x": ["Narasimha always has Lakshmi on his left thigh. Here she is on the right.", "நரசிம்மரின் இடது மடியில் லட்சுமி இருப்பதே வழக்கம். இங்கே வலது மடியில்."], "r": ["dm"]}, {"n": ["Desika, by Desika", "தேசிகர் செய்த தேசிகர்"], "x": ["They say he cast this image of himself with his own hands. He also dug a well in the town, and it can still be seen.", "தம் உருவத்தைத் தாமே செய்தார் என்பார்கள். ஊரில் அவரே கட்டிய கிணறும் இன்னும் இருக்கிறது."], "r": ["dm"]}, {"n": ["Hayagriva on the hill", "குன்றின் மேல் ஹயக்ரீவர்"], "x": ["The hill is called the hill of medicine. A bit of it fell, they say, from the mountain Hanuman was carrying to Lanka.", "ஔஷதகிரி, மருந்து மலை. இலங்கைக்கு அனுமன் தூக்கிச் சென்ற மலையிலிருந்து ஒரு துண்டு விழுந்தது என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["Ten days in Chithirai with a chariot on the ninth, and twelve in Purattasi for Desika.", "சித்திரையில் பத்து நாள்; ஒன்பதாம் நாள் தேர். புரட்டாசியில் தேசிகருக்குப் பன்னிரண்டு நாள்."],
+"festr":["dm", "ne"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam, 10 days", "பிரம்மோற்சவம், 10 நாள்"], "r": ["dm"]},
+{"k": ["May", "வைகாசி"], "v": ["Visakam: 20 May in 2027", "விசாகம்: 2027-இல் மே 20"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Desika’s festival. His star is on 10 October in 2027. All that month many come who cannot go to Tirupati", "தேசிகர் உற்சவம். திருவோணம் 2027-இல் அக்டோபர் 10. திருப்பதி போக முடியாதவர்கள் இந்த மாதம் இங்கே வருவார்கள்"], "r": ["ne", "dm"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["The festival of the first three Alvars", "முதலாழ்வார்கள் உற்சவம்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Consecrated on 2 February 2025", "2025 பிப்ரவரி 2 குடமுழுக்கு"], "x": ["The towers were repaired from 2023, and thousands came for the day. The time before was 2012.", "2023 முதல் திருப்பணி; ஆயிரக்கணக்கானோர் கூடிய நாள். அதற்கு முந்தையது 2012."], "r": ["nd", "ny"]},
+{"t": ["Say it here, if not at Tirupati", "திருப்பதிக்குப் பதில் இங்கே"], "x": ["A vow made to the lord of Tirupati can be paid here by those who cannot travel so far.", "திருப்பதிக்கு நேர்ந்துகொண்டு போக முடியாதவர்கள் அந்த வேண்டுதலை இங்கே செலுத்தலாம்."], "r": ["dm"]}
+],
+"verse":{"ta": "குரக்கினம் இரைத்தோடித்\nதேன்கலந்த தண்பலங்கனி நுகர்தரு\nதிருவயிந் திரபுரமே", "en": "Ayindirapuram, where troops of monkeys run chattering, and eat the cool jackfruit sweet with honey.", "by": ["Thirumangai Alvar, Periya Tirumozhi 3.1.5. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 3.1.5"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The disc that would not miss", "தப்பாத சக்கரம்"], "x": ["The demons had driven the gods out of heaven, and Shiva himself stood on the demons’ side. The gods ran to this hill. Vishnu sent his disc, and the demons fled. In the end all of them came and bowed, and he sent no one away. He showed them Brahma and Shiva within himself. Because he led the gods that day he is called Devanathan.", "அசுரர்களிடம் தோற்ற தேவர்கள் இந்தக் குன்றுக்கு ஓடி வந்தார்கள். அசுரர் பக்கம் சிவனே நின்றார். சக்கரத்தை ஏவினார் பெருமாள்; அசுரர்கள் சிதறினார்கள். கடைசியில் எல்லோரும் சரணடைந்தார்கள்; எவரையும் தள்ளவில்லை. தமக்குள்ளேயே பிரம்மாவையும் சிவனையும் காட்டினார். தேவர்களுக்குத் தலைவரானதால் தேவநாதர்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“This was the first temple of Hayagriva anywhere.”", "“உலகின் முதல் ஹயக்ரீவர் கோயில் இதுதான்.”"], "v": ["So it is said here", "இங்கே அப்படிச் சொல்வார்கள்"], "k": "trad", "x": ["The temple’s tradition says so. We found no inscription that settles it either way.", "கோயில் மரபு சொல்வது இது. உறுதி செய்யவோ மறுக்கவோ கல்வெட்டு எதுவும் எங்களுக்குக் கிடைக்கவில்லை."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruthanka", "Where Desika was born.", "தேசிகர் பிறந்த இடம்.", "136"], ["srimushnam", "The Varaha of this same country.", "இதே நாட்டு வராகர்.", "67"]], "r": ["nl", "dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vadalur", "The lamp of Vallalar.", "வள்ளலாரின் அருட்பெருஞ்சோதி.", "34"], ["chidambaram", "Nataraja, and Govindaraja beside him.", "நடராஜரும் அருகே கோவிந்தராஜரும்.", "49"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The two of the middle country", "நடுநாட்டின் இரண்டு திவ்ய தேசம்"], "km": 65.9, "mode": "driving", "x": ["Between the Chola land and the Tondai land lay the Nadu Naadu, the middle country. Only two of the 108 are in it. See Devanathan in the morning, rest at noon, and be at Thirukovilur after four.", "சோழ நாட்டுக்கும் தொண்டை நாட்டுக்கும் நடுவே நடுநாடு. 108-இல் இரண்டுதான் இங்கே. காலையில் தேவநாதர்; மதியம் ஓய்வு; நான்கு மணிக்குப் பிறகு திருக்கோவிலூர்."], "s": [["thiruvahindrapuram", 0], ["thirukovilur", 65.9]], "r": ["osm"]},
+{"n": ["Two lords before dark", "ஒரே நாளில் பெருமாளும் நடராஜரும்"], "km": 49.4, "mode": "driving", "x": ["Devanathan and the hill in the morning. Lunch and rest at Chidambaram. Nataraja in the evening.", "காலையில் தேவநாதரும் குன்றும். மதியம் சிதம்பரத்தில் ஓய்வு. மாலையில் நடராஜர்."], "s": [["thiruvahindrapuram", 0], ["chidambaram", 49.4]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tiruppadirippuliyur (TDPR), Cuddalore, about 6 km by road", "திருப்பாதிரிப்புலியூர் (TDPR), கடலூர், சாலை வழி சுமார் 6 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Town buses from Cuddalore, on the Panruti side; about seven kilometres.", "கடலூரிலிருந்து நகரப் பேருந்துகள்; பண்ருட்டி செல்லும் வழி, சுமார் ஏழு கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Cuddalore", "கடலூர்", 7, "Cuddalore, Tamil Nadu"], ["Puducherry", "புதுச்சேரி", 27, "Puducherry"], ["Villupuram", "விழுப்புரம்", 38, "Villupuram, Tamil Nadu"], ["Chennai", "சென்னை", 174, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 161 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 161 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Devanathan and Hayagriva, Thiruvahindrapuram", "தேவநாதரும் ஹயக்ரீவரும், திருவகிந்திபுரம்"], "u": "https://www.youtube.com/watch?v=_-F-Z1QmrlI"}
+],
+"refs":{
+"dm": ["Devanatha Perumal Temple, Thiruvahindrapuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=499", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nl": ["Vedanta Desika, his life, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=1808", "news"],
+"mm": ["Devanathaswamy temple, Thiruvanthipuram, Maalaimalar (in Tamil)", "https://www.maalaimalar.com/devotional/temples/thiruvanthipuram-devanatha-perumal-temple", "news"],
+"nw": ["120 weddings in one day at Thiruvanthipuram, Dinamalar, 2026 (in Tamil)", "https://www.dinamalar.com/news/tamil-nadu-district-news-cuddalore/120-weddings-in-a-single-day-at-thiruvananthapuram-temple/4137830", "news"],
+"nd": ["Consecration on the 2nd at Thiruvanthipuram, Maalaimalar, 2025 (in Tamil)", "https://www.maalaimalar.com/devotional/worship/thiruvanthipuram-temple-kumbabishekam-on-feb-2nd-758274", "news"],
+"ny": ["Thousands at the consecration of Devanathaswamy temple, Daily Thanthi, 2025 (in Tamil)", "https://www.dailythanthi.com/devotional/cuddalore-devanathaswamy-temple-kumbabhishekam-thousands-participate-1142137", "news"],
+"ne": ["Desika’s festival begins at Thiruvanthipuram, Daily Thanthi (in Tamil)", "https://www.dailythanthi.com/devotional/desikar-brahmotsavam-festival-begins-at-thiruvanthipuram-devanatha-swamy-temple", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/11.7451/79.7092", "map"]
+}
+}

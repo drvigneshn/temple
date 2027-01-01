@@ -1,0 +1,59 @@
+{
+"id":"thiruninravur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[13.11251, 80.02629],
+"lead":["Lakshmi was angry with Vishnu. She left Vaikuntha, came here, and stood. Her father, the king of the sea, came to take her back, and she would not go. So Vishnu had to come himself. They say they are still here, standing side by side as on their wedding day.", "பெருமாளிடம் கோபித்துக்கொண்டாள் மகாலட்சுமி. வைகுண்டத்தை விட்டு இங்கே வந்து நின்றாள். அழைக்க வந்தார் தந்தை, கடல் அரசன்; அவள் வரவில்லை. கடைசியில் பெருமாளே வந்தார். இன்றும் இங்கே திருமணக் கோலத்தில் இருவரும்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Bhaktavatsala, who loves those who love him. Standing, about 11 feet tall, facing east", "பக்தவத்சலர். கிழக்கு நோக்கி நின்ற கோலம்; சுமார் 11 அடி உயரம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Ennai Petra Thayar, ‘the mother who bore me’; also Sudhavalli", "என்னைப் பெற்ற தாயார்; சுதாவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Varuna Pushkarini", "வருண புஷ்கரணி"], "r": ["dm"]},
+{"k": ["The name", "ஊர்ப் பெயர்"], "v": ["Thiru-ninra-oor: the town where Lakshmi stood", "திரு நின்ற ஊர்: திருமகள் நின்ற ஊர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Repairs: ask first", "திருப்பணி: கேட்டுவிட்டுப் போங்கள்"], "x": ["A visitor in June 2025 found the temple under repair, with much of it fenced off. We have not found news that the work is over. Worship goes on during such work, but the main image may not be in view.", "2025 ஜூனில் சென்றவர் திருப்பணி நடப்பதையும் பல இடங்கள் மறைக்கப்பட்டிருப்பதையும் பார்த்தார். பணி முடிந்ததாகச் செய்தி கிடைக்கவில்லை. இப்படிப்பட்ட நாட்களில் பூஜை நடக்கும்; மூலவரைப் பார்க்க முடியாமல் போகலாம்."], "r": ["tb"]},
+{"t": ["From the station", "ரயில் நிலையத்திலிருந்து"], "x": ["About two kilometres. Take an auto: the road is busy. Suburban trains between Chennai and Tiruvallur stop here.", "சுமார் இரண்டு கி.மீ. போக்குவரத்து மிகுந்த சாலை; ஆட்டோ நல்லது. சென்னை – திருவள்ளூர் புறநகர் ரயில்கள் இங்கே நிற்கும்."], "r": ["dm", "osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruninravur", "w": 800, "h": 580, "deep": [-16.6, 253.9, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["She left home", "கோபித்து வந்தவள்"], "t": ["Who is missing?", "யாரைக் காணோம்?"], "x": ["Lakshmi stands alone. Her father begs her to come home.", "மகாலட்சுமி தனியே நிற்கிறாள். ‘வா, மகளே’ என்று கெஞ்சுகிறார் தந்தை."], "b": ["Vishnu comes for her", "பெருமாள் வருகிறார்"], "c": ["Back to that morning", "மீண்டும் அந்தக் காலை"], "n": ["Her father, trying to please her, had said: ‘You are not my daughter, you are the mother who bore me.’ That has been her name here ever since.", "சமாதானம் செய்யத் தந்தை சொன்னது: ‘நீ என் மகள் இல்லை; என்னைப் பெற்ற தாயே!’ அன்று முதல் இங்கே அதுவே அவள் பெயர்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["If the work allows, walk round once.", "திருப்பணி இடம் கொடுத்தால் ஒருமுறை சுற்றி வாருங்கள்."], "r": ["dm"], "s": [{"n": ["The tower", "ராஜகோபுரம்"], "x": ["A great gate of the Vijayanagara age.", "விஜயநகர காலத்துப் பெரிய கோபுரம்."], "r": ["dm"]}, {"n": ["Adisesha, by himself", "தனியாக ஆதிசேஷன்"], "x": ["The serpent has a shrine of his own here. On Wednesdays people light ghee lamps and offer milk payasam.", "ஆதிசேஷனுக்குத் தனிச் சந்நிதி. புதன்கிழமைகளில் நெய் விளக்கு; பால் பாயசம்."], "r": ["dm"]}, {"n": ["Rama who guarded the lake", "ஏரி காத்த இராமர்"], "x": ["A huge lake lies west of the town. His shrine is in the outer walk.", "ஊரின் மேற்கே பெரிய ஏரி. வெளிப் பிராகாரத்தில் இராமர் சந்நிதி."], "r": ["dm", "osm"]}]},
+"festlead":["The great days are in Panguni, around the star Thiruvonam.", "பங்குனித் திருவோணத்தையொட்டி இங்கே பெரிய விழா."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Thiruvonam: 2 April in 2027", "பங்குனித் திருவோணம்: 2027-இல் ஏப்ரல் 2"], "r": ["dm"]},
+{"k": ["April", "சித்திரை"], "v": ["Chithirai full moon: 20 April in 2027", "சித்ரா பௌர்ணமி: 2027-இல் ஏப்ரல் 20"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the blog and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் வலைப்பதிவையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Kubera came to her too", "குபேரனும் வந்தான்"], "x": ["The god of wealth lost all his treasure, prayed to this goddess, and got it back. Families in money trouble ask her for the same.", "செல்வம் அனைத்தையும் இழந்த குபேரன், இந்தத் தாயாரை வேண்டித் திரும்பப் பெற்றான். பணக் கஷ்டத்தில் இருப்போர் அதே வேண்டுதலோடு வருவார்கள்."], "r": ["dm"]},
+{"t": ["A chariot of one crore", "ஒரு கோடி ரூபாய்த் தேர்"], "x": ["In 2014 a new teak chariot was made for the festival. It is 45 feet tall.", "2014-இல் விழாவுக்காகப் புதிய தேக்குத் தேர் செய்தார்கள்; உயரம் 45 அடி."], "r": ["nt"]}
+],
+"verse":{"ta": "நீண்டவத்தைக் கருமுகிலை எம்மான் தன்னை\nநின்றவூர் நித்திலத்தை", "en": "The tall one, the dark cloud, my own lord, the pearl of Ninravur.", "by": ["Thirumangai Alvar, Periya Tirumozhi 2.5.2. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 2.5.2"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["‘Only one verse?’", "‘ஒரே ஒரு பாட்டுதானா?’"], "x": ["Thirumangai Alvar passed this town and did not sing. ‘Go after him and get a verse,’ said Lakshmi. Vishnu caught up with him at Mamallapuram, and the poet put Ninravur into a song he was singing there. ‘Every other place has ten!’ said Lakshmi. So Vishnu went again, all the way to Thirukannamangai. The poet saw him out of the corner of his eye, and gave him one more.", "இந்த ஊர் வழியாகப் போனார் திருமங்கையாழ்வார்; பாடவில்லை. ‘போய் ஒரு பாட்டு வாங்கி வாருங்கள்’ என்றாள் தாயார். மாமல்லபுரத்தில் அவரைப் பிடித்தார் பெருமாள். அங்கே பாடிக்கொண்டிருந்த பாட்டிலேயே நின்றவூரையும் சேர்த்தார் ஆழ்வார். ‘எல்லா ஊருக்கும் பத்து; நமக்கு ஒன்றுதானா?’ என்றாள் தாயார். மறுபடியும் புறப்பட்டார், திருக்கண்ணமங்கை வரை. ஓரக்கண்ணால் பார்த்த ஆழ்வார் இன்னொரு பாட்டும் தந்தார்."], "r": ["dm", "pm"], "go": ["thalasayanam", "thirukannamangai"]}
+],
+"checks":[
+{"c": ["“The temple is two thousand years old.”", "“கோயிலுக்கு இரண்டாயிரம் வயது.”"], "v": ["The stones say about 1,150 years", "கல்வெட்டு சொல்வது சுமார் 1,150 ஆண்டு"], "k": "mid", "x": ["The oldest inscriptions here are from the ninth century, in the time of the Pallava king Nripatunga. The Cholas added more. The place may be older, but that is as far as the stones go.", "இங்குள்ள பழைய கல்வெட்டுகள் ஒன்பதாம் நூற்றாண்டு; பல்லவர் நிருபதுங்கவர்மன் காலம். பிறகு சோழர் கல்வெட்டுகள். ஊர் இன்னும் பழையதாக இருக்கலாம்; கல்வெட்டுச் சான்று அதுவரைதான்."], "r": ["wk"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thalasayanam", "Where the first verse was given.", "முதல் பாட்டுக் கிடைத்த இடம்.", "72"], ["thirukannamangai", "Where the second was given.", "இரண்டாவது பாட்டுக் கிடைத்த இடம்.", "334"]], "r": ["dm", "pm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruverkadu", "Karumari, the great mother.", "கருமாரி அம்மன்.", "15"], ["thiruvallur", "Vishnu who asked for a place to sleep.", "‘எங்கே படுப்பது?’ என்று கேட்ட பெருமாள்.", "16"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The heart temple, then Thiruvallur", "மனக்கோயில், பிறகு திருவள்ளூர்"], "km": 16.3, "mode": "driving", "x": ["A few minutes’ walk away is the Shiva of the poor saint Pusalar, who built a whole temple in his mind. See both here, then go on to Thiruvallur.", "சில நிமிட நடையில், மனத்திலேயே கோயில் கட்டிய பூசலாரின் சிவன். இரண்டையும் பார்த்துவிட்டுத் திருவள்ளூர்."], "s": [["thiruninravur", 0], [["Hridayaleeswarar, the temple of the heart", "இருதயாலீசுவரர், மனக்கோயில் கண்ட சிவன்", 13.11198, 80.02806], 0.3], ["thiruvallur", 16.0]], "r": ["osm"]},
+{"n": ["The hill, the goddess, the runaway", "மலை, அம்மன், கோபித்து வந்த தாயார்"], "km": 26.1, "mode": "driving", "x": ["Neermalai opens at eight; begin there. Kamakshi of Mangadu is on the way. Be at Thiruninravur by eleven, for it shuts at half past.", "திருநீர்மலை எட்டு மணிக்குத் திறக்கும்; அங்கிருந்து தொடங்குங்கள். வழியில் மாங்காடு காமாட்சி. திருநின்றவூருக்குப் பதினொரு மணிக்குள் போய்விடுங்கள்; பதினொன்றரைக்குச் சாத்தும்."], "s": [["thiruneermalai", 0], ["mangadu", 9.9], ["thiruninravur", 16.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Thiruninravur (TI), about 2.0 km by road", "திருநின்றவூர் (TI), சாலை வழி சுமார் 2.0 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["City buses come from Poonamallee and Chennai to Thiruninravur bus stand, by the station.", "சென்னை, பூந்தமல்லியிலிருந்து மாநகரப் பேருந்துகள். பேருந்து நிலையம் ரயில் நிலையம் அருகே."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tambaram", "தாம்பரம்", 28, "Tambaram, Tamil Nadu"], ["Chennai", "சென்னை", 31, "Chennai, Tamil Nadu"], ["Kanchipuram", "காஞ்சிபுரம்", 56, "Kanchipuram, Tamil Nadu"]]}, "air": {"x": ["By road it is about 27 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 27 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Ennai Petra Thayar temple, Thiruninravur", "என்னைப் பெற்ற தாயார் கோயில், திருநின்றவூர்"], "u": "https://www.youtube.com/watch?v=ErepCAFJqK8"}
+],
+"refs":{
+"dm": ["Bhaktavatsala Perumal Temple, Thiruninravur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=131", "press"],
+"wk": ["Bhaktavatsala Perumal Temple, Thirunindravur, Wikipedia", "https://en.wikipedia.org/wiki/Bhaktavatsala_Perumal_Temple,_Thirunindravur", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"nt": ["A new chariot for Bhaktavatsala Perumal, March 2014, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=28710", "news"],
+"tb": ["Bhaktavatsala Perumal Temple, Thiruninravur, a visitor’s account, 2025, Temples of Tamil Nadu", "https://www.tamilnadutemples.org/post/temples-of-tamil-nadu-and-pondicherry-120-bhaktavatsala-perumal-temple-thiruninravur", "blog"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/13.1125/80.0263", "map"]
+}
+}
