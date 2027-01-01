@@ -1,0 +1,64 @@
+{
+"id":"thirunagari",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.2263, 79.8004],
+"lead":["A wedding party came down the road at night, and a robber stopped it. He had spent all he owned on feeding a thousand people a day, as he had promised the woman he loved. He took every jewel. Then the bridegroom leaned over and spoke eight letters into his ear. The robber became Thirumangai Alvar, and this is his own village.", "இரவில் ஒரு கல்யாணக் கோஷ்டி வந்தது; ஒரு திருடன் வழிமறித்தான். காதலிக்குத் தந்த வாக்குக்காகத் தினம் ஆயிரம் பேருக்கு அன்னம் போட்டே சொத்தெல்லாம் தீர்ந்தவன் அவன். நகை முழுவதும் பறித்தான். மாப்பிள்ளை அவன் காதில் எட்டெழுத்தைச் சொன்னார். திருடன் திருமங்கையாழ்வார் ஆனார். இது அவருடைய ஊர்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Vedarajan, seated, facing west", "வேதராஜன்; மேற்கு நோக்கி வீற்றிருந்த கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Kalyana Ranganathan, the bridegroom", "கல்யாண ரங்கநாதன்; மாப்பிள்ளைக் கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Amirthavalli", "அமிர்தவல்லி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Seven storeys, about 125 feet", "ஏழு நிலை; சுமார் 125 அடி"], "r": ["wk"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Kulasekhara Alvar and Thirumangai Alvar", "குலசேகர ஆழ்வார், திருமங்கையாழ்வார்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["The evening is long here", "மாலையில் நீண்ட நேரம்"], "x": ["Dinamalar gives half past seven to half past eleven, and half past four to half past nine at night. Wikipedia gives much shorter hours, so telephone first.", "காலை ஏழரை முதல் பதினொன்றரை; மாலை நாலரை முதல் இரவு ஒன்பதரை என்கிறது தினமலர். விக்கிப்பீடியா சொல்வது மிகக் குறைந்த நேரம்; முதலில் போன் செய்யுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["Coming for the robbery night", "வேடுபரிக்கு வருவதானால்"], "x": ["It is at night and there will be a crowd. Ask the temple for the hour and the place, book a room in Sirkazhi, and keep your car waiting.", "இரவு நிகழ்ச்சி; கூட்டம் இருக்கும். நேரமும் இடமும் கோயிலில் கேளுங்கள். சீர்காழியில் அறை எடுங்கள்; வண்டியைக் காத்திருக்கச் சொல்லுங்கள்."], "r": ["wk"]},
+{"t": ["Jewels safe, please", "நகை பத்திரம்"], "x": ["In the crowd, leave gold at home. This is the one temple where a robber is worshipped, but he has retired.", "கூட்டத்தில் நகை வேண்டாம். திருடரை வணங்கும் கோயில்தான்; ஆனால் அவர் தொழிலை விட்டுவிட்டார்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thirunagari", "w": 800, "h": 580, "deep": [-15.5, 254.9, 1200, 870], "glow": [0.583, 0.494, 320]}, "nav": ["The last jewel", "கடைசி நகை"], "t": ["The ring will not come off", "மோதிரம் கழலவில்லை"], "x": ["He had taken everything but the ring on the bridegroom’s toe. He pulled and pulled. It would not move.", "எல்லாம் பறித்தாயிற்று; மாப்பிள்ளையின் கால்விரல் மோதிரம் மட்டும் பாக்கி. இழுத்து இழுத்துப் பார்த்தான்; அசையவில்லை."], "b": ["‘What is your spell?’", "‘என்ன மந்திரம் போட்டாய்?’"], "c": ["Back to the ring", "மீண்டும் மோதிரம்"], "n": ["‘Come closer and I will tell you,’ said the bridegroom, and he whispered the eight letters of Vishnu’s name. Nothing else he had stolen mattered after that.", "‘கிட்டே வா, சொல்கிறேன்’ என்றார் மாப்பிள்ளை. காதில் விழுந்தது எட்டெழுத்து மந்திரம். பறித்த நகை எதுவும் அதற்குப் பிறகு பெரிதாகத் தெரியவில்லை."], "r": ["dm", "wt"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Two lords live here, the god and his robber.", "இங்கே இரண்டு தலைவர்கள்: பெருமாளும் அவர் திருடரும்."], "r": ["dm"], "s": [{"n": ["Two flagstaffs", "இரண்டு கொடிமரம்"], "x": ["One stands before Vishnu, as in every temple. The other stands before the Alvar.", "ஒன்று பெருமாளுக்கு எதிரே; மற்றொன்று ஆழ்வாருக்கு எதிரே."], "r": ["dm"]}, {"n": ["The Alvar and his spear", "வேலோடு ஆழ்வார்"], "x": ["He has his own shrine. The spear in his hand, they say, was Sambandar’s gift at Sirkazhi.", "தனிச் சந்நிதி. கையில் இருப்பது சீர்காழியில் சம்பந்தர் பரிசாகக் கொடுத்த வேல் என்பார்கள்."], "r": ["dm"]}, {"n": ["Two Narasimhas", "இரண்டு நரசிம்மர்"], "x": ["Two of the five Narasimhas that he worshipped are in this temple.", "அவர் வணங்கிய ஐந்து நரசிம்மர்களில் இருவர் இந்தக் கோயிலில்."], "r": ["wk", "dv"]}]},
+"festlead":["On the night before Panguni Uthiram the whole robbery is acted out: the wedding party, the robber and the whisper.", "பங்குனி உத்திரத்துக்கு முன் இரவு அந்த வழிப்பறியே மீண்டும் நடக்கும்: கல்யாணக் கோஷ்டி, திருடன், காதில் மந்திரம்."],
+"festr":["wk", "dv"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The night of the robbery, before Panguni Uthiram: 21 March in 2027", "வேடுபரி; பங்குனி உத்திரத்துக்கு முன் இரவு: 2027-இல் மார்ச் 21"], "r": ["wk"]},
+{"k": ["January – February", "தை"], "v": ["The Alvar goes to the eleven Garudas at Thirunangur, the day after the new moon: 7 February in 2027", "திருநாங்கூர் 11 கருட சேவைக்கு ஆழ்வார் எழுந்தருள்கிறார்; அமாவாசைக்கு மறுநாள்: 2027-இல் பிப்ரவரி 7"], "r": ["wk2"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Ten-day festival round the star Swathi", "சுவாதியை ஒட்டிப் பத்து நாள் திருவிழா"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The husband’s exam", "மாப்பிள்ளைக்கு ஒரு தேர்வு"], "x": ["Kumudavalli would marry him on one condition: feed a thousand devotees a day, for a year. Everything else in this story comes from his keeping that promise.", "குமுதவல்லி போட்ட நிபந்தனை ஒன்றுதான்: ஓராண்டு, தினம் ஆயிரம் அடியாருக்கு அன்னம். அந்த வாக்கைக் காப்பாற்றப் போய்த்தான் இத்தனை கதையும்."], "r": ["dm"]},
+{"t": ["Lakshmi in the lotus", "தாமரையில் இலட்சுமி"], "x": ["A sage waited here so long for Vishnu that Lakshmi grew cross on his behalf. She hid inside a lotus in the tank. Vishnu had to come and look for her.", "முனிவர் ஒருவரைப் பெருமாள் வெகுநாள் காக்கவைத்தார். அவருக்காகக் கோபித்துக்கொண்ட இலட்சுமி குளத்துத் தாமரைக்குள் ஒளிந்தாள். பெருமாளே தேடி வர வேண்டியதாயிற்று."], "r": ["dm"]}
+],
+"verse":{"ta": "ஆலினிலைப் பாலகனா யன்றுலக முண்டவனே\nவாலியைகொன் றரசிளைய வானரத்துக் களித்தவனே\n…\nஆலிநகர்க் கதிபதியே அயோத்திமனே தாலேலோ", "en": "Child on the banyan leaf, who once swallowed the world; you who slew Vali and crowned his younger brother; lord of Ali town, king of Ayodhya, sleep, little one, sleep.", "by": ["Kulasekhara Alvar, Perumal Tirumozhi 8.7, a lullaby. Translated for this guide.", "குலசேகர ஆழ்வார், பெருமாள் திருமொழி 8.7, தாலாட்டு"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Three lives of waiting", "மூன்று பிறவிக் காத்திருப்பு"], "x": ["Brahma’s son Kardama asked Vishnu for release, and was not given it. He was born again as a king, whose flying car stopped dead in the air over this place; he prayed here, and again he was not given it. He was born a minister, and was told to wait for the age of Kali. In that age he was born here as Neelan, the robber.", "பிரம்மாவின் மகன் கர்த்தம பிரஜாபதி மோட்சம் கேட்டார்; கிடைக்கவில்லை. அடுத்து அரசனாகப் பிறந்தார். அவர் விமானம் இந்த ஊருக்கு மேல் அப்படியே நின்றது; இங்கே தவமிருந்தும் கிடைக்கவில்லை. அடுத்து மந்திரியாகப் பிறந்தார்; கலியுகத்தில் கிடைக்கும் என்றார் பெருமாள். அந்தக் கலியுகத்தில் பிறந்தவன்தான் நீலன், அந்தத் திருடன்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“A robber became a saint.”", "“திருடன் ஆழ்வார் ஆனார்.”"], "v": ["Told as tradition", "மரபு சொல்வது"], "k": "trad", "x": ["The story is the temple’s own and is acted here every year. The poems themselves are real: over a thousand verses are his.", "இது கோயில் மரபு; ஆண்டுதோறும் நடித்துக் காட்டப்படும் கதை. ஆனால் பாசுரங்கள் உண்மை; ஆயிரத்துக்கும் மேல் அவர் பாடியவை."], "r": ["dm", "pt"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvali", "The first half of the story.", "கதையின் முதல் பாதி.", "5.3"], ["thadalan", "Where he won his spear.", "அவர் வேல் பெற்ற இடம்.", "12"], ["manimadakovil", "His eleven Vishnus gather here.", "அவர் பாடிய பதினொரு பெருமாள்கள் கூடும் இடம்.", "8"]], "r": ["dm", "wk2"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kavalampadi", "Krishna, and a tree from heaven.", "கண்ணனும் தேவலோக மரமும்.", "4.9"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "6.4"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The robber’s own country", "ஆலிநாடன் ஊர்கள்"], "km": 8.6, "mode": "driving", "x": ["Two temples of his story, then two of the eleven of Thirunangur. Start at half past seven, and be at Devanar Thogai before eleven.", "அவர் கதையின் இரண்டு கோயில்கள்; பிறகு திருநாங்கூர் பதினொன்றில் இரண்டு. ஏழரைக்குத் தொடங்குங்கள்; தேவனார்தொகைக்குப் பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["thirunagari", 0], ["thiruvali", 5.3], ["devanarthogai", 1.0], ["annankovil", 2.3]]},
+{"n": ["All five in one day", "ஒரே நாளில் ஐந்தும்"], "km": 49.2, "mode": "driving", "x": ["Be at Thalachangadu by seven, then Thiruvali and Thirunagari. Reach the Sirkazhi temple before half past eleven. Rest at midday and go to Indalur in the evening.", "ஏழு மணிக்குத் தலைச்சங்காடு; பிறகு திருவாலி, திருநகரி. பதினொன்றரைக்குள் சீர்காழிக் கோயில். மதியம் ஓய்வு; மாலையில் இந்தளூர்."], "s": [["thalachangadu", 0], ["thiruvali", 11.5], ["thirunagari", 5.3], ["thadalan", 11.6], ["indalur", 20.8]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 11 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Ask at the Sirkazhi bus stand for a bus to Thirunagari. It is about 11 km. If there is none soon, take an auto both ways.", "சீர்காழி பேருந்து நிலையத்தில் திருநகரிப் பேருந்து எப்போது என்று கேளுங்கள்; சுமார் 11 கி.மீ. உடனே இல்லாவிட்டால் போக வர ஆட்டோ பேசிக்கொள்ளுங்கள்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 11, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 25, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 32, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 38, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 57, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 60, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 144 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 144 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The robbery night, filmed", "வேடுபரி உற்சவக் காட்சி"], "u": "https://www.youtube.com/watch?v=83wpyrKfuFM"},
+{"k": "watch", "t": ["Inside the Thirunagari temple", "திருநகரி பெருமாள் கோயில்"], "u": "https://www.youtube.com/watch?v=D-zm7jKs9jM"}
+],
+"refs":{
+"dm": ["Vedarajan Temple, Thirunagari, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=654", "press"],
+"wk": ["Vedarajan temple, Thirunagari, Wikipedia", "https://en.wikipedia.org/wiki/Vedarajan_temple,_Thirunagari", "ency"],
+"wt": ["Thirumangai Alvar, Wikipedia", "https://en.wikipedia.org/wiki/Thirumangai_Alvar", "ency"],
+"dv": ["Azhagiya Singar Temple, Thiruvali, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=653", "press"],
+"wk2": ["Thiruvali-Thirunagari, Wikipedia", "https://en.wikipedia.org/wiki/Thiruvali-Thirunagari", "ency"],
+"pm": ["Kulasekhara Alvar, Perumal Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html", "book"],
+"pt": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.2263/79.8004", "map"]
+}
+}

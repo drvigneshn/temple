@@ -1,0 +1,61 @@
+{
+"id":"thadalan",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.24086, 79.73146],
+"lead":["For some years this temple had no worship. An old woman took the little bronze Vishnu home, hid him in a pot of rice bran and prayed to him there every day. One night he spoke to a poet in a dream: I am in the bran pot. Come and get me.", "சில காலம் இந்தக் கோயிலில் வழிபாடே இல்லை. ஒரு மூதாட்டி உற்சவரை வீட்டுக்கு எடுத்துச் சென்று தவிட்டுப் பானைக்குள் ஒளித்துவைத்தாள்; தினமும் பூஜை செய்தாள். ஓர் இரவு அவர் ஆழ்வாரின் கனவில் வந்தார்: ‘தவிட்டுப் பானைக்குள் இருக்கிறேன்; வந்து எடுத்துக்கொள்’."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Trivikrama, his left foot lifted above his head to measure the sky", "திரிவிக்கிரமர்; வானை அளக்க இடது காலைத் தலைக்கு மேல் தூக்கிய கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Thadalan, he who measured the world with his foot", "தாடாளன்; திருவடியால் உலகை அளந்தவர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Loganayaki", "லோகநாயகி"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Jackfruit", "பலா"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Three storeys", "மூன்று நிலை"], "r": ["wk"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Kazhicheerama Vinnagaram", "காழிச்சீராம விண்ணகரம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Ask for Thadalan Kovil", "தாடாளன் கோயில் என்று கேளுங்கள்"], "x": ["People here know it by that name. In Sirkazhi, ‘the big temple’ means Shiva’s.", "ஊரில் அந்தப் பெயர்தான் தெரியும். சீர்காழியில் பெரிய கோயில் என்றால் சிவன் கோயில்."], "r": ["wk", "osm"]},
+{"t": ["Both temples in one morning", "இரண்டு கோயிலும் ஒரே காலையில்"], "x": ["Shiva’s great temple is about 1.5 km away by road. This one shuts first, at half past eleven.", "பெரிய சிவன் கோயில் சாலை வழி சுமார் 1.5 கி.மீ. முதலில் சாத்துவது இந்தக் கோயில்தான், பதினொன்றரைக்கு."], "r": ["dm", "osm"]},
+{"t": ["Building a house?", "வீடு கட்டப் போகிறீர்களா?"], "x": ["Bring a little earth from your plot and set it before him. People do so before the first pooja on the land.", "உங்கள் மனையிலிருந்து கொஞ்சம் மண் கொண்டுவந்து சுவாமி முன் வையுங்கள். பூமி பூஜைக்கு முன் இப்படி வேண்டிக்கொள்வது வழக்கம்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thadalan", "w": 800, "h": 580, "deep": [-15.7, 380.4, 1200, 870], "glow": [0.533, 0.483, 330]}, "nav": ["The bran pot", "தவிட்டுப் பானை"], "t": ["What is in the pot?", "பானைக்குள் என்ன?"], "x": ["Bran is cattle feed. No thief would look there, and nobody asked the old woman why she bowed to it.", "தவிடு மாட்டுத் தீவனம். எந்தத் திருடனும் அதைத் தேட மாட்டான். மூதாட்டி ஏன் பானையைக் கும்பிடுகிறாள் என்று யாரும் கேட்கவில்லை."], "b": ["Look inside", "உள்ளே பாருங்கள்"], "c": ["Put the lid back", "மூடிவையுங்கள்"], "n": ["Thirumangai Alvar begged him from her, and brought the temple back to life. He is still called the Thadalan of the bran pot. He stands by the great god’s right foot, and it is said that he can be seen on one day only, Vaikunta Ekadasi.", "திருமங்கையாழ்வார் அவளிடமிருந்து பெற்றுக்கொண்டார்; கோயிலில் மீண்டும் வழிபாடு தொடங்கியது. இன்றும் பெயர் தவிட்டுப் பானை தாடாளன். மூலவரின் வலது பாதத்துக்கு அருகில் இருக்கிறார்; வைகுண்ட ஏகாதசி ஒருநாள் மட்டுமே தரிசிக்கலாம் என்கிறார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Every figure here is caught in the middle of doing something.", "இங்கே ஒவ்வொரு உருவமும் ஏதோ ஒரு செயலின் நடுவில் நிற்கிறது."], "r": ["dm"], "s": [{"n": ["The little one with an umbrella", "குடை பிடித்த குட்டி வாமனர்"], "x": ["In the front hall he is still a small boy, one hand out to receive his gift.", "முன்மண்டபத்தில் இன்னும் சிறுவன்தான்; ஒரு கை தானம் வாங்க நீட்டியிருக்கிறது."], "r": ["dm"]}, {"n": ["The giant he became", "அவரே பேருருவமாக"], "x": ["In the sanctum one leg is over his head, and one finger is raised. It asks: where is my third step?", "கருவறையில் ஒரு கால் தலைக்கு மேல். ஒரு விரல் மட்டும் உயர்ந்திருக்கிறது: மூன்றாவது அடி எங்கே?"], "r": ["dm"]}, {"n": ["Her pendant", "தாயாரின் பதக்கம்"], "x": ["Vishnu always wears Lakshmi on his chest. Here she wears him on hers, to take the weight while he stands on one leg.", "மார்பில் இலட்சுமியைச் சுமப்பவர் பெருமாள். இங்கே அவரைத் தன் மார்பில் சுமக்கிறாள் தாயார்; ஒற்றைக் காலில் நிற்பவருக்கு வலிக்கக் கூடாதாம்."], "r": ["dm"]}, {"n": ["The cradle", "தொட்டில்"], "x": ["A baby Krishna lies in it. Couples who long for a child pray beside it.", "உள்ளே குழந்தைக் கிருஷ்ணன். பிள்ளை வேண்டுவோர் இங்கே வேண்டிக்கொள்கிறார்கள்."], "r": ["dm"]}]},
+"festlead":["Vaikunta Ekadasi is the day to see Thadalan himself. On Fridays there is the swing festival. Dinamalar puts the ten-day festival in Vaikasi, Wikipedia in Chithirai.", "தாடாளனைத் தரிசிக்கும் நாள் வைகுண்ட ஏகாதசி. வெள்ளிக்கிழமைகளில் ஊஞ்சல் உற்சவம். பத்து நாள் விழா வைகாசியில் என்கிறது தினமலர்; சித்திரையில் என்கிறது விக்கிப்பீடியா."],
+"festr":["dm", "wk"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Ten-day Brahmotsavam", "பத்து நாள் பிரம்மோற்சவம்"], "r": ["dm"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is on 8 January 2028.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரி 8."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Brahma’s pride, one hair at a time", "ஒரு முடி, ஒரு வருடம்"], "x": ["Brahma was proud of his long life. Vishnu blessed the sage Romasa, who had prayed here: for every hair that falls from you, Brahma will lose a year. Brahma understood.", "நீண்ட ஆயுளால் பிரம்மாவுக்குக் கர்வம். இங்கே தவமிருந்த உரோமச முனிவருக்குப் பெருமாள் வரம் தந்தார்: ‘உன் உடலில் ஒரு முடி உதிர்ந்தால் பிரம்மாவின் ஆயுளில் ஒரு வருடம் போகும்’. கர்வம் அடங்கியது."], "r": ["dm"]},
+{"t": ["Andal named him", "ஆண்டாள் வைத்த பெயர்"], "x": ["She sent the clouds to ask after her Thadalan. The word holds the whole story: the one whose foot ruled the earth.", "‘தாடாளன் வார்த்தை என்னே’ என்று மேகங்களைத் தூது விட்டாள். கதை முழுவதும் அந்த ஒரு பெயருக்குள்: தாளால் உலகை ஆண்டவன்."], "r": ["dm", "na"]}
+],
+"verse":{"ta": "ஒருகுறளா யிருநிலம்மூ வடிமண் வேண்டி\nஉலகனைத்து மீரடியா லொடுக்கி, ஒன்றும்\nதருகவெனா மாவலியைச் சிறையில் வைத்த\nதாடாளன் தாளணைவீர்", "en": "He came as a dwarf and asked for three steps of earth. In two he covered all the worlds. ‘One more,’ he said, and bound Mahabali. You who would reach the feet of Thadalan, go to Kazhi.", "by": ["Thirumangai Alvar, Periya Tirumozhi 3.4.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 3.4.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["‘Give me a kural’", "‘ஒரு குறள் சொல்லும்’"], "x": ["The Alvar’s men came into Sirkazhi singing his titles. Sambandar’s disciples told them to be quiet, and it ended in a contest. ‘Give me a kural,’ said Sambandar. A kural is a short verse, but the word also means a dwarf. So the Alvar began with ‘A dwarf he came’, and sang his way through Vishnu’s deeds. Sambandar gave him his own spear.", "ஆழ்வாரின் ஆட்கள் அவர் பெருமையைப் பாடிக்கொண்டே சீர்காழிக்குள் வந்தார்கள். சம்பந்தரின் சீடர்கள் தடுக்க, போட்டியில் முடிந்தது. ‘ஒரு குறள் சொல்லும்’ என்றார் சம்பந்தர். குறள் என்றால் குட்டைப் பாட்டு; குள்ளன் என்றும் பொருள். ‘ஒரு குறளாய்’ என்றே தொடங்கிப் பெருமாளின் அவதாரங்களைப் பாடினார் ஆழ்வார். சம்பந்தர் தன் வேலையே பரிசாகக் கொடுத்தார்."], "r": ["dm", "pm"], "go": ["sirkazhi", "thirunagari"]}
+],
+"checks":[
+{"c": ["“Sambandar and Thirumangai met here.”", "“சம்பந்தரும் திருமங்கையும் சந்தித்தார்கள்.”"], "v": ["A loved story", "மரபுக் கதை"], "k": "trad", "x": ["The temple tells it, and the Alvar’s spear is shown as proof. Scholars do not even agree when he lived: their dates run from the seventh century to the ninth.", "கோயில் மரபு சொல்வது; சான்று ஆழ்வார் கையிலுள்ள வேல். அவர் காலத்திலேயே ஆய்வாளர்களுக்கு ஒருமித்த கருத்து இல்லை; ஏழு முதல் ஒன்பதாம் நூற்றாண்டு வரை சொல்கிறார்கள்."], "r": ["dm", "wt"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sirkazhi", "The home of Sambandar, who gave the spear.", "வேல் கொடுத்த சம்பந்தரின் ஊர்.", "1.5"], ["thirunagari", "The Alvar’s own village.", "ஆழ்வாரின் சொந்த ஊர்.", "12"], ["srivilliputhur", "The home of Andal.", "ஆண்டாளின் ஊர்.", "332"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vaitheeswaran", "Shiva the doctor, and the Mars temple.", "வைத்தியராகச் சிவன்; செவ்வாய்த் தலம்.", "7.3"], ["annankovil", "The elder brother of Tirupati.", "திருப்பதிப் பெருமாளுக்கு அண்ணன்.", "8.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["All five in one day", "ஒரே நாளில் ஐந்தும்"], "km": 49.2, "mode": "driving", "x": ["Be at Thalachangadu by seven, then Thiruvali and Thirunagari. Reach the Sirkazhi temple before half past eleven. Rest at midday and go to Indalur in the evening.", "ஏழு மணிக்குத் தலைச்சங்காடு; பிறகு திருவாலி, திருநகரி. பதினொன்றரைக்குள் சீர்காழிக் கோயில். மதியம் ஓய்வு; மாலையில் இந்தளூர்."], "s": [["thalachangadu", 0], ["thiruvali", 11.5], ["thirunagari", 5.3], ["thadalan", 11.6], ["indalur", 20.8]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 1.2 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 1.2 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From Sirkazhi bus stand take a town bus towards Chidambaram, or an auto. It is about 1.5 km.", "சீர்காழி பேருந்து நிலையத்திலிருந்து சிதம்பரம் பக்கம் போகும் பேருந்து, அல்லது ஆட்டோ; சுமார் 1.5 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Mayiladuthurai", "மயிலாடுதுறை", 21, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 21, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 42, "Karaikal, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 56, "Kumbakonam, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 60, "Nagapattinam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 138 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 138 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The surprises of Thadalan Kovil", "தாடாளன் கோயிலின் ஆச்சரியங்கள்"], "u": "https://www.youtube.com/watch?v=rHxet3GbPkM"},
+{"k": "watch", "t": ["History of the temple", "கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=kaubO7jJ-QI"}
+],
+"refs":{
+"dm": ["Trivikrama Temple, Sirkazhi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=268", "press"],
+"wk": ["Kazheesirama Vinnagaram, Wikipedia", "https://en.wikipedia.org/wiki/Kazheesirama_Vinnagaram", "ency"],
+"na": ["Andal, Nachiyar Tirumozhi 8.2, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_02.html", "book"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"wt": ["Thirumangai Alvar, Wikipedia", "https://en.wikipedia.org/wiki/Thirumangai_Alvar", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.2409/79.7315", "map"]
+}
+}

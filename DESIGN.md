@@ -29,7 +29,7 @@ at phone, tablet and desktop widths, in both languages. Each one names the page 
 | **Read on without a press.** A full guide has three parts, one after the other: what helps at home, what helps on the spot, and what is good to read any time. Their names stay in sight and lead to each. | They were three pages behind three names, and the owner found that readers would not press them |
 | **What a person writes is theirs.** It stays on the device, and the app says so in plain words. A press that would lose it asks to be repeated. | The diary: one careless Escape would have thrown away a page of notes |
 | **Two columns as soon as they fit.** | The full guide on a tablet held upright was the phone's page, stretched: the plan alone was 990 px tall |
-| **Say how sure we are.** Where sources differ, show the part they share and offer the rest. | Opening hours: for 101 of the 139 temples the sources differ |
+| **Say how sure we are.** Where sources differ, show the part they share and offer the rest. | Opening hours: for 104 of the 144 temples the sources differ |
 | **Not everyone can stand out.** On the map of the whole state only Chidambaram is drawn large. The other full guides are from five times closer, or inside a circuit where at most half of the temples have one. | `#map` with 16 full guides: their large towers were one red lump in the corner, and their names lay on it |
 | **The answer fits the first screen.** Name, the temple hours, the way there, then the rest. The photo takes the height that this leaves. | On a small phone in Tamil "open or not" lay below the first screen for 54 of the 58 temples |
 

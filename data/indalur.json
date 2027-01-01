@@ -1,0 +1,65 @@
+{
+"id":"indalur",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.1098, 79.6469],
+"lead":["A king had fasted on ninety-nine Ekadasis, and this was the hundredth. He had only to eat before a certain minute and it would be complete. But he had asked a sage to dinner, and the sage had gone to bathe and was taking his time. A good host does not eat before his guest. What was he to do?", "தொண்ணூற்றொன்பது ஏகாதசி விரதம் முடித்த அரசனுக்கு இது நூறாவது. குறித்த நேரத்துக்குள் சாப்பிட்டால் விரதம் நிறைவேறும். ஆனால் விருந்துக்கு அழைத்த முனிவர் குளிக்கப் போனவர் வரவே இல்லை. விருந்தாளிக்கு முன் சாப்பிடக் கூடாது. என்ன செய்வது?"],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Parimala Ranganathar, the fragrant one, reclining, facing east", "பரிமள ரங்கநாதர்; கிழக்கு நோக்கி வீர சயனம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Parimala Ranganayaki, who also ended the Moon’s curse", "பரிமள ரங்கநாயகி; சந்திரசாப விமோசனவல்லி"], "r": ["dm"]},
+{"k": ["The tower", "கோபுரம்"], "v": ["Five storeys", "ஐந்து நிலை"], "r": ["dm", "wk"]},
+{"k": ["How big it is", "பரப்பு"], "v": ["About 350 by 230 feet", "சுமார் 350 அடி நீளம், 230 அடி அகலம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Indu Pushkarani, the Moon’s, before the gate", "இந்து புஷ்கரிணி; வாசலிலேயே"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["You can come straight from the train", "ரயிலிலிருந்து நேராக வரலாம்"], "x": ["It is in Mayiladuthurai town, a little over 3 km by road from the junction. Autos know it as the Perumal temple at Thiruvizhandur.", "மயிலாடுதுறை ஊருக்குள்ளேயே; சந்திப்பிலிருந்து சாலை வழி 3 கி.மீ.க்குச் சற்று மேல். திருவிழந்தூர் பெருமாள் கோயில் என்றால் ஆட்டோக்காரர்களுக்குத் தெரியும்."], "r": ["osm", "wk"]},
+{"t": ["Starting the Ekadasi fast?", "ஏகாதசி விரதம் தொடங்கப் போகிறீர்களா?"], "x": ["People come here first to ask his leave. If you take tablets for sugar or blood pressure, ask your doctor before you fast.", "முதலில் இங்கே வந்து வேண்டிக்கொள்வது வழக்கம். சர்க்கரை, ரத்த அழுத்த மாத்திரை சாப்பிடுபவர்கள் விரதத்துக்கு முன் மருத்துவரிடம் கேளுங்கள்."], "r": ["dm"]},
+{"t": ["Two lists, two sets of hours", "இரண்டு பட்டியல், இரண்டு நேரம்"], "x": ["Dinamalar gives half past six to half past eleven, and five to half past eight. Another listing opens and shuts half an hour or so wider.", "காலை ஆறரை முதல் பதினொன்றரை; மாலை ஐந்து முதல் எட்டரை என்கிறது தினமலர். இன்னொரு பட்டியலில் அரை மணி நேரம் கூடுதல்."], "r": ["dm", "oi"]}
+],
+"rahas":{"pair":{"file": "photos/indalur", "w": 800, "h": 580, "deep": [-12.1, 250.2, 1200, 870], "glow": [0.5, 0.437, 330]}, "nav": ["The hundredth fast", "நூறாவது விரதம்"], "t": ["To eat, or to wait?", "சாப்பிடுவதா, காத்திருப்பதா?"], "x": ["If he waits, a hundred fasts are wasted. If he eats, he insults a guest, and this guest is Durvasa.", "காத்திருந்தால் நூறு விரதமும் வீண். சாப்பிட்டால் விருந்தாளிக்கு அவமானம்; அதுவும் வந்திருப்பவர் துர்வாசர்."], "b": ["Three sips of water", "மூன்று மடக்குத் தண்ணீர்"], "c": ["Back to the meal", "மீண்டும் சாப்பாடு"], "n": ["Three sips of water from the palm, said the priests, will complete the fast. He drank them. Durvasa knew at once, and raised a demon to kill him. The king ran to the feet of Ranganatha, who drove it away. Asked what he wanted, he said: stay here, and listen to everyone who comes.", "உள்ளங்கைத் தண்ணீர் மூன்று முறை குடித்தால் விரதம் முடியும் என்றார்கள் அந்தணர்கள். குடித்தான். உடனே தெரிந்துகொண்ட துர்வாசர் ஒரு பூதத்தை ஏவினார். ரங்கநாதரின் திருவடியில் விழுந்தான் அரசன்; பூதம் விரட்டப்பட்டது. ‘என்ன வேண்டும்?’ ‘இங்கேயே இருந்து, வருபவர் குறையைக் கேளுங்கள்.’"], "r": ["dm"]},
+"walk":{"t": ["Who is round the bed?", "சயனத்தைச் சுற்றி யார் யார்?"], "x": ["He is never alone here. Find them one by one.", "இங்கே அவர் தனியாக இல்லை. ஒவ்வொருவராகத் தேடுங்கள்."], "r": ["dm"], "s": [{"n": ["At his face, the Moon", "முகத்தருகே சந்திரன்"], "x": ["And at his feet, the Sun.", "பாதத்தில் சூரியன்."], "r": ["dm"]}, {"n": ["At his head, the Kaveri", "தலைமாட்டில் காவிரி"], "x": ["The Ganga sits at his feet. So the river of this town was given the higher place.", "கால்மாட்டில் கங்கை. கங்கையை விடக் காவிரிக்கு உயர்ந்த இடம் கிடைத்த தலம்."], "r": ["dm"]}, {"n": ["On the lotus, Brahma", "உந்தித் தாமரையில் பிரம்மா"], "x": ["He worships at the navel, where he was born.", "தான் பிறந்த இடத்திலேயே பூஜை செய்கிறார்."], "r": ["dm"]}, {"n": ["At his feet, a king and Death", "திருவடியில் அரசனும் எமனும்"], "x": ["Ambarisha, who was saved, and Yama, who was not needed.", "காப்பாற்றப்பட்ட அம்பரீசன்; வேலை இல்லாமல் போன எமன்."], "r": ["dm"]}]},
+"festlead":["In Aippasi, when all Mayiladuthurai bathes in the Kaveri, he has a ten-day festival. Another ten days come in Panguni, with the car.", "மயிலாடுதுறையே காவிரியில் நீராடும் ஐப்பசியில் பத்து நாள் துலா பிரம்மோற்சவம். பங்குனியில் இன்னொரு பத்து நாள்; தேரும் உண்டு."],
+"festr":["dm", "yt"],
+"year":[
+{"k": ["October – November", "ஐப்பசி"], "v": ["Ten-day Thula Brahmotsavam", "பத்து நாள் துலா பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Ten-day Brahmotsavam and the car", "பத்து நாள் பிரம்மோற்சவம், தேர்"], "r": ["dm", "yt"]},
+{"k": ["July – August", "ஆடி"], "v": ["Andal’s festival, ten days to Aadi Pooram", "ஆண்டாளின் ஆடிப்பூரம், பத்து நாள்"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia, Oneindia and YouTube pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, ஒன்இந்தியா, யூடியூப் பக்கங்களை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The one who made the Vedas fragrant", "வேதத்துக்கு மணம் தந்தவர்"], "x": ["Demons stole the Vedas. Vishnu won them back, but they had lost their purity. He gave them his own scent. Parimalam means fragrance.", "அசுரர்கள் வேதங்களைத் திருடினார்கள். மீட்டு வந்தும் தூய்மை குறைந்துவிட்டது. தன் நறுமணத்தையே தந்தார் பெருமாள். பரிமளம் என்றால் நறுமணம்."], "r": ["wk"]},
+{"t": ["One of five on the Kaveri", "காவிரியில் ஐந்து ரங்கம்"], "x": ["The Pancharangam are five temples of the reclining Ranganatha along this river, beginning at Srirangapatna in Karnataka. Indalur is one of them.", "காவிரிக் கரையில் பள்ளிகொண்ட ஐந்து ரங்கநாதர்களைப் பஞ்சரங்கம் என்பார்கள். கர்நாடகத்தின் ஸ்ரீரங்கப்பட்டினத்தில் தொடங்கும் வரிசை; இந்தளூர் அதில் ஒன்று."], "r": ["wp"]}
+],
+"verse":{"ta": "காசி னொளியில் திகழும் வண்ணம்\nகாட்டீர், எம்பெருமான்\nவாசி வல்லீர் இந்த ளூரீர்\nவாழ்ந்தே போம்நீரே", "en": "You will not show us that colour, bright as gold coin. How well you pick and choose, lord of Indalur! Very well then: live happily, you.", "by": ["Thirumangai Alvar, Periya Tirumozhi 4.9.4. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 4.9.4"], "r": ["pm"]},
+"stories":[
+{"g": "history", "k": "rec", "t": ["The poet who scolded god", "பெருமாளைத் திட்டிய ஆழ்வார்"], "x": ["Other hymns praise. This one grumbles. The Alvar came all this way and was not shown what he came to see. What colour are you, he asks: milk, a rain cloud, gold, a sapphire? Show us! And then he says what you would say to a relative who is too grand for you: live well, then.", "மற்ற பாசுரங்கள் போற்றும்; இது கோபிக்கும். இவ்வளவு தூரம் வந்தும் காட்சி கிடைக்கவில்லை ஆழ்வாருக்கு. ‘உம் நிறம் என்ன? பாலா, மேகமா, பொன்னா, மணியா? காட்டும்!’ என்கிறார். கடைசியில், பெரிய மனிதரான உறவினரிடம் சொல்வது போல், ‘நீரே நன்றாக வாழ்ந்து போம்’ என்கிறார்."], "r": ["pm"], "go": []}
+],
+"checks":[
+{"c": ["“The sage wanted to spoil the fast.”", "“விரதத்தைக் கெடுக்கவே வந்தார் துர்வாசர்.”"], "v": ["So it is told here", "இங்கே அப்படித்தான் சொல்கிறார்கள்"], "k": "trad", "x": ["The gods feared that a man with a hundred fasts would take their place, and sent Durvasa to be late. He asked pardon in the end and was forgiven.", "நூறு விரதம் முடித்தவன் தங்கள் இடத்தைப் பிடிப்பானோ என்று தேவர்களுக்குப் பயம்; தாமதம் செய்யத் துர்வாசரை அனுப்பினார்கள். கடைசியில் அவர் மன்னிப்புக் கேட்டார்; கிடைத்தது."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "The most famous of the five Rangams.", "பஞ்சரங்கத்தில் புகழ்பெற்றது.", "116"], ["thalachangadu", "Where the Moon went next.", "சந்திரன் அடுத்துப் போன தலம்.", "17"]], "r": ["dm", "wp"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppunkur", "Nandi moved aside here for Nandanar.", "நந்தனாருக்காக நந்தி விலகிய தலம்.", "11"], ["vaitheeswaran", "Shiva the doctor, and the Mars temple.", "வைத்தியராகச் சிவன்; செவ்வாய்த் தலம்.", "14"], ["kanjanur", "The temple of Venus.", "சுக்கிரன் தலம்.", "20"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The road the Moon took", "சந்திரன் போன வழி"], "km": 26.3, "mode": "driving", "x": ["Three of the temples where he prayed to get well. Start at half past six at Indalur; the other two shut at eleven.", "குணமாக வேண்டி அவன் வணங்கிய தலங்களில் மூன்று. ஆறரைக்கு இந்தளூரில் தொடங்குங்கள்; மற்ற இரண்டும் பதினொன்றுக்குச் சாத்தும்."], "s": [["indalur", 0], ["thalachangadu", 17.4], ["manikkoodam", 8.9]]},
+{"n": ["All five in one day", "ஒரே நாளில் ஐந்தும்"], "km": 49.2, "mode": "driving", "x": ["Be at Thalachangadu by seven, then Thiruvali and Thirunagari. Reach the Sirkazhi temple before half past eleven. Rest at midday and go to Indalur in the evening.", "ஏழு மணிக்குத் தலைச்சங்காடு; பிறகு திருவாலி, திருநகரி. பதினொன்றரைக்குள் சீர்காழிக் கோயில். மதியம் ஓய்வு; மாலையில் இந்தளூர்."], "s": [["thalachangadu", 0], ["thiruvali", 11.5], ["thirunagari", 5.3], ["thadalan", 11.6], ["indalur", 20.8]]}
+],
+"reach":{"rail": {"x": ["Mayiladuthurai (MV), about 3.4 km by road", "மயிலாடுதுறை (MV), சாலை வழி சுமார் 3.4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From Mayiladuthurai bus stand it is about 2 km by auto or town bus.", "மயிலாடுதுறை பேருந்து நிலையத்திலிருந்து ஆட்டோ அல்லது நகரப் பேருந்தில் சுமார் 2 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 20, "Sirkazhi, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 35, "Karaikal, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 35, "Kumbakonam, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 40, "Chidambaram, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 54, "Nagapattinam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 119 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 119 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The Panguni Uthiram car", "பங்குனி உத்திரத் தேர்"], "u": "https://www.youtube.com/watch?v=DsHAc_0qxco"},
+{"k": "watch", "t": ["History of the Indalur temple", "திருஇந்தளூர் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=E_jsXGJOMxA"}
+],
+"refs":{
+"dm": ["Parimala Ranganathar Temple, Indalur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=316", "press"],
+"wk": ["Parimala Ranganatha Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Parimala_Ranganatha_Perumal_Temple", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"oi": ["Parimala Ranganathar Temple, Oneindia temple listing", "https://www.oneindia.com/temples/parimala-ranganathar-perumal-temple-mayiladuthurai-t272/", "list"],
+"yt": ["Panguni Uthiram car festival at Thiru Indalur, YouTube", "https://www.youtube.com/watch?v=DsHAc_0qxco", "news"],
+"wp": ["Pancharanga Kshetrams, Wikipedia", "https://en.wikipedia.org/wiki/Pancharanga_Kshetrams", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1098/79.6469", "map"]
+}
+}

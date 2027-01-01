@@ -1,0 +1,63 @@
+{
+"id":"thiruvali",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.20303, 79.77481],
+"lead":["The demon was dead, but Vishnu’s anger would not cool. He still had the face of a lion, and the gods were afraid for the world. They ran to Lakshmi. She said nothing. She went and sat on his right thigh, and he put his arm round her. The embrace gave this village its name.", "அசுரன் இறந்துவிட்டான்; நரசிம்மரின் கோபம் மட்டும் தணியவில்லை. உலகமே அழிந்துவிடுமோ என்று பயந்த தேவர்கள் இலட்சுமியிடம் ஓடினார்கள். அவள் வந்து அவர் வலது தொடையில் அமர்ந்தாள்; அவர் அணைத்துக்கொண்டார். திருவை ஆலிங்கனம் செய்த ஊர், திருவாலி."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Azhagiya Singar, the handsome lion: Narasimha seated with Lakshmi", "அழகிய சிங்கர்; இலட்சுமியுடன் வீற்றிருக்கும் நரசிம்மர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Purnavalli, also called Amrutha Kadavalli", "பூர்ணவல்லி; அம்ருத கடவல்லி என்றும் பெயர்"], "r": ["dm"]},
+{"k": ["The tree", "தல விருட்சம்"], "v": ["Bilva", "வில்வம்"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Ilatchani Pushkarani", "இலாட்சணி புஷ்கரிணி"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Kulasekhara Alvar and Thirumangai Alvar", "குலசேகர ஆழ்வார், திருமங்கையாழ்வார்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Telephone the day before", "முதல் நாளே போன் செய்யுங்கள்"], "x": ["The sources we have give different hours. Ask before you set out.", "நாங்கள் பார்த்த ஆதாரங்களில் நேரம் வேறுவேறாக இருக்கிறது. புறப்படும் முன் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm", "wk"]},
+{"t": ["See Thirunagari the same morning", "திருநகரியையும் அதே காலையில் பாருங்கள்"], "x": ["The two are counted together as one Divya Desam, and the same telephone number serves both.", "இரண்டும் சேர்ந்து ஒரே திவ்ய தேசமாகச் சொல்லப்படுகின்றன. இரண்டுக்கும் ஒரே தொலைபேசி எண்."], "r": ["wk2", "dm", "dn"]},
+{"t": ["Devanar Thogai is next door", "பக்கத்திலேயே தேவனார்தொகை"], "x": ["It is only about a kilometre by road. It shuts at eleven, so go there first if you are late.", "சாலை வழி சுமார் ஒரு கிலோமீட்டர்தான். பதினொன்றுக்குச் சாத்தும்; நேரமாகிவிட்டால் முதலில் அங்கே போங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvali", "w": 800, "h": 580, "deep": [-12.9, 370.4, 1200, 870], "glow": [0.5, 0.506, 320]}, "nav": ["The angry lion", "கோபமான சிங்கம்"], "t": ["Who can calm him?", "யார் அவரைத் தணிப்பது?"], "x": ["The gods would not go near him. Neither would the sages.", "தேவர்களுக்கும் முனிவர்களுக்கும் அருகே போகவே பயம்."], "b": ["Call Lakshmi", "இலட்சுமியை அழையுங்கள்"], "c": ["Back to the anger", "மீண்டும் கோபம்"], "n": ["She sat down beside his heart, and it was over. Visitors still ask this gentle Narasimha for wisdom and for enough to live on.", "அவள் வந்து அமர்ந்தாள்; கோபம் போயிற்று. ஞானமும் செல்வமும் வேண்டுவோர் இன்றும் இந்தச் சாந்த நரசிம்மரிடம் வருகிறார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small village temple with one great sight.", "சிறிய கிராமக் கோயில்; காண வேண்டிய காட்சி ஒன்று."], "r": ["dm"], "s": [{"n": ["Lakshmi on his right thigh", "வலது தொடையில் இலட்சுமி"], "x": ["Look for his arm around her. That embrace is the whole temple.", "அவர் கை அவளை அணைத்திருப்பதைப் பாருங்கள். இந்தக் கோயிலே அந்த அணைப்புதான்."], "r": ["dm"]}, {"n": ["The roof of eight letters", "எட்டெழுத்து விமானம்"], "x": ["The tower over the sanctum is called Ashtakshara, after the eight-letter mantra whispered near here.", "கருவறை மேல் உள்ளது அஷ்டாட்சர விமானம். அருகே உபதேசமான எட்டெழுத்து மந்திரத்தின் பெயர்."], "r": ["dm"]}, {"n": ["The one who rules Ali", "திருவாலி நகராளன்"], "x": ["That is the name of the image carried in procession. The poet calls him so in the hymn.", "உற்சவரின் பெயர் இது. ஆழ்வார் பாசுரத்திலும் அதே பெயர்."], "r": ["dm", "pm"]}]},
+"festlead":["The star Swathi is Narasimha’s own. It is kept here every month, and with a ten-day festival in Vaikasi.", "சுவாதி நரசிம்மரின் நட்சத்திரம். மாதந்தோறும் சுவாதி வழிபாடு; வைகாசியில் பத்து நாள் திருவிழா."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Ten-day festival round the star Swathi", "சுவாதியை ஒட்டிப் பத்து நாள் திருவிழா"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Pavithrotsavam", "பவித்ர உற்சவம்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["The night of the robbery, before Panguni Uthiram: 21 March in 2027", "வேடுபரி; பங்குனி உத்திரத்துக்கு முன் இரவு: 2027-இல் மார்ச் 21"], "r": ["dm", "wk3"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Five lions, one journey", "ஐந்து நரசிம்மர்கள்"], "x": ["Thirumangai Alvar’s country has five Narasimhas: the fierce one at Kurayalur, the brave one at Mangaimadam, the yogi and the slayer of Hiranya at Thirunagari, and this happy one.", "திருமங்கையாழ்வார் நாட்டில் ஐந்து நரசிம்மர்கள்: குறையலூரில் உக்கிரர், மங்கைமடத்தில் வீரர், திருநகரியில் யோகரும் இரண்ய நரசிம்மரும், இங்கே இலட்சுமி நரசிம்மர்."], "r": ["dm", "wk2"]},
+{"t": ["A second Badri", "இன்னொரு பத்ரி"], "x": ["At Badri, in the Himalaya, Vishnu himself taught the eight letters. They say he did it once more, on the road outside this village.", "இமயத்தில் பத்ரியில் பெருமாள் தானே எட்டெழுத்தை உபதேசித்தார். மறுபடி உபதேசித்தது இந்த ஊருக்கு வெளியே சாலையில் என்பார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "வந்துன தடியேன் மனம்புகுந்தாய்\nபுகுந்ததற்பின் வணங்கும்,என்\nசிந்தனைக் கினியாய். திருவே\nஎன் னாருயிரே", "en": "You came and entered your servant’s heart, and since that day I bow. You are sweet to think of, my treasure, my own dear life.", "by": ["Thirumangai Alvar, Periya Tirumozhi 3.5.1. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 3.5.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Lakshmi’s plan for a robber", "திருடனுக்காக இலட்சுமி போட்ட திட்டம்"], "x": ["The chieftain of this country had turned to robbery. Lakshmi kept asking Vishnu to save him. So she was born here as the daughter of the sage Purna, and Vishnu married her. They walked off together with all their jewels, straight towards the robber.", "இந்த நாட்டின் தலைவன் வழிப்பறியில் இறங்கிவிட்டான். அவனுக்கு அருள வேண்டும் என்று இலட்சுமி விடாமல் கேட்டாள். பூர்ண மகரிஷியின் மகளாக இங்கே பிறந்தாள்; பெருமாள் மணந்தார். இருவரும் நகைகளோடு புறப்பட்டார்கள், நேராக அந்தத் திருடனை நோக்கி."], "r": ["dm"], "go": ["thirunagari"]}
+],
+"checks":[
+{"c": ["“Thirunagari is 2 km away.”", "“திருநகரி 2 கி.மீ.”"], "v": ["More like five", "சுமார் ஐந்து"], "k": "diff", "x": ["Dinamalar says 2 km. Measured along the road on the map it is a little over 5 km. Take a vehicle.", "தினமலர் 2 கி.மீ. என்கிறது. வரைபடத்தில் சாலை வழியே அளந்தால் 5 கி.மீ.க்குச் சற்று மேல். வண்டியில் போங்கள்."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirunagari", "The other half of this Divya Desam, and the end of the story.", "இந்தத் திவ்ய தேசத்தின் மறுபாதி; கதையின் முடிவு.", "5.3"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["devanarthogai", "Where Lakshmi was married.", "இலட்சுமி கல்யாணம் நடந்த இடம்.", "1"], ["annankovil", "The elder brother of Tirupati.", "திருப்பதிப் பெருமாளுக்கு அண்ணன்.", "3.2"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "6.8"], ["thadalan", "Vishnu who measured the world.", "உலகளந்த பெருமாள்.", "9.3"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The robber’s own country", "ஆலிநாடன் ஊர்கள்"], "km": 8.6, "mode": "driving", "x": ["Two temples of his story, then two of the eleven of Thirunangur. Start at half past seven, and be at Devanar Thogai before eleven.", "அவர் கதையின் இரண்டு கோயில்கள்; பிறகு திருநாங்கூர் பதினொன்றில் இரண்டு. ஏழரைக்குத் தொடங்குங்கள்; தேவனார்தொகைக்குப் பதினொன்றுக்குள் போய்விடுங்கள்."], "s": [["thirunagari", 0], ["thiruvali", 5.3], ["devanarthogai", 1.0], ["annankovil", 2.3]]},
+{"n": ["All five in one day", "ஒரே நாளில் ஐந்தும்"], "km": 49.2, "mode": "driving", "x": ["Be at Thalachangadu by seven, then Thiruvali and Thirunagari. Reach the Sirkazhi temple before half past eleven. Rest at midday and go to Indalur in the evening.", "ஏழு மணிக்குத் தலைச்சங்காடு; பிறகு திருவாலி, திருநகரி. பதினொன்றரைக்குள் சீர்காழிக் கோயில். மதியம் ஓய்வு; மாலையில் இந்தளூர்."], "s": [["thalachangadu", 0], ["thiruvali", 11.5], ["thirunagari", 5.3], ["thadalan", 11.6], ["indalur", 20.8]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 9 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Thiruvali lies on the way from Sirkazhi to Poompuhar. Ask at the Sirkazhi bus stand which bus goes through it. It is about 8 km. If there is none soon, take an auto.", "சீர்காழியிலிருந்து பூம்புகார் போகும் வழியில் திருவாலி. எந்தப் பேருந்து இவ்வழி போகும் என்று சீர்காழி நிலையத்தில் கேளுங்கள்; சுமார் 8 கி.மீ. உடனே இல்லாவிட்டால் ஆட்டோ."], "r": ["dn", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 8, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 22, "Mayiladuthurai, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 30, "Chidambaram, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 37, "Karaikal, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 55, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 56, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 140 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 140 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvali and Thirunagari, in the Divya Desam series", "திருவாலி, திருநகரி: திவ்ய தேசத் தொடர்"], "u": "https://www.youtube.com/watch?v=tZ_TanPLR40"},
+{"k": "watch", "t": ["Thiruvali and Thirunagari", "திருவாலியும் திருநகரியும்"], "u": "https://www.youtube.com/watch?v=Pt_qhivZwW0"}
+],
+"refs":{
+"dm": ["Azhagiya Singar Temple, Thiruvali, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=653", "press"],
+"wk": ["Azhagiyasingar Temple, Thiruvali, Wikipedia", "https://en.wikipedia.org/wiki/Azhagiyasingar_Temple,_Thiruvali", "ency"],
+"wk2": ["Thiruvali-Thirunagari, Wikipedia", "https://en.wikipedia.org/wiki/Thiruvali-Thirunagari", "ency"],
+"dn": ["Vedarajan Temple, Thirunagari, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=654", "press"],
+"wk3": ["Vedarajan temple, Thirunagari, Wikipedia", "https://en.wikipedia.org/wiki/Vedarajan_temple,_Thirunagari", "ency"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.203/79.7748", "map"]
+}
+}

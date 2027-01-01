@@ -37,7 +37,7 @@
 {"c": ["“It is 6 km from Sirkazhi.”", "“சீர்காழியிலிருந்து 6 கி.மீ.”"], "v": ["More like eleven", "சுமார் பதினொன்று"], "k": "diff", "x": ["Dinamalar prints 6 km. Measured along the road on the map, it is about 11 km from Sirkazhi town.", "தினமலர் 6 கி.மீ. என்கிறது. வரைபடத்தில் சாலை வழியே அளந்தால் சீர்காழி ஊரிலிருந்து சுமார் 11 கி.மீ."], "r": ["dm", "osm"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "Where the Moon went first.", "சந்திரன் முதலில் போன தலம்.", "137"], ["thingalur", "The Moon’s own temple.", "சந்திரனுக்கே உரிய கோயில்.", "85"]], "r": ["dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srirangam", "Where the Moon went first.", "சந்திரன் முதலில் போன தலம்.", "137"], ["indalur", "He bathed in the tank at the gate.", "வாசல் குளத்தில் நீராடிய இடம்.", "20"], ["thalachangadu", "Vishnu wears the Moon on his head there.", "பெருமாளே பிறை சூடிய இடம்.", "8.9"], ["thingalur", "The Moon’s own temple.", "சந்திரனுக்கே உரிய கோயில்.", "85"]], "r": ["dm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["semponseikovil", "The temple paid for with a golden cow.", "தங்கப் பசுவால் எழுந்த கோயில்.", "1.1"], ["kavalampadi", "Krishna, and a tree from heaven.", "கண்ணனும் தேவலோக மரமும்.", "2.3"], ["thiruvenkadu", "Shiva’s great temple, and Mercury.", "புகழ்பெற்ற சிவன் கோயில்; புதன் தலம்.", "4.1"]], "r": ["osm"]}
 ],
 "trips":[

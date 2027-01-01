@@ -1,0 +1,61 @@
+{
+"id":"thalachangadu",
+"checked":"2027-01-01",
+"plan":true,
+"gate":[11.12983, 79.78526],
+"lead":["Everyone knows who wears the moon in his hair: Shiva. Come to this quiet village and look again. Here it is Vishnu who stands with the crescent on his head. He put it there when the sick Moon bathed in the tank and was healed.", "தலையில் நிலவைச் சூடியவர் யார் என்றால் எல்லோரும் சிவன் என்பார்கள். இந்த அமைதியான ஊருக்கு வந்து பாருங்கள். இங்கே பிறையோடு நிற்பவர் பெருமாள். குளத்தில் நீராடி நோய் தீர்ந்த சந்திரனை அப்படியே தலையில் சூடிக்கொண்டாராம்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Nanmadiya Perumal, standing, facing east", "நாண்மதியப் பெருமாள்; கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["In procession", "உற்சவர்"], "v": ["Vensudar Perumal, he of the white light", "வெண்சுடர்ப் பெருமாள்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Thalaichanga Nachiyar; in procession, Sengamalavalli", "தலைச்சங்க நாச்சியார்; உற்சவர் செங்கமலவல்லி"], "r": ["dm"]},
+{"k": ["The tank", "தீர்த்தம்"], "v": ["Chandra Pushkarani, the Moon’s own", "சந்திர புஷ்கரணி"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Thirumangai Alvar", "திருமங்கையாழ்வார்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Say ‘the Perumal temple’", "பெருமாள் கோயில் என்று சொல்லுங்கள்"], "x": ["There is an old Shiva temple in the village too, and a driver may take you there.", "ஊரில் பழைய சிவன் கோயிலும் உண்டு. ஓட்டுநர் அங்கே அழைத்துப் போய்விடலாம்."], "r": ["ds"]},
+{"t": ["Come by half past ten", "பத்தரைக்குள் வாருங்கள்"], "x": ["It is open from six to eleven, and from five to eight in the evening. We found only a priest’s mobile number, so none is given here.", "காலை ஆறு முதல் பதினொன்று; மாலை ஐந்து முதல் எட்டு. கைப்பேசி எண் மட்டுமே கிடைத்தது; அதனால் இங்கே தரவில்லை."], "r": ["dm"]},
+{"t": ["Bring tulsi", "துளசி வாங்கிவாருங்கள்"], "x": ["It is offered to him here. There may be no flower stall by the temple, so buy it in town.", "இங்கே துளசி அர்ச்சனை விசேஷம். கோயில் அருகே பூக்கடை இல்லாமல் போகலாம்; நகரத்திலேயே வாங்கிவிடுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thalachangadu", "w": 800, "h": 580, "deep": [-11.9, 251.7, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The crescent", "தலையில் பிறை"], "t": ["Who wears the moon?", "நிலவைச் சூடியவர் யார்?"], "x": ["The trident, the snake, and the crescent in the hair. That is easy: Shiva.", "சூலம், பாம்பு, சடையில் பிறை. சுலபம்: சிவன்."], "b": ["And at Thalachangadu?", "தலைச்சங்காட்டில்?"], "c": ["Back to Shiva", "மீண்டும் சிவன்"], "n": ["The disc, the conch, and the same crescent. Vishnu too wears it here. The two are not as far apart as people think.", "சக்கரம், சங்கு; அதே பிறை. இங்கே பெருமாளும் பிறைசூடி. அரியும் சிவனும் ஒன்று என்று சொல்வது இதைத்தானோ!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["A small, quiet place. You may have it to yourself.", "சிறிய, அமைதியான கோயில். நீங்கள் மட்டுமே இருக்கலாம்."], "r": ["dm"], "s": [{"n": ["The crescent", "பிறை"], "x": ["Ask the priest to hold the lamp high, up to the head.", "தலை வரை தீபத்தை உயர்த்திக் காட்டச் சொல்லுங்கள்."], "r": ["dm"]}, {"n": ["The roof of the Moon", "சந்திர விமானம்"], "x": ["The tower over him is named after the Moon as well.", "கருவறை மேலுள்ள விமானத்துக்கும் சந்திரன் பெயர்தான்."], "r": ["dm"]}, {"n": ["The tank outside", "வெளியே குளம்"], "x": ["This is where the Moon bathed, they say. Look from the bank; do not step in alone.", "சந்திரன் நீராடியது இங்கே என்பார்கள். கரையில் நின்று பாருங்கள்; தனியாக இறங்க வேண்டாம்."], "r": ["dm", "wk"]}]},
+"festlead":["Vaikunta Ekadasi is the festival here.", "வைகுண்ட ஏகாதசி இங்கே விசேஷம்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi", "வைகுண்ட ஏகாதசி"], "r": ["dm"]}
+],
+"festnote":["2027 itself has no Vaikunta Ekadasi: the last was on 20 December 2026 and the next is on 8 January 2028.", "2027-இல் வைகுண்ட ஏகாதசி வரவில்லை. கடந்தது 2026 டிசம்பர் 20; அடுத்தது 2028 ஜனவரி 8."],
+"srcnote":["{n} sources, in the order they appear. The Wikipedia pages were read through web search. Every other page was opened and read in December 2026.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2026 டிசம்பரில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The place of the conch", "சங்கின் ஊர்"], "x": ["Thalai, sangu, kadu: head, conch, forest. Some say the name comes from the conch in Vishnu’s hand. Others say from the conch-flowers that were grown here for the temples.", "தலை, சங்கு, காடு. பெருமாள் கைச் சங்கால் வந்த பெயர் என்கிறார்கள் சிலர். கோயில்களுக்காக இங்கே பயிரான சங்குப் பூவால் வந்தது என்கிறார்கள் சிலர்."], "r": ["wk", "ds"]},
+{"t": ["When the mind is troubled by the Moon", "சந்திர தோஷம்"], "x": ["Those told that the Moon stands badly in their horoscope pray here to the god and the goddess together. It is faith. For a troubled mind, see a doctor too.", "ஜாதகத்தில் சந்திர தோஷம் என்பவர்கள் பெருமாளையும் தாயாரையும் சேர்த்து வணங்குகிறார்கள். இது நம்பிக்கை. மனம் சரியில்லை என்றால் மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "தண்ணார் தாமரைசூழ் தலைச்சங்க மேல்திசையுள்\nவிண்ணோர் நாண்மதியை விரிகின்ற வெஞ்சுடரை\nகண்ணாரக் கண்டுகொண்டு களிக்கின்றதிங் கென்றுகொலோ", "en": "West of Thalaichangam, where cool lotuses stand all round, is the young moon of the gods, the fierce spreading light. When shall I see him here, till my eyes are full, and be glad?", "by": ["Thirumangai Alvar, Periya Tirumozhi 8.9.9. Translated for this guide.", "திருமங்கையாழ்வார், பெரிய திருமொழி 8.9.9"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The Moon’s two mistakes", "சந்திரன் செய்த இரண்டு தவறு"], "x": ["He fell in love with his own teacher’s wife, and was cursed with a terrible disease of the skin. He married twenty-seven sisters and was kind to only one, and their father cursed him to waste away. Vishnu sent him to bathe and pray at Srirangam, then Indalur, then here.", "குருவின் மனைவி மேலேயே ஆசை வைத்தான்; தோல் நோய் வரச் சாபம். இருபத்தேழு பெண்களை மணந்து ஒருத்தியிடம் மட்டும் அன்பாக இருந்தான்; தேய்ந்து போகச் சாபம். ஸ்ரீரங்கம், இந்தளூர், பிறகு இங்கே நீராடி வணங்கச் சொன்னார் பெருமாள்."], "r": ["dm"], "go": ["srirangam", "indalur"]}
+],
+"checks":[
+{"c": ["“The Moon was healed here.”", "“சந்திரன் நோய் தீர்ந்த இடம் இதுவே.”"], "v": ["Three temples say so", "மூன்று கோயில்கள் சொல்கின்றன"], "k": "diff", "x": ["Indalur shows the tank where his curse was washed away. Manikkoodam says it was the last stop. All three honour the same story.", "சாபம் தீர்ந்த குளம் இந்தளூரில் என்கிறார்கள். கடைசியாக வந்தது மணிக்கூடம் என்றும் சொல்கிறார்கள். கதை ஒன்றுதான்."], "r": ["dm", "di", "dk"]},
+{"c": ["“It is 2 km from the bus stop.”", "“பேருந்து நிறுத்தத்திலிருந்து 2 கி.மீ.”"], "v": ["Much less", "அவ்வளவு இல்லை"], "k": "diff", "x": ["On the map it is about 700 metres west of the main road.", "வரைபடத்தில் முதன்மைச் சாலைக்கு மேற்கே சுமார் 700 மீட்டர்தான்."], "r": ["dm", "osm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["indalur", "Where the Moon prayed before this.", "இதற்கு முன் சந்திரன் வணங்கிய இடம்.", "17"], ["manikkoodam", "Another place that says he was healed there.", "நோய் தீர்ந்தது இங்கே என்று சொல்லும் இன்னொரு கோயில்.", "8.9"], ["thingalur", "The Moon’s own temple.", "சந்திரனுக்கே உரிய கோயில்.", "82"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["parthanpalli", "Where Arjuna found water.", "அர்ஜுனனுக்குத் தண்ணீர் கிடைத்த இடம்.", "6.6"], ["keezhaperumpallam", "The temple of Ketu.", "கேது தலம்.", "6.8"], ["thirukkadaiyur", "Abirami, and Shiva who stopped death.", "அபிராமி; காலனை உதைத்த சிவன்.", "8.3"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The road the Moon took", "சந்திரன் போன வழி"], "km": 26.3, "mode": "driving", "x": ["Three of the temples where he prayed to get well. Start at half past six at Indalur; the other two shut at eleven.", "குணமாக வேண்டி அவன் வணங்கிய தலங்களில் மூன்று. ஆறரைக்கு இந்தளூரில் தொடங்குங்கள்; மற்ற இரண்டும் பதினொன்றுக்குச் சாத்தும்."], "s": [["indalur", 0], ["thalachangadu", 17.4], ["manikkoodam", 8.9]]},
+{"n": ["All five in one day", "ஒரே நாளில் ஐந்தும்"], "km": 49.2, "mode": "driving", "x": ["Be at Thalachangadu by seven, then Thiruvali and Thirunagari. Reach the Sirkazhi temple before half past eleven. Rest at midday and go to Indalur in the evening.", "ஏழு மணிக்குத் தலைச்சங்காடு; பிறகு திருவாலி, திருநகரி. பதினொன்றரைக்குள் சீர்காழிக் கோயில். மதியம் ஓய்வு; மாலையில் இந்தளூர்."], "s": [["thalachangadu", 0], ["thiruvali", 11.5], ["thirunagari", 5.3], ["thadalan", 11.6], ["indalur", 20.8]]}
+],
+"reach":{"rail": {"x": ["Sirkazhi (SY), about 16 km by road", "சீர்காழி (SY), சாலை வழி சுமார் 16 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Sirkazhi and Karaikal stop at Thalachangadu on the main road. The temple is about 700 metres to the west, on foot or by auto.", "சீர்காழி – காரைக்கால் பேருந்துகள் முதன்மைச் சாலையில் தலைச்சங்காடு நிறுத்தத்தில் நிற்கும். அங்கிருந்து மேற்கே சுமார் 700 மீட்டர்; நடக்கலாம், ஆட்டோவும் பிடிக்கலாம்."], "r": ["dm", "ds", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Sirkazhi", "சீர்காழி", 16, "Sirkazhi, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 17, "Mayiladuthurai, Tamil Nadu"], ["Karaikal", "காரைக்கால்", 26, "Karaikal, Tamil Nadu"], ["Chidambaram", "சிதம்பரம்", 37, "Chidambaram, Tamil Nadu"], ["Nagapattinam", "நாகப்பட்டினம்", 44, "Nagapattinam, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 52, "Kumbakonam, Tamil Nadu"]]}, "air": {"x": ["By road it is about 136 km to Tiruchirappalli airport.", "சாலை வழி திருச்சி விமான நிலையம் சுமார் 136 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["History of the Thalachangadu temple", "தலைச்சங்காடு கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=N5nSzuvURLM"}
+],
+"refs":{
+"dm": ["Nanmadiya Perumal Temple, Thalachangadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=269", "press"],
+"ds": ["Sankaranyeswarar Temple, Thalachangadu, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=221", "press"],
+"wk": ["Thalai Sanga Nanmathiyam, Wikipedia", "https://en.wikipedia.org/wiki/Thalai_Sanga_Nanmathiyam", "ency"],
+"di": ["Parimala Ranganathar Temple, Indalur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=316", "press"],
+"dk": ["Varadaraja Perumal Temple, Thirumanikkoodam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=251", "press"],
+"pm": ["Thirumangai Alvar, Periya Tirumozhi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0006_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, December 2026", "https://www.openstreetmap.org/#map=16/11.1298/79.7853", "map"]
+}
+}
