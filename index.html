@@ -833,7 +833,9 @@ const vary=t=>t.o.vary&&within(ist().d,...t.o.vary);
 const whole=s=>esc(s).replace(/[^ ,]+\u00a0[^ ,]+,?/g,m=>`<span class="ib">${/–/.test(m)?m.replace('\u2060\u00a0',' '):m.replace(/\u00a0/g,' ')}</span>`);
 const range=A=>A.map(s=>s[2]?w('fromt',clock(s[0])):clock(s[0])+'\u00a0–\u2060\u00a0'+clock(s[1])).join(', ');
 const hrsLine=t=>`<p class="state">${w(vary(t)?'ask':'hrs')}</p>${inWords(t)}`;
-const inWords=t=>`<p class="inw">${w(vary(t)?'usual':t.o.h.some(q=>q[3])?'today':'daily')} ${whole(range(hours(t,ist().d).sure))}</p>`;
+// a shrine that opens on some weekdays only names them
+const someDays=t=>[...t.o.only].map(n=>new Intl.DateTimeFormat(L?'ta-IN':'en-IN',{weekday:'long',timeZone:'UTC'}).format(Date.UTC(2026,1,1+ +n))+(L?'':'s')).join(L?', ':' and ');
+const inWords=t=>`<p class="inw">${t.o.only?someDays(t):w(vary(t)?'usual':t.o.h.some(q=>q[3])?'today':'daily')} ${whole(range(hours(t,ist().d).sure))}</p>`;
 const share=(m,[a,b])=>((m-a)/(b-a)*100).toFixed(2)+'%';
 const dayBar=(t,puja=[])=>{if(vary(t))return'';const{sure,some}=hours(t,ist().d),D=[Math.min(240,...some.map(s=>s[0])),Math.max(1350,...some.map(s=>s[1]))],at=m=>share(m,D),op=c=>s=>`<i class="op ${c}" style="--a:${at(s[0])};--b:${at(s[1])}"></i>`;let last=-999;
  return`<div class="day" aria-hidden="true">${some.map(op('some')).join('')}${sure.map(op('')).join('')}${puja.map(p=>`<i class="pd" style="--p:${at(mins(p))}"></i>`).join('')}
@@ -1012,7 +1014,8 @@ function home(){fromMenus();
 const day1=e=>e.on?.find(d=>gap(ist().d,d)>=0)||e.d,far=e=>away(day1(e),e.on?0:e.d2);
 // how well known a temple is: first those that everyone names (DATA.known, in order), then by rk, which also decides whose name the map shows
 const fame=t=>{const i=DATA.known.indexOf(t.id);return i<0?t.rk:200-i};
-const ahead=t=>DATA.events.filter(e=>(!t||e.t===t.id)&&gap(ist().d,e.d2||e.d)>=0).sort((a,b)=>gap(day1(b),day1(a))||(b.big||0)-(a.big||0)||fame(T[b.t])-fame(T[a.t]));
+// what is still to come; of a festival dated for two years, the next one alone
+const ahead=t=>DATA.events.filter(e=>(!t||e.t===t.id)&&gap(ist().d,e.d2||e.d)>=0).filter((e,i,A)=>A.findIndex(a=>a.t===e.t&&a.n[0]===e.n[0])===i).sort((a,b)=>gap(day1(b),day1(a))||(b.big||0)-(a.big||0)||fame(T[b.t])-fame(T[a.t]));
 const join=(d,z)=>gap(d,z)>1?'–':'/',same=(d,z)=>d.slice(5,7)===z.slice(5,7);
 const span2=(d,z,o={day:'numeric',month:'long'})=>same(d,z)?fmt(d,o).replace(/\d+/,m=>m+join(d,z)+ +z.slice(8)):fmt(d,o)+` ${join(d,z)} `+fmt(z,o);
 const when=e=>{const d=day1(e),z=!e.on&&e.d2,mon=d=>MON[L][+d.slice(5,7)-1],in1=z&&same(d,z);

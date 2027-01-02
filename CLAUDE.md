@@ -48,7 +48,9 @@ anywhere is one anonymous visit per opening, to the owner's GoatCounter (`visits
    Shore Temple, and where the sources give no times that agree, as at Srikalahasti); its hours stay in `temples.json`.
    Leave out any part the temple does not need (`acts`, `verse`, `rahas`, `walk`, `stories`, `links`, `trips`,
    `checks`, `plan`): that section then simply does not appear.
-3. Festival dates go in `events` in `temples.json`, in date order.
+3. Festival dates go in `events` in `temples.json`, in date order. A festival that comes again next year keeps its name
+   word for word: the app then shows only the next one. Of 2028 only the days that the calendar fixes are in; cars, weddings
+   and flags wait for the temples' own lists.
 4. Add new files to `FILES` in `sw.js`, and raise the number in `CACHE` there with **every** change to any file.
    That number is what sends the update to phones.
 5. Run `node tools/check.mjs`, then `node tools/test.cjs`. Words after the second run only some parts: `hours`, `floor`
@@ -131,6 +133,7 @@ Every temple has them, the full guides too: `"o": {"h": [[who, address, hours, m
   that only some give paler. It never says "open now" or "closed": the owner does not want it. It shows every source with its own hours, and whether it is official.
 - `tel` is the temple office's landline from an official page. `x` is a short note `[en, ta]`, only if needed.
   `vary` is `[from, to]`, dates between which the hours change daily (Srirangam). **Renew those dates every year.**
+  `only` names the weekdays on which a shrine opens at all, 0 for Sunday (Siruvachur, `"15"`).
   `on` is the day on which this temple's hours were read, if that was not the day in `hours.checked`.
 - When hours are read again, change `hours.checked`, the date shown beside them, and take out `on`. If a visit or a call
   shows that a source is wrong, take that record out.
