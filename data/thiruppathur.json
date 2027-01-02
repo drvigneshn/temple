@@ -46,7 +46,8 @@
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["vairavanpatti", "Where Bhairava kills the demon.", "பைரவர் அசுரனை வதம் செய்யும் கோயில்.", "7.3"], ["kundrakudi", "Where Periya Marudhu was healed.", "பெரிய மருதுவின் நோய் நீங்கிய குன்று.", "12"], ["madurai", "Dharumi’s purse of gold.", "தருமிக்குக் கிடைத்த பொற்கிழி.", "61"]], "r": ["n87265", "mp", "pm6"]},
 {"id": "sabhai", "n": ["Where Shiva danced", "சிவன் ஆடிய சபைகள்"], "c": "sabhai"},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["pillaiyarpatti", "Ganesha in the rock.", "பாறைக்குள் பிள்ளையார்.", "8.1"], ["thirukoshtiyur", "Ramanuja’s secret.", "இராமானுசரின் இரகசியம்.", "8.4"], ["piranmalai", "Pari’s hill.", "பாரியின் மலை.", "26"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["pillaiyarpatti", "Ganesha in the rock.", "பாறைக்குள் பிள்ளையார்.", "8.1"], ["thirukoshtiyur", "Ramanuja’s secret.", "இராமானுசரின் இரகசியம்.", "8.4"], ["piranmalai", "Pari’s hill.", "பாரியின் மலை.", "26"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
 ],
 "trips":[
 {"n": ["Five in a day, one road", "ஒரே சாலையில், ஒரே நாளில் ஐந்து"], "km": 22.1, "mode": "driving", "x": ["Two brothers, a guardian, a dance and a secret. Begin on the hill at half past six. At noon Thirukoshtiyur shuts, so keep it for the evening, after four.", "அண்ணன், தம்பி, ஒரு காவலர், ஒரு நடனம், ஓர் இரகசியம். காலை ஆறரைக்குக் குன்றில் தொடங்குங்கள். திருக்கோஷ்டியூர் நண்பகலில் சாத்தப்படும்; அதை மாலை நான்கு மணிக்குப் பிறகு வைத்துக்கொள்ளுங்கள்."], "r": ["osm", "dm"], "s": [["kundrakudi", 0], ["pillaiyarpatti", 4.2], ["vairavanpatti", 2.2], ["thiruppathur", 7.3], ["thirukoshtiyur", 8.4]]},

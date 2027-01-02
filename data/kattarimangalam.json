@@ -1,0 +1,55 @@
+{
+"id":"kattarimangalam",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.51909, 77.88146],
+"lead":["Veerapandian wanted two dancers like the one at Chepparai, and no one else was to have any. He lost his own hands for it. But he chose quiet homes for them, and this is one: a village near Sathankulam where you may well have the beautiful dancer to yourself.", "செப்பறை நடராஜரைப் போல இரண்டு வேண்டும்; வேறு யாருக்கும் கிடைக்கக் கூடாது என்று நினைத்தான் வீரபாண்டியன். அதனால் தன் கைகளையே இழந்தான். ஆனால் சிலைகளுக்கு அவன் தேர்ந்தெடுத்தது அமைதியான ஊர்கள். சாத்தான்குளம் பக்கத்தில் இந்தக் கிராமத்தில் அழகிய கூத்தரை நிதானமாகத் தரிசிக்கலாம்."],
+"facts":[
+{"k": ["Nataraja", "நடராஜர்"], "v": ["Azhagiya Koothar, with Sivakami", "அழகிய கூத்தர், சிவகாமி"], "r": ["ft"]},
+{"k": ["Shiva", "மூலவர்"], "v": ["Veera Pandeeswarar", "வீர பாண்டீஸ்வரர்"], "r": ["ft"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Nalla Thavam Nachiyar", "நல்லதவம் நாச்சியார்"], "r": ["ft"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Pomegranate", "மாதுளை"], "r": ["ft"]}
+],
+"tips":[
+{"t": ["Keep a vehicle waiting", "வண்டியை நிறுத்தி வையுங்கள்"], "x": ["The bus stop is at Peikulam, three and a half kilometres away. Few autos come this far.", "பேருந்து நிற்பது பேய்க்குளத்தில்; மூன்றரை கி.மீ. தூரம். இங்கே ஆட்டோ கிடைப்பது அரிது."], "r": ["ft"]},
+{"t": ["Tiruchendur on the same day", "ஒரே நாளில் திருச்செந்தூரும்"], "x": ["It is less than an hour by road. See the dancer in the morning and Murugan by the sea in the evening.", "சாலையில் ஒரு மணி நேரத்துக்குள்தான். காலையில் கூத்தர், மாலையில் கடற்கரை முருகன்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/kattarimangalam", "w": 800, "h": 580, "deep": [-14.4, 257.8, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["Mine, and no one else’s", "எனக்கு மட்டுமே!"], "t": ["The chieftain and his two dancers", "சிற்றரசனும் இரண்டு நடராஜர்களும்"], "x": ["‘These two are mine. Nobody else shall have one like them.’", "‘இரண்டும் என்னுடையவை. இதுபோல வேறு யாரிடமும் இருக்கக் கூடாது.’"], "b": ["See him today", "இன்று எப்படி இருக்கிறார்?"], "c": ["Back to the chieftain", "மீண்டும் சிற்றரசனிடம்"], "n": ["He belongs to everyone now. Sivakami is beside him, and the temple tree is the pomegranate.", "இப்போது அவர் எல்லாருக்கும் சொந்தம். பக்கத்தில் சிவகாமி; தல மரம் மாதுளை."], "r": ["dm", "ft"]},
+"festlead":["Thiruvathirai in Margazhi belongs to the dancer. In Aippasi Shiva is married to Nalla Thavam Nachiyar.", "மார்கழித் திருவாதிரை அழகிய கூத்தருக்கு. ஐப்பசியில் சுவாமிக்கும் நல்லதவம் நாச்சியாருக்கும் திருக்கல்யாணம்."],
+"festr":["ft", "dm"],
+"year":[
+{"k": ["October – November", "ஐப்பசி"], "v": ["The god’s wedding", "திருக்கல்யாணம்"], "r": ["ft"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Thiruvathirai", "திருவாதிரை"], "r": ["ft"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the temple blogs and YouTube were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, கோயில் வலைப்பதிவுகள், யூடியூப் ஆகியவற்றையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Planets with their wives", "மனைவியரோடு நவக்கிரகங்கள்"], "x": ["The nine planets mostly stand alone in our temples. Here each has his wife beside him.", "நவக்கிரகங்கள் பெரும்பாலும் தனியாகவே நிற்பார்கள். இங்கே ஒவ்வொருவரும் தம்பதியாக!"], "r": ["ft"]},
+{"t": ["Rain put by", "மழைநீர்ச் சேமிப்பு, அன்றே"], "x": ["A covered channel runs from the pond to a well near the shrine of Saturn. Rain that filled the pond kept the well full too.", "குளத்திலிருந்து சனீஸ்வரர் சந்நிதி அருகே உள்ள கிணற்றுக்கு நிலத்தடியில் ஒரு வாய்க்கால். குளம் நிறைந்தால் கிணறும் நிறையும்."], "r": ["ft"]},
+{"t": ["The guardian in chains", "சங்கிலி பூதத்தார்"], "x": ["Sangili Boothathar, a guardian much loved in these parts, has his place here.", "இந்தப் பக்கத்து மக்களின் அன்புக்குரிய காவல் தெய்வம் சங்கிலி பூதத்தார், இங்கும் இருக்கிறார்."], "r": ["ft"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Five sons of one hand", "ஒரே கை செய்த ஐவர்"], "x": ["One dancer for a king who wanted gold. One that walked south on a man’s back. Two for a jealous chieftain. One made with hands of wood. Chidambaram, Chepparai, Karisoolnthamangalam, Kattarimangalam, Karuvelankulam: see all five, people say, and you will know them for brothers.", "தங்கம் வேண்டும் என்ற அரசருக்கு ஒன்று. முதுகில் ஏறித் தெற்கே வந்தது ஒன்று. பொறாமைக்காரச் சிற்றரசனுக்கு இரண்டு. மரக்கையால் செய்தது ஒன்று. சிதம்பரம், செப்பறை, கரிசூழ்ந்தமங்கலம், கட்டாரிமங்கலம், கருவேலங்குளம்: ஐவரையும் பார்த்தால் அண்ணன் தம்பி என்றே தோன்றுமாம்!"], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“One sculptor made all five Natarajas.”", "“ஐந்து நடராஜர்களையும் செய்தவர் ஒரே சிற்பி.”"], "v": ["A well-loved story", "மக்கள் விரும்பும் கதை"], "k": "trad", "x": ["The temples and newspapers all tell it. Some tellers put Tirunelveli itself in the place of Karisoolnthamangalam. We found no study that compares the five bronzes.", "கோயில்களும் நாளிதழ்களும் சொல்வது. சிலர் கரிசூழ்ந்தமங்கலத்துக்குப் பதில் திருநெல்வேலியைச் சொல்கிறார்கள். ஐந்து சிலைகளையும் ஒப்பிட்ட ஆய்வு எதுவும் கிடைக்கவில்லை."], "r": ["dm", "tp"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The second image, set up by King Singavarman.", "இரண்டாவது சிலை; சிங்கவர்மன் பிரதிஷ்டை செய்தது.", ""], ["chepparai", "The first image, carried south.", "முதல் சிலை; தெற்கே சுமந்து வந்தது.", "42"], ["karisoolnthamangalam", "One of the two made for Veerapandian.", "வீரபாண்டியன் செய்வித்த இரண்டில் ஒன்று.", "43"], ["karuvelankulam", "Made with wooden hands, pinched on the cheek.", "மரக்கையால் செய்தது; கன்னத்தில் கிள்ளிய வடு.", "44"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["tiruchendur", "Murugan by the sea.", "கடற்கரையில் முருகன்.", "32"], ["srivaikuntam", "Vishnu as a thief.", "திருடனாக வந்த பெருமாள்.", "18"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
+],
+"trips":[
+{"n": ["Four Natarajas in one morning", "ஒரே காலையில் நான்கு நடராஜர்கள்"], "km": 95.5, "mode": "driving", "x": ["Be at Chepparai at six. The road goes by Pathamadai and Kalakkad to Kattarimangalam. Most shut by ten or eleven, so do not linger over breakfast.", "ஆறு மணிக்கே செப்பறையில் இருங்கள். பத்தமடை, களக்காடு வழியாகக் கட்டாரிமங்கலம். பதினொன்றுக்குள் சாத்திவிடுவார்கள்; காலை உணவில் நேரம் போக்க வேண்டாம்."], "s": [["chepparai", 0], ["karisoolnthamangalam", 31.0], ["karuvelankulam", 20.5], ["kattarimangalam", 44.0]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Srivaikuntam station, about 15 km by road", "ஸ்ரீவைகுண்டம் ரயில் நிலையம், சாலை வழி சுமார் 15 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["By bus to Peikulam, between Srivaikuntam and Sathankulam. The temple is 3.5 km from that stop.", "ஸ்ரீவைகுண்டம் – சாத்தான்குளம் சாலையில் பேய்க்குளத்தில் இறங்குங்கள். அங்கிருந்து கோயில் 3.5 கி.மீ."], "r": ["ft"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tiruchendur", "திருச்செந்தூர்", 31, "Tiruchendur, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 35, "Tirunelveli, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 48, "Thoothukudi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 74, "Nagercoil, Tamil Nadu"]]}, "air": {"x": ["By road it is about 39 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 39 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The five Natarajas, one after another (a short film)", "ஐந்து நடராஜர் கோயில்கள், ஒரே பார்வையில் (குறும்படம்)"], "u": "https://www.youtube.com/watch?v=apqszsAz6pM"}
+],
+"refs":{
+"dm": ["Chepparai Nataraja, with the story of the five images, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=792", "press"],
+"ft": ["Azhagiya Koothar Temple, Kattarimangalam, Tamilnadu Tourism, a travel blog", "https://tamilnadu-favtourism.blogspot.com/2018/07/azhagiya-koothar-temple-kattarimangalam-thoothukudi.html", "blog"],
+"tp": ["The five Natarajas round Tirunelveli, Tamil Nadu Temples Project", "https://tntemplesproject.in/2021/11/08/pancha-natarajar-tirunelveli/", "blog"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.51909/77.88146", "map"]
+}
+}

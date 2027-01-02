@@ -1,7 +1,7 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 195 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams and the big Shiva temples round them, of the
+It grows area by area. All 200 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams and the big Shiva temples round them, the Nataraja temples of Konerirajapuram, Chepparai, Karisoolnthamangalam, Karuvelankulam and Kattarimangalam, of the
 Divya Desams between Kumbakonam and Thiruvarur (Oppiliappan, Nachiyar Kovil, Thirucherai, Thirukannamangai, Thirukannapuram, Nathan Kovil), of
 the Nagapattinam side (Soundararaja Perumal, Neelayadakshi, Sikkal, Kannangudi), of Tiruchirappalli and the nine round it
 (Rockfort, Thiruvellarai, Thirupattur, Vayalur, Vekkali Amman and Kamalavalli at Uraiyur, Uttamar Kovil, Anbil and Viralimalai), of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
@@ -131,6 +131,7 @@ Every temple has them, the full guides too: `"o": {"h": [[who, address, hours, m
   for a season from one day to another.
 - The app compares the sources by itself. It gives as the temple's hours those that all of them give, and draws the hours
   that only some give paler. It never says "open now" or "closed": the owner does not want it. It shows every source with its own hours, and whether it is official.
+- Where no source gives the hours, as at Karisoolnthamangalam, `h` is `[]` and `x` must say so. The page then says "Not published anywhere we looked". Never fill in a guess.
 - `tel` is the temple office's landline from an official page. `x` is a short note `[en, ta]`, only if needed.
   `vary` is `[from, to]`, dates between which the hours change daily (Srirangam). **Renew those dates every year.**
   `only` names the weekdays on which a shrine opens at all, 0 for Sunday (Siruvachur, `"15"`).

@@ -1,0 +1,59 @@
+{
+"id":"chepparai",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.7723, 77.752],
+"lead":["King Singavarman wanted a Nataraja of gold for Chidambaram, and would not set up the copper one his sculptor had made first. So that first one set out for the south on a man’s back. It grew heavy on the bank of the Tamirabarani, and here it is.", "சிதம்பரத்துக்குத் தங்க நடராஜர் வேண்டும் என்றார் சிங்கவர்மன். சிற்பி முதலில் செய்த செப்புச் சிலையை அவர் ஏற்கவில்லை. அந்த முதல் சிலை ஒருவர் முதுகில் ஏறித் தெற்கே புறப்பட்டது. தாமிரபரணிக் கரையில் கனத்துப்போனது; இங்கேயே தங்கிவிட்டது."],
+"facts":[
+{"k": ["Nataraja", "நடராஜர்"], "v": ["Azhagiya Koothar, the beautiful dancer", "அழகிய கூத்தர்"], "r": ["tp"]},
+{"k": ["Shiva", "மூலவர்"], "v": ["Nellaiyappar, or Venda Valarntha Nathar; a linga that formed by itself", "நெல்லையப்பர் (வேண்ட வளர்ந்தநாதர்); சுயம்பு"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Gandhimathi", "காந்திமதி"], "r": ["dm"]},
+{"k": ["The river", "ஆறு"], "v": ["Tamirabarani, north bank", "தாமிரபரணி, வடகரை"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["A temple by itself", "ஊரை விட்டுத் தனியே"], "x": ["Rajavallipuram, the village, is about a kilometre and a half to the north. Carry water.", "ராஜவல்லிபுரம் ஊர் ஒன்றரை கி.மீ. வடக்கே. குடிநீர் எடுத்துச் செல்லுங்கள்."], "r": ["osm"]},
+{"t": ["Come for the bath of the linga", "அபிஷேக நேரத்தில் வாருங்கள்"], "x": ["When the linga is bathed, the form of the goddess can be seen in the middle of it.", "அபிஷேகத்தின்போது லிங்கத்தின் நடுவில் அம்பிகையின் உருவம் தெரியும்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/chepparai", "w": 800, "h": 580, "deep": [-10.7, 191.5, 1200, 870], "glow": [0.5, 0.46, 330]}, "nav": ["How far will he go?", "எங்கே போய் நிற்கும்?"], "t": ["South, with a god overhead", "தெய்வத்தைச் சுமந்து தெற்கே"], "x": ["‘Take this image and walk south,’ Shiva had told him in a dream. He did not say where to stop.", "‘இந்தச் சிலையைச் சுமந்துகொண்டு தெற்கே போ’ என்றார் சிவன் கனவில். எங்கே நிறுத்த வேண்டும் என்று மட்டும் சொல்லவில்லை!"], "b": ["Put the image down", "சிலையை இறக்குங்கள்"], "c": ["Back on the road", "மீண்டும் நடப்போம்"], "n": ["Where it grew too heavy to carry, a king was already waiting for it.", "தூக்க முடியாமல் கனத்த இடத்தில் ஓர் அரசர் ஏற்கெனவே காத்துக்கொண்டிருந்தார்."], "r": ["dm"]},
+"festlead":["Two festivals of ten days each, in Aani and Margazhi, as at Chidambaram. The dancer wears red one day, and white and green the next.", "சிதம்பரத்தைப் போலவே ஆனியிலும் மார்கழியிலும் பத்து நாள் விழா. ஒரு நாள் சிவப்பு சாத்தி; மறுநாள் வெள்ளையும் பச்சையும்."],
+"festr":["n1", "n2"],
+"year":[
+{"k": ["June – July", "ஆனி"], "v": ["Ten days: the car on the ninth, the great bath on the tenth", "10 நாள்; ஒன்பதாம் நாள் தேர், பத்தாம் நாள் ஆனி உத்திர அபிஷேகம்"], "r": ["n1"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Ten days to Thiruvathirai, with the car the day before", "திருவாதிரை வரை 10 நாள்; முதல் நாள் தேர்"], "r": ["n2"]},
+{"k": ["Every month", "மாதந்தோறும்"], "v": ["The bath of Nataraja on the star of Thiruvathirai", "திருவாதிரை நட்சத்திரத்தில் நடராஜருக்கு அபிஷேகம்"], "r": ["n3"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the temple blogs and YouTube were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, கோயில் வலைப்பதிவுகள், யூடியூப் ஆகியவற்றையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A house of copper", "செம்பால் ஆன அறை"], "x": ["Cheppu is copper and arai is a room. The roof over the dancer was of copper plates, and the village took its name from it.", "செப்பு என்றால் செம்பு. செப்புத் தகடு வேய்ந்த அறையில் கூத்தர் ஆடுவதால் ஊருக்கே செப்பறை என்று பெயர்."], "r": ["tp"]},
+{"t": ["Four streets for the car", "தேருக்கு நான்கு வீதி"], "x": ["There is hardly a house here. Yet the temple stands in a full square of car streets, waiting for its two days a year.", "சுற்றிலும் வீடுகளே குறைவு. ஆனாலும் நான்கு தேர் வீதிகள் உண்டு; ஆண்டில் இரண்டு நாள் தேர் வருவதற்காக!"], "r": ["osm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Copper again", "மீண்டும் செம்பு"], "x": ["Namasivaya Muthu, a sculptor of the Chola country, cast a Nataraja in copper. The king was amazed. How much finer in gold, he thought, and ordered another. They poured gold, and it turned to copper. Shiva came in a dream: ‘To your eyes alone I am gold. To everyone else I am copper. That is how I want it.’ The second image went into the temple at Chidambaram. The first was given away.", "சோழ நாட்டுச் சிற்பி நமச்சிவாயமுத்து செம்பில் ஒரு நடராஜர் செய்தார். அரசர் வியந்துபோனார். ‘தங்கத்தில் செய்தால் இன்னும் அழகாக இருக்குமே!’ என்று மறுபடி செய்யச் சொன்னார். தங்கத்தை ஊற்றினார்கள்; அதுவும் செம்பாகவே மாறியது! கனவில் சிவன் வந்தார்: ‘உன் கண்ணுக்கு மட்டும் தங்கம். மற்றவர்களுக்குச் செம்பு. இதுவே என் விருப்பம்.’ இரண்டாவது சிலை சிதம்பரம் கோயிலுக்குள் போனது. முதல் சிலை?"], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The sound of anklets", "கேட்டது சலங்கை ஒலி"], "x": ["King Ramapandian never ate before he had prayed at Nellaiyappar across the river. One day the river was in flood, and he went hungry. That night the god told him: ‘I shall come and live near you. A man is on his way with my dancing image.’ The man came, set the heavy image down and fell asleep. When he woke it was gone. The king ran into the bamboo wood to look for it, and heard anklets, and someone dancing. There stood the image. Beside it a line of ants was going down into a hole, and over that hole he set the linga.", "ராமபாண்டியர் தினமும் ஆற்றைக் கடந்து நெல்லையப்பரை வணங்கிய பிறகே சாப்பிடுவார். ஒரு நாள் வெள்ளம்; அன்று முழுப் பட்டினி. இரவில் கனவு: ‘இனி உன் பக்கத்திலேயே வந்துவிடுகிறேன். என் நடன உருவத்தோடு ஒருவன் வருகிறான்.’ வந்தவர் கனத்த சிலையை இறக்கி வைத்துத் தூங்கிவிட்டார். கண் விழித்தால் சிலையைக் காணோம்! அரசர் மூங்கில் காட்டுக்குள் தேடி ஓடினார். சலங்கை ஒலி! யாரோ ஆடும் சத்தம்! அங்கே நின்றது சிலை. பக்கத்தில் ஒரு குழிக்குள் எறும்புகள் வரிசையாக இறங்கின; அதன் மேல்தான் லிங்கத்தைப் பிரதிஷ்டை செய்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“This is the first Nataraja image in the world.”", "“உலகின் முதல் நடராஜர் சிலை இதுதான்.”"], "v": ["Dear to tradition, not proved", "மரபு சொல்வது; சான்று இல்லை"], "k": "trad", "x": ["It is what the temple tells. We found no dated record for the image.", "கோயில் சொல்லும் வரலாறு இது. சிலையின் காலத்தைக் காட்டும் சான்று எதுவும் எங்களுக்குக் கிடைக்கவில்லை."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The second image, set up by King Singavarman.", "இரண்டாவது சிலை; சிங்கவர்மன் பிரதிஷ்டை செய்தது.", ""], ["karisoolnthamangalam", "One of the two made for Veerapandian.", "வீரபாண்டியன் செய்வித்த இரண்டில் ஒன்று.", "31"], ["karuvelankulam", "Made with wooden hands, pinched on the cheek.", "மரக்கையால் செய்தது; கன்னத்தில் கிள்ளிய வடு.", "46"], ["kattarimangalam", "The other made for Veerapandian.", "வீரபாண்டியன் செய்வித்த மற்றொன்று.", "42"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nellaiappar", "Where the king went every day.", "அரசர் தினமும் சென்ற கோயில்.", "14"], ["srivaikuntam", "Vishnu as a thief.", "திருடனாக வந்த பெருமாள்.", "33"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
+],
+"trips":[
+{"n": ["Four Natarajas in one morning", "ஒரே காலையில் நான்கு நடராஜர்கள்"], "km": 95.5, "mode": "driving", "x": ["Be at Chepparai at six. The road goes by Pathamadai and Kalakkad to Kattarimangalam. Most shut by ten or eleven, so do not linger over breakfast.", "ஆறு மணிக்கே செப்பறையில் இருங்கள். பத்தமடை, களக்காடு வழியாகக் கட்டாரிமங்கலம். பதினொன்றுக்குள் சாத்திவிடுவார்கள்; காலை உணவில் நேரம் போக்க வேண்டாம்."], "s": [["chepparai", 0], ["karisoolnthamangalam", 31.0], ["karuvelankulam", 20.5], ["kattarimangalam", 44.0]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tirunelveli Junction, about 11 km by road", "திருநெல்வேலி சந்திப்பு, சாலை வழி சுமார் 11 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From the north, turn off at Thalaiyuthu for Rajavallipuram. From Tirunelveli an auto or a taxi is easiest.", "வடக்கிலிருந்து வருபவர்கள் தாழையூத்தில் ராஜவல்லிபுரம் சாலையில் திரும்ப வேண்டும். திருநெல்வேலியிலிருந்து ஆட்டோ அல்லது டாக்சி எளிது."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tirunelveli", "திருநெல்வேலி", 11, "Tirunelveli, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 53, "Thoothukudi, Tamil Nadu"], ["Tiruchendur", "திருச்செந்தூர்", 64, "Tiruchendur, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 87, "Nagercoil, Tamil Nadu"], ["Madurai", "மதுரை", 148, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 41 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 41 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The lamp is waved before the dancer", "அழகிய கூத்தருக்குத் தீபாராதனை"], "u": "https://www.youtube.com/watch?v=aiWyzmtyN7k"},
+{"k": "watch", "t": ["The procession of Aani, 2018", "ஆனித் திருவிழா, சேர்த்திப் புறப்பாடு, 2018"], "u": "https://www.youtube.com/watch?v=7Fl9rNws3r8"}
+],
+"refs":{
+"dm": ["Chepparai Nataraja, with the story of the five images, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=792", "press"],
+"tp": ["The five Natarajas round Tirunelveli, Tamil Nadu Temples Project", "https://tntemplesproject.in/2021/11/08/pancha-natarajar-tirunelveli/", "blog"],
+"n1": ["The Aani festival at Chepparai, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=125976", "news"],
+"n2": ["The Thiruvathirai festival at Chepparai, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=167596", "news"],
+"n3": ["The monthly bath of Nataraja at Chepparai, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=128469", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.7723/77.752", "map"]
+}
+}

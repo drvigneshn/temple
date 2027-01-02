@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Kovil Thunai</title>
-<meta name="claude:search" content="A Tamil and English guide to the temples of Tamil Nadu. A map and list of 195 temples can be searched, grouped by area or by traditional circuit, and sorted by distance. Each temple shows its hours and the sources for them. The temples in and around Chidambaram, Sirkazhi, Thirunangur, Kumbakonam, Thanjavur, Thiruvarur, Nachiyar Kovil, Thirukannapuram, Tiruchirappalli, Viralimalai, Madurai, Palani, Rameswaram, Tirunelveli, Tenkasi, Tiruchendur, Kanyakumari, Coimbatore, Avinashi, Bhavani, Tiruchengode, Namakkal, Salem, Dharmapuri, Hosur, Karur, Vellore, Sholinghur, Chennai, Thiruvallur, Thirukazhukundram, Thiruporur, Kanchipuram and Tiruvannamalai, with Tiruttani, Thiruvalangadu and Srikalahasti, all have full guides with festival dates, maps drawn to scale, stories, hymns, connected temples, travel and numbered sources. Red and white temple-wall stripes, turmeric yellow and teal. Also called a temple navigator, temple finder or pilgrimage guide.">
+<meta name="claude:search" content="A Tamil and English guide to the temples of Tamil Nadu. A map and list of 200 temples can be searched, grouped by area or by traditional circuit, and sorted by distance. Each temple shows its hours and the sources for them. The temples in and around Chidambaram, Sirkazhi, Thirunangur, Kumbakonam, Thanjavur, Thiruvarur, Nachiyar Kovil, Thirukannapuram, Tiruchirappalli, Viralimalai, Madurai, Palani, Rameswaram, Tirunelveli, Tenkasi, Tiruchendur, Kanyakumari, Coimbatore, Avinashi, Bhavani, Tiruchengode, Namakkal, Salem, Dharmapuri, Hosur, Karur, Vellore, Sholinghur, Chennai, Thiruvallur, Thirukazhukundram, Thiruporur, Kanchipuram and Tiruvannamalai, with Tiruttani, Thiruvalangadu and Srikalahasti, all have full guides with festival dates, maps drawn to scale, stories, hymns, connected temples, travel and numbered sources. Red and white temple-wall stripes, turmeric yellow and teal. Also called a temple navigator, temple finder or pilgrimage guide.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="A free Tamil and English guide to the temples of Tamil Nadu: map, circuits, temple hours, stories, sources and how to get there.">
 <link rel="canonical" href="https://temple.pediaos.com/">
@@ -117,6 +117,7 @@ main{min-height:100vh}
 .chip.go{color:var(--link);font-weight:700}
 .also{container-type:inline-size}
 .chip svg{flex:none;width:15px;height:19px}
+#chips [data-c=nataraja] svg{width:24px;height:24px}
 .chip::-webkit-details-marker{display:none}
 /* a row of chips that runs past the edge of a phone */
 .chips.scroll{flex-wrap:nowrap;margin-inline:calc(var(--s4)*-1);padding:var(--s1) var(--s4)}
@@ -756,6 +757,7 @@ const W={
  back:['All temples','எல்லாக் கோயில்களும்'],today:['Today','இன்று'],next:['Next','அடுத்து'],days:['in {n} days','{n} நாட்களில்'],tomorrow:['tomorrow','நாளை'],yest:['Yesterday','நேற்று'],or:['or','அல்லது'],
  see:['See dates','தேதிகள்'],
  ask:['The hours change daily at present','இப்போது நேரம் தினமும் மாறுகிறது'],
+ nohrs:['Not published anywhere we looked','எந்த ஆதாரத்திலும் கிடைக்கவில்லை'],
  hrs:['Temple hours','கோயில் நேரம்'],daily:['Every day','தினமும்'],usual:['In other months','மற்ற மாதங்களில்'],fromt:['from {t}','{t} முதல்'],
  one:['From one source, not an official one','ஒரே ஆதாரம்; அதிகாரப்பூர்வமானது அல்ல'],one1:['From one source, an official one','ஒரே ஆதாரம்; அதிகாரப்பூர்வமானது'],same2:['Both sources agree','இரு ஆதாரங்களும் ஒத்துப்போகின்றன'],same:['All {n} sources agree','{n} ஆதாரங்களும் ஒத்துப்போகின்றன'],all2:['The hours both sources give','இரு ஆதாரங்களும் தரும் நேரம்'],alln:['The hours all {n} sources give','{n} ஆதாரங்களும் தரும் நேரம்'],
  off:['{n} official','{n} அதிகாரப்பூர்வம்'],offall:['all official','அனைத்தும் அதிகாரப்பூர்வம்'],offno:['none official','அதிகாரப்பூர்வம் எதுவும் இல்லை'],
@@ -827,7 +829,8 @@ const within=(d,a,b)=>a<=b?d>=a&&d<=b:d>=a||d<=b;
 const spans=h=>h.split(' ').map((p,i,A)=>{const[a,b]=p.split('-');return b?[mins(a),mins(b)]:[mins(a),A[i+1]?mins(A[i+1].slice(0,5)):1440,1]});
 const both=(A,B)=>A.flatMap(p=>B.map(q=>[Math.max(p[0],q[0]),Math.min(p[1],q[1])])).filter(p=>p[1]>p[0]);
 const said=([,,h,v={}],d)=>v.s&&within(d.slice(5),v.s[0],v.s[1])?v.s[2]:Object.entries(v.d||{}).find(([k])=>k.includes(new Date(utc(d)).getUTCDay()))?.[1]||h;
-const hours=(t,d)=>{const H=t.o.h.map(q=>spans(said(q,d)));return{sure:H.reduce(both),some:H.flat().filter(s=>!s[2]),same:H.every(h=>h.join()===H[0].join())}};
+// h is empty where no source gives the hours: the page says so
+const hours=(t,d)=>{if(!t.o.h.length)return{sure:[],some:[],same:true};const H=t.o.h.map(q=>spans(said(q,d)));return{sure:H.reduce(both),some:H.flat().filter(s=>!s[2]),same:H.every(h=>h.join()===H[0].join())}};
 const vary=t=>t.o.vary&&within(ist().d,...t.o.vary);
 // a time, or a span of hours, stays on one line where it fits; where it does not, it parts at a space, a span after its dash
 const whole=s=>esc(s).replace(/[^ ,]+\u00a0[^ ,]+,?/g,m=>`<span class="ib">${/–/.test(m)?m.replace('\u2060\u00a0',' '):m.replace(/\u00a0/g,' ')}</span>`);
@@ -835,20 +838,20 @@ const range=A=>A.map(s=>s[2]?w('fromt',clock(s[0])):clock(s[0])+'\u00a0–\u2060
 const hrsLine=t=>`<p class="state">${w(vary(t)?'ask':'hrs')}</p>${inWords(t)}`;
 // a shrine that opens on some weekdays only names them
 const someDays=t=>[...t.o.only].map(n=>new Intl.DateTimeFormat(L?'ta-IN':'en-IN',{weekday:'long',timeZone:'UTC'}).format(Date.UTC(2026,1,1+ +n))+(L?'':'s')).join(L?', ':' and ');
-const inWords=t=>`<p class="inw">${t.o.only?someDays(t):w(vary(t)?'usual':t.o.h.some(q=>q[3])?'today':'daily')} ${whole(range(hours(t,ist().d).sure))}</p>`;
+const inWords=t=>`<p class="inw">${!t.o.h.length?w('nohrs'):`${t.o.only?someDays(t):w(vary(t)?'usual':t.o.h.some(q=>q[3])?'today':'daily')} ${whole(range(hours(t,ist().d).sure))}`}</p>`;
 const share=(m,[a,b])=>((m-a)/(b-a)*100).toFixed(2)+'%';
-const dayBar=(t,puja=[])=>{if(vary(t))return'';const{sure,some}=hours(t,ist().d),D=[Math.min(240,...some.map(s=>s[0])),Math.max(1350,...some.map(s=>s[1]))],at=m=>share(m,D),op=c=>s=>`<i class="op ${c}" style="--a:${at(s[0])};--b:${at(s[1])}"></i>`;let last=-999;
+const dayBar=(t,puja=[])=>{if(vary(t)||!t.o.h.length)return'';const{sure,some}=hours(t,ist().d),D=[Math.min(240,...some.map(s=>s[0])),Math.max(1350,...some.map(s=>s[1]))],at=m=>share(m,D),op=c=>s=>`<i class="op ${c}" style="--a:${at(s[0])};--b:${at(s[1])}"></i>`;let last=-999;
  return`<div class="day" aria-hidden="true">${some.map(op('some')).join('')}${sure.map(op('')).join('')}${puja.map(p=>`<i class="pd" style="--p:${at(mins(p))}"></i>`).join('')}
   ${sure.flat().filter(m=>m-last>=130&&(last=m)).map(m=>`<span class="tk" style="--p:${at(m)}">${Math.floor(m/60)%12||12}${m%60?':'+String(m%60).padStart(2,0):''}</span>`).join('')}</div>`};
 const allSaid=([,,h,v={}])=>[range(spans(h)),...Object.entries(v.d||{}).map(([k,h])=>[...k].map(n=>new Intl.DateTimeFormat(L?'ta-IN':'en-IN',{weekday:L?'long':'short',timeZone:'UTC'}).format(Date.UTC(2026,1,1+ +n))).join(', ')+': '+range(spans(h))),...(v.s?[v.s.slice(0,2).map(d=>fmt('2026-'+d,{day:'numeric',month:'short'})).join(' – ')+': '+range(spans(v.s[2]))]:[])];
 // where the hours come from, and how far to trust them: the more sources and the more official, the better
-const sureOf=t=>{const B=DATA.hours.by,H=t.o.h,n=H.length,m=H.filter(q=>q[0]==='own'||B[q[0]][1]==='gov').length,same=hours(t,ist().d).same;
+const sureOf=t=>{if(!t.o.h.length)return'';const B=DATA.hours.by,H=t.o.h,n=H.length,m=H.filter(q=>q[0]==='own'||B[q[0]][1]==='gov').length,same=hours(t,ist().d).same;
  return`<details class="why"><summary><span>${n===1?w(m?'one1':'one'):w(same?n===2?'same2':'same':n===2?'all2':'alln',n)+(L?' (':', ')+(m===n?w('offall'):m?w('off',m):w('offno'))+(L?')':'')}</span></summary>
   <ul>${H.map(q=>`<li><a href="${esc(q[1])}"${OUT}>${X(B[q[0]][0])}</a><span>${X(TYPE[B[q[0]][1]])}</span>${allSaid(q).map(h=>`<b>${whole(h)}</b>`).join('')}</li>`).join('')}</ul>
   <p class="note mute">${w('checked',esc(fmt(t.o.on||DATA.hours.checked,{day:'numeric',month:'long',year:'numeric'})))}${m?'':' '+w(t.o.tel?'nooff':'notel')}</p></details>`};
 const festNow=t=>{const d=ist().d,e=DATA.events.filter(e=>e.t===t.id&&e.big&&(e.on?e.on.includes(d):d>=e.d&&d<=(e.d2||e.d))).at(-1);return e&&`<p class="note"><b>${w('festday',far(e).toLowerCase())}</b></p>`};
 // a monument of the Archaeological Survey (its hours come first there) keeps the same hours in Margazhi
-const hourNotes=t=>{const d=ist().d;return[t.o.x&&X(t.o.x),within(d.slice(5),'12-16','01-14')&&!t.o.vary&&t.o.h[0][0]!=='asi'&&!t.o.h.some(q=>q[3]?.s)&&w('marg')].filter(Boolean).map(n=>`<p class="note">${n}</p>`).join('')};
+const hourNotes=t=>{const d=ist().d;return[t.o.x&&X(t.o.x),within(d.slice(5),'12-16','01-14')&&!t.o.vary&&t.o.h.length&&t.o.h[0][0]!=='asi'&&!t.o.h.some(q=>q[3]?.s)&&w('marg')].filter(Boolean).map(n=>`<p class="note">${n}</p>`).join('')};
 const tel=t=>`href="tel:+91${t.o.tel.replace(/^0|\s/g,'')}"`,officeOf=t=>t.o.tel?`<div><dt>${w('office')}</dt><dd><a ${tel(t)}>${t.o.tel}</a></dd></div>`:'';
 // what to do at a temple: on a phone in the bar, from 740 px under the name; to is its gate, if the guide knows it
 const acting=(t,to)=>`<a class="btn" href="${esc(gmap(to||t.ll))}"${OUT}>${I.way}${w('dir')}</a>`;
@@ -864,7 +867,7 @@ const kms=n=>w('km',n<10?String(Math.round(n*10)/10):Math.round(n));
 const gmap=(to,mode='driving',via=[],from='')=>'https://www.google.com/maps/dir/?api=1'+(from?'&origin='+encodeURIComponent(from):'')+'&destination='+to.join(',')+(via.length?'&waypoints='+encodeURIComponent(via.map(v=>v.join(',')).join('|')):'')+'&travelmode='+mode;
 const GOP='M-7 0-5-11H5L7 0H2v-3.500a2 2 0 0 0-4 0V0zM-5.500-12C-5.500-16-3-17.500 0-17.500S5.500-16 5.500-12z';
 const gop=(c='')=>`<svg viewBox="-8 -21 16 22" aria-hidden="true" class="${c}"><path fill="var(--gold)" d="M-3.200-18h1.200v-2.500h-1.200zM-.6-18H.6v-3H-.6zM2-18h1.200v-2.500H2z"/><path fill="var(--red)" d="${GOP}"/></svg>`;
-const I={watch:'<svg viewBox="0 0 22 22" aria-hidden="true"><rect y="3" width="22" height="16" rx="4" fill="var(--wall)"/><path d="M9 7.500v7l6-3.500z" fill="#fff"/></svg>',read:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 4c4-1.500 7-.5 9 1.500C13 3.500 16 2.500 20 4v14c-4-1.500-7-.5-9 1.500C9 17.500 6 16.500 2 18z" fill="currentColor"/><path d="M11 6v12" stroke="var(--bg)" stroke-width="1.500"/></svg>',go:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5h7v2.500H9.300l7.700 7.700-1.800 1.800-7.700-7.700V12H5z" transform="rotate(90 11 11)" fill="currentColor"/></svg>'};
+const I={dance:'<svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="8.600" fill="none" stroke="currentColor" stroke-width="1.400" stroke-dasharray="2.200 1.400"/><g fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round"><path d="M10 7.500v3.500l-1 2.500 1 3.300M10 11l3.300.8-4.500 1.200M5 6l2.500 2.500h5L15 6"/></g><circle cx="10" cy="5.300" r="1.500" fill="currentColor"/></svg>',watch:'<svg viewBox="0 0 22 22" aria-hidden="true"><rect y="3" width="22" height="16" rx="4" fill="var(--wall)"/><path d="M9 7.500v7l6-3.500z" fill="#fff"/></svg>',read:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M2 4c4-1.500 7-.5 9 1.500C13 3.500 16 2.500 20 4v14c-4-1.500-7-.5-9 1.500C9 17.500 6 16.500 2 18z" fill="currentColor"/><path d="M11 6v12" stroke="var(--bg)" stroke-width="1.500"/></svg>',go:'<svg viewBox="0 0 22 22" aria-hidden="true"><path d="M5 5h7v2.500H9.300l7.700 7.700-1.800 1.800-7.700-7.700V12H5z" transform="rotate(90 11 11)" fill="currentColor"/></svg>'};
 // the bar on a phone: f is filled where you are, in is drawn on top of it
 Object.assign(I,Object.fromEntries(Object.entries({ear:'<path d="M4 9.500v5h3.500L12 19V5L7.500 9.500z"/><path d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/>',stop:'<rect x="6" y="6" width="12" height="12" rx="1.500"/>',moon:'<path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/>',today:'<circle class="f" cx="12" cy="12" r="4.500"/><path d="M12 2.500V5M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M5.300 18.700 7 17M17 7l1.700-1.700"/>',map:'<path class="f" d="M3 6.500 9 4l6 2.500L21 4v13.500L15 20l-6-2.500L3 20z"/><path class="in" d="M9 4.500v12.500M15 7v12.500"/>',list:'<path d="M9.500 6H21M9.500 12H21M9.500 18H21"/><path d="M4 6h.01M4 12h.01M4 18h.01" stroke-width="3.600"/>',diary:'<path class="f" d="M7 3h11.500A1.500 1.500 0 0 1 20 4.500v15a1.500 1.500 0 0 1-1.500 1.500H7z"/><path d="M4 7.500h5M4 12h5M4 16.500h5"/><path class="in" d="M12.500 8.500h4M12.500 12.500h4"/>',pen:'<path d="m4 20 1-4.500L16.500 4l3.500 3.500L8.500 19z"/>',tick:'<path d="m5 12.500 5 5L19.500 7"/>',way:'<path class="f" d="M20.500 3.500 3.500 10.500l7.200 2.800 2.800 7.200z"/>',call:'<path d="M8.500 3.500H5.200a1.700 1.700 0 0 0-1.700 1.900A17 17 0 0 0 18.600 20.500a1.700 1.700 0 0 0 1.900-1.700v-3.300l-4.300-1.600-1.900 1.900a12.500 12.500 0 0 1-6.100-6.100l1.900-1.900z"/>'}).map(([k,d])=>[k,`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${d}</svg>`])));
 const deed=l=>{const m=/^CC BY(-SA)? ([\d.]+)/.exec(l);return m?`https://creativecommons.org/licenses/by${m[1]?'-sa':''}/${m[2]}/`:l==='CC0'?'https://creativecommons.org/publicdomain/zero/1.0/':''};
@@ -1006,7 +1009,7 @@ function fromMenus(){const loc=!framed&&'geolocation'in navigator;if(S.from==='m
 function setFrom(v){S.from=v;$$('#from,#from2').forEach(e=>{e.value=v;e.classList.toggle('on',!!v)});list();near()}
 function home(){fromMenus();
  $('#mon').innerHTML=`<option value="0">${w('anym')}</option>${MON[0].map((_,i)=>[i+1,DATA.temples.filter(t=>t.f?.some(f=>f.m?.includes(i+1))).length]).map(([m,n])=>`<option value="${m}">${esc(fmt(`2026-${String(m).padStart(2,0)}-15`,{month:'long'}))} (${n})</option>`).join('')}`;$('#mon').value=S.mon;
- $('#chips').innerHTML=`<button class="chip" type="button" data-c="">${w('all')}</button>`+DATA.circuits.map(c=>`<button class="chip" type="button" data-c="${c.id}">${X(c.n)}</button>`).join('');
+ $('#chips').innerHTML=`<button class="chip" type="button" data-c="">${w('all')}</button>`+DATA.circuits.map(c=>`<button class="chip" type="button" data-c="${c.id}">${c.id==='nataraja'?I.dance:''}${X(c.n)}</button>`).join('');
  M=stateMap($('#smap'),{pick:i=>peek(i,true)});apply(false);edges($('#places'))}
 
 /* ---------- today ---------- */

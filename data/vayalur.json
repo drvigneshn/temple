@@ -42,7 +42,8 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["viralimalai", "Where Murugan sent the poet next.", "அடுத்து முருகன் அழைத்த மலை.", "30"], ["tiruvannamalai", "Where he sang his first song.", "முதல் திருப்புகழ் பிறந்த இடம்.", "191"]], "r": ["dmy"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vekkali", "The goddess with no roof.", "கூரை இல்லாத அம்மன்.", "7.8"], ["rockfort", "Ganesha on the peak.", "மலை உச்சியில் பிள்ளையார்.", "10"], ["srirangam", "The great island temple.", "தீவு முழுவதும் பரந்த பெருமாள் கோயில்.", "15"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vekkali", "The goddess with no roof.", "கூரை இல்லாத அம்மன்.", "7.8"], ["rockfort", "Ganesha on the peak.", "மலை உச்சியில் பிள்ளையார்.", "10"], ["srirangam", "The great island temple.", "தீவு முழுவதும் பரந்த பெருமாள் கோயில்.", "15"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
 ],
 "trips":[
 {"n": ["The hill, the fields, the open sky", "மலை, வயல், திறந்த வானம்"], "km": 18.0, "mode": "driving", "x": ["Climb the rock while it is cool. Vayalur is open until one. Vekkali Amman does not shut at midday, so keep her for the last.", "வெயில் ஏறும் முன் மலை ஏறுங்கள். வயலூர் மதியம் ஒன்று வரை திறந்திருக்கும். வெக்காளி அம்மன் நடை நண்பகலிலும் சாத்தாது; கடைசியாகப் போகலாம்."], "r": ["osm", "hr", "hy", "hv"], "s": [["rockfort", 0], ["vayalur", 10.2], ["vekkali", 7.8]]},

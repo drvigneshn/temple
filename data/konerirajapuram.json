@@ -1,0 +1,59 @@
+{
+"id":"konerirajapuram",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.97308, 79.53943],
+"lead":["An old couple came to a sculptor’s furnace and begged for water. ‘There is nothing here but molten metal,’ he snapped. They drank it, and where they had stood there was a Nataraja taller than any man, with his Sivakami beside him.", "உலைக்களத்தில் வேலை செய்துகொண்டிருந்த சிற்பியிடம் ஒரு வயதான தம்பதி தண்ணீர் கேட்டார்கள். ‘இங்கே உலோகக் குழம்புதான் இருக்கிறது’ என்று எரிந்து விழுந்தார் அவர். அதை வாங்கிக் குடித்தார்கள்! அவர்கள் நின்ற இடத்தில் ஆளை விட உயரமான நடராஜர்; பக்கத்தில் சிவகாமி."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Umamaheswarar, also Bhoominathar", "உமாமகேஸ்வரர், பூமிநாதர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Angavala Nayaki", "அங்கவளநாயகி"], "r": ["dm"]},
+{"k": ["The old name", "பழைய பெயர்"], "v": ["Thirunallam", "திருநல்லம்"], "r": ["pm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Sambandar", "சம்பந்தர்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Ask for Nataraja", "நடராஜர் கோயில் என்று கேளுங்கள்"], "x": ["Nobody here says Umamaheswarar. Ask for the Nataraja temple and every child will point.", "உமாமகேஸ்வரர் கோயில் என்றால் ஊரில் தெரியாது. நடராஜர் கோயில் என்று கேட்டால் எல்லாரும் வழி காட்டுவார்கள்."], "r": ["dm"]},
+{"t": ["Go up close", "கிட்டப் போய்ப் பாருங்கள்"], "x": ["Look for the nails, the lines on the palm and the mole. Take your glasses, and ask the priest for the lamp.", "நகம், கை ரேகை, மச்சம் எல்லாம் தெரியும். மூக்குக்கண்ணாடி மறக்காதீர்கள்! அர்ச்சகரிடம் தீபம் காட்டச் சொல்லுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/konerirajapuram", "w": 800, "h": 580, "deep": [-14.6, 321.4, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["What they drank", "அவர்கள் குடித்தது என்ன"], "t": ["Two thirsty travellers", "தாகத்தோடு வந்த இருவர்"], "x": ["The king wanted a Nataraja larger than any other, and mould after mould had failed. The sculptor had no patience left for guests.", "எங்கும் இல்லாத அளவு பெரிய நடராஜர் வேண்டும் என்றார் அரசர். அச்சு ஒவ்வொன்றும் உடைந்துகொண்டே வந்தது. சிற்பிக்கு விருந்தாளியிடம் பேசவே பொறுமை இல்லை."], "b": ["Give them the ladle", "குழம்பைக் கொடுங்கள்"], "c": ["Back to the furnace", "மீண்டும் உலைக்களம்"], "n": ["They were Shiva and Parvati. No hand made this image, people here say.", "வந்தவர்கள் சிவனும் பார்வதியும். இது மனிதர் செய்த சிலையே அல்ல என்பார்கள் ஊர் மக்கள்."], "r": ["dm", "wk"]},
+"festlead":["Two great festivals a year: Vaikasi Visakam, and Thiruvathirai, when Nataraja is bathed. He does not go out even then.", "ஆண்டுக்கு இரண்டு பெருவிழா: வைகாசி விசாகம்; நடராஜருக்கு அபிஷேகம் நடக்கும் மார்கழித் திருவாதிரை. அன்றும் அவர் வெளியே வருவதில்லை."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Visakam festival", "விசாகப் பெருவிழா"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Thiruvathirai festival", "திருவாதிரைப் பெருவிழா"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the temple blogs and YouTube were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, கோயில் வலைப்பதிவுகள், யூடியூப் ஆகியவற்றையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The one who stays at home", "வீதிக்கு வராதவர்"], "x": ["Nataraja goes round the streets nearly everywhere. In three places he never does: Madurai, Uthirakosamangai and here.", "எல்லா ஊரிலும் நடராஜர் வீதியுலா வருவார். மூன்று ஊரில் மட்டும் கிடையாது: மதுரை, உத்திரகோசமங்கை, கோனேரிராஜபுரம்."], "r": ["dm"]},
+{"t": ["Saturn in white", "வெள்ளை உடுத்திய சனி"], "x": ["Everywhere else he wears black. Here he wears white, and his lamp burns oil of white sesame. Nala and Damayanti are said to have prayed to him before they went on to Thirunallar.", "மற்ற ஊர்களில் சனீஸ்வரருக்குக் கறுப்பு. இங்கே வெள்ளை! விளக்கும் வெள்ளை எள்ளெண்ணெயில். நளனும் தமயந்தியும் திருநள்ளாறு போகும் முன் இங்கே வணங்கினார்களாம்."], "r": ["dm"]},
+{"t": ["Six Ganeshas in one shrine", "ஒரே சந்நிதியில் ஆறு பிள்ளையார்"], "x": ["They sit together like a committee. People call it Ganesha’s court.", "ஆறு பேரும் ஒன்றாக அமர்ந்திருக்கிறார்கள். இதற்கு விநாயகர் சபை என்று பெயர்."], "r": ["dm"]},
+{"t": ["A queen who built", "கோயில் கட்டிய மகாராணி"], "x": ["Sembiyan Madevi was the widow of Gandaraditya Chola and great-aunt to Rajaraja. She turned one brick temple after another into stone. This is one of hers. On the south wall she had a panel carved of her husband at his prayers.", "செம்பியன் மாதேவி, கண்டராதித்த சோழரின் மனைவி; இராஜராஜனுக்குப் பாட்டி முறை. செங்கல் கோயில்களை ஒவ்வொன்றாகக் கற்கோயிலாக்கியவர். இதுவும் அவர் கட்டியது. கணவர் சிவனை வணங்குவது போன்ற சிற்பம் தெற்குச் சுவரில் இருக்கிறது."], "r": ["dm", "wk"]}
+],
+"verse":{"ta": "கல்லால் நிழல்மேய கறைசேர் கண்டாவென்\nறெல்லா மொழியாலும் இமையோர் தொழுதேத்த\nவில்லால் அரண்மூன்றும் வெந்து விழவெய்த\nநல்லான் நமையாள்வான் நல்லம் நகரானே", "en": "‘You of the dark throat, in the shade of the banyan!’ the gods call out to him in every tongue. With one bow he burned three forts to the ground. He is good, he is our lord, he lives in the town of Nallam.", "by": ["Sambandar, Tevaram 1.85. Translated for this guide.", "சம்பந்தர், தேவாரம் 1.85"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The king who wanted proof", "நம்ப மறுத்த அரசர்"], "x": ["‘They drank the metal, and it became a god?’ The king laughed, and struck the foot of the image with a chisel. Blood ran out. He fell down in fear, and the white sickness took hold of him. He prayed here to Vaidyanatha, Shiva the physician, until it left him. People with skin trouble still come. Pray by all means, and see the doctor too.", "‘குழம்பைக் குடித்தார்களா? அது கடவுளாக மாறியதா?’ என்று சிரித்தார் அரசர். உளியால் சிலையின் காலில் தட்டிப் பார்த்தார். இரத்தம் வழிந்தது! நடுங்கி விழுந்த அவருக்கு வெண்குஷ்டம் வந்தது. இங்குள்ள வைத்தியநாதரை வணங்கிக் குணமடைந்தாராம். தோல் நோய் உள்ளவர்கள் இன்றும் வருகிறார்கள். வணங்குங்கள்; மருத்துவரையும் பாருங்கள்."], "r": ["wk", "dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["A roof of gold", "பொன் வேய்ந்த விமானம்"], "x": ["King Pururavas had gone from temple to temple with his sickness. Here it left him. He covered the tower over Shiva with plates of gold, and had a festival held every year on Visakam day.", "புரூரவ மன்னர் நோயோடு கோயில் கோயிலாக அலைந்தார். இங்கே வந்ததும் குணமானது. நன்றியாகச் சிவன் சந்நிதி விமானத்துக்குப் பொன் தகடு வேய்ந்தார். வைகாசி விசாகத்தன்று விழா நடக்கவும் ஏற்பாடு செய்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“This is the tallest bronze Nataraja in the world.”", "“உலகிலேயே உயரமான ஐம்பொன் நடராஜர் இவர்தான்.”"], "v": ["Old ones, perhaps. Not all", "பழைய சிலைகளில் இருக்கலாம்"], "k": "diff", "x": ["Sources give his height as anything from five feet to nine, so nobody seems to have measured. Scholars do count him among the largest and finest of the Chola bronzes. New ones are far larger: the one made at Swamimalai for Delhi in 2023 is 28 feet tall.", "ஐந்து அடி முதல் ஒன்பது அடி வரை, ஆளுக்கு ஓர் அளவு சொல்கிறார்கள்; அளந்து பார்த்தவர் யாரும் இல்லை போலும்! சோழர் காலச் சிலைகளில் மிகப் பெரியதும் அழகானதுமான ஒன்று என்பதில் அறிஞர்களுக்கு ஐயமில்லை. புதிய சிலைகள் இதை விடப் பெரியவை: 2023-இல் சுவாமிமலையில் தில்லிக்காகச் செய்தது 28 அடி."], "r": ["wk", "tp"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvidaimarudur", "In by one gate, out by another.", "ஒரு வாசலில் நுழைந்து மறு வாசலில் வெளியேறும் கோயில்.", "14"], ["thirubuvanam", "Sarabeswarar, who calmed Narasimha.", "நரசிம்மரைச் சாந்தப்படுத்திய சரபேஸ்வரர்.", "15"], ["suriyanar", "The Sun and his family.", "சூரியனும் குடும்பமும்.", "13"], ["nachiyarkovil", "The stone Garuda who grows heavier.", "எடை கூடிக்கொண்டே போகும் கல் கருடன்.", "16"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
+],
+"trips":[
+{"n": ["The great dancer, then the great linga", "பெரிய நடராஜர், பிறகு மகாலிங்கம்"], "km": 15.9, "mode": "driving", "x": ["Nataraja at seven, while it is cool. Thiruvidaimarudur shuts at eleven. Thirubuvanam is on the road home to Kumbakonam.", "வெயிலுக்கு முன் ஏழு மணிக்கு நடராஜர். திருவிடைமருதூர் பதினொன்றுக்குச் சாத்தும். திருபுவனம் கும்பகோணம் திரும்பும் வழியில்தான்."], "s": [["konerirajapuram", 0], ["thiruvidaimarudur", 13.7], ["thirubuvanam", 2.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Aduthurai station, about 12 km by road", "ஆடுதுறை ரயில் நிலையம், சாலை வழி சுமார் 12 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Take a Kumbakonam to Karaikal bus and get down at S. Pudur. The temple is south of there; take an auto.", "கும்பகோணம் – காரைக்கால் பேருந்தில் எஸ். புதூரில் இறங்குங்கள். அங்கிருந்து தெற்கே கோயில்; ஆட்டோவில் போகலாம்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 19, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 25, "Mayiladuthurai, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 58, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 127, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 117 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 117 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The story of the Nataraja of Konerirajapuram", "கோனேரிராஜபுரம் நடராஜர் கதை"], "u": "https://www.youtube.com/watch?v=xcOB90YdF3E"},
+{"k": "watch", "t": ["A visit to the temple", "கோனேரிராஜபுரம் நடராஜர் கோயில், நேரில்"], "u": "https://www.youtube.com/watch?v=pyeApwk6fR0"}
+],
+"refs":{
+"dm": ["Umamaheswarar Temple, Konerirajapuram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=455", "press"],
+"wk": ["Tirunallam Umamaheswarar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Tirunallam_Umamaheswarar_Temple", "ency"],
+"pm": ["Sambandar, Tevaram 1.85, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0151.html", "book"],
+"tp": ["Umamaheswarar, Konerirajapuram, Tamil Nadu Temples Project", "https://tntemplesproject.in/2017/12/28/umamaheswarar-konerirajapuram-mayiladuthurai/", "blog"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.97308/79.53943", "map"]
+}
+}

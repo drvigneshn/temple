@@ -37,7 +37,7 @@
 "checks":[],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srimushnam", "Another of the eight places where Vishnu appeared by himself.", "பெருமாள் தானே தோன்றிய எட்டுத் தலங்களில் இன்னொன்று.", "438"]], "r": ["dm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukurungudi", "The flagpole that moved for a singer.", "பாடகருக்காக விலகிய கொடிமரம்.", "15"], ["nellaiappar", "Shiva of Tirunelveli, and the pillars that sing.", "திருநெல்வேலிச் சிவன்; இசைத் தூண்கள்.", "31"], ["suchindram", "Three gods in one.", "மும்மூர்த்தியும் ஒருவராக.", "48"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukurungudi", "The flagpole that moved for a singer.", "பாடகருக்காக விலகிய கொடிமரம்.", "15"], ["nellaiappar", "Shiva of Tirunelveli, and the pillars that sing.", "திருநெல்வேலிச் சிவன்; இசைத் தூண்கள்.", "31"], ["suchindram", "Three gods in one.", "மும்மூர்த்தியும் ஒருவராக.", "48"], ["karuvelankulam", "The Nataraja with the pinched cheek.", "கன்னத்தில் கிள்ளிய வடு உள்ள நடராஜர்.", "16"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The oil well and the moved flagpole", "எண்ணெய்க் கிணறும் விலகிய கொடிமரமும்"], "km": 15.5, "mode": "driving", "x": ["Nanguneri at seven, Thirukurungudi by nine. The second Nambi by the river is a short ride from the first.", "ஏழு மணிக்கு நாங்குநேரி; ஒன்பதுக்குத் திருக்குறுங்குடி. ஆற்றங்கரை நம்பி அங்கிருந்து பக்கம்தான்."], "s": [["nanguneri", 0], ["thirukurungudi", 14.7], [["Thirupparkadal Nambi", "திருப்பாற்கடல் நம்பி", 8.43211, 77.56293], 0.8]], "r": ["osm"]}

@@ -48,7 +48,8 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The Chidambaram of the east, whose priests came to look", "கீழைச் சிதம்பரம்; அங்கிருந்து வந்து பார்த்தார்கள்.", ""], ["thiruvalangadu", "Where Shiva beat Kali by lifting his leg", "காலைத் தூக்கிக் காளியை வென்ற இடம்", ""]], "r": ["pp1", "tb"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["marudamalai", "", "", "14"], ["avinashi", "", "", "48"], ["palani", "", "", "103"], ["thiruparankundram", "", "", "207"], ["srirangam", "", "", "208"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["marudamalai", "", "", "14"], ["avinashi", "", "", "48"], ["palani", "", "", "103"], ["thiruparankundram", "", "", "207"], ["srirangam", "", "", "208"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
 ],
 "trips":[
 {"n": ["The dancer and the hill", "நடராஜரும் மருதமலையும்"], "km": 14, "mode": "driving", "x": ["From the river to Murugan’s hill at the edge of the Western Ghats, some 500 feet up. Pambatti Siddhar, the snake charmer among the Siddhars, prayed there.", "நொய்யல் கரையிலிருந்து, மேற்குத் தொடர்ச்சி மலைச் சரிவில் சுமார் 500 அடி உயரத்தில் முருகன். பாம்பாட்டிச் சித்தர் அருள் பெற்ற இடம்."], "r": ["osm", "dmm"], "s": [["perur", 0], ["marudamalai", 13.5]]},

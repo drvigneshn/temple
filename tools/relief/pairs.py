@@ -3565,6 +3565,85 @@ def _(o):
             stand(90,'m',crownh=80,tilt=-9); 
             arm([(-54,-334),(-122,-286),(-190,-238)],z=130); hand(-196,-234,-70,146,.9); arm([(54,-334),(40,-250),(-120,-176)],z=150); hand(-128,-172,-70,166,.9)
         [line(R,[(560+k*26,560+k*34),(600+k*26,548+k*34)],3,6) for k in range(0)]
+def dancer_(x,y,s,z=40,ringed=1,crownh=60):
+    """Nataraja in his ring of flames, on a lotus seat"""
+    if ringed:
+        c,q=y-262*s,262*s; P=[(x+math.sin(a)*q,c-math.cos(a)*q,9*s) for a in np.linspace(-2.62,2.62,40)]; tube(R,P,z-24)
+        for a in np.linspace(-2.5,2.5,23): u,v=math.sin(a),-math.cos(a); tube(R,[(x+u*q,c+v*q,9*s),(x+u*(q+13*s)+v*5*s,c+v*(q+13*s)-u*5*s,7*s),(x+u*(q+27*s),c+v*(q+27*s),1)],z-22,.8)
+    box(x-120*s,y-4,x+120*s,y+34*s,30,z-10,10)
+    with R.at(x,y-4,s): shiva(z,'l',crownh=crownh)
+def sivakami_(x,y,s,z=60,f=1):
+    with R.at(x,y,s):
+        stand(z,'f',crownh=70,tilt=-4*f); arm([(f*50,-334),(f*92,-280),(f*62,-318)],z=z+30); hand(f*62,-320,0,z+50,.8); arm([(-f*50,-334),(-f*80,-260),(-f*84,-180)],z=z+20); hand(-f*84,-178,180,z+36,.78)
+def man_(x,y,s,z=60,act='pray',f=1,old=0,crown_=0):
+    with R.at(x,y,s):
+        stand(z,'m',crownh=crown_,**({} if crown_ else {'head':lambda q:bun(q),'jew':False}),tilt=f*4)
+        if act=='pray': joined(z+34)
+        if act=='give':
+            for k in(-1,1): arm([(k*50,-334),(f*70+k*10,-270),(f*134,-286+k*14)],z=z+30+k*6); hand(f*138,-286+k*14,f*90,z+52,.8)
+@pair('konerirajapuram',258,glow=(600,420,330),at=(.45,.24))
+def _(o):
+    blob(R,GROUND,22,6,edge=50)
+    if not o:
+        # the old couple drink; the furnace and the sculptor
+        man_(190,846,1.12,60,'give',1); sivakami_(400,846,1.02,40,1) if 0 else None
+        with R.at(390,846,1.02): stand(70,'f',crownh=0,head=lambda q:bun(q),tilt=5); arm([(50,-334),(84,-262),(140,-288)],z=104); hand(144,-288,80,124,.8,kind='give'); arm([(-50,-334),(-84,-264),(-70,-190)],z=90); hand(-70,-188,180,104,.78)
+        fire_(640,820,1.5,60); pot(640,700,1.5,170)
+        with R.at(960,846,1.16,0,True): stand(70,'m',crownh=0,head=lambda q:bun(q),jew=False,tilt=5); [arm([(k*50,-334),(80+k*10,-262),(150,-290+k*12)],z=100+k*6) for k in(-1,1)]; hand(150,-290,90,130,.8)
+        tube(R,[(800,520,9),(700,566,9),(620,600,9)],200); blob(R,[(560,582),(632,582),(622,626),(572,626)],20,210,edge=12)
+    else:
+        dancer_(470,816,1.4,60); sivakami_(1000,846,1.16,70,1)
+@pair('chepparai',259,glow=(600,400,330),at=(.45,.24))
+def _(o):
+    blob(R,GROUND,22,6,edge=50)
+    if not o:
+        # the long walk south with the image on his back
+        for x,h in((90,300),(230,380),(1090,340)): tube(R,[(x,840,16),(x+6,840-h,12)],12,.8); leaves(x+6,840-h,90,80,26,int(x),18,.8)
+        waves(-20,1220,[856,884],30,9,30,6)
+        with R.at(620,840,1.12):
+            stand(90,'m',crownh=0,head=lambda q:bun(q),jew=False,tilt=5); [arm([(k*50,-334),(k*100,-376),(k*84,-448)],z=130) for k in(-1,1)]; [hand(k*84,-450,k*6,150,.8) for k in(-1,1)]
+        box(470,314,770,338,30,150,8)
+        with R.at(620,312,.58): shiva(150,'l')
+    else:
+        box(150,300,1050,330,30,20,10); [box(x-20,330,x+20,820,26,26,8) for x in(180,1020)]; tower(600,300,420,4,46,24,.6,0,'pots',20)
+        dancer_(600,812,.94,70)
+        man_(330,846,.8,90,'pray',1,crown_=60); man_(880,846,.8,90,'pray',-1)
+@pair('karisoolnthamangalam',260,glow=(600,420,330),at=(.45,.24))
+def _(o):
+    blob(R,GROUND,22,6,edge=50)
+    if not o:
+        dancer_(600,800,1.3,50)
+        tube(R,[(120,690,8),(330,640,9),(480,650,9)],160); tube(R,[(1080,690,8),(870,640,9),(720,650,9)],160)
+        for x,f in((150,False),(1050,True)):
+            with R.at(x,846,1.06,0,f): stand(90,'m',crownh=0,head=lambda q:bun(q),jew=False,tilt=-12); [arm([(k*50,-334),(70+k*8,-250),(130,-196+k*12)],z=130) for k in(-1,1)]; hand(132,-196,90,150,.8)
+    else:
+        with R.at(600,846,1): tower(0,0,190,6,46,30,.7,1,'pots',110)
+        for k in range(7): x=100+k*168; blob(R,[(x-96,150),(x-60,96),(x,80),(x+62,100),(x+96,150),(x+40,172),(x-40,172)],22,10+k%2*6,edge=26)
+        for x,f in((230,True),(970,False)):
+            with R.at(x,846,1.0,0,f): elephant(90); trunk([(-214,-290,40),(-262,-210,33),(-270,-120,27),(-240,-50,20),(-196,-34,13)],200)
+@pair('karuvelankulam',261,glow=(600,380,330),at=(.45,.24))
+def _(o):
+    blob(R,GROUND,22,6,edge=50)
+    if not o:
+        dancer_(400,816,1.4,50)
+        with R.at(930,846,1.3,0,True):
+            stand(90,'m',crownh=0,head=lambda q:bun(q),jew=False,tilt=5)
+            arm([(50,-334),(96,-268),(110,-286)],z=126,cap=False); tube(R,[(104,-284,15),(170,-330,13)],150,.9); [ring(118+k*18,-294-k*12,17,3,150,14) for k in range(2)]; tube(R,[(170,-336,9),(214,-366,5)],170)
+            arm([(-50,-334),(-92,-264),(-60,-230)],z=110,cap=False); tube(R,[(-64,-232,15),(4,-214,13)],150,.9)
+    else:
+        with R.at(520,1000,1.86): shiva(50,'l',crownh=70)
+        with R.at(1010,930,1.72,0,True):
+            stand(150,'m',crownh=0,head=lambda q:bun(q),jew=False,tilt=8)
+            arm([(50,-334),(110,-320),(150,-352)],z=210,cap=False); tube(R,[(146,-350,15),(238,-378,13)],240,.9); tube(R,[(234,-386,7),(258,-392,5)],250); tube(R,[(234,-372,7),(258,-378,5)],250)
+@pair('kattarimangalam',262,glow=(600,420,330),at=(.45,.24))
+def _(o):
+    blob(R,GROUND,22,6,edge=50)
+    if not o:
+        for x in(300,900): dancer_(x,760,1.0,46)
+        with R.at(600,846,1.28): stand(130,'m',crownh=80); [arm([(k*50,-334),(k*104,-300),(k*146,-340)],z=160) for k in(-1,1)]; [hand(k*150,-344,k*20,180,.85) for k in(-1,1)]
+    else:
+        for x in(110,1090): tube(R,[(x,840,20),(x+(12 if x<600 else -12),560,16),(x,330,11)],12,.8); leaves(x,300,150,190,60,int(x),20,.8); [blob(R,[(x+a-22,b-10),(x+a,b-26),(x+a+22,b-10),(x+a+18,b+18),(x+a,b+26),(x+a-18,b+18)],22,70,edge=18) for a,b in((-60,300),(56,250),(10,390),(70,360),(-50,190))]
+        dancer_(480,816,1.38,60); sivakami_(930,846,1.16,70,1)
 def out(n,Q,w=800):
     f,W,H,seed,glow,at,lz,rad=SC[n]; T=[]
     for o in(0,1):

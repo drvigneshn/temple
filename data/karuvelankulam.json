@@ -1,0 +1,54 @@
+{
+"id":"karuvelankulam",
+"checked":"2027-01-02",
+"gate":[8.5364, 77.5488],
+"lead":["Guards had cut off his hands. With two hands of wood he made one more Nataraja, and it was finer than all the others. He could not help himself. He reached out and pinched its cheek.", "காவலர்கள் அவர் கைகளை வெட்டிவிட்டார்கள். மரக்கைகளைப் பொருத்திக்கொண்டு இன்னொரு நடராஜர் செய்தார் அந்தச் சிற்பி. முன்பு செய்த எல்லாவற்றையும் விட அழகு! ஆசை தாங்கவில்லை; கன்னத்தைச் செல்லமாகக் கிள்ளிவிட்டார்."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Soundara Pandeeswarar", "சௌந்தர பாண்டீஸ்வரர்"], "r": ["ft"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Gomathi", "கோமதி அம்மன்"], "r": ["ft"]},
+{"k": ["Near", "அருகே"], "v": ["Kalakkad, at the foot of the Pothigai hills", "களக்காடு; பொதிகை மலை அடிவாரம்"], "r": ["ft"]}
+],
+"tips":[
+{"t": ["The pin marks the village", "வரைபடத்தில் ஊர் மட்டும்"], "x": ["We could not find the exact spot of the temple on any map. Directions bring you to Mela Karuvelankulam. There, ask for the Nataraja temple, in Sannathi Street on the Manjuvilai road.", "கோயில் சரியாக எந்த இடத்தில் என்று எந்த வரைபடத்திலும் இல்லை. வழிகாட்டி உங்களை மேலக் கருவேலங்குளம் ஊருக்குக் கொண்டுபோகும். அங்கே மஞ்சுவிளை சாலை, சந்நிதித் தெரு, நடராஜர் கோயில் என்று கேளுங்கள்."], "r": ["wt"]},
+{"t": ["Short hours", "திறந்திருப்பது கொஞ்ச நேரமே"], "x": ["Three and a half hours in the morning, two in the evening. Come before ten.", "காலையில் மூன்றரை மணி நேரம், மாலையில் இரண்டு. பத்து மணிக்குள் வந்துவிடுங்கள்."], "r": ["ft"]}
+],
+"rahas":{"pair":{"file": "photos/karuvelankulam", "w": 800, "h": 580, "deep": [-15.8, 457.8, 1200, 870], "glow": [0.5, 0.437, 330]}, "nav": ["The mark on the cheek", "கன்னத்தில் ஒரு வடு"], "t": ["Hands of wood", "சிற்பியின் மரக்கைகள்"], "x": ["King Ramapandian had punished the chieftain who did this, and given the sculptor wooden hands. He took up his tools again.", "கையை வெட்டச் சொன்ன சிற்றரசனை ராமபாண்டியர் தண்டித்தார்; சிற்பிக்கு மரக்கை பொருத்தினார். அவர் மீண்டும் உளியை எடுத்தார்."], "b": ["See what he did", "அவர் என்ன செய்தார்?"], "c": ["Back to the work", "மீண்டும் வேலைக்கு"], "n": ["He pinched the cheek as one does a child’s. Look for the mark, they say, when the lamp is held up.", "குழந்தையைக் கொஞ்சுவது போலக் கன்னத்தைக் கிள்ளினார். தீபம் காட்டும்போது அந்த வடுவைத் தேடிப் பாருங்கள்."], "r": ["dm"]},
+"festlead":["Ten days in Margazhi, ending on Thiruvathirai. On the seventh day the dancer is dressed all in white.", "மார்கழியில் பத்து நாள் விழா; திருவாதிரையன்று நிறைவு. ஏழாம் நாள் வெள்ளை சாத்தி."],
+"festr":["tk"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Ten days to Thiruvathirai", "திருவாதிரை வரை 10 நாள்"], "r": ["tk"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the temple blogs and YouTube were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, கோயில் வலைப்பதிவுகள், யூடியூப் ஆகியவற்றையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A hall for the dance", "ஆடுவதற்கு ஒரு மண்டபம்"], "x": ["Nataraja has a hall of his own, with paintings on its walls. Most have faded, but you can still make out Patanjali, Vyaghrapada and Manickavasagar.", "நடராஜருக்குத் தனி மண்டபம். சுவரில் பழைய ஓவியங்கள்; பெரும்பாலும் மங்கிவிட்டன. பதஞ்சலி, வியாக்ரபாதர், மாணிக்கவாசகர் மட்டும் இன்னும் தெரிகிறார்கள்."], "r": ["tk"]},
+{"t": ["The ball in the yali’s mouth", "யாளி வாயில் உருளும் பந்து"], "x": ["A stone yali holds a ball of stone between its teeth. Put in a finger and it rolls, but it will not come out.", "யாளியின் பற்களுக்கு நடுவே ஒரு கல் உருண்டை. விரலால் தள்ளினால் உருளும்; வெளியே மட்டும் வராது!"], "r": ["tk"]},
+{"t": ["A hall in the water", "நீருக்கு நடுவே மண்டபம்"], "x": ["The tank is beside the temple, with a small pillared hall in the middle of it.", "கோயிலுக்குப் பக்கத்திலேயே குளம்; நடுவில் சின்ன மண்டபம்."], "r": ["ft"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The pond the elephants went round", "யானைகள் வலம் வந்த குளம்"], "x": ["A Pandya princess was ill, and no physician could help her. Someone had seen a herd of elephants walk slowly round a pond, as if it were a shrine. They brought the girl there, she bathed, and she was well. Her father built the temple beside it. The pond the elephants went round, Kari Valam Vantha Kulam, became Karuvelankulam.", "பாண்டிய இளவரசிக்கு நோய்; எந்த மருத்துவராலும் முடியவில்லை. ஒரு யானைக் கூட்டம் கோயிலைச் சுற்றுவது போல ஒரு குளத்தை வலம் வந்ததாம்! அங்கே அழைத்துச் சென்று நீராட வைத்தார்கள்; குணமானாள். அரசர் பக்கத்திலேயே கோயில் கட்டினார். கரி வலம் வந்த குளம், கருவேலங்குளம் ஆனது."], "r": ["ft", "tk"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The guards who took pity", "இரக்கப்பட்ட காவலர்கள்"], "x": ["The guards were told to kill the sculptor, so that no one else should own such a dancer. They could not do it. They cut off his hands and let him live. When King Ramapandian heard, he did the same to the chieftain who gave the order.", "இதுபோல வேறு யாருக்கும் சிலை கிடைக்கக் கூடாது என்று, சிற்பியைக் கொல்லச் சொன்னான் வீரபாண்டியன். காவலர்களுக்கு மனம் வரவில்லை. கைகளை மட்டும் வெட்டி உயிரோடு விட்டார்கள். கேள்விப்பட்ட ராமபாண்டியர், ஆணையிட்டவனுக்கும் அதே தண்டனையைக் கொடுத்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The temple is of the 11th or 12th century.”", "“11, 12-ஆம் நூற்றாண்டுக் கோயில்.”"], "v": ["Sources differ", "ஆதாரங்கள் வேறுபடுகின்றன"], "k": "diff", "x": ["The temple blogs give it to a Pandya king of that time. Tamil Wikipedia says 18th century. Most likely an old temple was built again later, but we found no study of it.", "கோயில் வலைப்பதிவுகள் பாண்டியர் காலம் என்கின்றன. தமிழ் விக்கிப்பீடியா 18-ஆம் நூற்றாண்டு என்கிறது. பழைய கோயிலைப் பின்னர் திருத்திக் கட்டியிருக்கலாம்; ஆய்வு எதுவும் கிடைக்கவில்லை."], "r": ["ft", "wt"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The second image, set up by King Singavarman.", "இரண்டாவது சிலை; சிங்கவர்மன் பிரதிஷ்டை செய்தது.", ""], ["chepparai", "The first image, carried south.", "முதல் சிலை; தெற்கே சுமந்து வந்தது.", "46"], ["karisoolnthamangalam", "One of the two made for Veerapandian.", "வீரபாண்டியன் செய்வித்த இரண்டில் ஒன்று.", "20"], ["kattarimangalam", "The other made for Veerapandian.", "வீரபாண்டியன் செய்வித்த மற்றொன்று.", "44"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nanguneri", "The well of oil.", "எண்ணெய்க் கிணறு உள்ள பெருமாள் கோயில்.", "16"], ["thirukurungudi", "Vishnu in five forms, under the hills.", "மலையடிவாரத்தில் ஐந்து நம்பிகள்.", "13"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
+],
+"trips":[
+{"n": ["Four Natarajas in one morning", "ஒரே காலையில் நான்கு நடராஜர்கள்"], "km": 95.5, "mode": "driving", "x": ["Be at Chepparai at six. The road goes by Pathamadai and Kalakkad to Kattarimangalam. Most shut by ten or eleven, so do not linger over breakfast.", "ஆறு மணிக்கே செப்பறையில் இருங்கள். பத்தமடை, களக்காடு வழியாகக் கட்டாரிமங்கலம். பதினொன்றுக்குள் சாத்திவிடுவார்கள்; காலை உணவில் நேரம் போக்க வேண்டாம்."], "s": [["chepparai", 0], ["karisoolnthamangalam", 31.0], ["karuvelankulam", 20.5], ["kattarimangalam", 44.0]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Nanguneri station, about 16 km by road", "நாங்குநேரி ரயில் நிலையம், சாலை வழி சுமார் 16 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Go to Kalakkad by bus from Tirunelveli or Cheranmahadevi. Take an auto from there.", "திருநெல்வேலி அல்லது சேரன்மகாதேவியிலிருந்து பேருந்தில் களக்காடு. அங்கிருந்து ஆட்டோ."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kalakkad", "களக்காடு", 3, "Kalakkad, Tirunelveli district, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 36, "Tirunelveli, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 54, "Nagercoil, Tamil Nadu"]]}, "air": {"x": ["By road it is about 70 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 70 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The five Natarajas, one after another (a short film)", "ஐந்து நடராஜர் கோயில்கள், ஒரே பார்வையில் (குறும்படம்)"], "u": "https://www.youtube.com/watch?v=apqszsAz6pM"}
+],
+"refs":{
+"dm": ["Chepparai Nataraja, with the story of the five images, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=792", "press"],
+"ft": ["Soundara Pandeeswar Temple, Tamilnadu Tourism, a travel blog", "https://tamilnadu-favtourism.blogspot.com/2017/05/soundara-pandeeswar-temple-natarajar.html", "blog"],
+"tk": ["Soundara Pandeeswarar, Mela Karuvelankulam, Tamil Nadu Temples Project", "https://tntemplesproject.in/2016/12/23/soundara-pandeeswarar-mela-karivelankulam-tirunelveli/", "blog"],
+"wt": ["Soundara Pandeeswarar Temple, Tamil Wikipedia", "https://ta.wikipedia.org/wiki/மேல_கருவேலன்குளம்_சௌந்திரபாண்டீஸ்வரர்_கோயில்", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.5364/77.5488", "map"]
+}
+}

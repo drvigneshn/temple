@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvalanchuzhi", "The Ganesha shrine of this town-wide temple.", "இந்த ஊர்க் கோயில்களில் பிள்ளையார் சந்நிதி.", "16"], ["swamimalai", "Its Murugan.", "முருகன் சந்நிதி.", "15"], ["suriyanar", "Its Sun.", "சூரியன் சந்நிதி.", "6.4"], ["chidambaram", "Its Nataraja.", "நடராஜர் சந்நிதி.", "63"]], "r": ["dm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirubuvanam", "Sarabeswarar, who calmed Narasimha.", "நரசிம்மரைச் சாந்தப்படுத்திய சரபேஸ்வரர்.", "2.2"], ["oppiliappan", "The Perumal who eats without salt.", "உப்பில்லாமல் சாப்பிடும் பெருமாள்.", "4.9"], ["thirunageswaram", "Rahu and his milk.", "ராகுவும் பாலும்.", "5.1"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirubuvanam", "Sarabeswarar, who calmed Narasimha.", "நரசிம்மரைச் சாந்தப்படுத்திய சரபேஸ்வரர்.", "2.2"], ["oppiliappan", "The Perumal who eats without salt.", "உப்பில்லாமல் சாப்பிடும் பெருமாள்.", "4.9"], ["thirunageswaram", "Rahu and his milk.", "ராகுவும் பாலும்.", "5.1"], ["konerirajapuram", "A Nataraja taller than a man.", "ஆளை விட உயரமான நடராஜர்.", "14"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["East of Kumbakonam", "கும்பகோணத்துக்குக் கிழக்கே"], "km": 8.6, "mode": "driving", "x": ["Be at Thirubuvanam by seven. Thiruvidaimarudur is large and shuts at eleven. The sun god is last, before noon.", "ஏழு மணிக்குள் திருபுவனம். திருவிடைமருதூர் பெரிய கோயில்; பதினொன்றுக்குச் சாத்தும். கடைசியாகச் சூரியனார், நண்பகலுக்குள்."], "s": [["thirubuvanam", 0], ["thiruvidaimarudur", 2.2], ["suriyanar", 6.4]], "r": ["osm"]}

@@ -1,0 +1,51 @@
+{
+"id":"karisoolnthamangalam",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.68634, 77.5964],
+"lead":["They had only stopped to rest. When they tried to lift the image again it would not move. In the night Shiva told the king why: he had seen the green fields under the dark clouds, and wanted to stay.", "சற்று இளைப்பாறத்தான் சிலையை இறக்கி வைத்தார்கள். திரும்பத் தூக்கினால் அசையவே இல்லை! இரவில் அரசரின் கனவில் சிவன் சொன்னார்: ‘கருமேகம் சூழ்ந்த இந்தப் பசுமையான ஊர் எனக்குப் பிடித்துவிட்டது. இங்கேயே இருக்கிறேன்.’"],
+"facts":[
+{"k": ["Nataraja", "நடராஜர்"], "v": ["Kanagasabapathi", "கனகசபாபதி"], "r": ["ks"]},
+{"k": ["Shiva", "மூலவர்"], "v": ["Sundareswarar", "சுந்தரேஸ்வரர்"], "r": ["ks"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Sundarambikai", "சுந்தராம்பிகை"], "r": ["ks"]},
+{"k": ["Built by", "கட்டியவர்"], "v": ["Maravarman Sundara Pandya, 1216 to 1238", "மாறவர்மன் சுந்தர பாண்டியன், 1216–1238"], "r": ["ks"]}
+],
+"tips":[
+{"t": ["Two temples, one village", "ஒரே ஊரில் இன்னொரு கோயில்"], "x": ["By the river stands Venkatachalapathi, with a well-loved Chakrathazhwar. The Nataraja temple is the small one at the east end of the Brahmin street.", "ஆற்றங்கரையில் வெங்கடாசலபதி கோயிலும் சக்கரத்தாழ்வாரும் இருக்கிறார்கள். நடராஜர் கோயில் அக்ரஹாரத்தின் கிழக்குக் கோடியில்; சிறியது."], "r": ["ks", "fv"]}
+],
+"rahas":{"pair":{"file": "photos/karisoolnthamangalam", "w": 800, "h": 580, "deep": [-12.0, 248.5, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["Why will he not move?", "ஏன் அசையவில்லை?"], "t": ["Pull as they might", "எவ்வளவு முயன்றும்"], "x": ["They put poles under the image and heaved. It did not stir.", "கம்பு கொடுத்து நெம்பிப் பார்த்தார்கள். துளியும் அசையவில்லை."], "b": ["Look round the village", "ஊரைச் சுற்றிப் பாருங்கள்"], "c": ["Back to the image", "மீண்டும் சிலைக்கு"], "n": ["Dark clouds overhead, and elephants all round, says the name. Who would want to leave?", "மேலே கருமேகம்; சுற்றிலும் யானைகள். ஊர்ப் பெயரே அதைத்தான் சொல்கிறது. யாருக்குத்தான் கிளம்ப மனம் வரும்?"], "r": ["ks"]},
+"festlead":["Thiruvathirai in Margazhi is the day. The doors of all four Nataraja temples stay open from morning to night.", "மார்கழித் திருவாதிரைதான் பெரிய நாள். நான்கு நடராஜர் கோயில்களும் அன்று நாள் முழுவதும் திறந்திருக்கும்."],
+"festr":["dm"],
+"year":[
+{"k": ["December – January", "மார்கழி"], "v": ["Thiruvathirai, for Nataraja", "நடராஜருக்குத் திருவாதிரை"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the temple blogs and YouTube were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியா, கோயில் வலைப்பதிவுகள், யூடியூப் ஆகியவற்றையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A long name", "நீளமான பெயர்"], "x": ["Kari can mean an elephant, or something dark. So it is the blessed place ringed by elephants, or by rain clouds. Take your pick. An old inscription calls it Kalijayamangalam.", "கரி என்றால் யானை; கருமை என்றும் பொருள். யானைகள் சூழ்ந்த மங்கலமா, கருமேகங்கள் சூழ்ந்த மங்கலமா? உங்களுக்குப் பிடித்ததை எடுத்துக்கொள்ளுங்கள்! பழைய கல்வெட்டில் கலிஜயமங்கலம்."], "r": ["ks"]},
+{"t": ["A new goddess", "புதிய அம்மன் சிலை"], "x": ["The nose of the old Sundarambikai was damaged. An image with a flaw is not worshipped, so another was made.", "பழைய சுந்தராம்பிகை சிலையின் மூக்கு சேதமானது. குறையுள்ள சிலையை வழிபடுவதில்லை; அதனால் புதிதாக ஒன்று செய்தார்கள்."], "r": ["ks"]},
+{"t": ["Ten inscriptions", "பத்துக் கல்வெட்டுகள்"], "x": ["Small as it is, ten are cut in its stone. Six are of the Pandya kings.", "சின்னக் கோயில்தான். ஆனால் பத்துக் கல்வெட்டுகள்; அதில் ஆறு பாண்டியர் காலத்தவை."], "r": ["ks"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Two for Veerapandian", "வீரபாண்டியனுக்கு இரண்டு"], "x": ["Veerapandian, a chieftain under King Ramapandian, saw the dancer of Chepparai and wanted two just like him. They were made, and he was overjoyed. Then a bad thought came: nobody else must ever have one. He ordered the sculptor killed. One of the two stands here. What happened to the sculptor is told at Karuvelankulam.", "ராமபாண்டியரின் கீழ் இருந்த சிற்றரசன் வீரபாண்டியன். செப்பறை நடராஜரைப் பார்த்ததும் ‘இதுபோல எனக்கு இரண்டு வேண்டும்’ என்றான். சிலைகள் தயாரானதும் ஒரே மகிழ்ச்சி! பிறகு ஒரு கெட்ட எண்ணம்: இதுபோல வேறு யாருக்கும் கிடைக்கக் கூடாது. சிற்பியைக் கொல்ல ஆணையிட்டான். அந்த இரண்டில் ஒன்று இங்கே. சிற்பி என்ன ஆனார்? கருவேலங்குளம் கோயிலில் தெரியும்."], "r": ["dm"], "go": []}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The second image, set up by King Singavarman.", "இரண்டாவது சிலை; சிங்கவர்மன் பிரதிஷ்டை செய்தது.", ""], ["chepparai", "The first image, carried south.", "முதல் சிலை; தெற்கே சுமந்து வந்தது.", "31"], ["karuvelankulam", "Made with wooden hands, pinched on the cheek.", "மரக்கையால் செய்தது; கன்னத்தில் கிள்ளிய வடு.", "20"], ["kattarimangalam", "The other made for Veerapandian.", "வீரபாண்டியன் செய்வித்த மற்றொன்று.", "43"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nellaiappar", "The copper hall, and pillars that sing.", "தாமிர சபையும் இசைத் தூண்களும்.", "18"], ["papanasam", "Where the river leaves the hills.", "மலையிலிருந்து ஆறு இறங்கும் இடம்.", "30"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
+],
+"trips":[
+{"n": ["Four Natarajas in one morning", "ஒரே காலையில் நான்கு நடராஜர்கள்"], "km": 95.5, "mode": "driving", "x": ["Be at Chepparai at six. The road goes by Pathamadai and Kalakkad to Kattarimangalam. Most shut by ten or eleven, so do not linger over breakfast.", "ஆறு மணிக்கே செப்பறையில் இருங்கள். பத்தமடை, களக்காடு வழியாகக் கட்டாரிமங்கலம். பதினொன்றுக்குள் சாத்திவிடுவார்கள்; காலை உணவில் நேரம் போக்க வேண்டாம்."], "s": [["chepparai", 0], ["karisoolnthamangalam", 31.0], ["karuvelankulam", 20.5], ["kattarimangalam", 44.0]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Cheranmahadevi station, about 7 km by road", "சேரன்மகாதேவி ரயில் நிலையம், சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Tirunelveli and Cheranmahadevi stop at Pathamadai. The village is about three kilometres from the turning there.", "திருநெல்வேலி – சேரன்மகாதேவிப் பேருந்துகள் பத்தமடையில் நிற்கும். அங்கிருந்து விலக்குச் சாலையில் சுமார் 3 கி.மீ."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tirunelveli", "திருநெல்வேலி", 21, "Tirunelveli, Tamil Nadu"], ["Kalakkad", "களக்காடு", 23, "Kalakkad, Tirunelveli district, Tamil Nadu"], ["Thoothukudi", "தூத்துக்குடி", 70, "Thoothukudi, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 73, "Nagercoil, Tamil Nadu"]]}, "air": {"x": ["By road it is about 56 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 56 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Kanagasabapathi of Karisoolnthamangalam (a short film)", "கரிசூழ்ந்தமங்கலம் கனகசபாபதி (குறும்படம்)"], "u": "https://www.youtube.com/watch?v=SNCMDraCod4"},
+{"k": "watch", "t": ["The five Natarajas, one after another (a short film)", "ஐந்து நடராஜர் கோயில்கள், ஒரே பார்வையில் (குறும்படம்)"], "u": "https://www.youtube.com/watch?v=apqszsAz6pM"}
+],
+"refs":{
+"dm": ["Chepparai Nataraja, with the story of the five images, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=792", "press"],
+"ks": ["Kanagasabapathi Temple, the village’s own pages", "https://sites.google.com/site/karisulndamangalam/abouttemples/arulmigu-kanagasababathi-temple", "blog"],
+"fv": ["Venkatachalapathy Temple, Karisulndamangalam, Tamilnadu Tourism, a travel blog", "https://tamilnadu-favtourism.blogspot.com/2017/05/venkatachalapathy-temple-chakrathazhwar.html", "blog"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.68634/77.5964", "map"]
+}
+}

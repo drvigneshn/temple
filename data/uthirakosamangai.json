@@ -46,7 +46,8 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["chidambaram", "The dancer’s own hall, where the poet went in and did not come out.", "ஆடலரசரின் சபை; கவிஞர் உள்ளே சென்று வெளியே வராத இடம்.", ""], ["avudaiyarkoil", "Where he met his teacher under a tree.", "மரத்தடியில் அவர் குருவைக் கண்ட ஊர்.", "108"], ["tiruvannamalai", "The pillar of fire about which Brahma lied.", "பிரம்மா பொய் சொன்ன அந்தத் தீத்தூண்.", ""]], "r": ["dm", "osm"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["thirupullani", "Rama on his bed of grass.", "புல் படுக்கையில் இராமர்.", "11"], ["devipattinam", "Nine stones in the sea.", "கடலுக்குள் ஒன்பது கற்கள்.", "30"], ["rameswaram", "The linga of sand.", "மணல் லிங்கம்.", "68"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["thirupullani", "Rama on his bed of grass.", "புல் படுக்கையில் இராமர்.", "11"], ["devipattinam", "Nine stones in the sea.", "கடலுக்குள் ஒன்பது கற்கள்.", "30"], ["rameswaram", "The linga of sand.", "மணல் லிங்கம்.", "68"]], "r": ["osm"]},
+{"id": "nataraja", "n": ["Nataraja temples", "நடராஜர் கோயில்கள்"], "c": "nataraja"}
 ],
 "trips":[
 {"n": ["A day from Ramanathapuram", "இராமநாதபுரத்திலிருந்து ஒரு நாள்"], "km": 77, "mode": "driving", "x": ["Start early. Thirupullani closes at a quarter past twelve; Devipattinam is open right through the day. At Sethukarai you stand on the shore where Rama is said to have begun his bridge.", "காலையிலேயே கிளம்புங்கள். திருப்புல்லாணியில் பகல் 12.15-க்கு நடை சாத்துவார்கள்; தேவிபட்டினம் நாள் முழுவதும் திறந்திருக்கும். சேதுக்கரை, இராமர் பாலம் கட்டத் தொடங்கியதாகச் சொல்லும் கடற்கரை."], "r": ["osm", "hrp", "dmd", "dmp"], "s": [[["Ramanathapuram station", "இராமநாதபுரம் ரயில் நிலையம்", 9.3636, 78.8386], 0], ["uthirakosamangai", 16.3], ["thirupullani", 11], [["Sethukarai", "சேதுக்கரை", 9.24848, 78.84323], 4.7], ["devipattinam", 29.3], [["Ramanathapuram station", "இராமநாதபுரம் ரயில் நிலையம்", 9.3636, 78.8386], 15.2]]}

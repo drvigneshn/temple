@@ -51,7 +51,8 @@ const both = (A, B) => A.flatMap(p => B.map(q => [Math.max(p[0], q[0]), Math.min
 day(list.hours.checked, 'hours.checked'); for (const k in list.hours.by) { const [n, t] = list.hours.by[k]; pair(n, `hours.by.${k}`); ok(type.has(t), `hours.by.${k}: unknown type ${t}`); }
 const usedBy = new Set();
 for (const t of list.temples) {
-  const at = `temple ${t.id}: opening hours`, o = t.o; if (!o?.h?.length) { bad.push(`${at} are missing`); continue; }
+  const at = `temple ${t.id}: opening hours`, o = t.o; if (!o?.h) { bad.push(`${at} are missing`); continue; }
+  if (!o.h.length) { ok(o.x, `${at}: with no source for the hours, x should say so`); if (o.x) pair(o.x, at); if (o.on) day(o.on, at); continue; }
   for (const [k, u, h, v = {}] of o.h) {
     usedBy.add(k); ok(list.hours.by[k], `${at}: no source called ${k} in hours.by`); ok(/^https:\/\/\S+$/.test(u), `${at}: ${k} needs an https address`); span(h, at);
     for (const d in v.d || {}) { ok(/^[0-6]+$/.test(d), `${at}: weekdays are digits, Sunday is 0`); span(v.d[d], at); }
