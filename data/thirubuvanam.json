@@ -1,0 +1,56 @@
+{
+"id":"thirubuvanam",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.9902, 79.4339],
+"lead":["Shiva here is Kampahareswarar, the one who takes away trembling. In the next shrine stands Sarabeswarar, seven feet tall: part lion, part man, part bird. Even Narasimha’s anger cooled when he came down.", "இங்கே சிவனுக்குப் பெயர் கம்பகரேஸ்வரர்: நடுக்கத்தை நீக்குபவர்! பக்கத்துச் சந்நிதியில் ஏழடி உயரத்தில் சரபேஸ்வரர்: பாதி சிங்கம், பாதி மனிதர், பாதிப் பறவை. நரசிம்மரின் கோபமே இவர் முன் அடங்கியது!"],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Kampahareswarar, a linga that formed by itself", "கம்பகரேஸ்வரர்; சுயம்பு"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Dharmasamvardhini, Aram Valartha Nayaki", "தர்மசம்வர்த்தினி, அறம் வளர்த்த நாயகி"], "r": ["dm"]},
+{"k": ["Known for", "சிறப்பு"], "v": ["Sarabeswarar", "சரபேஸ்வரர்"], "r": ["dm"]},
+{"k": ["Built by", "கட்டியவர்"], "v": ["Kulothunga Chola III, about 1200", "மூன்றாம் குலோத்துங்க சோழன், சுமார் கி.பி. 1200"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["Which day", "எந்த நாள்"], "x": ["Friday, Saturday, Sunday, the eighth moon day and the full moon have special pujas for Sarabeswarar, and crowds. Come midweek for quiet.", "வெள்ளி, சனி, ஞாயிறு, அஷ்டமி, பவுர்ணமி நாட்களில் சரபேஸ்வரருக்குச் சிறப்புப் பூஜை; கூட்டமும் உண்டு. அமைதி வேண்டுமென்றால் வார நடுவில்."], "r": ["dm"]},
+{"t": ["If you have a tremor", "கை நடுங்கினால்"], "x": ["People with shaking hands and weak nerves pray here. Pray, and go on seeing your doctor too.", "கை நடுக்கம், நரம்புத் தளர்ச்சி உள்ளவர்கள் இங்கே வேண்டுகிறார்கள். வேண்டுங்கள்; மருத்துவரையும் தொடர்ந்து பாருங்கள்."], "r": ["dm"]},
+{"t": ["Silk, a street away", "பக்கத்துத் தெருவில் பட்டு"], "x": ["This is the town of Thirubuvanam silk, which has its own government mark of origin. The weavers’ society sells it.", "திருபுவனம் பட்டு இந்த ஊருடையது; புவிசார் குறியீடு பெற்றது. நெசவாளர் கூட்டுறவுச் சங்கத்திலேயே வாங்கலாம்."], "r": ["dc"]}
+],
+"rahas":{"pair":{"file": "photos/thirubuvanam", "w": 800, "h": 580, "deep": [-13.1, 408.2, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["The god who calmed a god", "தெய்வத்தின் கோபம் தணிந்த கதை"], "t": ["Narasimha is still angry", "தணியாத கோபம்"], "x": ["The demon is dead, but the man-lion shakes with anger, and the worlds shake with him.", "அசுரன் இறந்துவிட்டான். ஆனால் நரசிம்மரின் கோபம் அடங்கவில்லை; உலகங்கள் நடுங்குகின்றன."], "b": ["Call Sarabeswarar", "சரபேஸ்வரரை அழையுங்கள்"], "c": ["Back to the anger", "மீண்டும் கோபம்"], "n": ["Shiva comes down with wings and a lion’s face, and holds him until he is quiet.", "சிறகோடும் சிங்க முகத்தோடும் சிவன் இறங்குகிறார். அணைத்துக்கொள்கிறார்; நரசிம்மர் அமைதியாகிறார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour.", "ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The tower like Thanjavur’s", "தஞ்சாவூர் போல ஒரு விமானம்"], "x": ["The tall tower stands over the sanctum, not the gate, as in the Big Temple.", "உயரமான கோபுரம் வாசலில் இல்லை; கருவறைக்கு மேல்! தஞ்சைப் பெரிய கோயிலைப் போலவே."], "r": ["wk"]}, {"n": ["Sarabeswarar", "சரபேஸ்வரர்"], "x": ["He has a shrine to himself. Look for the wings, the lion’s face, and Narasimha held in his arms.", "இவருக்குத் தனிச் சந்நிதி. சிறகு, சிங்க முகம், கைகளில் நரசிம்மர்: மூன்றையும் பாருங்கள்."], "r": ["dm", "wk"]}, {"n": ["The Ramayana in stone", "கல்லில் இராமாயணம்"], "x": ["Small panels run along the base of the walls. Walk slowly, with the morning light on them.", "சுவரின் அடிப்பகுதியில் சின்னச் சின்னச் சிற்பங்கள். காலை வெளிச்சத்தில் மெதுவாக நடந்து பாருங்கள்."], "r": ["wk"]}, {"n": ["The king’s writing", "அரசரின் கல்வெட்டு"], "x": ["On the south wall Kulothunga tells of his victory in the north, in whose memory he built this.", "தெற்குச் சுவரில் வடநாட்டு வெற்றியைச் சொல்கிறார் குலோத்துங்கன். அதன் நினைவாகக் கட்டியதுதான் இந்தக் கோயில்."], "r": ["wk"]}]},
+"festlead":["Panguni Uthiram brings eighteen days of festival. On the Sunday after it, Sarabeswarar rides a silver car at night.", "பங்குனி உத்திரத்துக்குப் பதினெட்டு நாள் விழா. முடிந்த அடுத்த ஞாயிறு இரவு சரபேஸ்வரர் வெள்ளி ரதத்தில் வருவார்."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Uthiram, eighteen days", "பங்குனி உத்திரப் பிரம்மோற்சவம், 18 நாள்"], "r": ["dm"]},
+{"k": ["The Sunday after", "அடுத்த ஞாயிறு"], "v": ["Sarabeswarar’s own festival", "சரப உற்சவம்"], "r": ["dm"]},
+{"k": ["Every full moon", "ஒவ்வொரு பவுர்ணமி"], "v": ["A walk round the streets", "வீதி வலம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The fourth of four", "நான்கில் நான்காவது"], "x": ["Thanjavur, Gangaikonda Cholapuram, Darasuram, and last this one: the great towers of the Cholas. The first three are World Heritage. This one you may have almost to yourself.", "தஞ்சாவூர், கங்கைகொண்ட சோழபுரம், தாராசுரம்; கடைசியாக இது. சோழர்களின் நான்கு பெரிய கோயில்கள். முதல் மூன்றும் உலகப் பாரம்பரியச் சின்னங்கள். இங்கே கூட்டம் குறைவு!"], "r": ["wk"]},
+{"t": ["Eleven weeks", "பதினொரு வாரம்"], "x": ["Those with a worry have an archana done for Sarabeswarar for eleven weeks running.", "கவலையோடு வருபவர்கள் பதினொரு வாரம் தொடர்ந்து சரபேஸ்வரருக்கு அர்ச்சனை செய்கிறார்கள்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Who could calm the lion?", "சிங்கத்தை யார் அடக்குவது?"], "x": ["Narasimha had torn open the demon Hiranya, but his rage would not stop. The gods ran to Shiva. He came as Sarabha, with the wings of a great bird, the face of a lion and the body of a man. On his wings were the goddesses Pratyangira and Sulini. Narasimha grew quiet.", "இரணியனைக் கிழித்த பிறகும் நரசிம்மரின் உக்கிரம் அடங்கவில்லை. தேவர்கள் சிவனிடம் ஓடினார்கள். பறவைச் சிறகு, சிங்க முகம், மனித உடல் கொண்டு சரபராக வந்தார் சிவன். சிறகுகளில் பிரத்தியங்கிராவும் சூலினியும். நரசிம்மர் சாந்தமானார்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The king who shook", "நடுங்கிய அரசர்"], "x": ["King Varaguna had killed a Brahmin by accident, and a dread came on him. His body would not stop shaking. Here it stopped. So this is the Shiva who removes trembling.", "வரகுண பாண்டியர் தெரியாமல் ஓர் அந்தணரின் சாவுக்குக் காரணமானார். அன்று முதல் பயம்; உடம்பெல்லாம் நடுக்கம். இங்கே வந்ததும் நடுக்கம் நின்றது! அதனால்தான் ‘நடுக்கம் தீர்த்த நாயகன்’."], "r": ["dm"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "chola", "n": ["The great towers of the Cholas", "சோழர்களின் பெரிய கோயில்கள்"], "p": [["thanjavur", "The first, and the tallest.", "முதலாவது; மிக உயரமானது.", "46"], ["gangaikonda", "Built by Rajendra, his son.", "மகன் இராஜேந்திரன் கட்டியது.", ""], ["darasuram", "Small, and full of carvings.", "சின்னது; சிற்பம் நிறைந்தது.", "11"]], "r": ["wk"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvidaimarudur", "King Varaguna went there too.", "வரகுண அரசர் அங்கும் சென்றார்.", "2.2"], ["thirunageswaram", "Rahu and his milk.", "ராகுவும் பாலும்.", "4.2"], ["kumbeswarar", "The pot of Kumbakonam.", "கும்பகோணத்தின் கும்பம்.", "8.1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["East of Kumbakonam", "கும்பகோணத்துக்குக் கிழக்கே"], "km": 8.6, "mode": "driving", "x": ["Be at Thirubuvanam by seven. Thiruvidaimarudur is large and shuts at eleven. The sun god is last, before noon.", "ஏழு மணிக்குள் திருபுவனம். திருவிடைமருதூர் பெரிய கோயில்; பதினொன்றுக்குச் சாத்தும். கடைசியாகச் சூரியனார், நண்பகலுக்குள்."], "s": [["thirubuvanam", 0], ["thiruvidaimarudur", 2.2], ["suriyanar", 6.4]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 7 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Kumbakonam towards Mayiladuthurai stop here.", "கும்பகோணத்திலிருந்து மயிலாடுதுறை செல்லும் பேருந்துகள் இங்கே நிற்கும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 7, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 28, "Mayiladuthurai, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 45, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 114, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 105 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 105 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thirubuvanam Kampaheswarar temple", "திருபுவனம் கம்பகரேஸ்வரர் கோயில்"], "u": "https://www.youtube.com/watch?v=_t1hhgt5QnE"},
+{"k": "watch", "t": ["The temple of Sarabeswarar", "திருபுவனம் சரபேஸ்வரர் ஆலயம்"], "u": "https://www.youtube.com/watch?v=2QDvbe_qP9s"}
+],
+"refs":{
+"dm": ["Kampahareswarar Temple, Thirubuvanam, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=389", "press"],
+"wk": ["Kampaheswarar Temple, Thirubuvanam, Wikipedia", "https://en.wikipedia.org/wiki/Kampaheswarar_Temple,_Thirubuvanam", "ency"],
+"dc": ["Thirubuvanam silk saree gets GI tag, Deccan Chronicle, 13 March 2019", "https://deccanchronicle.com/nation/current-affairs/130319/thirubuvanam-silk-saree-gets-gi-tag.html", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.9902/79.4339", "map"]
+}
+}

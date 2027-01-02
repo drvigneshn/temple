@@ -38,7 +38,7 @@
 {"c": ["“The map puts it beyond Mayiladuthurai.”", "“மயிலாடுதுறைக்கு அப்பால் என்று காட்டுகிறது.”"], "v": ["The wrong village", "அது வேறு ஊர்"], "k": "no", "x": ["The English Wikipedia page carries a map point that is some 50 km away. The temple is south of Kumbakonam. Use the directions button here.", "ஆங்கில விக்கிப்பீடியா பக்கத்தில் உள்ள வரைபடப் புள்ளி சுமார் 50 கி.மீ. தள்ளி இருக்கிறது. கோயில் கும்பகோணத்துக்குத் தெற்கே. இங்கே உள்ள வழிகாட்டிப் பொத்தானைப் பயன்படுத்துங்கள்."], "r": ["wk", "osm"]}
 ],
 "links":[
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["darasuram", "The stone chariot of the Cholas.", "சோழர்களின் கல்தேர்.", "5.2"], ["sarangapani", "A sanctum shaped like a chariot.", "தேர் வடிவச் சந்நிதி.", "5.5"], ["nachiyarkovil", "Where the goddess goes first.", "தாயார் முன்னே செல்லும் ஊர்.", "9.3"]], "r": ["osm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["darasuram", "The stone chariot of the Cholas.", "சோழர்களின் கல்தேர்.", "5.2"], ["sarangapani", "A sanctum shaped like a chariot.", "தேர் வடிவச் சந்நிதி.", "5.5"], ["nachiyarkovil", "Where the goddess goes first.", "தாயார் முன்னே செல்லும் ஊர்.", "9.3"], ["pattiswaram", "Durga of the Chola palace.", "சோழர் மாளிகையின் துர்க்கை.", "3.8"]], "r": ["osm"]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"}
 ],
 "trips":[

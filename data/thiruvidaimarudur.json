@@ -1,0 +1,61 @@
+{
+"id":"thiruvidaimarudur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.9949, 79.4517],
+"lead":["A Pandya king came running in by the east gate with a ghost at his heels. It had to wait outside. He was told to leave by another way, and it is said to be waiting still. To this day people here come in by one gate and go out by another.", "ஒரு பாண்டிய அரசர் கிழக்கு வாசல் வழியே ஓடிவந்தார்; பின்னாலேயே ஒரு பிரம்மஹத்தி! அதனால் உள்ளே வர முடியவில்லை. ‘வேறு வழியாகப் போ’ என்றார் சிவன். அது இன்னும் காத்திருக்கிறதாம்! இன்றும் பலர் ஒரு வாசலில் நுழைந்து மறு வாசலில் வெளியேறுகிறார்கள்."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Mahalingaswamy, a linga that formed by itself", "மகாலிங்க சுவாமி; சுயம்பு"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Brihatsundara Kujambigai", "பிருகத்சுந்தர குஜாம்பிகை"], "r": ["dm"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Marudam, the arjuna tree", "மருத மரம்"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Sambandar, Appar, Sundarar and Manickavasagar", "சம்பந்தர், அப்பர், சுந்தரர், மாணிக்கவாசகர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["In by one gate, out by another", "நுழைவது ஒரு வாசல், வெளியேறுவது வேறு வாசல்"], "x": ["People come in from the east and do not leave that way. Keep your footwear with you, or with your driver.", "கிழக்கில் நுழைந்தவர்கள் அதே வழியில் திரும்புவதில்லை. செருப்பை ஓட்டுநரிடமே விட்டுவிட்டு வாருங்கள்."], "r": ["dm"]},
+{"t": ["It is a long walk", "நிறைய நடக்க வேண்டும்"], "x": ["There are three great rounds inside. If your knees trouble you, do the small inner one and rest in the mandapam.", "உள்ளே மூன்று பெரிய பிராகாரங்கள். முழங்கால் வலி என்றால் உள் சுற்று மட்டும் போதும்; மண்டபத்தில் ஓய்வெடுக்கலாம்."], "r": ["wk"]},
+{"t": ["Come by nine", "ஒன்பதுக்குள் வாருங்கள்"], "x": ["It shuts at eleven in the morning, and there is much to see.", "காலையில் பதினொன்றுக்கே சாத்திவிடுவார்கள். பார்க்க நிறைய இருக்கிறது."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvidaimarudur", "w": 800, "h": 580, "deep": [-13.1, 249.3, 1200, 870], "glow": [0.517, 0.483, 330]}, "nav": ["The ghost at the gate", "வாசலில் நின்ற பிரம்மஹத்தி"], "t": ["The king at the east gate", "கிழக்கு வாசலில் அரசர்"], "x": ["He had killed a Brahmin by accident, and the ghost of the deed never left him.", "தெரியாமல் ஓர் அந்தணரின் சாவுக்குக் காரணமானார். அந்தப் பாவம் அவரை விட்டு அகலவே இல்லை."], "b": ["Step inside", "உள்ளே போங்கள்"], "c": ["Back to the gate", "மீண்டும் வாசலுக்கு"], "n": ["The ghost could not cross the gate. He prayed, and left by the other side, free.", "பிரம்மஹத்தியால் வாசலைத் தாண்ட முடியவில்லை. அரசர் வணங்கினார்; மறுபக்கம் வழியே விடுதலையோடு வெளியேறினார்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour and a half.", "ஒன்றரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The round of the horse sacrifice", "அசுவமேதப் பிராகாரம்"], "x": ["The path just inside the first wall. Going round it is said to equal the great horse sacrifice of the kings. Begin from Murugan.", "முதல் மதிலின் உட்புறச் சுற்று. இதை வலம் வந்தால் அரசர்கள் செய்யும் அசுவமேத யாகத்தின் பலன் என்பார்கள். முருகனை வணங்கித் தொடங்குங்கள்."], "r": ["dm"]}, {"n": ["Your own star", "உங்கள் நட்சத்திரம்"], "x": ["There are twenty-seven lingas, one for each birth star. Find yours.", "இருபத்தேழு லிங்கங்கள்; நட்சத்திரத்துக்கு ஒன்று. உங்களுடையதைத் தேடிப் பாருங்கள்."], "r": ["dm"]}, {"n": ["Mookambigai", "மூகாம்பிகை"], "x": ["Her shrine looks like a temple of the north. Before her is a Sri Chakra raised like a small mountain.", "இவளது சந்நிதி வடநாட்டுக் கோயில் போல இருக்கும். முன்னே மகா மேரு வடிவில் ஸ்ரீ சக்கரம்."], "r": ["dm"]}, {"n": ["The lady with the lamp", "பாவை விளக்கு"], "x": ["A metal lady holding out a lamp, a gift of the Maratha kings. Writing runs round her base.", "விளக்கேந்தி நிற்கும் உலோகப் பாவை; மராட்டிய அரசர்களின் காணிக்கை. பீடத்தில் எழுத்துகள் உண்டு."], "r": ["wk"]}, {"n": ["Four temples in four streets", "நான்கு வீதியில் நான்கு கோயில்"], "x": ["Viswanathar, Atmanathar, Rishipureeswarar and Chokkanathar stand in the car streets. With Mahalingam in the middle they make five.", "விஸ்வநாதர், ஆத்மநாதர், ரிஷிபுரீஸ்வரர், சொக்கநாதர் நான்கு தேர் வீதிகளில். நடுவில் மகாலிங்கம். மொத்தம் ஐந்து லிங்கம்!"], "r": ["dm"]}]},
+"festlead":["Thai Poosam is the great day. All five cars go round the streets, and the god goes down to the Kaveri.", "தைப்பூசம்தான் பெருவிழா. ஐந்து தேர்களும் வீதி வலம் வரும்; சுவாமி காவிரிக்கு எழுந்தருள்வார்."],
+"festr":["dm", "mm"],
+"year":[
+{"k": ["January – February", "தை"], "v": ["Thai Poosam, ten days", "தைப்பூசப் பிரம்மோற்சவம், 10 நாள்"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["The spring festival and the god’s wedding, ten days", "வசந்த உற்சவம், திருக்கல்யாணம்; 10 நாள்"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram", "ஆடிப்பூரம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The middle one of three", "மூன்றில் நடுவானவர்"], "x": ["Shiva of the marudam tree is in three places: Srisailam in the north, Thiruppudaimarudur in the south, and here in between.", "மருத மரத்தடிச் சிவன் மூன்று ஊரில்: வடக்கே ஸ்ரீசைலம், தெற்கே திருப்புடைமருதூர், நடுவே இந்த இடைமருதூர்."], "r": ["dm"]},
+{"t": ["One temple as large as a district", "ஊர் ஊராக ஒரு கோயில்"], "x": ["In a big temple Ganesha, Murugan and the rest have shrines round the court. Here they say the shrines are whole towns: Ganesha at Valanchuzhi, Murugan at Swamimalai, the Sun at Suryanar Kovil, Nataraja at Chidambaram.", "பெரிய கோயிலில் பிள்ளையாருக்கும் முருகனுக்கும் தனித்தனிச் சந்நிதி இருக்கும். இங்கே அந்தச் சந்நிதிகள் தனித்தனி ஊர்கள்! பிள்ளையார் வலஞ்சுழியில், முருகன் சுவாமிமலையில், சூரியன் சூரியனார் கோயிலில், நடராஜர் சிதம்பரத்தில்."], "r": ["dm"]},
+{"t": ["A wall full of writing", "எழுத்து நிறைந்த சுவர்"], "x": ["149 inscriptions have been read here. The oldest are of the Chola king Parantaka I, over a thousand years ago.", "இங்கே 149 கல்வெட்டுகள். பழமையானவை முதலாம் பராந்தக சோழன் காலத்தவை; ஆயிரம் ஆண்டுக்கும் மேல்!"], "r": ["wk"]}
+],
+"verse":{"ta": "தோடொர் காதினன், பாடு மறையினன்\nகாடு பேணிநின் றாடு மருதனே", "en": "A ring in one ear, the Vedas on his lips, he loves the burning ground and dances there: he is the lord of Marudur.", "by": ["Sambandar, Tevaram 1.95. Translated for this guide.", "சம்பந்தர், தேவாரம் 1.95"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The teacher who bowed to himself", "தன்னையே வணங்கிய சிவன்"], "x": ["Shiva appeared to Uma and the sages, and then sat down to worship his own linga. “Why do you bow to yourself?” asked Uma. “I am the one who worships and the one who is worshipped,” he said. “I am showing them how it is done.”", "உமைக்கும் முனிவர்களுக்கும் காட்சி தந்தார் சிவன். பிறகு அவரே அமர்ந்து லிங்கத்துக்குப் பூஜை செய்யத் தொடங்கினார்! ‘உங்களை நீங்களே வணங்குவதா?’ என்று கேட்டாள் உமை. ‘வணங்குபவனும் நானே, வணங்கப்படுபவனும் நானே. எப்படி வணங்க வேண்டும் என்று இவர்களுக்குக் காட்டுகிறேன்’ என்றார்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The bowl and the dog", "ஓடும் நாயும்"], "x": ["Pattinathar owned nothing. His pupil Bhadragiri had been a king, but still kept a begging bowl and a stray dog that followed him. “Ask that family man at the other gate,” said Pattinathar to a beggar, who was Shiva himself. Stung, Bhadragiri threw the bowl at the dog. The bowl broke and the dog died. Then Shiva appeared and set them both free, the man and the dog. The place is now the Nayadiyar temple in East Street.", "பட்டினத்தாரிடம் ஒன்றுமே இல்லை. அவர் சீடர் பத்திரகிரியார் முன்பு அரசர்; இப்போது கையில் ஓர் ஓடும், பின்னால் வரும் ஒரு நாயும் மட்டும். பிச்சை கேட்டு வந்தவர் சிவனே! ‘அந்த வாசலில் ஒரு குடும்பஸ்தன் இருக்கிறான், அவனிடம் கேள்’ என்றார் பட்டினத்தார். வருந்திய பத்திரகிரியார் ஓட்டை நாயின் மேல் எறிந்தார். ஓடு உடைந்தது; நாயும் இறந்தது. சிவன் தோன்றி இருவருக்குமே முக்தி தந்தார். அந்த இடம் இன்று கீழவீதியில் ‘நாயடியார் கோயில்’."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Only Kollur and this temple have such a shrine of Mookambigai.”", "“இப்படி மூகாம்பிகை சந்நிதி கொல்லூரிலும் இங்கும் மட்டுமே.”"], "v": ["So the temple pages say", "கோயில் பக்கங்கள் சொல்வது"], "k": "mid", "x": ["We found it in one newspaper’s temple pages, and no full list to check it by. Kollur, in Karnataka, is certainly her great temple.", "ஒரு நாளிதழின் கோயில் பக்கத்தில் மட்டும் கண்டோம்; சரிபார்க்க முழுப் பட்டியல் கிடைக்கவில்லை. கர்நாடகத்தின் கொல்லூர்தான் அவளது பெரிய கோயில்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvalanchuzhi", "The Ganesha shrine of this town-wide temple.", "இந்த ஊர்க் கோயில்களில் பிள்ளையார் சந்நிதி.", "16"], ["swamimalai", "Its Murugan.", "முருகன் சந்நிதி.", "15"], ["suriyanar", "Its Sun.", "சூரியன் சந்நிதி.", "6.4"], ["chidambaram", "Its Nataraja.", "நடராஜர் சந்நிதி.", "63"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirubuvanam", "Sarabeswarar, who calmed Narasimha.", "நரசிம்மரைச் சாந்தப்படுத்திய சரபேஸ்வரர்.", "2.2"], ["oppiliappan", "The Perumal who eats without salt.", "உப்பில்லாமல் சாப்பிடும் பெருமாள்.", "4.9"], ["thirunageswaram", "Rahu and his milk.", "ராகுவும் பாலும்.", "5.1"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["East of Kumbakonam", "கும்பகோணத்துக்குக் கிழக்கே"], "km": 8.6, "mode": "driving", "x": ["Be at Thirubuvanam by seven. Thiruvidaimarudur is large and shuts at eleven. The sun god is last, before noon.", "ஏழு மணிக்குள் திருபுவனம். திருவிடைமருதூர் பெரிய கோயில்; பதினொன்றுக்குச் சாத்தும். கடைசியாகச் சூரியனார், நண்பகலுக்குள்."], "s": [["thirubuvanam", 0], ["thiruvidaimarudur", 2.2], ["suriyanar", 6.4]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tiruvidaimarudur halt (few trains), about 0.9 km by road", "திருவிடைமருதூர் நிறுத்தம் (ரயில்கள் குறைவு), சாலை வழி சுமார் 0.9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Kumbakonam and Mayiladuthurai pass through the town.", "கும்பகோணம் – மயிலாடுதுறைப் பேருந்துகள் ஊர் வழியாகச் செல்லும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 9, "Kumbakonam, Tamil Nadu"], ["Mayiladuthurai", "மயிலாடுதுறை", 26, "Mayiladuthurai, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 47, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 116, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 107 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 107 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvidaimarudur: the history of the temple", "திருவிடைமருதூர் மகாலிங்கேஸ்வரர் கோயில் வரலாறு"], "u": "https://www.youtube.com/watch?v=XeIx9FNCwHQ"},
+{"k": "watch", "t": ["Twenty-seven lingas for twenty-seven stars", "27 நட்சத்திரங்களுக்கும் 27 லிங்கம்"], "u": "https://www.youtube.com/watch?v=lKhNkys89Ew"}
+],
+"refs":{
+"dm": ["Mahalingaswamy Temple, Thiruvidaimarudur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=396", "press"],
+"wk": ["Mahalingeswarar Temple, Thiruvidaimarudur, Wikipedia", "https://en.wikipedia.org/wiki/Mahalingeswarar_Temple,_Thiruvidaimarudur", "ency"],
+"mm": ["Mahalingaswamy of Thiruvidaimarudur, Maalaimalar (in Tamil)", "https://www.maalaimalar.com/spirituality/thiruvidaimarudur-temple", "news"],
+"pm": ["Sambandar, Tevaram 1.95, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0151.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.9949/79.4517", "map"]
+}
+}

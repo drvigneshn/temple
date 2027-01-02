@@ -1,0 +1,57 @@
+{
+"id":"pattiswaram",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.9248, 79.345],
+"lead":["A child of a few years was walking here in the noon sun of June. Shiva sent a canopy of pearls to shade him, and told his own bull to move aside, so that he could watch the child come. Look for Nandi: he still sits a little out of line.", "ஆனி மாதத்து உச்சி வெயில். ஒரு சின்னக் குழந்தை நடந்து வருகிறது; பெயர் சம்பந்தர். நிழலுக்கு முத்துப்பந்தல் அனுப்பினார் சிவன். குழந்தை வரும் அழகைப் பார்க்க நந்தியை ‘சற்று விலகு’ என்றார்! நந்தி இன்றும் விலகியே இருக்கிறது."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Thenupureeswarar, a linga of sand made by a calf", "தேனுபுரீஸ்வரர்; பசுங்கன்று மணலால் செய்த லிங்கம்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Gnanambigai, Palvalai Nayaki", "ஞானாம்பிகை, பல்வளை நாயகி"], "r": ["dm"]},
+{"k": ["Known for", "சிறப்பு"], "v": ["Durga with eight arms, in her own shrine", "எட்டுக் கை துர்க்கை; தனிச் சந்நிதி"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Sambandar", "சம்பந்தர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Rahu kalam brings the crowd", "ராகு காலத்தில் கூட்டம்"], "x": ["Women light lemon lamps to Durga then. Tuesdays, Fridays and Sundays are the fullest. If you only want to see her, come early on another day.", "அந்த நேரத்தில் துர்க்கைக்கு எலுமிச்சை விளக்கு ஏற்றுகிறார்கள். செவ்வாய், வெள்ளி, ஞாயிறில் மிகுந்த கூட்டம். தரிசனம் மட்டும் போதும் என்றால் மற்ற நாள் காலை வாருங்கள்."], "r": ["dm"]},
+{"t": ["Two temples, two visits", "இரண்டு கோயில், இரண்டு தரிசனம்"], "x": ["Many see Durga and go home. Shiva’s own temple is behind her, cool and nearly empty.", "பலர் துர்க்கையை மட்டும் பார்த்துவிட்டுப் போய்விடுகிறார்கள். சிவன் கோயில் உள்ளே; குளிர்ச்சி, அமைதி."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/pattiswaram", "w": 800, "h": 580, "deep": [-12.8, 230.5, 1200, 870], "glow": [0.633, 0.483, 330]}, "nav": ["The bull moves aside", "நந்தி விலகிய கதை"], "t": ["Nandi in the way", "நந்தி மறைக்கிறது"], "x": ["Nandi sits where he always sits, straight in front. Behind him, a child is coming through the heat.", "நந்தி வழக்கம் போல நேர் எதிரே. அதன் பின்னால், வெயிலில் ஒரு குழந்தை வருகிறது."], "b": ["Ask Nandi to move", "நந்தியை விலகச் சொல்லுங்கள்"], "c": ["Put Nandi back", "நந்தி மீண்டும் நடுவில்"], "n": ["The bull is to one side, and the child comes in under a canopy of pearls.", "நந்தி ஒரு பக்கமாக விலகிவிட்டது. முத்துப்பந்தல் நிழலில் குழந்தை வருகிறது!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour.", "ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Durga", "துர்க்கை"], "x": ["She has eight arms, yet her face is calm. Her lion looks the other way from most lions, and she has a parrot.", "எட்டுக் கை; ஆனால் சாந்தமான முகம். சிங்கம் வழக்கத்துக்கு மாறாக இடப்பக்கம் பார்க்கிறது. கையில் கிளி!"], "r": ["dm"]}, {"n": ["Nandi out of line", "விலகிய நந்தி"], "x": ["Stand at the flagpole and look for the sanctum. Neither the pole nor the bull is in the way.", "கொடிமரத்தடியில் நில்லுங்கள். கொடிமரமும் நந்தியும் விலகியிருப்பதால் சந்நிதி நேராகத் தெரியும்."], "r": ["dm"]}, {"n": ["The minister and his wife", "அமைச்சரும் மனைவியும்"], "x": ["Govinda Dikshitar served three Nayak kings of Thanjavur and rebuilt much of this temple. His statue and his wife’s stand here.", "கோவிந்த தீட்சிதர் தஞ்சை நாயக்க அரசர்களின் அமைச்சர்; இந்தக் கோயிலைப் புதுப்பித்தவர். அவருக்கும் மனைவிக்கும் இங்கே சிலை உண்டு."], "r": ["wk"]}, {"n": ["The well of wisdom", "ஞானவாவி"], "x": ["One drop from this well turned a dog back into the man he had been.", "இந்தக் கிணற்றின் ஒரு துளி பட்டதும் நாயாக இருந்தவர் மீண்டும் மனிதரானார் என்பது கதை."], "r": ["dm"]}]},
+"festlead":["On the first day of Aani, at noon, the child Sambandar is carried here under a canopy of pearls from Sakthimutram, the temple next door.", "ஆனி முதல் நாள், உச்சி வெயிலில், பக்கத்துச் சத்திமுற்றம் கோயிலிலிருந்து முத்துப்பந்தல் நிழலில் சம்பந்தர் எழுந்தருள்வார்."],
+"festr":["dm", "na"],
+"year":[
+{"k": ["June", "ஆனி"], "v": ["The canopy of pearls", "முத்துப்பந்தல்"], "r": ["dm"]},
+{"k": ["Mondays of Karthigai", "கார்த்திகைத் திங்கள்"], "v": ["A bath from 1,008 conches", "1008 சங்காபிஷேகம்"], "r": ["dm"]},
+{"k": ["Every month", "மாதம்தோறும்"], "v": ["Bhairava’s day, the eighth after full moon", "தேய்பிறை அஷ்டமி; பைரவருக்கு அபிஷேகம்"], "r": ["dm"]}
+],
+"festnote":["The Tamil month of Aani begins close to sunset on 15 June 2027, so the day may be the 15th or the 16th. Please ask the temple.", "2027-இல் ஆனி மாதம் ஜூன் 15 மாலை பிறக்கிறது. அதனால் விழா 15-ஆ, 16-ஆ என்று கோயிலில் கேட்டுக்கொள்ளுங்கள்."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the government’s temple page were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் அறநிலையத் துறைப் பக்கத்தையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Guard of the Chola palace", "சோழர் மாளிகையின் காவல்"], "x": ["They say Durga once stood at the gate of the Chola palace, just north of here, and that the kings asked her leave before every war. The place is still called Cholan Maligai, the Chola’s palace.", "இந்தத் துர்க்கை ஒரு காலத்தில் வடக்கே இருந்த சோழர் அரண்மனையின் காவல் தெய்வம் என்பார்கள். போருக்குப் போகும்முன் அரசர்கள் இவளிடம் உத்தரவு கேட்பார்களாம். அந்த இடத்துக்கு இன்றும் சோழன் மாளிகை என்றே பெயர்."], "r": ["dm"]},
+{"t": ["Rama came too", "இராமரும் வந்தார்"], "x": ["Rama is said to have prayed here to be rid of the blame of killing in war.", "போரில் கொன்ற தோஷம் நீங்க இராமர் இங்கே வழிபட்டார் என்பது தல வரலாறு."], "r": ["dm"]}
+],
+"verse":{"ta": "பாடன்மறை சூடன்மதி பல்வளையோர் பாகமதில் மூன்றோர்கணையாற்\nகூடஎரி யூட்டியெழில் காட்டிநிழல் கூட்டுபொழில் சூழ்பழைசையுள்\nமாடமழ பாடியுறை பட்டிசர மேயகடி கட்டரவினார்\nவேடநிலை கொண்டவரை வீடுநெறி காட்டிவினை வீடுமவரே", "en": "The Vedas are his song and the moon his ornament. She of the many bangles is half of him. One arrow of his burned three forts. He lives at Pattisaram among shady groves, a snake tied round him. Those who take up his way he leads to release, and frees them of their deeds.", "by": ["Sambandar, Tevaram 3.73. Translated for this guide.", "சம்பந்தர், தேவாரம் 3.73"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Patti’s linga of sand", "பட்டி செய்த மணல் லிங்கம்"], "x": ["Parvati came here to pray alone in the forest. The heavenly cow sent her daughter, the calf Patti, to help. Patti heaped up a linga of sand and bathed it every day with milk and water from the well. Shiva came to live in it. So it is Patti’s place: Pattiswaram.", "பார்வதி இங்கே தனியாகத் தவம் செய்ய வந்தாள். உதவிக்குத் தன் மகள் பட்டியை அனுப்பியது காமதேனு. பட்டி மணலால் லிங்கம் செய்தது; தினமும் பாலும் ஞானவாவி நீரும் ஊற்றியது. அந்த மணல் லிங்கத்திலேயே வந்து அமர்ந்தார் சிவன். பட்டியின் ஊர் பட்டீஸ்வரம்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The man who was a dog", "நாயான அந்தணர்"], "x": ["A sage had cursed Dharmasarma of Malwa, and he became a dog. Here one drop of water from the well fell on him, and he was a man again.", "மாளவ நாட்டு தர்மசர்மா ஒரு முனிவரின் சாபத்தால் நாயானார். இங்கே ஞானவாவியின் ஒரு துளி அவர்மேல் தெறித்தது. அந்த நொடியே மனிதரானார்!"], "r": ["dm"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["sirkazhi", "Where the child Sambandar was born and first sang.", "சம்பந்தர் பிறந்து முதலில் பாடிய ஊர்.", "62"], ["rameswaram", "Where Rama prayed after the same war.", "அதே போருக்குப் பிறகு இராமர் வணங்கிய இடம்.", "277"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["darasuram", "The stone chariot of the Cholas.", "சோழர்களின் கல் தேர்.", "3.5"], ["nathankovil", "Nandi’s own Perumal.", "நந்திக்கு அருளிய பெருமாள்.", "3.8"], ["thiruvalanchuzhi", "Ganesha made of sea foam.", "கடல் நுரைப் பிள்ளையார்.", "3.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["West of Kumbakonam", "கும்பகோணத்துக்கு மேற்கே"], "km": 9.5, "mode": "driving", "x": ["Short hops, all in one morning. Darasuram is for looking at the carvings, so leave it for last.", "பக்கத்துப் பக்கத்தில்; ஒரே காலையில் முடியும். தாராசுரத்தில் சிற்பங்களைப் பார்க்க நேரம் வேண்டும்; அதைக் கடைசியில் வையுங்கள்."], "s": [["swamimalai", 0], ["thiruvalanchuzhi", 1.8], [["Sakthimutram temple", "சத்திமுற்றம் கோயில்", 10.9266, 79.34345], 3.7], ["pattiswaram", 0.5], ["darasuram", 3.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kumbakonam (KMU), about 8 km by road", "கும்பகோணம் (KMU), சாலை வழி சுமார் 8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Town buses and autos come from Kumbakonam.", "கும்பகோணத்திலிருந்து நகரப் பேருந்தும் ஆட்டோவும் உண்டு."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 8, "Kumbakonam, Tamil Nadu"], ["Papanasam", "பாபநாசம்", 10, "Papanasam, Thanjavur district, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 33, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 103, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 93 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 93 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Pattiswaram Thenupureeswarar and Durga", "பட்டீஸ்வரம் தேனுபுரீஸ்வரர், துர்க்கை கோயில்"], "u": "https://www.youtube.com/watch?v=z7G0uqvjFOc"},
+{"k": "watch", "t": ["Patteeswaram Durga temple (in English)", "பட்டீஸ்வரம் துர்க்கை கோயில் (ஆங்கிலத்தில்)"], "u": "https://www.youtube.com/watch?v=LGIzbIHtozs"}
+],
+"refs":{
+"dm": ["Thenupureeswarar Temple, Pattiswaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=663", "press"],
+"wk": ["Thenupuriswarar Temple, Patteeswaram, Wikipedia", "https://en.wikipedia.org/wiki/Thenupuriswarar_Temple,_Patteeswaram", "ency"],
+"na": ["The canopy of pearls at Pattiswaram, 16 June 2016, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=56851", "news"],
+"pm": ["Sambandar, Tevaram 3.73, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0179.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.9248/79.345", "map"]
+}
+}

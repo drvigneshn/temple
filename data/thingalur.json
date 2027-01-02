@@ -47,7 +47,7 @@
 ],
 "links":[
 {"id": "graha", "n": ["Nine planets", "நவக்கிரகங்கள்"], "c": "graha"},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "4.9"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "15"], ["swamimalai", "Murugan, on a hill that people built.", "மனிதர் கட்டிய மலையில் முருகன்.", "24"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvaiyaru", "Where Appar saw Kailasa.", "அப்பர் கயிலாயம் கண்ட இடம்.", "2.8"], ["kandiyur", "Where the skull fell from Shiva’s hand.", "சிவன் கையிலிருந்து கபாலம் விழுந்த இடம்.", "4.9"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "15"], ["swamimalai", "Murugan, on a hill that people built.", "மனிதர் கட்டிய மலையில் முருகன்.", "24"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["From Thanjavur to Kumbakonam", "தஞ்சையிலிருந்து கும்பகோணம் வரை"], "km": 47, "mode": "driving", "x": ["One way, through the rice country of the Kaveri: the Moon, Murugan and the stone chariot.", "ஒரு வழி; காவிரியின் நெல் வயல்கள் வழியே சந்திரன், முருகன், கல் தேர்."], "r": ["osm"], "s": [["thanjavur", 0], ["thingalur", 15], ["swamimalai", 24], ["darasuram", 5], ["kumbeswarar", 3]]},

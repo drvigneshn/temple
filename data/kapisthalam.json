@@ -38,7 +38,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukannamangai", "Another of the five Krishna places.", "ஐந்து கிருஷ்ணத் தலங்களில் மற்றொன்று.", "44"], ["thirukannapuram", "Another of the five.", "ஐந்தில் இன்னொன்று.", "56"], ["thirukovilur", "The first of the five.", "ஐந்தில் முதலாவது.", ""]], "r": ["dm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["koodalur", "The parrot and its fruit.", "கிளியும் நாவல் பழமும்.", "6.7"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "8.3"], ["darasuram", "The Chola temple shaped like a chariot.", "தேர் வடிவச் சோழர் கோயில்.", "13"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["koodalur", "The parrot and its fruit.", "கிளியும் நாவல் பழமும்.", "6.7"], ["swamimalai", "Murugan, his father’s teacher.", "தகப்பன்சாமி முருகன்.", "8.3"], ["darasuram", "The Chola temple shaped like a chariot.", "தேர் வடிவச் சோழர் கோயில்.", "13"], ["thirukarugavur", "The goddess who guards the unborn.", "கருவைக் காக்கும் அம்மன்.", "10"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Three sleeping gods near Swamimalai", "சுவாமிமலை அருகே பள்ளிகொண்ட மூவர்"], "km": 13.0, "mode": "driving", "x": ["One sleeps with a grain measure, one is Rama himself, and one came for an elephant. Start from Swamimalai at seven and you will finish before the heat.", "மரக்காலோடு ஒருவர்; இராமராகவே ஒருவர்; யானைக்காக வந்தவர் ஒருவர். சுவாமிமலையிலிருந்து ஏழு மணிக்குப் புறப்பட்டால் வெயிலுக்கு முன் முடித்துவிடலாம்."], "s": [["swamimalai", 0], ["adhanur", 4.0], ["pullabhoothangudi", 1.4], ["kapisthalam", 7.6]]},

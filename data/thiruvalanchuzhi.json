@@ -1,0 +1,58 @@
+{
+"id":"thiruvalanchuzhi",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.94505, 79.3274],
+"lead":["This Ganesha is white, and very small, and made, they say, of the foam of the sea of milk. So no one has ever bathed him. The priest lets powdered camphor fall on him from above, and does not touch.", "இந்தப் பிள்ளையார் வெள்ளை; சின்னவர். பாற்கடலின் நுரையால் ஆனவர் என்பார்கள்! அதனால் அபிஷேகமே கிடையாது. பச்சைக் கற்பூரத்தைப் பொடி செய்து, கை படாமல் மேலிருந்து தூவுகிறார்கள்."],
+"facts":[
+{"k": ["Ganesha", "பிள்ளையார்"], "v": ["Swetha Vinayagar, the white Ganesha", "சுவேத விநாயகர், வெள்ளைப் பிள்ளையார்"], "r": ["dm"]},
+{"k": ["Shiva", "மூலவர்"], "v": ["Kapardeeswarar, Valanchuzhinathar", "கபர்தீஸ்வரர், வலஞ்சுழிநாதர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Brihannayaki, on his right", "பெரியநாயகி; சுவாமியின் வலப்பக்கம்"], "r": ["dm", "wk"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Sambandar and Appar", "சம்பந்தர், அப்பர்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Nothing to bring", "எதுவும் கொண்டுவர வேண்டாம்"], "x": ["Cloth, sandal paste and flowers are not put on him either. Just look.", "வஸ்திரம், சந்தனம், பூ எதுவும் அவருக்குச் சாத்துவதில்லை. பார்த்து வணங்கினால் போதும்."], "r": ["dm"]},
+{"t": ["Two brothers, two temples", "அண்ணனும் தம்பியும்"], "x": ["Swamimalai, Murugan’s hill, is less than two kilometres away. See Ganesha first, as people do.", "முருகனின் சுவாமிமலை இரண்டு கி.மீ.க்குள். வழக்கம் போலப் பிள்ளையாரை முதலில் பாருங்கள்!"], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvalanchuzhi", "w": 800, "h": 580, "deep": [-13.6, 269.5, 1200, 870], "glow": [0.5, 0.506, 330]}, "nav": ["The box that would not move", "நகராத பிள்ளையார்"], "t": ["Hold this for me", "இதைச் சற்று வைத்திரு"], "x": ["Indra gives the box with Ganesha in it to a small boy, and goes in to pray.", "பிள்ளையார் இருக்கும் பெட்டியை ஒரு சிறுவனிடம் கொடுத்துவிட்டு இந்திரன் உள்ளே போகிறான்."], "b": ["Indra comes back", "இந்திரன் திரும்புகிறான்"], "c": ["Back to the boy", "மீண்டும் சிறுவனிடம்"], "n": ["The boy is gone. The little white Ganesha sits on the ground, and the king of the gods cannot lift him.", "சிறுவனைக் காணவில்லை. தரையில் சின்னஞ்சிறு வெள்ளைப் பிள்ளையார். தேவர்களின் அரசனால் தூக்கவே முடியவில்லை!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour.", "ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The window of stone", "கல் பலகணி"], "x": ["In front of the white Ganesha is a great lattice window, cut in granite like lace. Chola masons made it. Each of the two pillars in the middle is a single block.", "வெள்ளைப் பிள்ளையாரின் முன்னே கருங்கல்லில் ஒரு ஜன்னல்; சரிகை போன்ற வேலைப்பாடு! சோழர் காலச் சிற்பிகள் செய்தது. நடுவில் உள்ள இரு தூண்களும் ஒவ்வொன்றும் ஒரே கல்."], "r": ["tn"]}, {"n": ["The camphor", "பச்சைக் கற்பூரம்"], "x": ["If you come at puja time, watch the white powder fall.", "பூஜை நேரத்தில் வந்தால், வெண்பொடி தூவுவதைப் பாருங்கள்."], "r": ["dm"]}, {"n": ["Kali with eight arms", "அஷ்டபுஜ காளி"], "x": ["A fine old figure in the temple of Shiva.", "சிவன் கோயிலில் உள்ள அழகான பழைய சிற்பம்."], "r": ["dm"]}, {"n": ["The fierce Bhairava", "உக்கிர பைரவர்"], "x": ["He was so fierce, they say, that a small piece was chipped off him to calm him.", "மிகவும் உக்கிரமானவராம். சாந்தமாக்கச் சிலையில் சிறிது பின்னம் செய்தார்கள் என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["Vinayaka Chaturthi, naturally. Indra is said to come every year on that day.", "விநாயகர் சதுர்த்திதான்! ஆண்டுதோறும் அன்று இந்திரனே வந்து பூஜை செய்வதாக நம்பிக்கை."],
+"festr":["dm"],
+"year":[
+{"k": ["August – September", "ஆவணி"], "v": ["Vinayaka Chaturthi, with a car", "விநாயகர் சதுர்த்தி; தேரோட்டம்"], "r": ["dm", "et"]},
+{"k": ["February – March", "மாசி"], "v": ["Maha Sivaratri", "மகா சிவராத்திரி"], "r": ["dm"]},
+{"k": ["November – December", "கார்த்திகை"], "v": ["Karthigai lamps", "திருக்கார்த்திகை"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the magazine and the festival pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் விழாப் பக்கங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Ganesha, married", "கல்யாணமான பிள்ளையார்"], "x": ["In Tamil Nadu he is usually a bachelor. Here he is married to Kamalambal and Vani, and people with a wedding delayed come to him.", "தமிழ்நாட்டில் பிள்ளையார் பொதுவாகப் பிரம்மச்சாரி. இங்கே கமலாம்பாளும் வாணியும் மனைவியர்! திருமணம் தடைபடுபவர்கள் இவரை வேண்டுகிறார்கள்."], "r": ["dm"]},
+{"t": ["The river turned right", "வலம் சுழித்த ஆறு"], "x": ["Valam-suzhi means a whirl to the right. The Kaveri circled this temple and went down a hole in the earth.", "வலம் + சுழி. காவிரி இந்தக் கோயிலை வலமாகச் சுற்றி, பூமியில் இருந்த ஒரு பள்ளத்துக்குள் சுழித்து இறங்கியதாம்."], "r": ["dm"]}
+],
+"verse":{"ta": "என்ன புண்ணியஞ் செய்தனை நெஞ்சமே யிருங்கடல் வையத்து\nமுன்னம் நீபுரி நல்வினைப் பயனிடை முழுமணித் தரளங்கள்\nமன்னு காவிரி சூழ்திரு வலஞ்சுழி வாணனை வாயாரப்\nபன்னி யாதரித் தேத்தியும் பாடியும் வழிபடும் அதனாலே", "en": "What good did you do, my heart, in this wide world, to earn this? You may sing with a full voice, and praise, and bow to him who lives at Valanchuzhi, where the Kaveri runs round with its pearls.", "by": ["Sambandar, Tevaram 2.106. Translated for this guide.", "சம்பந்தர், தேவாரம் 2.106"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Before the sea was churned", "பாற்கடலைக் கடையும் முன்"], "x": ["The gods began to churn the sea of milk and forgot to pray to Ganesha first. Poison came up. So they shaped him out of the foam and bowed to him, and then the nectar came. Indra took that Ganesha with him, and in the end had to leave him here.", "பாற்கடலைக் கடையத் தொடங்கிய தேவர்கள் பிள்ளையாரை வணங்க மறந்தார்கள். விஷம் வந்தது! கடல் நுரையை எடுத்துப் பிள்ளையார் செய்து வணங்கினார்கள்; பிறகு அமுதம் வந்தது. அந்தப் பிள்ளையாரை இந்திரன் தன்னோடு வைத்திருந்தான். கடைசியில் இங்கே விட்டுச் செல்ல வேண்டியதாயிற்று."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The sage who stopped the hole", "பள்ளத்தை அடைத்த முனிவர்"], "x": ["The Kaveri had gone into the earth, and the king’s men could not fill the hole. “A king must go in, or a sage,” said a voice. The sage Heranda came from Kottaiyur, and went down. The river rose and ran on to the sea.", "காவிரி பூமிக்குள் போய்விட்டாள். அரசரின் ஆட்களால் அந்தப் பள்ளத்தை அடைக்க முடியவில்லை. ‘அரசரோ முனிவரோ ஒருவர் உள்ளே இறங்க வேண்டும்’ என்றது அசரீரி. கொட்டையூரில் இருந்த ஏரண்ட முனிவர் வந்து இறங்கினார். காவிரி மேலெழுந்து கடலை நோக்கி ஓடினாள்."], "r": ["dm"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvidaimarudur", "He is the Ganesha of that great temple.", "அந்தப் பெரிய கோயிலின் பிள்ளையார் இவர்.", "16"], ["pillaiyarpatti", "Another Ganesha, cut in the rock.", "குன்றில் செதுக்கிய இன்னொரு பிள்ளையார்.", "226"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["swamimalai", "Where the son taught the father.", "மகன் அப்பாவுக்குப் பாடம் சொன்ன இடம்.", "1.8"], ["pattiswaram", "Durga, and a bull that moved aside.", "துர்க்கையும் விலகிய நந்தியும்.", "3.8"], ["darasuram", "The stone chariot of the Cholas.", "சோழர்களின் கல் தேர்.", "4"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["West of Kumbakonam", "கும்பகோணத்துக்கு மேற்கே"], "km": 9.5, "mode": "driving", "x": ["Short hops, all in one morning. Darasuram is for looking at the carvings, so leave it for last.", "பக்கத்துப் பக்கத்தில்; ஒரே காலையில் முடியும். தாராசுரத்தில் சிற்பங்களைப் பார்க்க நேரம் வேண்டும்; அதைக் கடைசியில் வையுங்கள்."], "s": [["swamimalai", 0], ["thiruvalanchuzhi", 1.8], [["Sakthimutram temple", "சத்திமுற்றம் கோயில்", 10.9266, 79.34345], 3.7], ["pattiswaram", 0.5], ["darasuram", 3.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Swamimalai halt (few trains), about 0.7 km by road", "சுவாமிமலை நிறுத்தம் (ரயில்கள் குறைவு), சாலை வழி சுமார் 0.7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On the Kumbakonam to Thanjavur road. Buses towards Swamimalai pass close by.", "கும்பகோணம் – தஞ்சாவூர் சாலையில். சுவாமிமலை செல்லும் பேருந்துகள் அருகே செல்லும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Kumbakonam", "கும்பகோணம்", 8, "Kumbakonam, Tamil Nadu"], ["Papanasam", "பாபநாசம்", 8, "Papanasam, Thanjavur district, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 32, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 102, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 92 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 92 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvalanchuzhi: the story, and how to visit", "திருவலஞ்சுழி சுவேத விநாயகர் கோயில் தல வரலாறு"], "u": "https://www.youtube.com/watch?v=tJzJuz-3XQc"},
+{"k": "watch", "t": ["Vellai Vinayagar temple", "திருவலஞ்சுழி வெள்ளை விநாயகர் கோயில்"], "u": "https://www.youtube.com/watch?v=dwls_G2yKPs"}
+],
+"refs":{
+"dm": ["Thiruvalanchuzhi temple, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=664", "press"],
+"wk": ["Kabartheeswarar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Kabartheeswarar_Temple", "ency"],
+"tn": ["The Chola stone window at Tiruvalanchuzhi, TNPSC Thervupettagam", "https://www.tnpscthervupettagam.com/currentaffairs-detail/chola-stone-window-at-tiruvalanchuzhi", "blog"],
+"et": ["Flag hoisting at Thiruvalanchuzhi, E Tamil News (in Tamil)", "https://www.etamilnews.com/flag-hoisting-ceremony-at-the-thiruvalanjuzhi/", "news"],
+"pm": ["Sambandar, Tevaram 2.106, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0162.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.94505/79.3274", "map"]
+}
+}

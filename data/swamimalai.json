@@ -50,7 +50,7 @@
 "links":[
 {"id": "padai", "n": ["Six houses of Murugan", "அறுபடை வீடு"], "c": "padai"},
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["darasuram", "Where the elephant Airavata turned white again.", "ஐராவதம் மீண்டும் வெண்மை பெற்ற இடம்.", "5"], ["suriyanar", "The planets of the great temple laid over the land.", "ஊர்களே சந்நிதிகளான கோயிலின் நவக்கிரகங்கள்.", "20"], ["alangudi", "Its Dakshinamurti, the silent teacher.", "அதன் தட்சிணாமூர்த்தி; மௌன குரு.", "21"]], "r": ["wta", "tmd", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["adhanur", "The god who measured out gold.", "மரக்காலால் பொன் அளந்தவர்.", "4"], ["kumbeswarar", "The pot of nectar.", "அமுதக் குடம்.", "6"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "24"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "33.5"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvalanchuzhi", "Ganesha made of sea foam.", "கடல் நுரைப் பிள்ளையார்.", "1.8"], ["adhanur", "The god who measured out gold.", "மரக்காலால் பொன் அளந்தவர்.", "4"], ["kumbeswarar", "The pot of nectar.", "அமுதக் குடம்.", "6"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "24"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "33.5"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["From Thanjavur to Kumbakonam", "தஞ்சையிலிருந்து கும்பகோணம் வரை"], "km": 47, "mode": "driving", "x": ["One way, through the rice country of the Kaveri: the Moon, Murugan and the stone chariot.", "ஒரு வழி; காவிரியின் நெல் வயல்கள் வழியே சந்திரன், முருகன், கல் தேர்."], "r": ["osm"], "s": [["thanjavur", 0], ["thingalur", 15], ["swamimalai", 24], ["darasuram", 5], ["kumbeswarar", 3]]},

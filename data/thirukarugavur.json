@@ -1,0 +1,56 @@
+{
+"id":"thirukarugavur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.86912, 79.2763],
+"lead":["A woman alone in the forest lost the child she was carrying. The goddess put it in a pot and kept it there till its day came, then laid a living baby in her arms. She has been Garbharakshambigai ever since: she who guards the unborn.", "காட்டில் தனியாக இருந்த ஒரு பெண்ணின் கரு கலைந்தது. அம்பாள் அதை ஒரு குடத்தில் வைத்துக் காத்தாள். நாள் வந்ததும் உயிருள்ள குழந்தையாகக் கையில் கொடுத்தாள்! அன்று முதல் அவள் கர்ப்பரட்சாம்பிகை: கருவைக் காப்பவள்."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Mullaivananathar, lord of the jasmine forest", "முல்லைவனநாதர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Garbharakshambigai", "கர்ப்பரட்சாம்பிகை, கருக்காத்த நாயகி"], "r": ["dm"]},
+{"k": ["The plant", "தல மரம்"], "v": ["Jasmine", "முல்லை"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்கள்"], "v": ["Sambandar and Appar", "சம்பந்தர், அப்பர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Oil for the skin only", "எண்ணெய் வயிற்றில் தடவ மட்டும்"], "x": ["Pregnant women are given castor oil blessed at her feet. It is to rub on the belly, never to drink. And it is a prayer, not a treatment: keep every check-up, and for any pain or bleeding go to the hospital at once.", "அம்பாள் பாதத்தில் வைத்த விளக்கெண்ணெய் தருவார்கள். அது வயிற்றில் தடவ மட்டும்; குடிக்கக் கூடாது. இது வேண்டுதல்தான், வைத்தியம் இல்லை. மருத்துவப் பரிசோதனையை விடாதீர்கள்; வலியோ ரத்தப்போக்கோ இருந்தால் உடனே மருத்துவமனை."], "r": ["dm"]},
+{"t": ["Ghee for those who want a child", "குழந்தை வேண்டுபவர்களுக்கு நெய்"], "x": ["Husband and wife take a little of the blessed ghee for 48 days. Please see a doctor as well.", "அம்பாள் பாதத்தில் வைத்த நெய்யைத் தம்பதியர் 48 நாள் சிறிது சிறிதாகச் சாப்பிடுகிறார்கள். மருத்துவரையும் பாருங்கள்."], "r": ["dm"]},
+{"t": ["Hours", "நேரம்"], "x": ["Some sites say the evening begins at four, not three. Come before noon, and you will be safe either way.", "மாலை நேரம் நான்கு மணிக்குத்தான் என்றும் சில தளங்கள் சொல்கின்றன. நண்பகலுக்கு முன் வந்தால் கவலையில்லை."], "r": ["dm", "ag"]}
+],
+"rahas":{"pair":{"file": "photos/thirukarugavur", "w": 800, "h": 580, "deep": [-14.5, 409.9, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["The child in the pot", "குடத்தில் வளர்ந்த குழந்தை"], "t": ["The goddess and the pot", "அம்பாளும் குடமும்"], "x": ["Inside is a life too small to see. She holds the pot close, and waits.", "உள்ளே கண்ணுக்குத் தெரியாத ஓர் உயிர். குடத்தை அணைத்துக் காத்திருக்கிறாள்."], "b": ["The months go by", "மாதங்கள் ஓடுகின்றன"], "c": ["Back to the pot", "மீண்டும் குடம்"], "n": ["Its day has come. She gives the mother a living child: Naidhruvan.", "நாள் வந்தது. உயிருள்ள குழந்தையைத் தாயிடம் கொடுக்கிறாள்: நைத்துருவன்!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour.", "ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The linga of earth", "மண் லிங்கம்"], "x": ["It is of anthill earth, so water is never poured on it. Only punugu, a dark scented paste, is put on.", "புற்று மண்ணால் ஆனது; அதனால் அபிஷேகம் இல்லை. புனுகு மட்டும் சாத்துவார்கள்."], "r": ["dm"]}, {"n": ["The mark of the creeper", "முல்லைக்கொடியின் தழும்பு"], "x": ["This was all jasmine once. The stems that wound round the linga have left their mark on it.", "ஒரு காலத்தில் இங்கே எல்லாம் முல்லைக்காடு. லிங்கத்தைச் சுற்றிய கொடியின் வடு இன்றும் தெரியும்."], "r": ["dm"]}, {"n": ["Garbharakshambigai", "கர்ப்பரட்சாம்பிகை"], "x": ["Look at her left hand, resting low on her waist, as a mother holds her belly.", "இடது கையைப் பாருங்கள்: வயிற்றைத் தாங்கும் தாயைப் போல இடுப்பில் வைத்திருக்கிறாள்."], "r": ["dm"]}, {"n": ["The step and the cradle", "படியும் தொட்டிலும்"], "x": ["Women praying for marriage or a child smear ghee on her step and draw a kolam. When the child comes they return and tie a cradle.", "திருமணம், குழந்தை வேண்டும் பெண்கள் அவள் படியை நெய்யால் மெழுகிக் கோலமிடுகிறார்கள். வேண்டியது நடந்ததும் வந்து தொட்டில் கட்டுகிறார்கள்."], "r": ["dm"]}, {"n": ["Murugan in the middle", "நடுவில் முருகன்"], "x": ["His shrine is between his father’s and his mother’s, like a child between two parents.", "அப்பாவுக்கும் அம்மாவுக்கும் நடுவில் பிள்ளை: முருகனின் சந்நிதி அப்படித்தான் இருக்கிறது."], "r": ["dm"]}]},
+"festlead":["Vaikasi Visakam closes the ten-day festival. Aadi Pooram is her own.", "வைகாசி விசாகத்தோடு பத்து நாள் பிரம்மோற்சவம் நிறைவு. ஆடிப்பூரம் அம்பாளின் விழா."],
+"festr":["dm"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["Vaikasi Visakam, ten days", "வைகாசி விசாகம், 10 நாள்"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram, with a bath in the Kaveri", "ஆடிப்பூரம்; காவிரியில் தீர்த்தவாரி"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி; லட்சார்ச்சனை"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the devotional site were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் ஆன்மிகத் தளத்தையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Three that no one carved", "யாரும் செதுக்காத மூன்று"], "x": ["The linga, Ganesha and Nandi here are all said to have formed by themselves: the linga of earth, the others of stone.", "சுவாமி, பிள்ளையார், நந்தி மூவரும் சுயம்பு என்பார்கள். சுவாமி மண்ணால்; மற்ற இருவரும் கல்லால்."], "r": ["dm"]},
+{"t": ["Lamps a thousand years ago", "ஆயிரம் ஆண்டுக்கு முன் விளக்கு"], "x": ["An inscription of Parantaka I gives land to keep ghee lamps burning here.", "இங்கே நெய் விளக்கு எரிய நிலம் தந்ததைச் சொல்கிறது முதலாம் பராந்தக சோழனின் கல்வெட்டு."], "r": ["wk"]}
+],
+"verse":{"ta": "மைய லின்றிமலர் கொய்து வணங்கிடச்\nசெய்ய வுள்ளம்மிக நல்கிய செல்வத்தர்\nகைதன் முல்லைகம ழுங்கரு காவூரெம்\nஐயர் வண்ணம்மழ லும்மழல் வண்ணமே", "en": "To those who pick flowers and bow with a clear mind he gives a good heart, and that is his wealth. In Karugavur, sweet with jasmine, the colour of our lord is fire, the colour of fire itself.", "by": ["Sambandar, Tevaram 3.46. Translated for this guide.", "சம்பந்தர், தேவாரம் 3.46"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Vedhikai and the sage at the door", "வேதிகையும் வாசலில் வந்த முனிவரும்"], "x": ["Nithruvar and Vedhikai had prayed long for a child. At last she was with child. One day, when he was out, she lay faint inside. The sage Urdhvapada called at the door for alms and no one came. He took it for pride, and cursed her. The child was lost. Vedhikai cried out to the goddess, who came, kept the child in a pot, and gave it back whole. “Stay here,” Vedhikai asked, “and do this for every mother.”", "நித்துருவரும் வேதிகையும் குழந்தைக்காக வெகுநாள் வேண்டினார்கள். வேதிகை கருவுற்றாள். ஒரு நாள் கணவர் வெளியே போயிருந்தார்; அவள் மயங்கிக் கிடந்தாள். வாசலில் ஊர்த்துவபாத முனிவர் பிச்சை கேட்டார்; பதில் இல்லை. அலட்சியம் என்று நினைத்துச் சபித்துவிட்டார். கரு கலைந்தது. வேதிகை அம்பாளிடம் அழுதாள். அம்பாள் வந்து கருவைக் குடத்தில் காத்து முழுக் குழந்தையாகத் திருப்பிக் கொடுத்தாள். ‘இங்கேயே இருந்து எல்லாத் தாய்மாரையும் காக்க வேண்டும்’ என்று கேட்டாள் வேதிகை."], "r": ["dm"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["pattiswaram", "Durga of the eight arms.", "எட்டுக் கை துர்க்கை.", "12"], ["kapisthalam", "Where the elephant called out.", "யானை அழைத்த இடம்.", "10"], ["thiruvalanchuzhi", "Ganesha made of sea foam.", "கடல் நுரைப் பிள்ளையார்.", "12"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["To the goddess who guards the unborn", "கருவைக் காக்கும் அம்மனிடம்"], "km": 16.0, "mode": "driving", "x": ["Ganesha first, then Durga, then Garbharakshambigai before noon.", "முதலில் பிள்ளையார்; பிறகு துர்க்கை; நண்பகலுக்குள் கர்ப்பரட்சாம்பிகை."], "s": [["thiruvalanchuzhi", 0], ["pattiswaram", 3.8], ["thirukarugavur", 12.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Papanasam (PML), about 7 km by road", "பாபநாசம் (PML), சாலை வழி சுமார் 7 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The road turns off at Papanasam, half way between Kumbakonam and Thanjavur. Buses and autos wait there.", "கும்பகோணம் – தஞ்சாவூர் நடுவில் பாபநாசத்தில் இறங்குங்கள். அங்கிருந்து பேருந்தும் ஆட்டோவும் உண்டு."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Papanasam", "பாபநாசம்", 8, "Papanasam, Thanjavur district, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 20, "Kumbakonam, Tamil Nadu"], ["Thanjavur", "தஞ்சாவூர்", 24, "Thanjavur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 93, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 83 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 83 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thirukarugavur Garbharakshambigai temple", "திருக்கருகாவூர் கர்ப்பரட்சாம்பிகை கோயில்"], "u": "https://www.youtube.com/watch?v=Gu_4rXuMyz8"},
+{"k": "watch", "t": ["Mullaivananathar and the goddess", "திருக்கருகாவூர் முல்லைவனநாதர் கோயில்"], "u": "https://www.youtube.com/watch?v=hEoIXmMR3YU"}
+],
+"refs":{
+"dm": ["Mullaivananathar Temple, Thirukarugavur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=672", "press"],
+"wk": ["Garbharakshambigai Temple, Wikipedia", "https://en.wikipedia.org/wiki/Garbharakshambigai_Temple", "ency"],
+"ag": ["Garbharakshambigai temple, Thirukarugavur, Aanmeegam (in Tamil)", "https://aanmeegam.org/temple/garbarakshambigai-kovil/", "blog"],
+"pm": ["Sambandar, Tevaram 3.46, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0173.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.86912/79.2763", "map"]
+}
+}

@@ -40,7 +40,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["uttamar", "There, the skull was filled at last.", "அங்கே கபாலம் கடைசியில் நிறைந்தது.", "48"]], "r": ["dmk"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "4.9"], ["mamanikoil", "The demon who gave Thanjavur its name.", "தஞ்சைக்குப் பெயர் தந்த அசுரன்.", "6.4"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "10"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvaiyaru", "Where Appar saw Kailasa.", "அப்பர் கயிலாயம் கண்ட இடம்.", "2.7"], ["thingalur", "The temple of the Moon.", "சந்திரன் தலம்.", "4.9"], ["mamanikoil", "The demon who gave Thanjavur its name.", "தஞ்சைக்குப் பெயர் தந்த அசுரன்.", "6.4"], ["thanjavur", "The Big Temple.", "பெரிய கோயில்.", "10"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Beyond the Big Temple", "பெரிய கோயிலைத் தாண்டி"], "km": 10.8, "mode": "driving", "x": ["See the Big Temple early, then the lion on the river bank. Kandiyur shuts at noon.", "காலையில் பெரிய கோயில்; பிறகு ஆற்றங்கரை நரசிம்மர். கண்டியூர் நண்பகலில் சாத்தும்."], "s": [["thanjavur", 0], ["mamanikoil", 4.4], ["kandiyur", 6.4]]},

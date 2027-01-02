@@ -1,0 +1,65 @@
+{
+"id":"thiruvaiyaru",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[10.8806, 79.1054],
+"lead":["Appar was old, and crawling towards Kailasa on his hands and knees. “Go back to the south,” said a voice, “and bathe in this lake.” He went under in the Himalaya and came up in the temple tank of Thiruvaiyaru. There, all round him, was Kailasa.", "கயிலாயத்தை நோக்கித் தவழ்ந்துகொண்டிருந்தார் அப்பர்; தள்ளாத வயது. ‘திரும்பிப் போ; இந்தக் குளத்தில் மூழ்கு’ என்றது ஒரு குரல். இமயமலையில் மூழ்கினார். எழுந்தது எங்கே தெரியுமா? திருவையாற்றுக் குளத்தில்! சுற்றிலும் கயிலாயமே தெரிந்தது."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Aiyarappar, lord of the five rivers", "ஐயாறப்பர், பஞ்சநதீஸ்வரர்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Dharmasamvardhini, Aram Valartha Nayaki", "தர்மசம்வர்த்தினி, அறம் வளர்த்த நாயகி"], "r": ["dm"]},
+{"k": ["Tank", "தீர்த்தம்"], "v": ["Surya Pushkarani", "சூரிய புஷ்கரணி"], "r": ["dm"]},
+{"k": ["Cared for by", "நிர்வாகம்"], "v": ["Dharmapuram Adheenam", "தருமபுரம் ஆதீனம்"], "r": ["nc"]}
+],
+"tips":[
+{"t": ["Do not go round the sanctum", "கருவறையைச் சுற்றாதீர்கள்"], "x": ["His matted hair is believed to lie spread out behind it. Nobody steps there. Bow, and come back the way you went.", "அவரது சடைமுடி கருவறைக்குப் பின்னால் விரிந்து கிடப்பதாக நம்பிக்கை. அதனால் யாரும் அங்கே காலடி வைப்பதில்லை. வணங்கிவிட்டு வந்த வழியே திரும்புங்கள்."], "r": ["dm"]},
+{"t": ["Call his name", "அவர் பெயரைச் சொல்லி அழையுங்கள்"], "x": ["There is a spot in the outer court where a loud “Aiyarappa!” is said to come back seven times. Ask anyone for it.", "வெளிப்பிராகாரத்தில் ஓர் இடத்தில் ‘ஐயாறப்பா!’ என்று உரக்க அழைத்தால் ஏழு முறை எதிரொலிக்குமாம். எங்கே என்று யாரைக் கேட்டாலும் காட்டுவார்கள்."], "r": ["dm"]},
+{"t": ["In January, book early", "ஜனவரியில் முன்பதிவு"], "x": ["For the five days of the Tyagaraja festival every room in the town and in Thanjavur fills up.", "தியாகராஜ ஆராதனை நடக்கும் ஐந்து நாளும் இங்கும் தஞ்சாவூரிலும் அறை கிடைப்பது கடினம்."], "r": ["ta"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvaiyaru", "w": 800, "h": 580, "deep": [-12.3, 269.4, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["Under in the north, up in the south", "வடக்கே மூழ்கி தெற்கே எழுந்தார்"], "t": ["The lake in the Himalaya", "இமயமலைக் குளம்"], "x": ["An old man who can no longer walk goes under the water.", "நடக்கவே முடியாத முதியவர் தண்ணீருக்குள் மூழ்குகிறார்."], "b": ["Wait for him to come up", "எழும் வரை காத்திருங்கள்"], "c": ["Back to the lake", "மீண்டும் குளத்துக்கு"], "n": ["He comes up in Thiruvaiyaru. Shiva and Parvati are before him, and a pair of elephants.", "எழுந்தது திருவையாற்றில்! எதிரே சிவனும் பார்வதியும்; பக்கத்தில் ஒரு ஜோடி யானைகள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour and a half.", "ஒன்றரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The two Kailasas", "இரண்டு கயிலாயம்"], "x": ["Two small Chola temples stand in the outer court. Rajaraja’s queen Lokamahadevi built the northern one. It bore her name.", "வெளிப்பிராகாரத்தில் வட கயிலாயம், தென் கயிலாயம் என்று இரண்டு சிறு கோயில்கள். வட கயிலாயத்தைக் கட்டியவர் இராஜராஜ சோழனின் அரசி லோகமாதேவி; அவர் பெயராலேயே அழைக்கப்பட்டது."], "r": ["wk"]}, {"n": ["The teacher on a tortoise", "ஆமை மேல் தட்சிணாமூர்த்தி"], "x": ["Under the foot of Dakshinamurti there is usually a demon. Here it is a tortoise. Vishnu himself is said to have sat before him as a pupil.", "தட்சிணாமூர்த்தியின் காலடியில் வழக்கமாக முயலகன். இங்கே ஓர் ஆமை! பெருமாளே இவரைக் குருவாக வழிபட்டார் என்பார்கள்."], "r": ["dm"]}, {"n": ["Shiva in a garland of vadai", "வடைமாலை போடும் சிவன்"], "x": ["At the south gate sits Atkondeswarar. Vadai garlands are for Hanuman elsewhere. Here they are for him.", "தெற்கு வாசலில் ஆட்கொண்டேஸ்வரர். வடைமாலை என்றால் ஆஞ்சநேயர்தானே? இங்கே சிவனுக்கு!"], "r": ["dm"]}, {"n": ["Tyagaraja’s resting place", "தியாகராஜர் சமாதி"], "x": ["About a kilometre from the temple, on the bank of the Kaveri. The composer lived and died in this town.", "கோயிலிலிருந்து சுமார் ஒரு கி.மீ., காவிரிக்கரையில். தியாகராஜர் வாழ்ந்ததும் மறைந்ததும் இந்த ஊரில்."], "r": ["ta", "osm"]}]},
+"festlead":["The great one is the round of the seven towns: Aiyarappar goes in a palanquin to six neighbours, and next day all seven gods come back here together.", "பெரிய விழா ஏழூர் வலம். ஐயாறப்பர் பல்லக்கில் ஆறு ஊர்களுக்குச் செல்வார்; மறுநாள் ஏழு ஊர்ச் சுவாமிகளும் இங்கே ஒன்றுசேர்வார்கள்."],
+"festr":["ss", "tw"],
+"year":[
+{"k": ["January", "தை"], "v": ["The Tyagaraja festival, by the river", "தியாகராஜ ஆராதனை"], "r": ["ta"]},
+{"k": ["April – May", "சித்திரை"], "v": ["The great festival, five cars, and the seven towns", "சித்திரைப் பெருவிழா, ஐந்து தேர், ஏழூர் வலம்"], "r": ["nc", "ss"]},
+{"k": ["July – August", "ஆடி"], "v": ["Aadi Pooram: the car that only women pull", "ஆடிப்பூரம்; பெண்கள் மட்டுமே இழுக்கும் தேர்"], "r": ["nw"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the magazine and the festival pages were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் விழாப் பக்கங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A wedding on a bad day", "அஷ்டமியில் கல்யாணம்"], "x": ["No one marries on the eighth moon day. The goddess here does, at night, to show that every day is a good day.", "அஷ்டமியில் யாரும் கல்யாணம் வைப்பதில்லை. ஆனால் இந்த அம்பாளுக்கு அஷ்டமி இரவில்தான் திருக்கல்யாணம்! எல்லா நாளும் நல்ல நாளே என்று காட்டத்தான்."], "r": ["dm"]},
+{"t": ["No Perumal in town", "ஊரில் பெருமாள் கோயில் இல்லை"], "x": ["The goddess herself is held to be a form of Vishnu, so, they say, the town never built him a temple.", "அம்பாளே பெருமாளின் அம்சம் என்பார்கள். அதனால் இந்த ஊர் எல்லைக்குள் பெருமாளுக்குத் தனிக் கோயில் இல்லையாம்."], "r": ["dm"]},
+{"t": ["The boy with five baths", "ஐந்து நீராட்டு"], "x": ["A sage left his son Nandikeswara here as a baby. Shiva bathed the child in five streams, and so the place is Ai-aru, five rivers.", "சிலாத முனிவர் தன் குழந்தை நந்திகேசரை இங்கே விட்டுச் சென்றார். ஐந்து விதமான நீரால் குழந்தையை நீராட்டினார் சிவன். அதனால் ‘ஐ-ஆறு’ என்பது ஒரு கதை."], "r": ["dm"]}
+],
+"verse":{"ta": "மாதர்ப் பிறைக்கண்ணி யானை மலையான் மகளொடும் பாடிப்\nபோதொடு நீர்சுமந் தேத்திப் புகுவா ரவர்பின் புகுவேன்\nயாதுஞ் சுவடு படாமல் ஐயா றடைகின்ற போது\nகாதன் மடப்பிடி யோடுங் களிறு வருவன கண்டேன்\nகண்டே னவர்திருப் பாதங் கண்டறி யாதன கண்டேன்", "en": "They go in singing of him who wears the crescent, and of the Mountain’s daughter, with flowers and water in their hands, and I go in behind them. I came to Aiyaru and left no footprint. I saw a bull elephant coming with his dear young mate. I saw his holy feet. I saw what I had never seen.", "by": ["Appar, Tevaram 4.3. Translated for this guide.", "அப்பர், தேவாரம் 4.3"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Appar and the two elephants", "அப்பரும் யானை ஜோடியும்"], "x": ["He wanted to see Kailasa once before he died. His feet gave out, then his hands, and he rolled. Shiva would not let him go further in the body, but gave him the sight itself, here. Even the elephants and birds he saw that day seemed to him Shiva and Parvati, two by two.", "சாவதற்குள் கயிலாயத்தை ஒரு முறை பார்க்க வேண்டும் என்று ஆசை. கால் தேய்ந்தது; கையால் தவழ்ந்தார்; பிறகு உருண்டார். ‘அந்த உடலோடு வர முடியாது’ என்ற சிவன், கயிலாயக் காட்சியை இங்கேயே தந்தார். அன்று கண்ட யானையும் பறவையும் ஜோடி ஜோடியாகச் சிவனும் சக்தியுமாகவே தெரிந்தன."], "r": ["dm", "pm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The priest who was in two places", "ஒரே நேரத்தில் இரண்டு இடத்தில்"], "x": ["A priest had gone to Kasi and could not be back in time. The king was told, and came to see. There was the priest, doing the puja. Next day the real one walked in from Kasi, and then they knew who it had been.", "காசிக்குப் போன அர்ச்சகரால் பூஜைக்குத் திரும்ப முடியவில்லை. புகார் கேட்டு அரசர் வந்து பார்த்தார். அர்ச்சகர் பூஜை செய்துகொண்டிருந்தார்! மறுநாள் உண்மையான அர்ச்சகர் காசியிலிருந்து வந்து சேர்ந்தார். அப்போதுதான் புரிந்தது: முதல் நாள் பூஜை செய்தவர் சிவனே!"], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The echo answers exactly seven times.”", "“சரியாக ஏழு முறை எதிரொலிக்கும்.”"], "v": ["That is what they say", "சொல்வது அப்படித்தான்"], "k": "open", "x": ["We have not tested it and found no measured study. Go and count.", "நாங்கள் சோதித்துப் பார்க்கவில்லை; அளந்து எழுதிய ஆய்வும் கிடைக்கவில்லை. நீங்களே எண்ணிப் பாருங்கள்!"], "r": ["dm"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kandiyur", "Where the skull fell from Shiva’s hand. One of the seven towns.", "சிவன் கையிலிருந்து கபாலம் விழுந்த ஊர். ஏழூரில் ஒன்று.", "2.7"], ["thingalur", "The moon’s temple.", "சந்திரன் கோயில்.", "2.8"], ["thanjavur", "The Big Temple.", "தஞ்சைப் பெரிய கோயில்.", "14"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Round the five rivers", "ஐந்து ஆற்றங்கரையில்"], "km": 3.8, "mode": "driving", "x": ["Kandiyur at half past eight, Aiyarappar well before eleven, and last the singer’s resting place by the river.", "எட்டரைக்குக் கண்டியூர்ப் பெருமாள். பதினொன்றுக்கு முன்பே ஐயாறப்பர். கடைசியாக, ஆற்றங்கரையில் தியாகராஜர் சமாதி."], "s": [["kandiyur", 0], ["thiruvaiyaru", 2.7], [["Tyagaraja’s samadhi", "தியாகராஜர் சமாதி", 10.87966, 79.1096], 1.1]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Thanjavur Junction (TJ), about 13 km by road", "தஞ்சாவூர் சந்திப்பு (TJ), சாலை வழி சுமார் 13 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses run all day from Thanjavur, and from Kumbakonam along the river.", "தஞ்சாவூரிலிருந்து நாள் முழுவதும் பேருந்து. கும்பகோணத்திலிருந்து ஆற்றோர வழியாகவும் வரலாம்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Thanjavur", "தஞ்சாவூர்", 12, "Thanjavur, Tamil Nadu"], ["Papanasam", "பாபநாசம்", 22, "Papanasam, Thanjavur district, Tamil Nadu"], ["Kumbakonam", "கும்பகோணம்", 34, "Kumbakonam, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 79, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 69 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 69 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvaiyaru: three Shiva temples in one place", "திருவையாறு ஐயாறப்பர் கோயில்: ஒரே இடத்தில் மூன்று சிவன் கோயில்கள்"], "u": "https://www.youtube.com/watch?v=n63L_tl3Otc"},
+{"k": "watch", "t": ["Appar’s vision of Kailasa, as it is enacted", "திருவையாற்றில் அப்பர் கயிலைக் காட்சி"], "u": "https://www.youtube.com/watch?v=DneL2k0JD9k"}
+],
+"refs":{
+"dm": ["Aiyarappar Temple, Thiruvaiyaru, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=677", "press"],
+"wk": ["Aiyarappar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Aiyarappar_Temple", "ency"],
+"nc": ["The five cars of Thiruvaiyaru, 29 April 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=160454", "news"],
+"nw": ["The car pulled only by women, 13 August 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=163771", "news"],
+"ss": ["The seven temples round Thiruvaiyaru, Wikipedia", "https://en.wikipedia.org/wiki/Saptha_Stana_Temples", "ency"],
+"tw": ["Saptasthanam, Thiruvaiyaru, Tamil Wiki (in Tamil)", "https://tamil.wiki/wiki/சப்த_ஸ்தானம்,_திருவையாறு", "ency"],
+"ta": ["Thiruvaiyaru Thyagaraja Aradhana 2027, My Tamil Nadu", "https://mytamilnadu.in/blog/thiruvaiyaru-thyagaraja-aradhana-2027-cauvery/", "blog"],
+"ch": ["Thiruvaiyaru, a channel that shows the temple’s festivals", "https://www.youtube.com/@Thiruvaiyaru", "inst"],
+"pm": ["Appar, Tevaram 4.3, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0181.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/10.8806/79.1054", "map"]
+}
+}
