@@ -1,0 +1,57 @@
+{
+"id":"thiruppathisaram",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.20817, 77.44757],
+"lead":["There is no shrine for the goddess here. Look for her on his chest. Lakshmi lives there, and the god is named for it: Thiruvazhmarban, he on whose breast Fortune lives. And a daughter of this village, Udayanangai, was the mother of Nammalvar, the greatest poet of them all.", "இங்கே தாயாருக்குத் தனிச் சந்நிதி இல்லை. பெருமாளின் மார்பைப் பாருங்கள்; அங்கேதான் இருக்கிறார். அதனால்தான் அவர் பெயர் திருவாழ்மார்பன்: திரு வாழும் மார்பன். இந்த ஊர்ப் பெண் உதயநங்கை; அவர் மகன்தான் நம்மாழ்வார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Thiruvazhmarban, seated, nine feet high", "திருவாழ்மார்பன்; அமர்ந்த கோலம், ஒன்பது அடி"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["On his chest. The list of the 108 calls her Kamalavalli", "பெருமாளின் மார்பில்; 108 தலப் பட்டியலில் கமலவல்லி"], "r": ["dm", "wk"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thiruvanparisaram", "திருவண்பரிசாரம்"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["Close to Nagercoil", "நாகர்கோவிலுக்குப் பக்கம்"], "x": ["Under 4 km from the town by road. Some pages say ten. A quiet village with a big tank; an auto will take you.", "ஊரிலிருந்து சாலை வழி 4 கி.மீ.க்கும் குறைவு; சில பக்கங்களில் பத்து என்று இருக்கும். பெரிய குளமும் அமைதியான தெருக்களும். ஆட்டோவில் வரலாம்."], "r": ["osm", "dm"]},
+{"t": ["A vow for Tirupati", "திருப்பதி நேர்த்திக்கடன்"], "x": ["If you have a vow to keep at Tirupati and can no longer travel so far, people say you may keep it here.", "திருப்பதிக்கு நேர்ந்துகொண்டு போக முடியவில்லையா? இங்கே செலுத்தலாம் என்பார்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thiruppathisaram", "w": 800, "h": 580, "deep": [-17.2, 303.9, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Where is the goddess?", "தாயார் எங்கே?"], "t": ["A temple without her shrine", "தாயாருக்குச் சந்நிதி இல்லையா?"], "x": ["He sits with seven sages round him. You look left, and right. Where is she?", "ஏழு முனிவர் சூழ அமர்ந்திருக்கிறார். இடமும் வலமும் தேடுகிறீர்கள். தாயார் எங்கே?"], "b": ["Look at his chest", "மார்பைப் பாருங்கள்"], "c": ["Look again", "மீண்டும் பாருங்கள்"], "n": ["There she is. He also wears a gold chain with a medal, and she is on that too.", "இதோ! அவர் அணியும் தங்க மாலையின் பதக்கத்திலும் அவரே."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour.", "அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["A god who is never bathed", "அபிஷேகம் இல்லாத மூலவர்"], "x": ["He is made of stone and lime, coated with the old paste called kadu sarkara. Water would spoil him, so the small festival image is bathed instead.", "கல்லும் சுண்ணாம்பும் சேர்த்து, மேலே கடுசர்க்கரைப் பூச்சு. தண்ணீர் ஆகாது. அதனால் அபிஷேகம் உற்சவருக்கு மட்டும்."], "r": ["dm"]}, {"n": ["The swing", "ஊஞ்சல்"], "x": ["In all of Kanyakumari district, they say, only this Vishnu is put on a swing.", "கன்னியாகுமரி மாவட்டத்தில் ஊஞ்சல் சேவை நடப்பது இந்தப் பெருமாளுக்கு மட்டும் என்பார்கள்."], "r": ["dm"]}, {"n": ["Vinayaka under the tree", "அரசமர விநாயகர்"], "x": ["Outside, under a peepul tree.", "வெளியே அரச மரத்தடியில்."], "r": ["dm"]}]},
+"festlead":["Ten days in Chithirai; and in Aadi, the day a king was taken to heaven.", "சித்திரையில் பத்து நாள். ஆடியில் ஒரு சேர அரசர் வைகுண்டம் போன நாள்."],
+"festr":["dm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["The festival of ten days", "பத்து நாள் திருவிழா"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Visakam, Nammalvar’s star: 20 May in 2027", "விசாகம், நம்மாழ்வார் திருநட்சத்திரம்: 2027-இல் மே 20"], "r": ["dm"]},
+{"k": ["July – August", "ஆடி"], "v": ["Swathi, the day of Kulasekhara Alvar: 8 August in 2027", "சுவாதி, குலசேகர ஆழ்வாரின் நாள்: 2027-இல் ஆகஸ்ட் 8"], "r": ["dm"]},
+{"k": ["August – September", "ஆவணி"], "v": ["Thiruvonam", "திருவோணம்"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["The Saturdays", "சனிக்கிழமைகள்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Nammalvar’s mother", "நம்மாழ்வாரின் தாய்"], "x": ["She was the daughter of a man of this village, and was married in his house. By custom she came home to her mother for the birth.", "இந்த ஊர்க்காரர் ஒருவரின் மகள். திருமணமும் இங்கேயே. வழக்கப்படி மகப்பேறுக்குத் தாய் வீடு வந்தார்."], "r": ["dm"]},
+{"t": ["Built by a poet king", "ஒரு கவி அரசர் கட்டியது"], "x": ["Kulasekhara Alvar, the Chera king who sang, is said to have built the temple.", "பாடல் பாடிய சேர அரசர் குலசேகர ஆழ்வார் கட்டியது என்பார்கள்."], "r": ["wk"]}
+],
+"verse":{"ta": "வருவார் செல்வார் வண்பரி சாரத் திருந்தவென்\nதிருவாழ் மார்வற் கென்திறம் சொல்லார் செய்வதென்", "en": "People come and people go, and not one of them tells my Thiruvazhmarban, who sits in Vanparisaram, about me. What can I do?", "by": ["Nammalvar, Tiruvaymoli 8.3.7. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 8.3.7"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Seven sages who asked twice", "இருமுறை கேட்ட ஏழு முனிவர்"], "x": ["Seven sages prayed in the forest of Suchindram, and God came to them as Shiva. They bowed. Then they moved a little way off and prayed again: now as Vishnu, please. He came, and they begged him to stay. He did, with the seven of them round him.", "சுசீந்திரக் காட்டில் ஏழு முனிவர் தவம். இறைவன் சிவனாக வந்தார். வணங்கினார்கள். பிறகு இந்த இடத்துக்கு வந்து மீண்டும் தவம்: ‘இப்போது திருமாலாக!’ அப்படியும் வந்தார். ‘இங்கேயே தங்குங்கள்’ என்றார்கள். ஏழு பேரும் சூழ அமர்ந்துவிட்டார்."], "r": ["dm"], "go": ["suchindram"]}
+],
+"checks":[
+{"c": ["“Nammalvar was born here.”", "“நம்மாழ்வார் பிறந்தது இங்கேதான்.”"], "v": ["Two towns say so", "இரண்டு ஊர்கள் சொல்கின்றன"], "k": "diff", "x": ["Here they say he was born in his mother’s house and then carried to the tamarind tree. Alwarthirunagari, where the tree is, keeps his birthday as its own. His mother’s village and his father’s: both can be proud.", "தாய் வீடான இங்கே பிறந்து, பிறகு புளியமரத்தடிக்குப் போனார் என்பது இந்த ஊர் மரபு. மரம் இருக்கும் ஆழ்வார்திருநகரியும் அவர் பிறந்தநாளைத் தன்னுடையதாகக் கொண்டாடுகிறது. தாயின் ஊர் ஒன்று; தந்தையின் ஊர் ஒன்று."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirukurungudi", "Where his parents prayed for a child.", "பெற்றோர் குழந்தை வேண்டிய தலம்.", "36"], ["alwarthirunagari", "Where he sat silent for sixteen years.", "பதினாறு ஆண்டு அவர் பேசாமல் அமர்ந்த இடம்.", "83"], ["suchindram", "Where the seven saw Shiva.", "ஏழு முனிவர் சிவனைக் கண்ட இடம்.", "8.2"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvattaru", "The great sleeper between two rivers.", "இரு ஆறுகளுக்கு நடுவே பள்ளிகொண்டவர்.", "30"], ["kanyakumari", "The goddess at the end of the land.", "நிலம் முடியும் இடத்தில் அம்மன்.", "20"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The far south, in one day", "தெற்குக் கோடியில் ஒரு நாள்"], "km": 30.7, "mode": "driving", "x": ["Thiruvattaru shuts at eleven, so begin there. The old wooden palace at midday. Thiruppathisaram is there again from five.", "திருவட்டாறு பதினொன்றுக்குச் சாத்தும்; அங்கிருந்து தொடங்குங்கள். மதியம் மர அரண்மனை. ஐந்து மணிக்குப் பிறகு திருப்பதிசாரம்."], "s": [["thiruvattaru", 0], [["Padmanabhapuram palace", "பத்மநாபபுரம் அரண்மனை", 8.2508, 77.3267], 12.4], ["thiruppathisaram", 18.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Nagercoil Junction (NCJ), about 5 km by road", "நாகர்கோவில் சந்திப்பு (NCJ), சாலை வழி சுமார் 5 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Town buses from the Meenakshipuram bus stand in Nagercoil.", "நாகர்கோவில் மீனாட்சிபுரம் பேருந்து நிலையத்திலிருந்து நகரப் பேருந்துகள்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Nagercoil", "நாகர்கோவில்", 4, "Nagercoil, Tamil Nadu"], ["Kanyakumari", "கன்னியாகுமரி", 19, "Kanyakumari, Tamil Nadu"], ["Thiruvananthapuram", "திருவனந்தபுரம்", 70, "Thiruvananthapuram, Kerala"], ["Tirunelveli", "திருநெல்வேலி", 74, "Tirunelveli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 74 km to Thiruvananthapuram airport.", "சாலை வழி திருவனந்தபுரம் விமான நிலையம் சுமார் 74 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvazhmarban temple, Thiruppathisaram", "திருவாழ்மார்பன் கோயில், திருப்பதிசாரம்"], "u": "https://www.youtube.com/watch?v=SEEX4FPcKWM"}
+],
+"refs":{
+"dm": ["Thiruvazhmarban Temple, Thiruppathisaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=81", "press"],
+"wk": ["Thiruppathisaram, Wikipedia", "https://en.wikipedia.org/wiki/Thiruppathisaram", "ency"],
+"pm": ["Nammalvar, Tiruvaymoli 8.3, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.20817/77.4475", "map"]
+}
+}

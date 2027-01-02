@@ -1,0 +1,55 @@
+{
+"id":"nanguneri",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.49195, 77.65855],
+"lead":["When Vishnu killed the two demons Madhu and Kaitabha, a foul smell spread over the whole Earth. She felt unclean, and she was ashamed. She came to this place and sat in penance. He came, not with a weapon but with his whole court, seated like a king. ‘Your stain is washed away,’ he said.", "மது, கைடபர் என்ற அசுரர்கள் அழிந்தபோது பூமியெங்கும் துர்நாற்றம். ‘தூய்மையை இழந்தேனே’ என்று கலங்கினார் பூமாதேவி. இங்கே வந்து தவம் இருந்தார். பெருமாள் வந்தார்; ஆயுதத்தோடு அல்ல, அரச சபையோடு! ‘உன் மாசு நீங்கியது’ என்றார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Thothadrinathan; the Alvar calls him Vanamamalai", "தோதாத்ரிநாதர்; ஆழ்வார் சொல்லும் பெயர் வானமாமலை"], "r": ["dm", "pm"]},
+{"k": ["The festival image", "உற்சவர்"], "v": ["Deivanayakan", "தெய்வநாயகன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Varamangai", "வரமங்கைத் தாயார்"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Srivaramangalam", "சிரீவரமங்கலம்"], "r": ["pm"]}
+],
+"tips":[
+{"t": ["Easy to reach", "எளிதாக வரலாம்"], "x": ["Every bus between Tirunelveli and Nagercoil passes Nanguneri, and the temple is in the middle of the town. No climb.", "திருநெல்வேலி – நாகர்கோவில் பேருந்துகள் எல்லாம் நாங்குநேரி வழியாகவே. ஊரின் நடுவில் கோயில். மலையேற வேண்டாம்."], "r": ["dm"]},
+{"t": ["About the oil", "எண்ணெய் பற்றி"], "x": ["It is given for the skin, and people rub it on. Please do not drink it, and do not stop your medicines: old oil can upset the stomach. See a doctor for any skin trouble that stays.", "தோல் நோய்க்கு என்று இந்த எண்ணெயைத் தடவுகிறார்கள். குடிக்க வேண்டாம்; பழைய எண்ணெய் வயிற்றுக்கு ஆகாது. மருந்தை நிறுத்த வேண்டாம். குணமாகாத தோல் நோய்க்கு மருத்துவரைப் பாருங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/nanguneri", "w": 800, "h": 580, "deep": [-15.8, 282.5, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["The Earth washed clean", "மாசு நீங்கிய பூமி"], "t": ["The Earth sits alone", "தனியே அமர்ந்த பூமாதேவி"], "x": ["She thinks she is unclean. She has come to this forest to pray.", "‘என் தூய்மை போய்விட்டதே’ என்ற வருத்தம். இந்தக் காட்டில் தவம்."], "b": ["He comes with his court", "அரச சபையோடு வருகிறார்"], "c": ["Back to the forest", "மீண்டும் காடு"], "n": ["He sits as a king with a queen on either side and the serpent’s hoods for an umbrella. One hand points to his feet, the other rests on his lap: come to these, and there is room for you here.", "அரசராக அமர்ந்திருக்கிறார்; இருபுறமும் தேவியர்; பாம்பின் படமே குடை. ஒரு கை பாதத்தைக் காட்டுகிறது; ஒரு கை மடியில். ‘இங்கே சரணடை; இங்கே உனக்கு இடம் உண்டு.’"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Allow forty-five minutes.", "முக்கால் மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Eleven that nobody carved", "யாரும் செதுக்காத பதினொருவர்"], "x": ["In most temples one image is said to have appeared by itself. Here they count eleven: the lord, his two wives, the Sun and Moon, two sages, two dancers of heaven, and outside them Garuda and Vishvaksena.", "பொதுவாக ஒரு சுயம்பு மூர்த்திதான் இருக்கும். இங்கே பதினொன்று என்பார்கள்: பெருமாள், இரு தேவியர், சூரியன், சந்திரன், இரு முனிவர், இரு தேவமங்கையர்; வெளியே கருடனும் விஷ்வக்சேனரும்."], "r": ["dm"]}, {"n": ["The well of oil", "எண்ணெய்க் கிணறு"], "x": ["He is bathed in sesame oil every day of the year. What runs off is kept in a well.", "ஆண்டு முழுவதும் தினமும் நல்லெண்ணெய்க் காப்பு. வழிந்த எண்ணெய் ஒரு கிணற்றில் சேர்கிறது."], "r": ["dm"]}, {"n": ["Thirty-two sages", "முப்பத்திரண்டு முனிவர்"], "x": ["They stand round the wall of the sanctum. Walk past them slowly.", "கருவறையைச் சுற்றிய பிராகாரத்தில் இருக்கிறார்கள். மெதுவாக வலம் வாருங்கள்."], "r": ["dm"]}]},
+"festlead":["Two great festivals, in Panguni and in Chithirai.", "பங்குனியிலும் சித்திரையிலும் இரண்டு பெருந்திருவிழா."],
+"festr":["dm"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["April – May", "சித்திரை"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["All year", "ஆண்டு முழுவதும்"], "v": ["The oil bath, every day", "தினமும் எண்ணெய்க் காப்பு"], "r": ["dm"]}
+],
+"festnote":["The temple announces the dates.", "தேதிகளைக் கோயில் அறிவிக்கும்."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Four lakes", "நான்கு ஏரி"], "x": ["The town is said to have had four lakes round it, naangu eri.", "நான்கு ஏரிகள் சூழ்ந்த ஊர்; நான்கு ஏரி என்பதே நாங்குநேரி ஆனது என்பார்கள்."], "r": ["dm"]},
+{"t": ["Home of a great mutt", "வானமாமலை மடம்"], "x": ["The head of the Vanamamalai mutt lives here. He is of the line of one of the eight disciples whom Manavala Mamunigal sent out.", "வானமாமலை ஜீயரின் தலைமையிடம் இங்கேதான். மணவாள மாமுனிகள் நியமித்த எட்டுச் சீடர்களில் ஒருவர் தொடங்கிய வழி."], "r": ["dm"]}
+],
+"verse":{"ta": "நோற்ற நோன்பிலேன் நுண்ணறி விலேனாகிலும்\nஇனியுன்னை விட்டொன்றும் ஆற்ற கின்றிலேன்", "en": "I have kept no fasts. I have no fine learning. And still, now, I cannot bear to be without you.", "by": ["Nammalvar, Tiruvaymoli 5.7.1. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 5.7.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A bride meant for Tirupati", "திருப்பதிக்குப் போக இருந்த மணமகள்"], "x": ["Varamangai’s festival image was first at Tirupati, and they were getting ready to marry her to the lord of the seven hills. That night the Jeer had a dream. ‘She is not for here,’ said the lord. ‘She belongs to Vanamamalai of Nanguneri.’ So the bride came south.", "வரமங்கைத் தாயாரின் உற்சவர் முதலில் திருப்பதியில் இருந்தாராம். ஏழுமலையானுக்கு மணமுடிக்க ஏற்பாடு. அன்றிரவு ஜீயர் கனவில் பெருமாள்: ‘இவள் நாங்குநேரி வானமாமலைக்கு உரியவள்!’ மணமகள் தெற்கே வந்தார்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The ground that bled", "ரத்தம் வந்த மண்"], "x": ["A king without children was told in a dream to dig here. The spade struck, and blood came up. He found the god in the ground, wounded, and was told to soothe him with oil every day. He did, and children were born to him. The oil has not stopped.", "குழந்தை இல்லாத அரசர். ‘இங்கே தோண்டு’ என்றது கனவு. மண்வெட்டி பட்ட இடத்தில் ரத்தம்! உள்ளே பெருமாள். காயம் ஆற தினமும் எண்ணெய் சாற்றினார். குழந்தை பிறந்தது. எண்ணெய்க் காப்பு இன்றும் நிற்கவில்லை."], "r": ["wk"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srimushnam", "Another of the eight places where Vishnu appeared by himself.", "பெருமாள் தானே தோன்றிய எட்டுத் தலங்களில் இன்னொன்று.", "438"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukurungudi", "The flagpole that moved for a singer.", "பாடகருக்காக விலகிய கொடிமரம்.", "15"], ["nellaiappar", "Shiva of Tirunelveli, and the pillars that sing.", "திருநெல்வேலிச் சிவன்; இசைத் தூண்கள்.", "31"], ["suchindram", "Three gods in one.", "மும்மூர்த்தியும் ஒருவராக.", "48"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The oil well and the moved flagpole", "எண்ணெய்க் கிணறும் விலகிய கொடிமரமும்"], "km": 15.5, "mode": "driving", "x": ["Nanguneri at seven, Thirukurungudi by nine. The second Nambi by the river is a short ride from the first.", "ஏழு மணிக்கு நாங்குநேரி; ஒன்பதுக்குத் திருக்குறுங்குடி. ஆற்றங்கரை நம்பி அங்கிருந்து பக்கம்தான்."], "s": [["nanguneri", 0], ["thirukurungudi", 14.7], [["Thirupparkadal Nambi", "திருப்பாற்கடல் நம்பி", 8.43211, 77.56293], 0.8]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Nanguneri (NNN), about 0.8 km by road", "நாங்குநேரி (NNN), சாலை வழி சுமார் 0.8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["The bus stand is about 600 metres from the temple. Not every train stops at Nanguneri; Tirunelveli has many more.", "பேருந்து நிலையம் சுமார் 600 மீட்டர். நாங்குநேரியில் எல்லா ரயிலும் நிற்காது; திருநெல்வேலியில் அதிகம்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Tirunelveli", "திருநெல்வேலி", 30, "Tirunelveli, Tamil Nadu"], ["Nagercoil", "நாகர்கோவில்", 46, "Nagercoil, Tamil Nadu"], ["Kanyakumari", "கன்னியாகுமரி", 50, "Kanyakumari, Tamil Nadu"]]}, "air": {"x": ["By road it is about 62 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 62 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Vanamamalai Perumal temple, Nanguneri", "வானமாமலைப் பெருமாள் கோயில், நாங்குநேரி"], "u": "https://www.youtube.com/watch?v=wyhGHQiVRMA"}
+],
+"refs":{
+"dm": ["Thothadrinathar Temple, Nanguneri, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=172", "press"],
+"wk": ["Vanamamalai Perumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Vanamamalai_Perumal_Temple", "ency"],
+"pm": ["Nammalvar, Tiruvaymoli 5.7, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.49195/77.6583", "map"]
+}
+}

@@ -43,7 +43,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["suchindram", "The bridegroom who turned back", "திரும்பிப் போன மாப்பிள்ளை", ""], ["rameswaram", "Bathe at both ends of the coast, they used to say: Kumari and the Setu.", "குமரியிலும் சேதுவிலும் நீராடுவது பழைய வழக்கம்.", ""]], "r": ["tb"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["suchindram", "", "", "14"], ["nellaiappar", "", "", "82"], ["tiruchendur", "By the coast road and Uvari: 92", "உவரி வழியாகக் கடற்கரைச் சாலையில் 92", "89"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["suchindram", "", "", "14"], ["nellaiappar", "", "", "82"], ["tiruchendur", "By the coast road and Uvari: 92", "உவரி வழியாகக் கடற்கரைச் சாலையில் 92", "89"], ["thiruppathisaram", "Lakshmi on his chest.", "மார்பில் மகாலட்சுமி.", "20"], ["thirukurungudi", "The flagpole that moved.", "விலகி நிற்கும் கொடிமரம்.", "43"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["Fort, bride, bridegroom", "கோட்டை, மணமகள், மணமகன்"], "km": 28, "mode": "driving", "x": ["The seaside fort of Vattakottai, the temple at the cape, then the way the wedding party should have come", "வட்டக்கோட்டை; முனையில் கன்னி; பிறகு மாப்பிள்ளை வர வேண்டிய வழியில் சுசீந்திரம் வரை"], "r": ["osm"], "s": [[["Vattakottai, the round fort", "வட்டக்கோட்டை", 8.1247, 77.5655], 0], ["kanyakumari", 7], ["suchindram", 13.8]]}

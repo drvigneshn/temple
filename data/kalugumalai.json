@@ -38,7 +38,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kundrakudi", "The other peacock story: there it became a hill.", "இன்னொரு மயில் கதை: அங்கே மயிலே குன்றானது.", "181"], ["tiruchendur", "Where Surapadman was beaten in the end.", "கடைசியில் சூரபத்மன் வீழ்ந்த கடற்கரை.", "99"]], "r": ["dm", "dm761"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sankarankovil", "Shiva and Vishnu in one body.", "ஓர் உடலில் சிவனும் திருமாலும்.", "20"], ["srivilliputhur", "The town of Andal.", "ஆண்டாளின் ஊர்.", "49"], ["nellaiappar", "The hall of copper and the singing pillars.", "தாமிர சபையும் இசைத் தூண்களும்.", "51"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sankarankovil", "Shiva and Vishnu in one body.", "ஓர் உடலில் சிவனும் திருமாலும்.", "20"], ["srivilliputhur", "The town of Andal.", "ஆண்டாளின் ஊர்.", "49"], ["nellaiappar", "The hall of copper and the singing pillars.", "தாமிர சபையும் இசைத் தூண்களும்.", "51"], ["thiruthangal", "The tree that became a hill.", "மலையாக மாறிய ஆலமரம்.", "41"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The anthill and the rock", "புற்றும் பாறையும்"], "km": 21.0, "mode": "driving", "x": ["A god found inside an anthill, a god inside a cave, and a temple set free from the rock. Sankarankovil opens at five. Reach Kalugumalai by half past nine, and climb to the rock temple before the sun is high.", "புற்றுக்குள் கிடைத்த சுவாமி, குகைக்குள் அமர்ந்த சுவாமி, பாறைக்குள்ளிருந்து வெளிவந்த கோயில். சங்கரன்கோவில் ஐந்து மணிக்கே திறக்கும். ஒன்பதரைக்குள் கழுகுமலை போய், வெயில் ஏறும் முன் பாறைக் கோயிலைப் பாருங்கள்."], "r": ["osm", "dm"], "s": [["sankarankovil", 0], ["kalugumalai", 20.1], [["Vettuvan Koil", "வெட்டுவான் கோயில்", 9.15297, 77.70431], 0.9]]}

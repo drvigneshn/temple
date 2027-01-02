@@ -1,0 +1,58 @@
+{
+"id":"thirumohur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[9.95098, 78.2075],
+"lead":["Gods and demons had churned the sea together, and now both wanted the nectar. The gods ran to Vishnu. He became Mohini, a woman so lovely that the demons forgot what they had come for. While they stared, the gods drank. Thirumohur is the town of that Mohini.", "பாற்கடலைக் கடைந்து அமுதம் எடுத்தாயிற்று. தேவர்களுக்கா, அசுரர்களுக்கா? தேவர்கள் பெருமாளிடம் ஓடினார்கள். அவர் மோகினியாக வந்தார். அசுரர்கள் பார்த்துக்கொண்டே நின்றார்கள்; அமுதம் தேவர்களுக்குப் போனது! அந்த மோகினியின் ஊர்தான் திருமோகூர்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Kalamegam, the dark rain cloud", "காளமேகப் பெருமாள்"], "r": ["dm"]},
+{"k": ["The festival image", "உற்சவர்"], "v": ["Apthan, the friend", "ஆப்தன், அதாவது நண்பன்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Mohanavalli", "மோகனவல்லித் தாயார்"], "r": ["dm"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Bilva, which is usually Shiva’s", "வில்வம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Saturdays begin early", "சனிக்கிழமை சீக்கிரம்"], "x": ["On Saturdays it opens at half past five, other days at seven. Saturday is also when most people come to Chakrathalvar.", "சனிக்கிழமை காலை ஐந்தரைக்கே திறக்கும்; மற்ற நாளில் ஏழு மணிக்கு. சக்கரத்தாழ்வாரைப் பார்க்கச் சனிக்கிழமை கூட்டம் இருக்கும்."], "r": ["dm"]},
+{"t": ["For those who have gone", "மறைந்தவர்களுக்கு"], "x": ["Families who missed the yearly rites for their dead light lamps of rice flour and ghee here: three, five or nine.", "திதி கொடுக்க மறந்தவர்கள் இங்கே அரிசி மாவு விளக்கில் நெய் ஊற்றி ஏற்றுகிறார்கள்: மூன்று, ஐந்து அல்லது ஒன்பது."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/thirumohur", "w": 800, "h": 580, "deep": [-14.2, 216.1, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Behind the wheel", "சக்கரத்தின் பின்னே"], "t": ["Walk round to his back", "பின்னால் போய்ப் பாருங்கள்"], "x": ["In front he runs towards you, flames for a crown, a weapon in each of sixteen hands.", "முன்னே ஓடி வருகிறார். தலையில் நெருப்பு மகுடம்; பதினாறு கையிலும் ஆயுதம்."], "b": ["See the other side", "பின்பக்கம் பாருங்கள்"], "c": ["Back to the front", "மீண்டும் முன்பக்கம்"], "n": ["On the back sits Narasimha, quite still, with a wheel in every one of his four hands and no conch.", "பின்னே அசையாமல் அமர்ந்திருக்கிறார் நரசிம்மர். நான்கு கையிலும் சக்கரம்; சங்கே இல்லை."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Allow forty minutes.", "நாற்பது நிமிடம் வைத்துக்கொள்ளுங்கள்."], "r": ["dm"], "s": [{"n": ["Chakrathalvar, the running wheel", "ஓடி வரும் சக்கரத்தாழ்வார்"], "x": ["The festival image has 154 mantras cut into it, and the main image 48 small gods, one for each group of them.", "உற்சவர் மேல் 154 மந்திரங்கள் பொறிக்கப்பட்டுள்ளன; மூலவர் மேல் 48 தேவதைகள்."], "r": ["dm"]}, {"n": ["He is only pretending to sleep", "தூங்குவது போல நடிப்பவர்"], "x": ["In one shrine Vishnu lies with a hand under his head. Two goddesses sit at his feet with hands lowered, begging without a word. You cannot wake a man who is pretending, they say.", "ஒரு சந்நிதியில் தலைக்குக் கை வைத்துப் படுத்திருக்கிறார் பெருமாள். காலருகே இரண்டு தேவியரும் சத்தமில்லாமல் வேண்டுகிறார்கள். தூங்குபவரை எழுப்பலாம்; நடிப்பவரை எழுப்ப முடியுமா?"], "r": ["dm"]}, {"n": ["Love and his wife", "மன்மதனும் ரதியும்"], "x": ["They face each other on two pillars of the front hall. People who worry about their looks put sandal paste on them and light a lamp.", "முன் மண்டபத் தூண்களில் எதிரெதிரே நிற்கிறார்கள். ‘அழகில்லையே’ என்று வருந்துபவர்கள் சந்தனம் பூசி விளக்கேற்றுகிறார்கள்."], "r": ["dm"]}]},
+"festlead":["On one night of Masi the lord leaves as himself and comes back as Mohini.", "மாசியில் ஒரு நாள் பெருமாளாகப் புறப்பட்டு மோகினியாக மாறுகிறார்."],
+"festr":["dm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["Masi Magam: to the Narasimha of Othakadai, the Mohini dress, and at midnight the saving of the elephant. 20 February in 2027", "மாசி மகம்: ஒத்தக்கடை நரசிம்மரிடம் புறப்பாடு, மோகினி அலங்காரம், நள்ளிரவில் கஜேந்திர மோட்சம். 2027-இல் பிப்ரவரி 20"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Panguni Uthiram, his three hours with the goddess: 22 March in 2027. The float is the next day", "பங்குனி உத்திரம்: தாயாருடன் மூன்று மணி நேரம். 2027-இல் மார்ச் 22. மறுநாள் தெப்பம்"], "r": ["dm"]},
+{"k": ["May – June", "வைகாசி"], "v": ["Brahmotsavam; the Mohini dress again on the eighth day", "பிரம்மோற்சவம்; எட்டாம் நாள் மீண்டும் மோகினி அலங்காரம்"], "r": ["dm"]},
+{"k": ["June – July", "ஆனி"], "v": ["Chakrathalvar’s star: 11 July in 2027", "சக்கரத்தாழ்வார் திருநட்சத்திரம்: 2027-இல் ஜூலை 11"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["She does not come out", "வெளியே வராத தாயார்"], "x": ["The lord took a woman’s shape here, and the goddess stays in her shrine out of respect for it. When he goes out, Andal goes with him.", "பெருமாளே பெண்ணாக வந்த தலம். அதற்கு மரியாதையாகத் தாயார் வெளியே வருவதில்லை. ஊர்வலத்தில் பெருமாளோடு போவது ஆண்டாள்."], "r": ["dm"]},
+{"t": ["A friend for the road", "வழித்துணை"], "x": ["Nammalvar asked the lord of Thirumohur to walk with him on his last journey. That is why the festival image is called simply Friend.", "‘என் கடைசிப் பயணத்தில் துணையாக வா’ என்று நம்மாழ்வார் வேண்டியது இந்தப் பெருமாளை. உற்சவரின் பெயரே ‘நண்பன்’."], "r": ["dm", "pm"]}
+],
+"verse":{"ta": "துயர்கெடும் கடிதடைந்து வந்தடியவர் தொழுமின்\nஉயர்கொள் சோலையொண் தடமணி யொளிதிரு மோகூர்", "en": "Sorrow goes, and goes quickly. Come, you who love him, and bow at bright Thirumohur, with its tall groves and shining pools.", "by": ["Nammalvar, Tiruvaymoli 10.1.8. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 10.1.8"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["How do you wake God?", "கடவுளை எப்படி எழுப்புவது?"], "x": ["The gods came with their trouble and found Vishnu asleep. Who would dare to wake him? They whispered it to his two wives and crept away. The wives did not dare either. They folded their hands and only thought it. He opened his eyes. He had heard every word.", "குறையைச் சொல்ல வந்த தேவர்கள் திகைத்தார்கள்: பெருமாள் தூங்குகிறார்! தேவியரிடம் மெல்லச் சொல்லிவிட்டுத் திரும்பினார்கள். தேவியருக்கும் எழுப்பத் தயக்கம். மனதுக்குள்ளேயே வேண்டினார்கள். பெருமாள் கண்ணைத் திறந்தார்; எல்லாம் கேட்டிருக்கிறது."], "r": ["dm"], "go": []},
+{"g": "history", "k": "rec", "t": ["Kalamegam the builder", "கட்டியவர் பெயரும் காளமேகம்"], "x": ["An inscription of 1259, from the time of Sundara Pandya, names the man who built here. He was called Kalamegam too. It also lists the ponds and the land that were given.", "சுந்தர பாண்டியர் காலத்துக் கல்வெட்டு, ஆண்டு 1259. கோயிலைக் கட்டியவர் பெயரைச் சொல்கிறது: அவரும் காளமேகம்தான்! கொடுத்த குளத்தையும் நிலத்தையும் பட்டியலிடுகிறது."], "r": ["wk"], "go": []}
+],
+"checks":[],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["azhagar", "Thirumangai Alvar named the two in one line.", "திருமங்கையாழ்வார் ஒரே வரியில் பாடிய இரண்டு தலம்.", "18"], ["alwarthirunagari", "Nammalvar’s town, where the tamarind tree stands.", "நம்மாழ்வாரின் ஊர்; புளியமரம் இருக்கும் இடம்.", "170"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["koodalazhagar", "Three Vishnus in one tower.", "ஒரே விமானத்தில் மூன்று பெருமாள்.", "13"], ["madurai", "Meenakshi.", "மீனாட்சி அம்மன்.", "12"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Mohini’s road", "மோகினி போகும் வழி"], "km": 2.4, "mode": "driving", "x": ["On Masi Magam night the lord of Thirumohur goes to this Narasimha, in the cave under the Elephant Hill. Any other day you can go instead.", "மாசி மகத்தன்று திருமோகூர்ப் பெருமாள் இந்த நரசிம்மரிடம் போகிறார். யானைமலையின் அடியில் குகைக் கோயில். மற்ற நாளில் நீங்கள் போகலாம்."], "s": [["thirumohur", 0], [["Yoga Narasimha, Othakadai", "யோக நரசிம்மர், ஒத்தக்கடை", 9.9579, 78.18937], 2.4]], "r": ["osm"]},
+{"n": ["Three Vishnus of Madurai", "மதுரையின் மூன்று பெருமாள்"], "km": 31.1, "mode": "driving", "x": ["Koodal Azhagar opens at six. Be at Thirumohur by eight. Azhagar Kovil is the last, and has the hill and the trees.", "கூடலழகர் ஆறு மணிக்கே திறந்திருக்கும். எட்டு மணிக்குத் திருமோகூர். கடைசியில் அழகர் கோவில்; மலையும் மரநிழலும் அங்கே."], "s": [["koodalazhagar", 0], ["thirumohur", 12.9], ["azhagar", 18.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Madurai Junction (MDU), about 14 km by road", "மதுரை சந்திப்பு (MDU), சாலை வழி சுமார் 14 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Town buses from Mattuthavani and Periyar bus stands. The stop is beside the temple.", "மாட்டுத்தாவணி, பெரியார் பேருந்து நிலையங்களிலிருந்து நகரப் பேருந்துகள். கோயில் பக்கத்திலேயே நிற்கும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Madurai", "மதுரை", 12, "Madurai, Tamil Nadu"], ["Virudhunagar", "விருதுநகர்", 60, "Virudhunagar, Tamil Nadu"]]}, "air": {"x": ["By road it is about 21 km to Madurai airport.", "சாலை வழி மதுரை விமான நிலையம் சுமார் 21 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Kalamegha Perumal temple, Thirumohur", "காளமேகப் பெருமாள் கோயில், திருமோகூர்"], "u": "https://www.youtube.com/watch?v=7Ni1KNG3wQc"}
+],
+"refs":{
+"dm": ["Kalamegha Perumal Temple, Thirumohur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=86", "press"],
+"wk": ["Thirumohoor Kalamegaperumal temple, Wikipedia", "https://en.wikipedia.org/wiki/Thirumohoor_Kalamegaperumal_temple", "ency"],
+"pm": ["Nammalvar, Tiruvaymoli 10.1, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/9.951/78.2073", "map"]
+}
+}

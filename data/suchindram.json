@@ -48,7 +48,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kanyakumari", "The bride he never reached", "அவர் போய்ச் சேராத மணமகள்", ""], ["courtallam", "There Nataraja is a painting, and there too the three gods are one.", "அங்கே நடராஜர் ஓவியம்; அங்கும் மூவரும் ஒருவர்.", ""], ["chidambaram", "There the secret is an empty space behind a curtain. Here it is you.", "அங்கே திரைக்குப் பின்னால் வெட்டவெளி; இங்கே நீங்களே.", ""]], "r": ["tb", "sm"]},
-{"id": "near", "n": ["Nearest", "அருகே"], "p": [["kanyakumari", "", "", "14"], ["nellaiappar", "", "", "79"], ["tiruchendur", "", "", "93"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearest", "அருகே"], "p": [["thiruppathisaram", "Lakshmi on his chest.", "மார்பில் மகாலட்சுமி.", "8.2"], ["kanyakumari", "", "", "14"], ["nellaiappar", "", "", "79"], ["tiruchendur", "", "", "93"], ["thiruvattaru", "Asleep between two rivers.", "இரு ஆறுகளுக்கு நடுவே பள்ளிகொண்டவர்.", "32"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["From the sea to the wooden palace", "கடலிலிருந்து மர அரண்மனைக்கு"], "km": 34, "mode": "driving", "x": ["Kanyakumari, then the rock where the bridegroom turned back, Suchindram, and Padmanabhapuram, the old wooden palace of the kings of Travancore", "கன்னியாகுமரி; மாப்பிள்ளை திரும்பிப் போன வழுக்குப் பாறை; சுசீந்திரம்; பிறகு திருவிதாங்கூர் மன்னர்களின் பழைய மர அரண்மனை, பத்மநாபபுரம்"], "r": ["osm", "tb"], "s": [["kanyakumari", 0], [["Vazhukkamparai, where he turned back", "வழுக்கம்பாறை, அவர் திரும்பிய இடம்", 8.1513, 77.479], 12], ["suchindram", 1.6], [["Padmanabhapuram palace", "பத்மநாபபுரம் அரண்மனை", 8.2508, 77.3267], 20]]}

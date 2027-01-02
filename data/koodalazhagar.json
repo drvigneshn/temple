@@ -1,0 +1,58 @@
+{
+"id":"koodalazhagar",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[9.91437, 78.1142],
+"lead":["Long life to God! It is an odd thing for a man to sing. Periyalvar sang it here in Madurai, when Vishnu came before him on Garuda and he grew afraid that someone in the crowd might cast an evil eye. ‘Many years, many years, many thousand years to you!’ Every Vishnu temple still begins its morning with that song.", "‘பல்லாண்டு பல்லாண்டு’ என்று கடவுளையே வாழ்த்தினார் ஒருவர்! கருடன் மேல் பெருமாள் வந்து நின்றார். கூட்டம் பார்த்துக்கொண்டிருந்தது. ‘கண் பட்டுவிடுமே’ என்று பயந்தார் பெரியாழ்வார்; பாடினார். அது நடந்தது இந்த மதுரையில். இன்றும் எல்லாப் பெருமாள் கோயில்களிலும் காலை வழிபாடு அந்தப் பாட்டோடுதான் தொடங்குகிறது."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Koodal Azhagar, the handsome one of Koodal", "கூடலழகர்"], "r": ["dm"]},
+{"k": ["The festival image", "உற்சவர்"], "v": ["Vyuha Sundararajar, the handsome king with a plan", "வியூக சுந்தரராஜர்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Mathuravalli", "மதுரவல்லித் தாயார்"], "r": ["dm"]},
+{"k": ["Old name of Madurai", "மதுரையின் பழைய பெயர்"], "v": ["Koodal, where things come together", "கூடல்"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["In the middle of town", "ஊரின் நடுவே"], "x": ["About 600 metres from Periyar bus stand and a kilometre from Meenakshi. See her, then walk or take an auto here.", "பெரியார் பேருந்து நிலையத்திலிருந்து சுமார் 600 மீட்டர்; மீனாட்சி கோயிலிலிருந்து ஒரு கி.மீ. அம்மனைப் பார்த்துவிட்டு இங்கே வரலாம்."], "r": ["osm"]},
+{"t": ["The upper two are up steps", "மேல் இரண்டுக்கும் படி"], "x": ["The seated lord is on the ground. The standing and the sleeping ones are inside the tower above him, up stairs. Ask at the shrine whether they are open to visitors that day.", "அமர்ந்த பெருமாள் கீழேயே. நின்றவரும் கிடந்தவரும் விமானத்தின் மேல் நிலைகளில்; படியேற வேண்டும். அன்று மேலே போக விடுகிறார்களா என்று கேளுங்கள்."], "r": ["dm", "wk"]}
+],
+"rahas":{"pair":{"file": "photos/koodalazhagar", "w": 800, "h": 580, "deep": [-14.9, 276.2, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["The fish in the king’s hands", "அரசர் கையில் ஒரு மீன்"], "t": ["The king who lifted a small fish", "சிறு மீனை எடுத்த அரசர்"], "x": ["A Pandya king is bathing in the river. A little fish has come into his hands.", "பாண்டிய அரசர் ஆற்றில் நீராடுகிறார். கையில் ஒரு சின்ன மீன்."], "b": ["Put the fish back", "மீனை ஆற்றில் விடுங்கள்"], "c": ["Back to the river", "மீண்டும் ஆறு"], "n": ["It was Vishnu. The Pandyas put a fish on their flag and their coins ever after.", "வந்தவர் பெருமாள்! அதனால்தான் பாண்டியர் கொடியில் மீன் என்பார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour; longer if you climb.", "அரை மணி நேரம்; மேலே ஏறினால் இன்னும் கொஞ்சம்."], "r": ["dm"], "s": [{"n": ["Three in one tower", "ஒரே விமானத்தில் மூவர்"], "x": ["Seated below, standing in the middle, asleep on the sea of milk at the top. The middle room is painted all over, so they call it the hall of pictures.", "கீழே அமர்ந்தவர்; நடுவே நின்றவர்; உச்சியில் பாற்கடலில் கிடந்தவர். நடு நிலை முழுக்க ஓவியம்; ‘ஓவிய மண்டபம்’ என்பார்கள்."], "r": ["dm"]}, {"n": ["Walk round the tower", "விமானத்தை வலம் வாருங்கள்"], "x": ["People go round it as others go round a hill. It is made in eight parts, one for each letter of Om Namo Narayanaya.", "மலையைச் சுற்றுவது போல இந்த விமானத்தைச் சுற்றுகிறார்கள். எட்டுப் பகுதி; ‘ஓம் நமோ நாராயணாய’ என்ற எட்டெழுத்துக்கு ஒன்று."], "r": ["dm"]}, {"n": ["The nine planets", "நவக்கிரகம்"], "x": ["You seldom see them in a Vishnu temple. Here they have a shrine.", "பெருமாள் கோயிலில் நவக்கிரகம் அபூர்வம். இங்கே உண்டு."], "r": ["dm"]}]},
+"festlead":["Vaikasi is his month: fourteen days, and a car through the old streets.", "வைகாசிதான் இவருக்குரிய மாதம்: பதினான்கு நாள் விழா; பழைய வீதிகளில் தேர்."],
+"festr":["nv"],
+"year":[
+{"k": ["May – June", "வைகாசி"], "v": ["The great festival, 14 days. In 2026 the flag went up on 23 May and the car ran on 31 May", "பெருந்திருவிழா, 14 நாள். 2026-இல் கொடியேற்றம் மே 23; தேர் மே 31"], "r": ["nv"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி"], "r": ["dm"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Like only one other", "இன்னொன்று மட்டுமே"], "x": ["The eight-part tower, 125 feet high with its finial of ten, is found at only two of the 108 temples. The other is Thirukoshtiyur.", "எட்டுப் பகுதி விமானம், 125 அடி உயரம்; உச்சியில் பத்தடிக் கலசம். 108 தலங்களில் இரண்டில் மட்டுமே இந்த வகை. மற்றொன்று திருக்கோஷ்டியூர்."], "r": ["dm"]},
+{"t": ["The king’s strategist", "போருக்கு முன் வேண்டியவர்"], "x": ["Kings came here before a war to think out their battle plan, their vyuha. So the festival image is called Vyuha Sundararajar.", "போருக்குப் போகும் முன் அரசர்கள் இங்கே வந்து வியூகம் வகுத்தார்கள் என்பார்கள். அதனால் உற்சவருக்கு ‘வியூக சுந்தரராஜர்’ என்று பெயர்."], "r": ["dm"]}
+],
+"verse":{"ta": "பல்லாண்டு பல்லாண்டு பல்லாயிரத் தாண்டு\nபலகோடி நூறாயிரம்\nமல்லாண்ட திண்தோள் மணிவண்ணா உன்\nசெவ்வடி செவ்வி திருக்காப்பு", "en": "Many years, many years, many thousand years, many million years: sapphire-coloured lord whose strong arms beat the wrestlers, may the beauty of your red feet be safe.", "by": ["Periyalvar, Tiruppallandu 1. Translated for this guide.", "பெரியாழ்வார், திருப்பல்லாண்டு 1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Four clouds, one roof", "நான்கு மேகம், ஒரு கூரை"], "x": ["It rained on Madurai and would not stop. The people came and prayed. Vishnu sent four clouds. They settled round the city like four great halls, joined at the edges, and kept the rain out. So it became Nan-Mada-Koodal, where the four halls meet.", "மதுரையில் விடாத மழை. மக்கள் பெருமாளிடம் ஓடினார்கள். அவர் அனுப்பியது நான்கு மேகம். நகரைச் சுற்றி நான்கு மாடம் போல நின்று ஒன்றாகக் கூடின; மழை உள்ளே விழவில்லை. அதனால் ‘நான்மாடக் கூடல்’."], "r": ["dm"], "go": ["madurai"]},
+{"g": "legend", "k": "trad", "t": ["He drew what he saw", "கண்டதைச் செதுக்கச் சொன்னார்"], "x": ["Sanatkumara, the ever-young sage, longed to see Vishnu in a human shape. Vishnu came, with Sridevi and Bhudevi. The sage called the carver of the gods and said: make it exactly as I saw.", "என்றும் இளமையான முனிவர் சனத்குமாரர். பெருமாளை மனித வடிவில் பார்க்க ஆசை. தேவியரோடு வந்து நின்றார் பெருமாள். உடனே தேவலோகச் சிற்பியை அழைத்தார் முனிவர்: ‘நான் கண்டதை அப்படியே செய்!’"], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The tower’s shadow never falls on the ground.”", "“இந்த விமானத்தின் நிழல் தரையில் விழாது.”"], "v": ["A belief", "நம்பிக்கை"], "k": "trad", "x": ["You will hear it here, as at some other great towers. Anything that stands in the sun has a shadow; a broad, stepped tower drops much of it on its own lower parts.", "பல பெரிய விமானங்களைப் பற்றியும் இப்படிச் சொல்வார்கள். வெயிலில் நிற்கும் எதற்கும் நிழல் உண்டு. அடி அகன்ற விமானத்தின் நிழல் பெரும்பாலும் அதன் மேலேயே விழும்."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srivilliputhur", "Periyalvar’s home, where his daughter Andal wore the garland first.", "பெரியாழ்வாரின் ஊர்; மகள் ஆண்டாள் மாலை சூடிய இடம்.", "75"], ["thirukoshtiyur", "The other temple with the eight-part tower.", "எட்டுப் பகுதி விமானம் உள்ள மற்றொரு தலம்.", "57"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["madurai", "Meenakshi, one kilometre away.", "மீனாட்சி அம்மன்; ஒரு கி.மீ.", "1"], ["thirumohur", "Vishnu as Mohini, and the running Chakrathalvar.", "மோகினி வடிவப் பெருமாள்; ஓடி வரும் சக்கரத்தாழ்வார்.", "13"], ["thiruparankundram", "Murugan’s wedding hill.", "முருகன் மணமுடித்த மலை.", "6.8"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three Vishnus of Madurai", "மதுரையின் மூன்று பெருமாள்"], "km": 31.1, "mode": "driving", "x": ["Koodal Azhagar opens at six. Be at Thirumohur by eight. Azhagar Kovil is the last, and has the hill and the trees.", "கூடலழகர் ஆறு மணிக்கே திறந்திருக்கும். எட்டு மணிக்குத் திருமோகூர். கடைசியில் அழகர் கோவில்; மலையும் மரநிழலும் அங்கே."], "s": [["koodalazhagar", 0], ["thirumohur", 12.9], ["azhagar", 18.2]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Madurai Junction (MDU), about 1.3 km by road", "மதுரை சந்திப்பு (MDU), சாலை வழி சுமார் 1.3 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Periyar bus stand is a short walk. Buses from other towns stop at Mattuthavani, about 7 km away; town buses run between the two.", "பெரியார் பேருந்து நிலையம் நடக்கும் தூரம். வெளியூர்ப் பேருந்துகள் மாட்டுத்தாவணியில் நிற்கும், சுமார் 7 கி.மீ.; அங்கிருந்து நகரப் பேருந்து உண்டு."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Virudhunagar", "விருதுநகர்", 48, "Virudhunagar, Tamil Nadu"], ["Srivilliputhur", "திருவில்லிபுத்தூர்", 75, "Srivilliputhur, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 151, "Tirunelveli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 10 km to Madurai airport.", "சாலை வழி மதுரை விமான நிலையம் சுமார் 10 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Koodal Azhagar temple, Madurai: its history", "கூடலழகர் கோயில், மதுரை: வரலாறு"], "u": "https://www.youtube.com/watch?v=RpK65naW2H8"}
+],
+"refs":{
+"dm": ["Koodal Azhagar Temple, Madurai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=697", "press"],
+"wk": ["Koodal Azhagar Temple, Wikipedia", "https://en.wikipedia.org/wiki/Koodal_Azhagar_Temple", "ency"],
+"pm": ["Periyalvar, Tiruppallandu, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0005_01.html", "book"],
+"nv": ["The car festival of Koodal Azhagar temple, Madurai, Webindia123, 31 May 2026", "https://news.webindia123.com/news/Articles/India/20260531/4456643.html", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/9.91437/78.1142", "map"]
+}
+}

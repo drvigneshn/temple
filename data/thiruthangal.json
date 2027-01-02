@@ -1,0 +1,59 @@
+{
+"id":"thiruthangal",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[9.48135, 77.8121],
+"lead":["A banyan tree was unhappy. Vishnu sleeps on the serpent every day, but on a banyan leaf only when the world ends. Why not on me, always? ‘Then become a hill,’ said Vishnu, ‘and I will come and stay.’ The little hill of Thiruthangal is that tree. He stands on it, and he lies down in it too.", "ஆலமரத்துக்கு ஒரு வருத்தம். பாம்பின் மேல் பெருமாள் தினமும் உறங்குகிறார்; ஆலிலை மேல் உலகம் அழியும்போது மட்டும்தானே? ‘அப்படியானால் மலையாக மாறு; நான் வந்து தங்குகிறேன்’ என்றார் பெருமாள். அந்த மரம்தான் திருத்தங்கல் மலை. அதன் மேல் நின்றும் இருக்கிறார்; கிடந்தும் இருக்கிறார்."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Ninra Narayanan, who stands", "நின்ற நாராயணப் பெருமாள்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Sengamalam, the red lotus. She stands too", "செங்கமலத் தாயார்; இவரும் நின்ற கோலம்"], "r": ["dm", "wk"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Thankal", "தண்கால்"], "r": ["pm"]},
+{"k": ["Age", "காலம்"], "v": ["Two rock-cut caves with inscriptions, some of the 8th century", "இரண்டு குடைவரை; கல்வெட்டில் சில 8-ஆம் நூற்றாண்டு"], "r": ["wk"]}
+],
+"tips":[
+{"t": ["A small hill, in two levels", "சிறிய மலை, இரண்டு நிலை"], "x": ["You climb steps. The goddess is on the lower level and the god on the upper. I could not find how many steps there are, so ask at the foot if your knees are bad.", "படியேற வேண்டும். கீழ் நிலையில் தாயார்; மேல் நிலையில் பெருமாள். எத்தனை படி என்று எந்த ஆதாரத்திலும் கிடைக்கவில்லை. முழங்கால் வலி இருந்தால் அடிவாரத்தில் கேட்டுக்கொள்ளுங்கள்."], "r": ["dm"]},
+{"t": ["Go to her first", "முதலில் தாயார்"], "x": ["Here the worship goes to the goddess before the god. It was her penance that brought him.", "இங்கே பூஜை முதலில் தாயாருக்கு; பிறகுதான் பெருமாளுக்கு. அவர் தவம் இருந்ததால்தான் பெருமாள் வந்தார்."], "r": ["wk"]}
+],
+"rahas":{"pair":{"file": "photos/thiruthangal", "w": 800, "h": 580, "deep": [-11.8, 179.1, 1200, 870], "glow": [0.5, 0.379, 330]}, "nav": ["The tree that became a hill", "மலையாக மாறிய மரம்"], "t": ["A tree with a wish of its own", "ஆசைப்பட்ட ஆலமரம்"], "x": ["An old banyan. It wants God to rest on it every day, not only at the end of the world.", "ஒரு பெரிய ஆலமரம். தினமும் தன் மேல் பெருமாள் தங்க வேண்டும் என்பது அதன் ஆசை."], "b": ["Become a hill", "மலையாக மாறு"], "c": ["Back to the tree", "மீண்டும் மரம்"], "n": ["He stands at the top and sleeps in the cave below. Lakshmi waits with folded hands.", "உச்சியில் நிற்கிறார்; குகையில் உறங்குகிறார். கைகூப்பிக் காத்திருக்கிறார் மகாலட்சுமி."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Allow forty-five minutes with the climb.", "படியேறுவதோடு சேர்த்து முக்கால் மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Garuda holding a snake like a friend", "பாம்போடு நட்பான கருடன்"], "x": ["Snakes are his enemies. This Garuda has four hands: two are folded, one holds the pot of nectar, and one holds Vasuki the serpent, as a friend. People who have quarrelled with someone pray here.", "பாம்பு கருடனுக்கு எதிரி. இங்கே நான்கு கை: இரண்டு கூப்பியபடி; ஒன்றில் அமுதக் கலசம்; ஒன்றில் வாசுகிப் பாம்பு, நண்பனாக! பகையால் வருந்துபவர்கள் இங்கே வேண்டுகிறார்கள்."], "r": ["dm"]}, {"n": ["A god of lime and plaster", "சுதை உருவப் பெருமாள்"], "x": ["The standing lord is moulded, not cut from stone.", "நின்ற பெருமாள் கல்லால் ஆனவர் அல்ல; சுதையால் ஆனவர்."], "r": ["dm"]}, {"n": ["The one who lies down", "பள்ளிகொண்டவர்"], "x": ["The sleeping Ranganatha is in the rock itself.", "பாறையில் குடைந்த சந்நிதியில் பள்ளிகொண்ட ரங்கநாதர்."], "r": ["dm", "wk"]}]},
+"festlead":["Aani is the month of the car, and in Margazhi the Alvars’ songs are sung again.", "ஆனியில் தேர். மார்கழியில் மீண்டும் ஆழ்வார் பாட்டு."],
+"festr":["na"],
+"year":[
+{"k": ["June – July", "ஆனி"], "v": ["Brahmotsavam. In 2026 it began on 25 June and the car ran on 3 July", "பிரம்மோற்சவம். 2026-இல் ஜூன் 25 தொடக்கம்; ஜூலை 3 தேர்"], "r": ["na"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A song after a hundred years", "நூறு ஆண்டுக்குப் பிறகு"], "x": ["The festival in which all the Alvars’ songs are recited had stopped here about a century ago. In December 2026 it was held again.", "ஆழ்வார் பாடல் முழுவதையும் பாடும் அத்யயன உற்சவம் இங்கே சுமார் நூறு ஆண்டாக நின்றிருந்தது. 2026 டிசம்பரில் மீண்டும் நடந்தது."], "r": ["ny"]},
+{"t": ["A prince carried off on his bed", "கட்டிலோடு வந்த மணமகன்"], "x": ["Usha dreamt of a prince. Her friend drew his face: Krishna’s grandson Aniruddha! She flew to Dwaraka and brought him back, bed and all. After the war that followed, Krishna held the wedding here. Families pray here for a marriage.", "உஷை கனவில் ஓர் இளவரசன். தோழி முகத்தை வரைந்தாள்: கண்ணனின் பேரன் அநிருத்தன்! துவாரகைக்குப் பறந்து, தூங்கியவனைக் கட்டிலோடு தூக்கி வந்தாள். போர் முடிந்து கண்ணன் இங்கே திருமணம் நடத்தினார். இன்றும் மணம் கூட வேண்டும் தலம்."], "r": ["dm"]}
+],
+"verse":{"ta": "தமருள்ளம் தஞ்சை தலையரங்கம் தண்கால்\nதமருள்ளும் தண்பொருப்பு வேலை", "en": "The hearts of his own people, Thanjai, great Arangam, Thankal, the cool hill his lovers think of, the sea: these are his homes.", "by": ["Bhoothath Alvar, Irandam Tiruvandadi 70. Translated for this guide.", "பூதத்தாழ்வார், இரண்டாம் திருவந்தாதி 70"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The door that would not open", "திறக்காத கதவு"], "x": ["A boy of Thankal recited the Veda so sweetly that a visitor gave him his own ornaments. Guards saw the jewels and threw the boy’s father into prison as a thief. The mother wept on the ground. That day the door of the goddess’s temple in Madurai would not open. The Pandya king found out why, begged the man’s pardon, and gave him Thankal. The door opened.", "தங்காலில் ஒரு சிறுவன். மழலையில் வேதம் சொன்ன அழகுக்கு மகிழ்ந்து, வழிப்போக்கர் தம் நகைகளையே கொடுத்தார். நகையைப் பார்த்த காவலர் திருட்டு என்று சொல்லித் தந்தை வார்த்திகனைச் சிறையில் அடைத்தார்கள். தாய் கார்த்திகை தரையில் புரண்டு அழுதார். அன்று மதுரையில் கொற்றவை கோயில் கதவு திறக்கவில்லை! காரணம் அறிந்த பாண்டியர் மன்னிப்புக் கேட்டார்; தங்காலையே கொடுத்தார். கதவு திறந்தது."], "r": ["si"], "go": ["madurai"]},
+{"g": "legend", "k": "trad", "t": ["Three queens and a quarrel", "மூன்று தேவியர், ஒரு சண்டை"], "x": ["Whose is he most? The maids of Lakshmi, of the Earth and of Neela could not agree. Lakshmi did not argue. She came down to this hill and sat in penance until he came and told her himself.", "பெருமாளுக்கு யார் உயர்ந்தவர்? மூன்று தேவியரின் தோழிகளுக்கும் வாக்குவாதம். மகாலட்சுமி பேசவில்லை. இந்த மலைக்கு வந்து தவம் இருந்தார். பெருமாளே வந்து பதில் சொன்னார். திருமகள் தங்கியதால் ‘திருத்தங்கல்’."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“Why is it called Thangal?”", "“தங்கல் என்று ஏன் பெயர்?”"], "v": ["Several stories are told", "பல கதைகள் உண்டு"], "k": "diff", "x": ["Lakshmi stayed here; or the banyan stayed here; or Ranganatha stopped for the night on his way to marry Andal. In Tamil thangal is a halt, a stay. The Alvars call it Thankal.", "மகாலட்சுமி தங்கியது; ஆலமரம் தங்கியது; ஆண்டாளை மணக்கப் போன ரங்கநாதர் ஓர் இரவு தங்கியது. எல்லாக் கதையிலும் ‘தங்கல்’தான். ஆழ்வார்கள் பாடிய பெயர் தண்கால்."], "r": ["dm", "wk", "pm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["srivilliputhur", "Ranganatha was on his way there to marry Andal.", "ஆண்டாளை மணக்க ரங்கநாதர் போன ஊர்.", "22"], ["madurai", "Where the temple door stayed shut.", "கோயில் கதவு திறக்காத நகரம்.", "69"]], "r": ["wk", "si"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kalugumalai", "Murugan in a cave, and a temple cut from the hilltop.", "குகையில் முருகன்; மலையிலேயே குடைந்த கோயில்.", "41"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Andal, and the hill next door", "ஆண்டாளும் பக்கத்து மலையும்"], "km": 22.3, "mode": "driving", "x": ["Andal early in the morning, then the hill of Thiruthangal before noon. Both lie on the way between Madurai and Tenkasi.", "காலையில் ஆண்டாள்; நண்பகலுக்குள் திருத்தங்கல் மலை. மதுரைக்கும் தென்காசிக்கும் நடுவே இரண்டும்."], "s": [["srivilliputhur", 0], ["thiruthangal", 22.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tiruttangal (TTL), about 0.6 km by road", "திருத்தங்கல் (TTL), சாலை வழி சுமார் 0.6 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On the road from Virudhunagar to Sivakasi, which is about 5 km further. Buses stop near the hill.", "விருதுநகர் – சிவகாசி சாலையில். சிவகாசி இன்னும் சுமார் 5 கி.மீ. மலைக்குப் பக்கத்தில் பேருந்து நிற்கும்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Virudhunagar", "விருதுநகர்", 22, "Virudhunagar, Tamil Nadu"], ["Srivilliputhur", "திருவில்லிபுத்தூர்", 22, "Srivilliputhur, Tamil Nadu"], ["Madurai", "மதுரை", 69, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 66 km to Madurai airport.", "சாலை வழி மதுரை விமான நிலையம் சுமார் 66 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Ninra Narayana Perumal temple, Thiruthangal", "நின்ற நாராயணப் பெருமாள் கோயில், திருத்தங்கல்"], "u": "https://www.youtube.com/watch?v=Xg18GEuoAp0"}
+],
+"refs":{
+"dm": ["Ninra Narayana Perumal Temple, Thiruthangal, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=687", "press"],
+"wk": ["Ninra Narayana Perumal temple, Wikipedia", "https://en.wikipedia.org/wiki/Ninra_Narayana_Perumal_temple", "ency"],
+"pm": ["Bhoothath Alvar, Irandam Tiruvandadi, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0007.html", "book"],
+"si": ["Silappathikaram, Maduraik Kandam, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0111_01.html", "book"],
+"na": ["The Aani festival at Thiruthangal, June 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=162462", "news"],
+"ny": ["The Adhyayana festival at Thiruthangal after a hundred years, December 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=167162", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/9.48135/77.8121", "map"]
+}
+}

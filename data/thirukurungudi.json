@@ -1,0 +1,58 @@
+{
+"id":"thirukurungudi",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.436, 77.56684],
+"lead":["He was a singer, and people of his caste were kept outside. So Nampaduvan stood at the gate every night and sang to a god he could not see; the flagpole stood in the way. One night Vishnu spoke to the flagpole: move. It moved. It is still out of line today.", "நம்பாடுவான் நல்ல பாடகர். அவர் சாதிக்கு அன்று கோயிலுக்குள் இடமில்லை. இரவுதோறும் வாசலில் நின்று பாடுவார். பெருமாளைப் பார்க்க முடியாமல் கொடிமரம் மறைக்கும். ‘விலகி நில்!’ என்றார் பெருமாள், கொடிமரத்திடம். விலகியது. இன்றும் அது நேராக இல்லை."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Azhagiya Nambi, the beautiful one, standing and facing east", "அழகிய நம்பி; கிழக்கு நோக்கி நின்ற கோலம்"], "r": ["dm"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Kurungudivalli", "குறுங்குடிவல்லித் தாயார்"], "r": ["dm"]},
+{"k": ["The river", "ஆறு"], "v": ["Nambi, which comes down from Mahendragiri", "மகேந்திரகிரியிலிருந்து வரும் நம்பியாறு"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["The main temple has no climb", "ஊர்க் கோயிலுக்கு மலையேற்றம் இல்லை"], "x": ["It is flat, in the village. Come here first. The Nambi on the hill is a different temple, far into the forest.", "கோயில் ஊருக்குள், சமதரையில். முதலில் இங்கே வாருங்கள். மலை நம்பி வேறு கோயில்; காட்டுக்குள் தூரம்."], "r": ["dm"]},
+{"t": ["Ask before you go up to Malai Nambi", "மலை நம்பிக்குப் போகும் முன்"], "x": ["The way goes through forest and across the river. On one Purattasi Saturday a sudden flood cut off 650 pilgrims, and the fire service brought them down. Ask at this temple whether the way is open, and do not go in rain.", "வழி காட்டிலும் ஆற்றிலும் போகிறது. ஒரு புரட்டாசி சனிக்கிழமை திடீர் வெள்ளத்தில் 650 பேர் சிக்கினார்கள்; தீயணைப்புப் படையினர் மீட்டார்கள். போகலாமா என்று இந்தக் கோயிலில் கேளுங்கள். மழை நாளில் வேண்டாம்."], "r": ["dt"]}
+],
+"rahas":{"pair":{"file": "photos/thirukurungudi", "w": 800, "h": 580, "deep": [-25.5, 306.0, 1200, 870], "glow": [0.583, 0.483, 330]}, "nav": ["Move a little", "கொஞ்சம் விலகு"], "t": ["A flagpole in the way", "மறைத்து நிற்கும் கொடிமரம்"], "x": ["The singer stands outside. He can see a doorway, and a pole.", "பாடகர் வெளியே நிற்கிறார். தெரிவது வாசலும் கொடிமரமும் மட்டும்."], "b": ["Ask it to move", "விலகச் சொல்லுங்கள்"], "c": ["Back to the song", "மீண்டும் பாட்டு"], "n": ["Look at the flagpole when you go in. It does not stand in line with the door.", "உள்ளே போகும்போது கொடிமரத்தைப் பாருங்கள்; வாசலுக்கு நேராக இருக்காது."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Allow an hour. The temple is large and quiet.", "ஒரு மணி நேரம். பெரிய கோயில்; அமைதியானது."], "r": ["dm"], "s": [{"n": ["Five Nambis", "ஐந்து நம்பி"], "x": ["Standing, sitting and lying, he is in this temple three times. The fourth is by the river, less than a kilometre away. The fifth is on the hill.", "நின்ற நம்பி, இருந்த நம்பி, கிடந்த நம்பி: மூவர் இந்தக் கோயிலிலேயே. நான்காமவர் ஆற்றங்கரையில், ஒரு கி.மீ.க்குள். ஐந்தாமவர் மலையில்."], "r": ["dm", "nr", "osm"]}, {"n": ["Shiva inside Vishnu’s temple", "பெருமாள் கோயிலுக்குள் சிவன்"], "x": ["At worship the priest asks: does our friend standing beside you lack anything? The others answer: nothing at all. The friend is Shiva, who has his own shrine inside.", "பூஜையின்போது பட்டர் கேட்பார்: ‘பக்கத்தில் நிற்கும் அன்பருக்குக் குறை உண்டா?’ ‘குறை ஒன்றும் இல்லை’ என்பார்கள். அந்த அன்பர் சிவன். உள்ளேயே அவருக்குச் சந்நிதி."], "r": ["dm"]}, {"n": ["Bhairava", "பைரவர்"], "x": ["He too has a shrine here, which is rare in a Vishnu temple.", "இவருக்கும் சந்நிதி உண்டு; பெருமாள் கோயிலில் இது அபூர்வம்."], "r": ["dm"]}]},
+"festlead":["On one night of Karthigai the singer’s story is played in the temple till dawn.", "கார்த்திகையில் ஓர் இரவு, பாடகரின் கதை கோயிலிலேயே நாடகமாக, விடியும் வரை."],
+"festr":["nr"],
+"year":[
+{"k": ["November – December", "கார்த்திகை"], "v": ["Kaisika Ekadasi and the all-night play: 9 December in 2027", "கைசிக ஏகாதசி, இரவு முழுவதும் நாடகம்: 2027-இல் டிசம்பர் 9"], "r": ["nr"]},
+{"k": ["January – February", "தை"], "v": ["The float festival", "தெப்ப உற்சவம்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The arts site Narthaki and DT Next were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். நர்த்தகி கலைத் தளத்தையும் டிடி நெக்ஸ்ட் நாளிதழையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A play brought back to life", "மீண்டும் உயிர் பெற்ற நாடகம்"], "x": ["The Kaisika Natakam had faded after 1955. The dancer Anita Ratnam and the teacher S. Ramanujam put it together again from an old palm-leaf book and the memory of old women who had danced in it, and it has been played every year since 1999.", "கைசிக நாடகம் 1955-க்குப் பிறகு மங்கிப்போனது. ஓலைச்சுவடியையும் முன்பு ஆடிய மூத்த பெண்களின் நினைவையும் கொண்டு அனிதா ரத்னமும் பேராசிரியர் இராமானுஜமும் மீட்டார்கள். 1999 முதல் ஆண்டுதோறும் நடக்கிறது."], "r": ["nr", "ni"]},
+{"t": ["The last song", "கடைசிப் பாட்டு"], "x": ["Thirumangai Alvar asked at Srirangam for release. ‘Go to Kurungudi,’ he was told. They say his last song was sung here.", "திருமங்கையாழ்வார் திருவரங்கத்தில் முக்தி கேட்டார். ‘குறுங்குடிக்குப் போ’ என்றார் அரங்கர். அவர் கடைசியாகப் பாடிய தலம் இது என்பார்கள்."], "r": ["dm"]}
+],
+"verse":{"ta": "நங்கள்கோலத் திருக்குறுங்குடி நம்பியை நான்கண்டபின்\nசங்கினோடும் நேமியோடும் தாமரைக் கண்களொடும்\nசெங்கனிவா யொன்றினொடும் செல்கின்ற தென்நெஞ்சமே", "en": "Since I saw our beautiful Nambi of Kurungudi, my heart goes where he goes: after the conch and the wheel, the lotus eyes, and that one red mouth.", "by": ["Nammalvar, Tiruvaymoli 5.5.1. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 5.5.1"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Let me sing first", "பாடிவிட்டு வருகிறேன்"], "x": ["On the night of Ekadasi a demon caught Nampaduvan on the road. ‘I am hungry.’ ‘Eat me,’ said the singer, ‘but let me go and sing for my lord first. I will come back.’ Nobody comes back. He sang, and he came back. The demon, ashamed, asked only for the fruit of one song, the one in the tune called Kaisikam. He gave it, and both were free.", "ஏகாதசி இரவு. வழியில் ஒரு பூதம் பிடித்தது: ‘பசிக்கிறது!’ ‘என்னைச் சாப்பிடு; ஆனால் முதலில் பாடிவிட்டு வருகிறேன்’ என்றார் நம்பாடுவான். யாராவது திரும்பி வருவார்களா? இவர் வந்தார்! வெட்கப்பட்ட பூதம் கேட்டது ஒரே ஒரு பாட்டின் பலனை; கைசிகப் பண்ணில் பாடிய பாட்டு. கொடுத்தார். இருவருக்கும் முக்தி."], "r": ["dm", "nr"], "go": []},
+{"g": "legend", "k": "trad", "t": ["We will be born to you", "நாமே பிறப்போம்"], "x": ["A chief called Kari and his wife Udayanangai had no child. They bathed in the river and prayed here. ‘I shall come myself,’ said Nambi, ‘and take the baby to the tamarind tree.’ The child was Nammalvar.", "காரி என்ற சிற்றரசரும் மனைவி உதயநங்கையும். குழந்தை இல்லை. ஆற்றில் நீராடி வேண்டினார்கள். ‘நாமே உங்களுக்குப் பிறப்போம்; குழந்தையைப் புளியமரத்தடிக்கு எடுத்துச் செல்லுங்கள்’ என்றார் நம்பி. பிறந்தவர் நம்மாழ்வார்."], "r": ["dp"], "go": ["thiruppathisaram", "alwarthirunagari"]}
+],
+"checks":[],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruppathisaram", "Udayanangai’s home, where the child was born.", "உதயநங்கையின் ஊர்; குழந்தை பிறந்த இடம்.", "36"], ["alwarthirunagari", "The tamarind tree.", "அந்தப் புளியமரம்.", "56"], ["srirangam", "There he was told to come here.", "‘குறுங்குடிக்குப் போ’ என்று சொன்னவர் இருக்கும் இடம்.", "327"]], "r": ["dm", "dp"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["nanguneri", "The lord in his court, and the well of oil.", "அரச சபைப் பெருமாள்; எண்ணெய்க் கிணறு.", "15"], ["suchindram", "Three gods in one.", "மும்மூர்த்தியும் ஒருவராக.", "40"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The oil well and the moved flagpole", "எண்ணெய்க் கிணறும் விலகிய கொடிமரமும்"], "km": 15.5, "mode": "driving", "x": ["Nanguneri at seven, Thirukurungudi by nine. The second Nambi by the river is a short ride from the first.", "ஏழு மணிக்கு நாங்குநேரி; ஒன்பதுக்குத் திருக்குறுங்குடி. ஆற்றங்கரை நம்பி அங்கிருந்து பக்கம்தான்."], "s": [["nanguneri", 0], ["thirukurungudi", 14.7], [["Thirupparkadal Nambi", "திருப்பாற்கடல் நம்பி", 8.43211, 77.56293], 0.8]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Valliyur (VLY), about 12 km by road", "வள்ளியூர் (VLY), சாலை வழி சுமார் 12 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["From Tirunelveli or Nagercoil take a bus to Valliyur, and another from there, about 11 km.", "திருநெல்வேலி அல்லது நாகர்கோவிலிலிருந்து வள்ளியூர் வந்து, அங்கிருந்து இன்னொரு பேருந்து; சுமார் 11 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Nagercoil", "நாகர்கோவில்", 39, "Nagercoil, Tamil Nadu"], ["Kanyakumari", "கன்னியாகுமரி", 42, "Kanyakumari, Tamil Nadu"], ["Tirunelveli", "திருநெல்வேலி", 43, "Tirunelveli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 76 km to Thoothukudi airport.", "சாலை வழி தூத்துக்குடி விமான நிலையம் சுமார் 76 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Azhagiya Nambi temple, Thirukurungudi", "அழகிய நம்பி கோயில், திருக்குறுங்குடி"], "u": "https://www.youtube.com/watch?v=yle3etAPrhc"},
+{"k": "watch", "t": ["Kaisika Natakam", "கைசிக நாடகம்"], "u": "https://www.youtube.com/watch?v=7W-fQc-4O88"}
+],
+"refs":{
+"dm": ["Azhagiya Nambi Temple, Thirukurungudi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=194", "press"],
+"pm": ["Nammalvar, Tiruvaymoli 5.5, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_01.html", "book"],
+"nr": ["Kaisiki Natakam at Thirukurungudi, Lalitha Venkat, Narthaki", "https://narthaki.com/info/rev11/rev1139.html", "press"],
+"ni": ["Reconstructing and reviving an ancient temple theatre ritual, an interview with S. Ramanujam, Narthaki", "https://narthaki.com/info/intervw/intrvw35.html", "press"],
+"dp": ["Thiruvazhmarban Temple, Thiruppathisaram, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=81", "press"],
+"dt": ["650 pilgrims stranded at Thirukkurungudi rescued, DT Next", "https://www.dtnext.in/amp/story/news/tamilnadu/650-pilgrims-stranded-at-thirukkurungudi-rescued", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.436/77.5665", "map"]
+}
+}

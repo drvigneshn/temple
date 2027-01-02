@@ -44,7 +44,7 @@
 ],
 "links":[
 {"id": "navatirupati", "n": ["Nava Tirupati", "நவதிருப்பதி"], "c": "navatirupati"},
-{"id": "tale", "n": ["He goes to heaven every year", "ஆண்டுதோறும் மோட்சம்"], "p": [["srirangam", "On the last night of Ra Pathu Nammalvar reaches heaven, and the crowd asks for him back.", "இராப் பத்தின் கடைசி இரவில் நம்மாழ்வார் மோட்சம் அடைகிறார்; மக்கள் அவரைத் திரும்பக் கேட்கிறார்கள்.", ""]]},
+{"id": "tale", "n": ["He goes to heaven every year", "ஆண்டுதோறும் மோட்சம்"], "p": [["srirangam", "On the last night of Ra Pathu Nammalvar reaches heaven, and the crowd asks for him back.", "இராப் பத்தின் கடைசி இரவில் நம்மாழ்வார் மோட்சம் அடைகிறார்; மக்கள் அவரைத் திரும்பக் கேட்கிறார்கள்.", ""], ["thiruppathisaram", "His mother’s village.", "அவருடைய தாயின் ஊர்.", ""], ["thirukurungudi", "Where his parents prayed for him.", "பெற்றோர் குழந்தை வேண்டிய தலம்.", "56"]]},
 {"id": "divya", "n": ["Divya Desams", "திவ்ய தேசங்கள்"], "c": "divya"},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukkolur", "Madhurakavi’s birthplace.", "மதுரகவி பிறந்த ஊர்.", "2.9"], ["tiruchendur", "Murugan by the sea.", "கடற்கரையில் முருகன்.", "28"]], "r": ["osm"]}
 ],

@@ -1,0 +1,61 @@
+{
+"id":"thiruvattaru",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[8.3297, 77.266],
+"lead":["Two rivers came rushing to drown him. A demon’s widow had called them, to avenge her husband, for Vishnu was lying asleep on the demon. Mother Earth saw, and lifted the ground under him. The rivers could not reach. They went round him instead, one on each side, like two garlands. That is how they still run.", "இரண்டு ஆறுகள் பாய்ந்து வந்தன, பெருமாளை மூழ்கடிக்க! அசுரன் கேசியை அடக்கி அவன் மேல் படுத்திருந்தார் பெருமாள். பழிவாங்க ஆறுகளை அழைத்தவள் கேசியின் மனைவி. பூமாதேவி உடனே நிலத்தை உயர்த்தினார். எட்ட முடியாத ஆறுகள் இரண்டு மாலை போல அவரைச் சுற்றி ஓடின. இன்றும் அப்படியே."],
+"facts":[
+{"k": ["The god", "பெருமாள்"], "v": ["Adikesavan, lying down, about 22 feet long", "ஆதிகேசவப் பெருமாள்; பள்ளிகொண்ட கோலம், சுமார் 22 அடி"], "r": ["dm", "wk"]},
+{"k": ["The goddess", "தாயார்"], "v": ["Maragathavalli", "மரகதவல்லித் தாயார்"], "r": ["dm"]},
+{"k": ["He faces", "நோக்கும் திசை"], "v": ["West, towards Padmanabha at Thiruvananthapuram", "மேற்கு; திருவனந்தபுரம் பத்மநாபரை நோக்கி"], "r": ["dm"]},
+{"k": ["Old name", "பழைய பெயர்"], "v": ["Vattaru, the river that goes round", "வாட்டாறு"], "r": ["dm", "pm"]}
+],
+"tips":[
+{"t": ["It shuts at eleven", "பதினொன்றுக்குச் சாத்தும்"], "x": ["That is an hour earlier than most temples, and it does not open again till five.", "மற்ற கோயில்களை விட ஒரு மணி நேரம் முன்பே. மாலை ஐந்துக்குத்தான் மீண்டும்."], "r": ["dm"]},
+{"t": ["Dress simply", "எளிய உடை"], "x": ["The customs are those of Kerala. Men are often asked to take off the shirt and wear a dhoti inside. I found no official notice, so carry a dhoti or a light towel and do as the others do.", "இங்கே கேரள வழக்கம். ஆண்கள் சட்டையைக் கழற்றி வேட்டியோடு போகச் சொல்லலாம். அதிகாரபூர்வ அறிவிப்பு கிடைக்கவில்லை. ஒரு வேட்டியும் துண்டும் கையில் இருக்கட்டும்."], "r": ["ot"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvattaru", "w": 800, "h": 580, "deep": [-13.2, 232.4, 1200, 870], "glow": [0.5, 0.494, 330]}, "nav": ["Two rivers, two garlands", "இரண்டு ஆறு, இரண்டு மாலை"], "t": ["The rivers come to drown him", "மூழ்கடிக்க வரும் ஆறுகள்"], "x": ["He is asleep. Two rivers in flood come at him from both sides.", "அவர் உறங்குகிறார். இரண்டு பக்கமும் வெள்ளம்."], "b": ["The Earth rises", "நிலம் உயர்கிறது"], "c": ["Back to the flood", "மீண்டும் வெள்ளம்"], "n": ["Now they go round him. Cross the bridge into the town and you have crossed one of the garlands.", "இப்போது அவரைச் சுற்றி ஓடுகின்றன. பாலத்தைத் தாண்டி ஊருக்குள் வந்தால் ஒரு மாலையைத் தாண்டிவிட்டீர்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Allow an hour.", "ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Three doors to see one god", "ஒரு பெருமாள், மூன்று வாசல்"], "x": ["He is too long for one door. Face and hand through the first, the festival images in the middle, the feet through the last.", "ஒரே வாசலில் முழுவதும் தெரியாது. முதல் வாசலில் முகமும் கையும்; நடுவில் உற்சவர்; கடைசியில் பாதம்."], "r": ["dm"]}, {"n": ["No lotus, no Brahma", "தாமரையும் இல்லை, பிரம்மாவும் இல்லை"], "x": ["From the navel of the sleeping Vishnu a lotus usually grows, with Brahma in it. Not here. So they say: no more births for the one who bows to him.", "பள்ளிகொண்ட பெருமாளின் உந்தியில் தாமரையும் பிரம்மாவும் இருப்பார்கள். இங்கே இல்லை! அதனால் இவரை வணங்கினால் மறுபிறப்பு இல்லை என்பது நம்பிக்கை."], "r": ["dm"]}, {"n": ["The hall on one stone", "ஒற்றைக் கல் மண்டபம்"], "x": ["The floor before him is a single slab, eighteen feet each way and three thick.", "சந்நிதிக்கு முன் உள்ள மேடை ஒரே கல்: பதினெட்டு அடி நீளம், பதினெட்டு அடி அகலம், மூன்று அடி கனம்."], "r": ["wk"]}, {"n": ["The women with lamps", "பாவை விளக்குகள்"], "x": ["They are carved on the pillars all along the corridor. Look for two that are alike; they say you will not find them.", "நீண்ட பிராகாரத்தில் தூண்தோறும் விளக்கேந்திய பாவை. ஒன்று போல் இன்னொன்று இல்லை என்பார்கள்; தேடிப் பாருங்கள்."], "r": ["wk"]}]},
+"festlead":["Twice a year the setting sun comes in to see him.", "ஆண்டுக்கு இருமுறை மாலைச் சூரியன் உள்ளே வந்து வணங்குகிறது."],
+"festr":["dm"],
+"year":[
+{"k": ["March", "பங்குனி 3 – 9"], "v": ["The evening sun falls on him, about 16 to 22 March", "மாலைச் சூரியன் பெருமாள் மேல், சுமார் மார்ச் 16 முதல் 22 வரை"], "r": ["dm"]},
+{"k": ["September", "புரட்டாசி 3 – 9"], "v": ["The evening sun again, about 19 to 25 September", "மீண்டும் மாலைச் சூரியன், சுமார் செப்டம்பர் 19 முதல் 25 வரை"], "r": ["dm"]},
+{"k": ["October – November", "ஐப்பசி"], "v": ["Brahmotsavam", "பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["March – April", "பங்குனி"], "v": ["The Panguni festival, 10 days: 24 March to 2 April in 2026", "பங்குனித் திருவிழா, 10 நாள்: 2026-இல் மார்ச் 24 முதல் ஏப்ரல் 2"], "r": ["tk"]},
+{"k": ["December – January", "மார்கழி"], "v": ["Vaikunta Ekadasi. 2027 itself has none: the next is on 8 January 2028", "வைகுண்ட ஏகாதசி. 2027-இல் வரவில்லை; அடுத்தது 2028 ஜனவரி 8"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia, the festival page and the travel page were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவையும் திருவிழா, பயணத் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Made of 16,008 holy stones", "16,008 சாளக்கிராமம்"], "x": ["He is not carved. Sixteen thousand and eight salagrama stones were joined with an old paste called kadu sarkara.", "செதுக்கிய சிலை அல்ல. 16,008 சாளக்கிராமக் கற்களைக் கடுசர்க்கரை என்னும் பழைய கலவையால் சேர்த்து உருவாக்கியது."], "r": ["dm"]},
+{"t": ["After four hundred and eighteen years", "418 ஆண்டுக்குப் பிறகு"], "x": ["The consecration of 6 July 2022 was the first here in 418 years.", "2022 ஜூலை 6 அன்று குடமுழுக்கு. அதற்கு முன் நடந்தது 418 ஆண்டுக்கு முன்."], "r": ["nk"]}
+],
+"verse":{"ta": "வாட்டாற்றான் அடிவணங்கி மாஞாலப் பிறப்பறுப்பான்\nகேட்டாயே மடநெஞ்சே கேசவனெம் பெருமானை", "en": "Bow at the feet of the lord of Vattaru, and the births of this great world are cut short. Do you hear, foolish heart? He is our Kesava.", "by": ["Nammalvar, Tiruvaymoli 10.6.2. Translated for this guide.", "நம்மாழ்வார், திருவாய்மொழி 10.6.2"], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Twelve hands held down", "பன்னிரண்டு கை"], "x": ["The demon Kesi had twelve arms, and under the sleeping god he struggled with them all. Vishnu put a rudraksha bead in each hand, and he could not move. The twelve beads are twelve Shiva temples round about. On Shivaratri people run from one to the next, and finish at Vishnu’s feet, where there is a Shiva too.", "அசுரன் கேசிக்குப் பன்னிரண்டு கை. தப்பிக்கத் திமிறினான். ஒவ்வொரு கையிலும் ஓர் உருத்திராட்சம் வைத்தார் பெருமாள்; அசைய முடியவில்லை. அந்தப் பன்னிரண்டும் சுற்றிலும் உள்ள சிவாலயங்கள். சிவராத்திரியில் ஒன்றிலிருந்து மற்றொன்றுக்கு ஓடுகிறார்கள். முடிப்பது இந்தப் பெருமாளின் பாதத்தில்; அங்கேயும் ஒரு சிவன்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“He is the elder brother of Padmanabha.”", "“இவர் பத்மநாபருக்கு மூத்தவர்.”"], "v": ["A tradition", "மரபு"], "k": "trad", "x": ["People going round the 108 are told to see him before Padmanabha of Thiruvananthapuram. Nammalvar sang both, so both were there by his time; nobody can say which was first.", "108 தலம் போகிறவர்கள் முதலில் இவரை, பிறகு திருவனந்தபுரம் பத்மநாபரைப் பார்க்கச் சொல்வார்கள். நம்மாழ்வார் இருவரையும் பாடியிருக்கிறார். எது முதலில் என்று உறுதியாகச் சொல்ல முடியாது."], "r": ["dm", "pm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["yathothkari", "There too a river came to drown him.", "அங்கேயும் மூழ்கடிக்க ஓர் ஆறு வந்தது.", "661"], ["srirangam", "The other great sleeper.", "பள்ளிகொண்ட மற்றொரு பெரிய பெருமாள்.", "387"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruppathisaram", "Lakshmi on his chest.", "மார்பில் மகாலட்சுமி.", "30"], ["suchindram", "Three gods in one.", "மும்மூர்த்தியும் ஒருவராக.", "32"], ["kanyakumari", "The goddess at the end of the land.", "நிலம் முடியும் இடத்தில் அம்மன்.", "46"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The far south, in one day", "தெற்குக் கோடியில் ஒரு நாள்"], "km": 30.7, "mode": "driving", "x": ["Thiruvattaru shuts at eleven, so begin there. The old wooden palace at midday. Thiruppathisaram is there again from five.", "திருவட்டாறு பதினொன்றுக்குச் சாத்தும்; அங்கிருந்து தொடங்குங்கள். மதியம் மர அரண்மனை. ஐந்து மணிக்குப் பிறகு திருப்பதிசாரம்."], "s": [["thiruvattaru", 0], [["Padmanabhapuram palace", "பத்மநாபபுரம் அரண்மனை", 8.2508, 77.3267], 12.4], ["thiruppathisaram", 18.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Kulitturai (KZT), about 9 km by road", "குழித்துறை (KZT), சாலை வழி சுமார் 9 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses from Nagercoil and Marthandam. The bus stand is about 600 metres from the temple.", "நாகர்கோவில், மார்த்தாண்டத்திலிருந்து பேருந்துகள். பேருந்து நிலையத்திலிருந்து சுமார் 600 மீட்டர்."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Nagercoil", "நாகர்கோவில்", 27, "Nagercoil, Tamil Nadu"], ["Thiruvananthapuram", "திருவனந்தபுரம்", 45, "Thiruvananthapuram, Kerala"], ["Kanyakumari", "கன்னியாகுமரி", 45, "Kanyakumari, Tamil Nadu"]]}, "air": {"x": ["By road it is about 49 km to Thiruvananthapuram airport.", "சாலை வழி திருவனந்தபுரம் விமான நிலையம் சுமார் 49 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Adikesava Perumal temple, Thiruvattaru", "ஆதிகேசவப் பெருமாள் கோயில், திருவட்டாறு"], "u": "https://www.youtube.com/watch?v=Ixy8BxvkFnk"}
+],
+"refs":{
+"dm": ["Adikesava Perumal Temple, Thiruvattaru, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=87", "press"],
+"wk": ["Sri Adikesavaperumal Temple, Wikipedia", "https://en.wikipedia.org/wiki/Sri_Adikesavaperumal_Temple", "ency"],
+"pm": ["Nammalvar, Tiruvaymoli 10.6, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0008_02.html", "book"],
+"nk": ["The consecration at Thiruvattaru, July 2022, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=125832", "news"],
+"tk": ["Panguni Utsavam 2026 at Thiruvattaru, Templesofkerala.org", "https://templesofkerala.org/tvmfest/panguni.html", "list"],
+"ot": ["Adikesava temple, Thiruvattar, a travel page", "https://airial.travel/attractions/india/kulasekharam/adikesava-temple-thiruvattar-PFgJt0wC", "list"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/8.3297/77.2663", "map"]
+}
+}
