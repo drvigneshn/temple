@@ -1,0 +1,54 @@
+{
+"id":"siruvachur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[11.18999, 78.86226],
+"lead":["One Friday night a traveller from Madurai asked the goddess of Siruvachur for a bed. ‘Stay, but a sorcerer holds me in his power,’ said Chelliamman. The guest was Kali. By morning there was no sorcerer. So Chelliamman gave her the temple and went up the hill. Madhura Kali is at home here only on Mondays and Fridays.", "ஒரு வெள்ளிக்கிழமை இரவு. ‘தங்க இடம் கிடைக்குமா?’ என்று கேட்டாள் மதுரையிலிருந்து வந்த ஒருத்தி. ‘தங்கலாம்; ஆனால் ஒரு மந்திரவாதி என்னைக் கட்டிவைத்திருக்கிறான்’ என்றாள் செல்லியம்மன். வந்தவள் காளி! விடிவதற்குள் மந்திரவாதி இல்லை. கோயிலை அவளுக்கே தந்துவிட்டு மலைக்குப் போனாள் செல்லியம்மன். மதுர காளி இங்கே இருப்பது திங்களும் வெள்ளியும் மட்டுமே."],
+"facts":[
+{"k": ["The goddess", "மூலவர்"], "v": ["Madhura Kaliamman, seated, about four feet, facing north", "மதுர காளியம்மன்; அமர்ந்த கோலம், சுமார் நான்கு அடி, வடக்கு நோக்கி"], "r": ["dm"]},
+{"k": ["In her four hands", "நான்கு கையில்"], "v": ["A drum, a noose, a trident and a bowl", "உடுக்கை, பாசம், சூலம், அட்சய பாத்திரம்"], "r": ["dm"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Marudham", "மருதம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Mondays and Fridays only", "திங்கள், வெள்ளி மட்டுமே"], "x": ["On other days the shrine is shut, except for festivals such as Pongal, Tamil New Year, Aadi 18, the ten days of Navaratri and Deepavali. If you are coming a long way, choose your day first.", "மற்ற நாளில் நடை சாத்தியிருக்கும். பொங்கல், தமிழ்ப் புத்தாண்டு, ஆடி 18, நவராத்திரி பத்து நாள், தீபாவளி போன்ற திருநாள்களில் மட்டும் திறப்பார்கள். வெகுதூரத்திலிருந்து வருபவர்கள் கிழமையைப் பார்த்துக் கிளம்புங்கள்."], "r": ["dm", "dm2"]},
+{"t": ["Eleven o’clock", "காலை பதினோரு மணி"], "x": ["Her bath begins about eleven. After it she is dressed in her golden armour.", "சுமார் பதினோரு மணிக்கு அபிஷேகம். பிறகு தங்கக் கவசம்."], "r": ["dm"]},
+{"t": ["Making the lamp", "மாவிளக்கு இடிக்க"], "x": ["You need not bring flour. Soak rice at the temple and pound it in the mortars kept there. If you cannot pound, there are people who will do it for a small wage.", "மாவு கொண்டுவர வேண்டாம். அரிசியை அங்கேயே ஊறவைத்து, அங்குள்ள உரலில் இடிக்கலாம். இடிப்பது கடினம்; கூலிக்கு இடித்துத் தருபவர்களும் உண்டு."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/siruvachur", "w": 800, "h": 580, "deep": [-12.2, 251.2, 1200, 870], "glow": [0.65, 0.483, 330]}, "nav": ["The lamp goes to the hill first", "முதல் தீபம் மலைக்கு"], "t": ["Where is the priest looking?", "பூசாரி எங்கே பார்க்கிறார்?"], "x": ["He has lit the lamp, and holds it out not to Kali but to a hill far away.", "தீபம் ஏற்றிவிட்டார். ஆனால் காட்டுவது காளிக்கு அல்ல; தூரத்து மலைக்கு!"], "b": ["Now to Kali", "இப்போது காளிக்கு"], "c": ["Back to the hill", "மீண்டும் மலைக்கு"], "n": ["On that hill is Chelliamman, who gave up this temple. ‘Honour me first,’ she had asked.", "அந்த மலையில் இருப்பது கோயிலையே தந்த செல்லியம்மன். ‘முதல் மரியாதை எனக்கு’ என்பது அவள் கேட்ட வரம்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["An hour, if you stay for the bath.", "அபிஷேகம் பார்த்தால் ஒரு மணி நேரம்."], "r": ["dm"], "s": [{"n": ["No demon at her feet", "காலடியில் அசுரன் இல்லை"], "x": ["Kali usually has one under her foot. Here her right foot rests on a lion, and her face is kind.", "காளியின் காலடியில் அசுரன் இருப்பது வழக்கம். இங்கே வலது கால் சிங்கத்தின் மேல்; முகத்தில் கனிவு."], "r": ["dm"]}, {"n": ["The Sri Chakra", "ஸ்ரீ சக்கரம்"], "x": ["Set here by the saint Sadasiva Brahmendra, it is said.", "சதாசிவ பிரம்மேந்திரர் நிறுவியது என்பார்கள்."], "r": ["dm"]}, {"n": ["The hill", "பெரியசாமி மலை"], "x": ["Look for the hill called Periyasamy. On the days this shrine is shut, people say Kali is up there with Chelliamman.", "பெரியசாமி மலை எங்கே என்று கேளுங்கள். நடை சாத்திய நாளில் காளி அங்கே செல்லியம்மனோடு இருக்கிறாள் என்பார்கள்."], "r": ["dm"]}]},
+"festlead":["Thirteen days from a Tuesday in Chithirai or Vaikasi, and then the car.", "சித்திரை அமாவாசைக்குப் பின் வரும் செவ்வாயில் பூச்சொரிதல்; அடுத்த செவ்வாயில் காப்பு; பிறகு தேர்."],
+"festr":["dm", "na"],
+"year":[
+{"k": ["April – May", "சித்திரை – வைகாசி"], "v": ["The great festival, 13 days. In 2026 the car ran on 7 May", "பெருந்திருவிழா, 13 நாள். 2026-இல் தேர் மே 7"], "r": ["dm", "na"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri, when she can be seen every day for ten days", "நவராத்திரி; பத்து நாளும் தரிசனம்"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A lamp of rice flour", "நெய் மாவிளக்கு"], "x": ["People lie down and have the lamp of flour and ghee set for a moment on the part that hurts. It is a prayer, not a cure; see your doctor too. Watch for the flame and for loose clothes.", "வலிக்கும் இடத்தில் மாவிளக்கைச் சற்று நேரம் வைத்து வேண்டிக்கொள்கிறார்கள். அது வேண்டுதல்; சிகிச்சை அல்ல. மருத்துவரையும் பாருங்கள். தீபம் துணியில் படாமல் கவனம்."], "r": ["dm"]}
+],
+"verse":{"ta": "நற்றிறம் படராக் கொற்கை வேந்தே\nஎன்காற் பொற்சிலம்பு மணியுடை அரியே", "en": "King of Korkai, who did not keep to the good path: my golden anklet is filled with gems.", "by": ["Kannagi to the Pandya king, Silappathikaram, the chapter of the plea. Her story, not a hymn to this temple. Translated for this guide.", "பாண்டிய மன்னனிடம் கண்ணகி; சிலப்பதிகாரம், வழக்குரை காதை. இந்தக் கோயிலைப் பற்றிய பாட்டு அல்ல."], "r": ["pm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The guest who cleaned the house", "வீட்டைக் காத்த விருந்தாளி"], "x": ["The sorcerer had bound Chelliamman with his spells and made her do his work. Kali told her to sleep, and waited. He came at midnight and called. Kali went out in her place, and that was the end of him. Chelliamman said: ‘The house is yours. I will take the hill. Only let the first lamp be mine.’", "மந்திரத்தால் செல்லியம்மனைக் கட்டி வேலை வாங்கினான் மந்திரவாதி. ‘நீ தூங்கு’ என்றாள் காளி; காத்திருந்தாள். நள்ளிரவில் வந்து கூப்பிட்டான். செல்லிக்குப் பதில் வெளியே வந்தது காளி; அவன் கதை முடிந்தது. ‘இனி வீடு உன்னுடையது; நான் மலைக்குப் போகிறேன். முதல் தீபம் மட்டும் எனக்கு’ என்றாள் செல்லி."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "diff", "t": ["Was the guest Kannagi?", "வந்தவள் கண்ணகியா?"], "x": ["Some tell it another way. Kannagi broke her anklet before the Pandya king, burned Madurai, and walked on without rest. At Siruvachur her anger left her.", "இன்னொரு கதையும் சொல்வார்கள். பாண்டியன் முன் சிலம்பை உடைத்து, மதுரையை எரித்துவிட்டு, அமைதி இல்லாமல் நடந்தாள் கண்ணகி. சிறுவாச்சூரில்தான் அவள் சினம் தணிந்தது என்று."], "r": ["dm"], "go": ["madurai"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["madurai", "The city the guest came from.", "விருந்தாளி வந்த ஊர்.", "185"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["samayapuram", "Mariamman, on the same highway.", "அதே நெடுஞ்சாலையில் மாரியம்மன்.", "35"], ["gangaikonda", "Rajendra Chola’s great temple.", "இராசேந்திர சோழனின் பெரிய கோயில்.", "73"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Kali on a Monday, Mariamman after", "திங்களன்று காளி; பிறகு மாரி"], "km": 42.3, "mode": "driving", "x": ["Be at Siruvachur for the eleven o’clock abhishekam, Monday or Friday. Samayapuram is on the same highway towards Trichy.", "திங்களோ வெள்ளியோ, காலை பதினோரு மணி அபிஷேகத்துக்குச் சிறுவாச்சூர். சமயபுரம் அதே நெடுஞ்சாலையில், திருச்சிப் பக்கம்."], "s": [[["Brahmapureeswarar, Perambalur", "பிரம்மபுரீஸ்வரர், பெரம்பலூர்", 11.23582, 78.86633], 0], ["siruvachur", 7.3], ["samayapuram", 35.0]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Ariyalur (ALU), about 27 km by road", "அரியலூர் (ALU), சாலை வழி சுமார் 27 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["On the Chennai–Trichy highway. Town buses come from Perambalur. Ask a long-distance bus before you board whether it stops at Siruvachur.", "சென்னை – திருச்சி நெடுஞ்சாலையில். பெரம்பலூரிலிருந்து நகரப் பேருந்து உண்டு. வெளியூர்ப் பேருந்து சிறுவாச்சூரில் நிற்குமா என்று ஏறும் முன் கேளுங்கள்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Perambalur", "பெரம்பலூர்", 7, "Perambalur, Tamil Nadu"], ["Ariyalur", "அரியலூர்", 27, "Ariyalur, Tamil Nadu"], ["Tiruchirappalli", "திருச்சிராப்பள்ளி", 50, "Tiruchirappalli, Tamil Nadu"]]}, "air": {"x": ["By road it is about 55 km to Tiruchirappalli airport.", "சாலை வழி திருச்சிராப்பள்ளி விமான நிலையம் சுமார் 55 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Siruvachur Madhura Kaliamman: the history", "சிறுவாச்சூர் மதுர காளியம்மன்: வரலாறு"], "u": "https://www.youtube.com/watch?v=oSfJGfa78eM"},
+{"k": "watch", "t": ["Siruvachur Madhura Kaliamman temple", "சிறுவாச்சூர் மதுர காளியம்மன் கோயில்"], "u": "https://www.youtube.com/watch?v=33f14Mo95eE"}
+],
+"refs":{
+"dm": ["Madhura Kaliamman Temple, Siruvachur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=813", "press"],
+"dm2": ["Madhura Kaliamman, Siruvachur: the other page, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1219", "press"],
+"na": ["The car of Siruvachur Madhura Kaliamman, May 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=160716", "news"],
+"pm": ["Silappathikaram, the book of Madurai, Project Madurai", "https://projectmadurai.org/pm_etexts/utf8/pmuni0111_01.html", "book"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/11.18999/78.86226", "map"]
+}
+}

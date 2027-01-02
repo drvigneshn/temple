@@ -1,0 +1,51 @@
+{
+"id":"ootymariamman",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[11.40568, 76.70207],
+"lead":["In most places you go to one temple for Mariamman and another for Kali. In Ooty the two sit side by side in one sanctum, right by the town market, and a third goddess, Kateri, has her shrine next to them. When the car goes round, people throw salt at it.", "மாரியம்மனுக்கு ஒரு கோயில், காளிக்கு ஒரு கோயில் என்பதுதான் வழக்கம். ஊட்டியில் இருவரும் ஒரே கருவறையில், அருகருகே! பக்கத்தில் காட்டேரி அம்மனும் உண்டு. கோயில் இருப்பதோ ஊர்ச் சந்தையின் பக்கத்தில். தேர் வரும்போது மக்கள் உப்பை அள்ளி வீசுகிறார்கள்."],
+"facts":[
+{"k": ["In one sanctum", "ஒரே கருவறையில்"], "v": ["Mariamman and Kaliamman", "மாரியம்மனும் காளியம்மனும்"], "r": ["dm"]},
+{"k": ["In her own shrine", "தனிச் சந்நிதியில்"], "v": ["Kateri Amman", "காட்டேரி அம்மன்"], "r": ["dm"]},
+{"k": ["The holy water", "தீர்த்தம்"], "v": ["Amrita Pushkarini", "அமிர்த புஷ்கரணி"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["It is cold", "குளிர் உண்டு"], "x": ["Mornings and evenings are cold even in summer, and the stone floor is colder. Wear socks and bring a shawl.", "கோடையிலும் காலையும் மாலையும் குளிரும்; கல் தரை இன்னும் குளிரும். சால்வையும் காலுறையும் கொண்டுவாருங்கள்."], "r": ["ep"]},
+{"t": ["Coming in your own car", "சொந்தக் காரில் வந்தால்"], "x": ["Cars from outside the Nilgiris need a free e-pass from epass.tnega.org. Get it at home before you start. Buses and the hill train need none.", "வெளி மாவட்டக் கார்களுக்கு இ-பாஸ் வேண்டும்; கட்டணம் இல்லை. கிளம்பும் முன்பே epass.tnega.org-இல் எடுத்துவிடுங்கள். பேருந்துக்கும் மலை ரயிலுக்கும் தேவையில்லை."], "r": ["ep"]},
+{"t": ["In the market", "சந்தையின் நடுவே"], "x": ["The temple is beside the town market, a kilometre from the bus stand. The road slopes; take an auto if your knees trouble you.", "நகரச் சந்தைக்குப் பக்கம்; பேருந்து நிலையத்திலிருந்து ஒரு கி.மீ. ஏற்ற இறக்கமான சாலை. முழங்கால் வலி என்றால் ஆட்டோவில் போங்கள்."], "r": ["osm"]}
+],
+"rahas":{"pair":{"file": "photos/ootymariamman", "w": 800, "h": 580, "deep": [-16.0, 252.4, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["Two under a tree", "மரத்தடியில் இருவர்"], "t": ["The two who asked for shelter", "இடம் கேட்ட இரு பெண்கள்"], "x": ["Two young women, sent to stay under a tree on market day.", "சந்தை நாளில் மரத்தடிக்கு அனுப்பப்பட்ட இரண்டு பெண்கள்."], "b": ["Lightning", "மின்னல்!"], "c": ["Back to market day", "மீண்டும் சந்தை நாள்"], "n": ["Then the traders knew who had come: Mari and Kali. They built the temple on the spot.", "வந்தவர்கள் மாரியும் காளியும் என்று அப்போதுதான் புரிந்தது. அங்கேயே கோயில் கட்டினார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour.", "அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Mari and Kali together", "மாரியும் காளியும் ஒன்றாக"], "x": ["You will seldom see the two in one sanctum. This Kali is gentle, not angry.", "ஒரே கருவறையில் இருவரைப் பார்ப்பது அபூர்வம். இந்தக் காளிக்குக் கோபம் இல்லை; சாந்தமானவள்."], "r": ["dm"]}, {"n": ["Kateri Amman", "காட்டேரி அம்மன்"], "x": ["People tie a thread at her shrine. They call the three goddesses will, knowledge and action.", "இவள் சந்நிதியில் மந்திரித்த கயிறு கட்டிக்கொள்கிறார்கள். மூன்று அம்மனும் இச்சை, ஞானம், கிரியை என்ற மூன்று சக்தி என்பார்கள்."], "r": ["dm"]}, {"n": ["Nine planets, each with a wife", "மனைவியரோடு நவக்கிரகம்"], "x": ["In most temples the planets stand alone. Here they have come as couples.", "மற்ற கோயில்களில் நவக்கிரகங்கள் தனியாக நிற்கும். இங்கே தம்பதியராக."], "r": ["dm"]}]},
+"festlead":["From March into April, and every community of the town has its own day.", "மார்ச் முதல் ஏப்ரல் வரை. ஊரின் ஒவ்வொரு சமூகத்துக்கும் ஒரு நாள்."],
+"festr":["na"],
+"year":[
+{"k": ["March – April", "பங்குனி"], "v": ["The great festival. In 2026 it ran from 13 March to 14 April. Each evening the goddess went out in a new form: one day as Hethai, mother of the Badagas, another as the goddess of Kodungallur. We do not know the car day for 2027; ask the temple", "பெருந்திருவிழா. 2026-இல் மார்ச் 13 முதல் ஏப்ரல் 14 வரை. ஒவ்வொரு மாலையும் ஒரு புதிய கோலம்: ஒருநாள் படுகர்களின் ஹெத்தை அம்மன்; ஒருநாள் கொடுங்கல்லூர் அம்மன். 2027-இன் தேர் நாளை இன்னும் அறியோம்; கோயிலில் கேளுங்கள்"], "r": ["na"]},
+{"k": ["July – August", "ஆடி"], "v": ["The Fridays", "ஆடி வெள்ளி"], "r": ["dm"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி"], "r": ["dm"]}
+],
+"srcnote":["{n} sources, in the order they appear. The travel page and the newspapers’ own sites were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். பயணத் தளத்தையும் நாளிதழ்த் தளங்களையும் இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Why salt?", "உப்பு எதற்கு?"], "x": ["So that their troubles will melt as salt melts in water.", "நீரில் உப்பு கரைவது போலத் துன்பமும் கரைய வேண்டும் என்று."], "r": ["dm"]},
+{"t": ["A black sari", "கறுப்புப் புடவை"], "x": ["It is an unusual gift for a goddess, but here it is the one Kali gets.", "அம்மனுக்குக் கறுப்புப் புடவை சாத்துவது வழக்கம் இல்லை. இங்கே காளிக்கு அதுதான் காணிக்கை."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Two sisters at the market", "சந்தைக்கு வந்த சகோதரிகள்"], "x": ["The traders of Ooty were gathered at the market when two sisters came from the north. Their eyes shone, and there was a sweet scent about them. ‘Is there a place where we can stay?’ ‘Under that tree,’ said the traders. Lightning ran from the sky to the ground, and the two were gone. The traders built a temple under the tree. People still call her Sandhaikadai Mariamman, the Mariamman of the market stalls.", "ஊட்டிச் சந்தையில் வணிகர்கள் கூடியிருந்தார்கள். வடக்கிலிருந்து இரண்டு சகோதரிகள் வந்தார்கள். ஒளி வீசும் கண்கள்; சுற்றிலும் நறுமணம். ‘தங்க இடம் கிடைக்குமா?’ ‘அந்த மரத்தடியில் தங்குங்கள்.’ வானுக்கும் மண்ணுக்குமாக ஒரு மின்னல்; இருவரையும் காணவில்லை! அந்த மரத்தடியிலேயே கோயில் கட்டினார்கள். ‘சந்தைக்கடை மாரியம்மன்’ என்றுதான் இன்றும் செல்லமாக அழைக்கிறார்கள்."], "r": ["dm"], "go": []}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["kottaimariamman", "Salt is offered to this Mariamman too.", "இந்த மாரியம்மனுக்கும் உப்பு போடுகிறார்கள்.", "208"], ["thillai-kali", "Another Kali who grew calm.", "சாந்தமான இன்னொரு காளி.", ""]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["marudamalai", "Murugan’s hill, down in the plains.", "மலையிறங்கினால் முருகனின் மருதமலை.", "90"], ["perur", "Shiva’s dance in the Kongu country.", "கொங்கு நாட்டில் சிவனின் நடனம்.", "91"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Three shrines of a hill town", "மலையூரில் மூன்று கோயில்"], "km": 5.7, "mode": "driving", "x": ["Short distances, steep roads. Take an auto between them. Elk Hill has many steps.", "தூரம் குறைவு; ஆனால் ஏற்றம். ஆட்டோவில் போகலாம். எல்க் மலையில் படிகள் நிறைய."], "s": [[["Murugan of Elk Hill", "எல்க் மலை முருகன்", 11.39728, 76.71368], 0], ["ootymariamman", 2.6], [["Kasi Viswanathar, Ooty", "காசி விஸ்வநாதர், ஊட்டி", 11.41021, 76.68183], 3.1]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Udhagamandalam (UAM), the hill train from Mettupalayam, about 0.8 km by road", "உதகமண்டலம் (UAM); மேட்டுப்பாளையத்திலிருந்து மலை ரயில், சாலை வழி சுமார் 0.8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Many buses from Coimbatore and Mettupalayam. The road has sharp bends; if you get sick on hills, take your tablet before you start.", "கோவை, மேட்டுப்பாளையத்திலிருந்து நிறையப் பேருந்துகள். கொண்டை ஊசி வளைவுகள் உண்டு; மலைப் பயணத்தில் குமட்டல் வந்தால் முன்பே மாத்திரை போட்டுக்கொள்ளுங்கள்."], "r": ["osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Coonoor", "குன்னூர்", 17, "Coonoor, Tamil Nadu"], ["Mettupalayam", "மேட்டுப்பாளையம்", 50, "Mettupalayam, Tamil Nadu"], ["Coimbatore", "கோயம்புத்தூர்", 85, "Coimbatore, Tamil Nadu"]]}, "air": {"x": ["By road it is about 86 km to Coimbatore airport.", "சாலை வழி கோயம்புத்தூர் விமான நிலையம் சுமார் 86 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The car festival of Ooty Mariamman", "ஊட்டி மாரியம்மன் தேர்த் திருவிழா"], "u": "https://www.youtube.com/watch?v=-atm-hMKK40"}
+],
+"refs":{
+"dm": ["Mariamman Temple, Ooty, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=750", "press"],
+"na": ["The festival of Ooty Mariamman, 17 March 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=158961", "news"],
+"ep": ["The Nilgiris e-pass for travellers, Nativeplanet, 2026", "https://www.nativeplanet.com/travel-guide/nilgiris-e-pass-mandatory-for-ooty-flower-show-travelers-2026-011-21329.html", "press"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/11.40568/76.70207", "map"]
+}
+}

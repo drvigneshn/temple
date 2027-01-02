@@ -36,7 +36,7 @@
 {"c": ["“Salt melts here, and the illness melts with it.”", "“உப்பு கரைவது போல் நோயும் கரையும்.”"], "v": ["A belief", "ஒரு நம்பிக்கை"], "k": "mid", "x": ["It is a comfort to those who do it. It is not a treatment. For smallpox, once her disease, the cure was the vaccine. See a doctor.", "செய்பவர்களுக்கு அது ஆறுதல்; சிகிச்சை அல்ல. ஒரு காலத்தில் ‘அம்மை’ என்றே அழைக்கப்பட்ட பெரியம்மையை ஒழித்தது தடுப்பூசி. மருத்துவரைப் பாருங்கள்."], "r": ["dm"]}
 ],
 "links":[
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["samayapuram", "The great Mariamman of the Kaveri country.", "காவிரிக் கரையின் பெரிய மாரியம்மன்.", "126"], ["thillai-kali", "Another goddess from the edge of a town.", "ஊர் எல்லையில் இருக்கும் இன்னொரு அம்மன்.", "234"]], "r": ["dm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["samayapuram", "The great Mariamman of the Kaveri country.", "காவிரிக் கரையின் பெரிய மாரியம்மன்.", "126"], ["thillai-kali", "Another goddess from the edge of a town.", "ஊர் எல்லையில் இருக்கும் இன்னொரு அம்மன்.", "234"], ["ootymariamman", "There they throw salt at the car.", "அங்கே தேரில் உப்பு வீசுவார்கள்.", ""]], "r": ["dm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["sugavaneswarar", "The parrot who became a sage again.", "மீண்டும் முனிவரான கிளி.", "0.5"], ["tharamangalam", "Pillars that play hide and seek.", "கண்ணாமூச்சி ஆடும் தூண்கள்.", "24"], ["arapaleeswarar", "Up in the hills, with the fish.", "மலைமேல், மீன்களோடு.", "83"]], "r": ["osm"]}
 ],
 "trips":[

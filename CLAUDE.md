@@ -1,7 +1,7 @@
 # Kovil Thunai (கோயில் துணை)
 
 A free Tamil and English guide to the temples of Tamil Nadu, for the owner's own use first.
-It grows area by area. All 182 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
+It grows area by area. All 189 temples have full guides: those of Chidambaram and Sirkazhi, the eleven Divya Desams of Thirunangur and five more round them, those of Kumbakonam and Thanjavur with the Divya Desams round them, of the
 Divya Desams between Kumbakonam and Thiruvarur (Oppiliappan, Nachiyar Kovil, Thirucherai, Thirukannamangai, Thirukannapuram, Nathan Kovil), of
 the Nagapattinam side (Soundararaja Perumal, Neelayadakshi, Sikkal, Kannangudi), of Tiruchirappalli and the nine round it
 (Rockfort, Thiruvellarai, Thirupattur, Vayalur, Vekkali Amman and Kamalavalli at Uraiyur, Uttamar Kovil, Anbil and Viralimalai), of Madurai and the country round it (Palani, Srivilliputhur, Pillaiyarpatti and the six round it: Kundrakudi,
@@ -11,7 +11,7 @@ temple), of the far south (Tirunelveli, Courtallam, Tiruchendur, Suchindram, Kan
 Sankarankovil, Papanasam, Kalugumalai), of the Kongu country (Perur, Marudamalai, Avinashi, Thirumuruganpoondi, Bhavani,
 Kodumudi, Tiruchengode, Namakkal, Kolli Hills, Tharamangalam, Salem (two), Karur), of the Dharmapuri side (Theerthamalai, Dharmapuri, Adhiyamankottai, Hosur,
 Denkanikottai, Penneswaramadam), of the Vellore side (Vellore Fort, Sripuram, Virinchipuram, Thiruvalam, Sholinghur, Vallimalai), of Chennai (four),
-the country round it (Thiruverkadu, Mangadu, Thiruvallur, Thiruvottiyur, Thirukazhukundram, Thiruporur) and Kanchipuram (thirteen), and of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti). A new temple may start as
+the country round it (Thiruverkadu, Mangadu, Thiruvallur, Thiruvottiyur, Thirukazhukundram, Thiruporur) and Kanchipuram (thirteen), of the rest of the north (Tiruvannamalai, Thiruvalangadu, Tiruttani, Srikalahasti), and one or two in each district that had none (Kuchanur, Veerapandi, Ooty, Siruvachur, Melmalayanur, Thiruvakkarai, Vaniyambadi). A new temple may start as
 a short entry: `tools/tests/bare.cjs` keeps that page tested.
 
 **Live at https://temple.pediaos.com**, by GitHub Pages from the `main` branch, root folder: a push to `main` goes live.

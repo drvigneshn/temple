@@ -1,0 +1,56 @@
+{
+"id":"kuchanur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[9.87938, 77.3771],
+"lead":["Most people fear Saturn. At Kuchanur they bring him turmeric, a sesame lamp and rice. The story here is of a boy who asked Saturn to give him all of his father’s suffering. Saturn held him for three hours instead of seven and a half years, and let him go.", "சனி என்றாலே பலருக்குப் பயம். குச்சனூரில் அவருக்கு மஞ்சள் காப்பு, எள் தீபம், சோறு! ‘என் தந்தையின் துன்பம் முழுவதையும் எனக்கே கொடுங்கள்’ என்று கேட்ட ஒரு மகனின் கதை இந்த ஊருக்கு உண்டு. ஏழரை ஆண்டுக்குப் பதில் ஏழரை நாழிகை மட்டுமே பிடித்தார் சனீஸ்வரர்."],
+"facts":[
+{"k": ["The god", "மூலவர்"], "v": ["Saneeswara Bhagavan, a stone with no face, formed by itself", "சனீஸ்வர பகவான்; உருவம் இல்லாத சுயம்பு"], "r": ["dm"]},
+{"k": ["He faces", "திசை"], "v": ["East, by the little Surabi river", "கிழக்கு; சுரபி ஆற்றங்கரை"], "r": ["dm"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Vidathalai, behind the shrine", "விடத்தலை; கருவறைக்குப் பின்னே"], "r": ["dm"]},
+{"k": ["Pujas", "பூஜை"], "v": ["Three a day", "தினமும் மூன்று காலம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["What people bring", "என்ன கொண்டுபோகலாம்"], "x": ["Sesame, a lamp of sesame oil, and puffed rice. Some give a small clay crow. If you forget, a prayer is enough.", "எள், நல்லெண்ணெய் தீபம், பொரி. சிலர் மண்ணால் செய்த காக்கை வைக்கிறார்கள். எதுவும் இல்லாவிட்டாலும் வேண்டுதலே போதும்."], "r": ["dm", "nb"]},
+{"t": ["The Saturdays of Aadi", "ஆடிச் சனிக்கிழமைகள்"], "x": ["The crowd begins at four in the morning, and on the fourth Saturday lakhs come. If standing long is hard for you, come on a weekday.", "காலை நான்கு மணிக்கே கூட்டம்; நான்காம் சனிக்கிழமை லட்சக்கணக்கில். நெடுநேரம் நிற்க முடியாதவர்கள் வேறு கிழமையில் வாருங்கள்."], "r": ["na"]},
+{"t": ["Do not count on the river", "ஆற்றை நம்ப வேண்டாம்"], "x": ["In July 2026 the Surabi had no water and the temple put up bathing rooms.", "2026 ஜூலையில் சுரபி ஆற்றில் தண்ணீர் இல்லை; கோயில் சார்பில் குளியலறை அமைத்தார்கள்."], "r": ["na"]}
+],
+"rahas":{"pair":{"file": "photos/kuchanur", "w": 800, "h": 580, "deep": [-10.9, 253.9, 1200, 870], "glow": [0.533, 0.46, 330]}, "nav": ["The crow eats first", "காக்கைக்கே முதல் உணவு"], "t": ["Will the crow eat today?", "இன்று காக்கை சாப்பிடுமா?"], "x": ["After the puja the food is set out for a crow. Today it has turned its back.", "பூஜை முடிந்தது. காக்கைக்குச் சோறு வைத்தார்கள். இன்று அது திரும்பிக்கொண்டது!"], "b": ["Ask its pardon", "மன்னிப்புக் கேளுங்கள்"], "c": ["Back to the start", "மீண்டும் முதல் படம்"], "n": ["The priests ask the crow’s pardon and offer again. Only when it has eaten are the people fed.", "‘ஏதேனும் பிழையா?’ என்று வேண்டி மீண்டும் வைப்பார்கள். காக்கை சாப்பிட்ட பிறகே பக்தர்களுக்கு!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour on a quiet day.", "கூட்டம் இல்லாத நாளில் அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The stone in turmeric", "மஞ்சள் பூசிய கல்"], "x": ["There is no figure, only a stone like a linga. It is kept covered with turmeric paste.", "உருவம் கிடையாது; லிங்கம் போன்ற கல் மட்டுமே. அதன் மேல் எப்போதும் மஞ்சள் காப்பு."], "r": ["dm"]}, {"n": ["Sonai Karuppanasamy", "சோணைக் கருப்பணசாமி"], "x": ["The guardian stands by the canal bank. His worship is his own: in Aadi he is given drink and meat.", "வாய்க்கால் கரையில் காவல் தெய்வம். இவருக்கு வழிபாடு வேறு: ஆடியில் மதுவும் கறியும் படைக்கிறார்கள்."], "r": ["dm", "nb"]}, {"n": ["The shrine of the ascetic", "லாட சந்நியாசி"], "x": ["A small shrine to a wandering holy man, Lada Sannyasi.", "ஊர் ஊராகச் சுற்றிய துறவி ஒருவருக்குச் சிறிய சந்நிதி."], "r": ["dm"]}]},
+"festlead":["Every Saturday of Aadi is his. The fourth one draws the most people.", "ஆடி மாதத்தின் எல்லாச் சனிக்கிழமையும் இவருக்கே. நான்காம் சனிக்கிழமைதான் பெரிய கூட்டம்."],
+"festr":["na", "nb"],
+"year":[
+{"k": ["July – August", "ஆடி"], "v": ["The Saturdays of Aadi. In 2026 the big festival was called off for building work, as in the two years before; the High Court allowed worship and the wedding of Neeladevi and Saneeswarar", "ஆடிச் சனிக்கிழமைகள். திருப்பணியால் மூன்றாம் ஆண்டாக 2026-லும் பெருந்திருவிழா நடக்கவில்லை. வழிபாடும் நீலாதேவி – சனீஸ்வரர் திருக்கல்யாணமும் உயர்நீதிமன்ற அனுமதியோடு நடந்தன"], "r": ["na", "nb"]},
+{"k": ["Every two and a half years", "இரண்டரை ஆண்டுக்கு ஒருமுறை"], "v": ["Saturn moves to the next sign", "சனிப்பெயர்ச்சி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["A temple of his own", "சனீஸ்வரருக்கே உரிய கோயில்"], "x": ["At Thirunallar and in most towns Saturn has a shrine inside Shiva’s temple. Here the chief god is Saturn himself.", "திருநள்ளாற்றிலும் மற்ற பல ஊர்களிலும் சிவன் கோயிலுக்குள் சனிக்கு ஒரு சந்நிதி. இங்கே மூலவரே சனீஸ்வரர்தான்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The son who asked for the pain", "துன்பத்தைக் கேட்ட மகன்"], "x": ["King Dinakaran had no child. A voice told him a boy would come to his door. He came, and was named Chandravadanan; soon the queen had a son too. Chandravadanan was the cleverer, and became king. Then Saturn took hold of the old king. Chandravadanan made an image of Saturn in iron by the Surabi river and prayed: ‘I am a child he took in, and he gave me his crown. Give his pain to me.’", "தினகரன் என்ற அரசருக்குக் குழந்தை இல்லை. ‘ஒரு சிறுவன் உன் வீடு தேடி வருவான்’ என்றது ஓர் அசரீரி. வந்தான்; சந்திரவதனன் என்று பெயர் வைத்தார். பிறகு அரசிக்கும் ஒரு மகன் பிறந்தான். அறிவில் சிறந்தவன் என்று சந்திரவதனனுக்கே பட்டம். அப்போது தந்தையைப் பிடித்தது ஏழரைச் சனி. சுரபி ஆற்றங்கரையில் இரும்பால் சனி உருவம் செய்தான் மகன். ‘வளர்ப்பு மகனான எனக்கே முடி சூட்டியவர். அவர் துன்பத்தை எனக்குக் கொடுங்கள்!’"], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Three hours, and a roof of grass", "ஏழரை நாழிகையும் புல் கூரையும்"], "x": ["Saturn was moved. He held the young king for seven and a half nazhigai, about three hours, and no more. ‘I do not trouble the just,’ he said. Chandravadanan built him a hut with a roof of kuchu-pul grass. That grass gave the village its name.", "சனீஸ்வரர் மனம் இளகினார். ஏழரை நாழிகை, அதாவது மூன்று மணி நேரம் மட்டுமே பிடித்தார். ‘உன்னைப் போன்ற நியாயவான்களை நான் பிடிப்பதில்லை’ என்றார். குச்சுப்புல் வேய்ந்த கோயில் கட்டினான் சந்திரவதனன். அந்தப் புல்லே குச்சனூர் ஆனது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The stone is growing, so it is held in with turmeric.”", "“கல் வளர்கிறது; அதனால்தான் மஞ்சள் காப்பு.”"], "v": ["A belief", "நம்பிக்கை"], "k": "trad", "x": ["That is the reason given at the temple. We found no record of anyone measuring it.", "கோயிலில் சொல்லப்படும் காரணம் இதுதான். யாரும் அளந்து எழுதி வைத்ததாகத் தெரியவில்லை."], "r": ["dm"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thirunallar", "The other great temple for Saturn, where Nala was set free.", "நளனுக்கு விடுதலை கிடைத்த தலம்; சனீஸ்வரருக்குப் பெயர்பெற்ற மற்றொரு கோயில்.", ""]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["veerapandi", "Gowmariamman, and a king who got his sight back.", "கவுமாரியம்மன்; பார்வை பெற்ற அரசர்.", "15"], ["madurai", "Meenakshi’s city.", "மீனாட்சியின் நகரம்.", "96"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The Cumbum valley, in a morning", "கம்பம் பள்ளத்தாக்கில் ஒரு காலை"], "km": 21.1, "mode": "driving", "x": ["Gowmariamman at six, before the sun is hot. Then the big Shiva temple of Chinnamanur, and Saturn at Kuchanur before noon.", "ஆறு மணிக்குக் கவுமாரியம்மன். பிறகு சின்னமனூரின் பெரிய சிவன் கோயில். நண்பகலுக்குள் குச்சனூர்."], "s": [["veerapandi", 0], [["Poolanandeeswarar, Chinnamanur", "பூலாநந்தீஸ்வரர், சின்னமனூர்", 9.8471, 77.3752], 15.6], ["kuchanur", 5.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Theni (TENI), about 21 km by road", "தேனி (TENI), சாலை வழி சுமார் 21 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Come to Chinnamanur, on the Theni–Cumbum road, and take a town bus or an auto for the last 6 km.", "தேனி – கம்பம் சாலையில் சின்னமனூர் வாருங்கள். அங்கிருந்து நகரப் பேருந்து அல்லது ஆட்டோ; 6 கி.மீ."], "r": ["dm", "osm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Chinnamanur", "சின்னமனூர்", 6, "Chinnamanur, Tamil Nadu"], ["Theni", "தேனி", 20, "Theni, Tamil Nadu"], ["Dindigul", "திண்டுக்கல்", 94, "Dindigul, Tamil Nadu"], ["Madurai", "மதுரை", 96, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 103 km to Madurai airport.", "சாலை வழி மதுரை விமான நிலையம் சுமார் 103 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Kuchanur Saneeswarar temple", "குச்சனூர் சனீஸ்வரர் கோயில்"], "u": "https://www.youtube.com/watch?v=nTrINU4zbiE"},
+{"k": "watch", "t": ["Kuchanur: the history and the worship", "குச்சனூர்: வரலாறும் வழிபாடும்"], "u": "https://www.youtube.com/watch?v=MbOWXaY92YM"}
+],
+"refs":{
+"dm": ["Saneeswara Bhagavan Temple, Kuchanur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=705", "press"],
+"na": ["Kuchanur before the Aadi Saturdays, 15 July 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=162771", "news"],
+"nb": ["The first Aadi Saturday at Kuchanur, 18 July 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=162879", "news"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/9.87938/77.3771", "map"]
+}
+}

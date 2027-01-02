@@ -1,0 +1,57 @@
+{
+"id":"vaniyambadi",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[12.6805, 78.5969],
+"lead":["Sarasvati, the goddess of speech, once could not speak. She had laughed at her husband and he had cursed her. It was here, by the Palar, that Shiva gave her back her voice, and she sang. So the town is Vani-padi, where Vani sang.", "பேச்சுக்கே தெய்வமான சரஸ்வதியால் ஒரு காலத்தில் பேச முடியவில்லை! கணவரைப் பார்த்துச் சிரித்ததால் வந்த சாபம். பாலாற்றங்கரையில், இந்த இடத்தில், சிவன் அவளுக்குக் குரலைத் திருப்பித் தந்தார். வாணி பாடினாள்; ஊர் ‘வாணியம்பாடி’ ஆனது."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Athitheeswarar, facing west", "அதிதீஸ்வரர்; மேற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Periyanayaki, facing south", "பெரியநாயகி; தெற்கு நோக்கி"], "r": ["dm"]},
+{"k": ["Sarasvati", "சரஸ்வதி"], "v": ["In her own shrine, facing east", "தனிச் சந்நிதி; கிழக்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The birth star", "நட்சத்திரம்"], "v": ["Punarpusam", "புனர்பூசம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["Short hours", "நேரம் குறைவு"], "x": ["It shuts at half past ten in the morning and is there again only from five to seven. Plan the day round that.", "காலை பத்தரைக்கே சாத்திவிடுவார்கள். மாலை ஐந்து முதல் ஏழு வரை மட்டும். அதற்கேற்பத் திட்டமிடுங்கள்."], "r": ["dm"]},
+{"t": ["Ask for old Vaniyambadi", "பழைய வாணியம்பாடி என்று கேளுங்கள்"], "x": ["The temple is on the north bank of the Palar, about 3 km from the bus stand. Autos know it by that name.", "கோயில் பாலாற்றின் வடகரையில்; பேருந்து நிலையத்திலிருந்து சுமார் 3 கி.மீ. ஆட்டோக்காரர்களுக்கு அந்தப் பெயர்தான் தெரியும்."], "r": ["dm", "osm"]},
+{"t": ["With a child", "குழந்தையோடு வந்தால்"], "x": ["Parents bring children here before they join school, and students come before exams.", "பள்ளியில் சேர்க்கும் முன் பெற்றோரும் தேர்வு எழுதும் முன் மாணவர்களும் இங்கே வருகிறார்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/vaniyambadi", "w": 800, "h": 580, "deep": [-14.0, 332.0, 1200, 870], "glow": [0.517, 0.46, 330]}, "nav": ["The day she sang", "வாணி பாடிய நாள்"], "t": ["The goddess who lost her voice", "குரலை இழந்த தெய்வம்"], "x": ["Her veena lies beside her. Speech herself has nothing to say.", "வீணை கீழே கிடக்கிறது. பேச்சின் தெய்வத்துக்கே பேச்சு இல்லை."], "b": ["Shiva gives it back", "குரல் திரும்புகிறது"], "c": ["Back to the silence", "மீண்டும் மௌனம்"], "n": ["She took up the veena and sang, and the place where she sang is Vaniyambadi.", "வீணையை எடுத்தாள்; பாடினாள். வாணி பாடிய இடமே வாணியம்பாடி!"], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour.", "அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Sarasvati", "சரஸ்வதி"], "x": ["She sits here with her husband’s curse behind her. This is the shrine people come for.", "சாபம் நீங்கி அமர்ந்திருக்கிறாள். பலரும் வருவது இவளுக்காகத்தான்."], "r": ["dm"]}, {"n": ["The teacher on the bull", "நந்தி மேல் தட்சிணாமூர்த்தி"], "x": ["Dakshinamurti usually sits under a banyan. Here he rides Nandi, with a deer, an axe and a band round his knee.", "ஆலமரத்தடியில் அமர்ந்திருப்பவர் தட்சிணாமூர்த்தி. இங்கே நந்தியின் மேல்! கையில் மானும் மழுவும்; முழங்காலில் யோகப் பட்டை."], "r": ["dm"]}, {"n": ["Two towers", "இரு கோபுரம்"], "x": ["Five tiers on the east, three on the west. The god faces the smaller one.", "கிழக்கே ஐந்து நிலை; மேற்கே மூன்று நிலை. சுவாமி பார்ப்பது சின்னக் கோபுரத்தை."], "r": ["dm"]}]},
+"festlead":["Chithirai is the great festival. But the children’s day is Saraswati Puja.", "சித்திரையில் பிரம்மோற்சவம். ஆனால் குழந்தைகளின் நாள் சரஸ்வதி பூஜை!"],
+"festr":["dm"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["The great festival", "சித்திரைப் பிரம்மோற்சவம்"], "r": ["dm"]},
+{"k": ["February – March", "மாசி"], "v": ["Sivaratri, on 6 March in 2027", "மகா சிவராத்திரி; 2027-இல் மார்ச் 6"], "r": ["dm"]},
+{"k": ["Every month", "மாதம்தோறும்"], "v": ["The day of Punarpusam, for those born under it", "புனர்பூச நாள்; அந்த நட்சத்திரத்தில் பிறந்தவர்களுக்கு"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The mother who fasted", "விரதம் இருந்த தாய்"], "x": ["Aditi, the wife of the sage Kashyapa, kept a fast here on every Punarpusam. She became the mother of the gods. Shiva took her name: Athitheeswarar.", "காசியப முனிவரின் மனைவி அதிதி இங்கே ஒவ்வொரு புனர்பூசத்திலும் விரதம் இருந்தாள். தேவர்களுக்கே தாயானாள். அவள் பெயராலேயே சிவனுக்கு அதிதீஸ்வரர் என்று பெயர்."], "r": ["dm"]}
+],
+"verse":{"ta": "வெள்ளைத் தாமரைப் பூவில் இருப்பாள்,\nவீணை செய்யும் ஒலியில் இருப்பாள்;\nகொள்ளை யின்பம் குலவு கவிதை\nகூறு பாவலர் உள்ளத் திருப்பாள்;", "en": "She lives in the white lotus. She lives in the sound the veena makes. She lives in the hearts of poets whose verses brim with joy.", "by": ["Subramania Bharati, White Lotus. Not about this temple alone. Translated for this guide.", "மகாகவி பாரதியார், ‘வெள்ளைத் தாமரை’. இந்தக் கோயிலுக்கு மட்டும் உரியது அல்ல."], "r": ["bh"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["A laugh, and a curse", "ஒரு சிரிப்பும் ஒரு சாபமும்"], "x": ["Brahma was boasting that he made all the worlds. His wife Vani laughed. ‘Then be dumb!’ he said. She went away to Sringeri and prayed. Brahma missed her, looked for her everywhere, and found her at last. On the way home they stayed here by the Palar.", "‘எல்லா உலகையும் படைப்பவன் நானே’ என்று பெருமை பேசினார் பிரம்மா. மனைவி வாணி சிரித்துவிட்டாள். ‘நீ ஊமையாகப் போ!’ அவள் சிருங்கேரிக்குப் போய்த் தவம் இருந்தாள். மனம் வருந்திய பிரம்மா எங்கெங்கோ தேடிக் கண்டுபிடித்தார். திரும்பும் வழியில் இருவரும் தங்கியது பாலாற்றின் கரையில்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["‘Sing, Vani’", "‘வாணி, பாடு!’"], "x": ["They prayed to the Shiva of this place. He and Parvati came and said: ‘Vani, sing.’ She opened her mouth, and the song came.", "இங்குள்ள சிவனை வணங்கினார்கள். பார்வதியோடு வந்தார் சிவன். ‘வாணி, பாடு!’ வாயைத் திறந்தாள்; பாட்டு வந்தது."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“A child who is slow to talk will talk after a prayer here.”", "“பேச்சு வராத குழந்தை இங்கே வேண்டினால் பேசும்.”"], "v": ["A belief", "நம்பிக்கை"], "k": "trad", "x": ["Come and pray by all means. But if a child has no words by eighteen months, or does not turn when called, have the hearing tested and see a children’s doctor. Early help works best.", "தாராளமாக வேண்டிக்கொள்ளுங்கள். ஆனால் ஒன்றரை வயதிலும் வார்த்தை வரவில்லை, கூப்பிட்டால் திரும்பவில்லை என்றால் காதுப் பரிசோதனை செய்யுங்கள்; குழந்தை மருத்துவரைப் பாருங்கள். சீக்கிரம் தொடங்கினால் நல்ல பலன்."], "r": ["dm", "cdc"]}
+],
+"links":[
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["virinchipuram", "Shiva who bent his head to a boy.", "சிறுவனுக்காகத் தலை சாய்த்த சிவன்.", "56"], ["vellore", "The temple inside the fort.", "கோட்டைக்குள் கோயில்.", "69"], ["dharmapuri", "The pillar that hangs in the air.", "தரையில் படாமல் தொங்கும் தூண்.", "84"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Along the Palar", "பாலாற்றின் ஓரம்"], "km": 69.1, "mode": "driving", "x": ["Old Vaniyambadi shuts at half past ten, so begin there. Virinchipuram is there again in the late afternoon, then Vellore Fort with its lights.", "பழைய வாணியம்பாடி பத்தரைக்குச் சாத்தும்; அங்கிருந்து தொடங்குங்கள். மாலையில் விரிஞ்சிபுரம்; பிறகு வேலூர்க் கோட்டை."], "s": [["vaniyambadi", 0], ["virinchipuram", 55.7], ["vellore", 13.4]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Vaniyambadi (VN), about 3.4 km by road", "வாணியம்பாடி (VN), சாலை வழி சுமார் 3.4 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Chennai or Vellore and Krishnagiri or Bengaluru stop at Vaniyambadi.", "சென்னை, வேலூரிலிருந்து கிருஷ்ணகிரி, பெங்களூரு செல்லும் பேருந்துகள் வாணியம்பாடியில் நிற்கும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Ambur", "ஆம்பூர்", 19, "Ambur, Tamil Nadu"], ["Tirupathur", "திருப்பத்தூர்", 24, "Tirupathur, Tirupathur district, Tamil Nadu"], ["Krishnagiri", "கிருஷ்ணகிரி", 53, "Krishnagiri, Tamil Nadu"], ["Vellore", "வேலூர்", 69, "Vellore, Tamil Nadu"]]}, "air": {"x": ["By road it is about 191 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 191 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Vaniyambadi Athitheeswarar: the history", "வாணியம்பாடி அதிதீஸ்வரர்: வரலாறு"], "u": "https://www.youtube.com/watch?v=y--ZjgWCQPQ"},
+{"k": "watch", "t": ["Vaniyambadi Athitheeswarar temple", "வாணியம்பாடி அதிதீஸ்வரர் கோயில்"], "u": "https://www.youtube.com/watch?v=fyQheu4tWwA"}
+],
+"refs":{
+"dm": ["Athitheeswarar Temple, Vaniyambadi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=1378", "press"],
+"bh": ["Bharatiyar’s songs to the gods: White Lotus, Tamil Wikisource", "https://ta.wikisource.org/wiki/பாரதியாரின்_தெய்வப்பாடல்கள்/61._வெள்ளைத்_தாமரை", "book"],
+"cdc": ["Milestones by 18 months, Centers for Disease Control and Prevention", "https://www.cdc.gov/act-early/milestones/18-months.html", "gov"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.6805/78.5969", "map"]
+}
+}

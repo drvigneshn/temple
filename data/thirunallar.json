@@ -48,7 +48,7 @@
 ],
 "links":[
 {"id": "graha", "n": ["Nine planets", "நவக்கிரகங்கள்"], "c": "graha"},
-{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvarur", "The first of the seven Thyagarajas.", "ஏழு தியாகராஜர்களில் முதல்வர்.", "33"], ["sirkazhi", "Home of Sambandar, whose leaf did not burn.", "கருகாத பதிகத்தைப் பாடிய சம்பந்தரின் ஊர்.", "42"]], "r": ["vid", "tn", "osm"]},
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruvarur", "The first of the seven Thyagarajas.", "ஏழு தியாகராஜர்களில் முதல்வர்.", "33"], ["sirkazhi", "Home of Sambandar, whose leaf did not burn.", "கருகாத பதிகத்தைப் பாடிய சம்பந்தரின் ஊர்.", "42"], ["kuchanur", "Saturn in a temple of his own.", "சனீஸ்வரருக்கே உரிய கோயில்.", ""]], "r": ["vid", "tn", "osm"]},
 {"id": "near", "n": ["Nearby", "அருகே"], "p": [["thirukkadaiyur", "Abirami, and Shiva who stopped death.", "அபிராமி; காலனை உதைத்த சிவன்.", "22.5"], ["keezhaperumpallam", "The temple of Ketu.", "கேது தலம்.", "32"]], "r": ["osm"]}
 ],
 "trips":[

@@ -42,7 +42,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["palani", "The same young man with the same staff.", "அதே தண்டம், அதே இளைஞர்.", "115"], ["perur", "Patteeswarar, who stands beside Murugan here, has his own temple there.", "இங்கே முருகனின் அருகில் இருக்கும் பட்டீஸ்வரரின் சொந்தக் கோயில்.", "14"]], "r": ["dm", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["avinashi", "The boy from the crocodile’s mouth.", "முதலை வாய்ப் பிள்ளை.", "56"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["avinashi", "The boy from the crocodile’s mouth.", "முதலை வாய்ப் பிள்ளை.", "56"], ["ootymariamman", "Mari and Kali, up in the hills.", "மலைமேல் மாரியும் காளியும்.", "90"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["A day round Coimbatore", "கோவையைச் சுற்றி ஒரு நாள்"], "km": 68.1, "mode": "driving", "x": ["Murugan on his hill when the gates open, the golden hall of Perur before noon. Rest through the heat, and reach Avinashi and Poondi in the evening.", "நடை திறந்ததும் மருதமலை முருகன்; நண்பகலுக்குள் பேரூர் கனகசபை. வெயிலில் ஓய்வு. மாலையில் அவிநாசியும் பூண்டியும்."], "r": ["osm"], "s": [["marudamalai", 0], ["perur", 14.3], ["avinashi", 48.1], ["thirumuruganpoondi", 5.7]]}

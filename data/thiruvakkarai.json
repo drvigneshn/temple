@@ -1,0 +1,60 @@
+{
+"id":"thiruvakkarai",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[12.0275, 79.6527],
+"lead":["Nothing at Thiruvakkarai is in a straight line. The tower, the flagpole, the bull and the sanctum each stand a little to one side. The linga has three faces, and one of them shows its fangs only when milk runs over it. And you meet Kali before you meet Shiva.", "திருவக்கரையில் எதுவுமே நேர்கோட்டில் இல்லை! கோபுரம், கொடிமரம், நந்தி, கருவறை எல்லாம் சற்று விலகி நிற்கின்றன. லிங்கத்துக்கு மூன்று முகம்; அதில் ஒன்றின் கோரைப்பல் பால் ஊற்றும்போது மட்டுமே தெரியும். சிவனைப் பார்க்கும் முன்பே காளியைப் பார்த்துவிடுவீர்கள்."],
+"facts":[
+{"k": ["Shiva", "மூலவர்"], "v": ["Chandramouleeswarar, a linga of three faces", "சந்திரமௌலீஸ்வரர்; மும்முக லிங்கம்"], "r": ["dm"]},
+{"k": ["The goddess", "அம்மன்"], "v": ["Amirtheswari", "அமிர்தேஸ்வரி"], "r": ["dm"]},
+{"k": ["Kali", "காளி"], "v": ["Vakrakali, eight arms, by the entrance", "வக்கிர காளி; எட்டுக் கை, வாசல் அருகே"], "r": ["dm"]},
+{"k": ["Sung by", "பாடியவர்"], "v": ["Sambandar", "சம்பந்தர்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["How to go round Kali", "காளியை வலம் வர"], "x": ["Five times to the right, then four to the left. That is the custom here.", "வலமாக ஐந்து சுற்று, இடமாக நான்கு சுற்று. இதுதான் இங்கே வழக்கம்."], "r": ["dm"]},
+{"t": ["Crowded days", "கூட்டமான நாள்"], "x": ["Tuesdays, Fridays and Sundays, full-moon nights and new-moon noons. Wednesday or Thursday morning is the quietest.", "செவ்வாய், வெள்ளி, ஞாயிறு; பவுர்ணமி இரவு, அமாவாசை நண்பகல். புதன், வியாழன் காலை அமைதியாக இருக்கும்."], "r": ["dm", "na"]},
+{"t": ["Take water and a hat", "தண்ணீரும் குடையும்"], "x": ["There is little shade in the park of stone trees.", "கல்மரப் பூங்காவில் நிழல் குறைவு."], "r": ["fp"]}
+],
+"rahas":{"pair":{"file": "photos/thiruvakkarai", "w": 800, "h": 580, "deep": [-11.4, 287.6, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["The face with fangs", "கோரைப்பல் உள்ள முகம்"], "t": ["Three faces on one linga", "ஒரு லிங்கத்தில் மூன்று முகம்"], "x": ["East, north and south. They look calm, all three.", "கிழக்கே, வடக்கே, தெற்கே. மூன்றும் அமைதியாகத்தான் தெரிகின்றன."], "b": ["Pour the milk", "பால் ஊற்றுங்கள்"], "c": ["Before the milk", "பால் ஊற்றும் முன்"], "n": ["On the southern face, Aghora, two fangs show through the milk. At other times you cannot make them out.", "தெற்கு முகம் அகோரம். பால் வழியும்போது மட்டுமே அதன் இரண்டு கோரைப்பற்கள் தெரியும்."], "r": ["dm"]},
+"walk":{"t": ["Look in this order", "இந்த வரிசையில் பாருங்கள்"], "x": ["An hour for the temple, and half an hour for the stone trees.", "கோயிலுக்கு ஒரு மணி நேரம்; கல்மரங்களுக்கு அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["Kali, and the linga facing her", "காளியும் எதிரே லிங்கமும்"], "x": ["She sits calm, with eight arms. One earring is the body of a child. Across from her is the Atma linga, which they say is cool in summer and wet in the rains.", "எட்டுக் கையோடு அமைதியாக அமர்ந்திருக்கிறாள். ஒரு காதில் குழந்தை உருவில் தோடு. எதிரே ஆத்ம லிங்கம்; கோடையில் குளிரும், மழையில் நீர் துளிர்க்கும் என்பார்கள்."], "r": ["dm"]}, {"n": ["The crooked line", "வளைந்த வரிசை"], "x": ["Stand at the flagpole and look for the sanctum. You will have to lean.", "கொடிமரத்தடியில் நின்று கருவறையைப் பாருங்கள். சாய்ந்துதான் பார்க்க வேண்டும்!"], "r": ["dm"]}, {"n": ["Vishnu with the wheel ready", "சுழலும் சக்கரத்தோடு பெருமாள்"], "x": ["Varadaraja has a shrine in Shiva’s temple. His wheel is turned as if he were about to throw it.", "சிவன் கோயிலுக்குள் வரதராஜருக்கு ஒரு சந்நிதி. சக்கரத்தை எறியப்போவது போல வைத்திருக்கிறார்."], "r": ["dm"]}, {"n": ["Saturn’s crow", "சனியின் காக்கை"], "x": ["It is on his left here. Elsewhere it is on the right.", "இங்கே அவருக்கு இடப்பக்கம். மற்ற கோயில்களில் வலப்பக்கம்."], "r": ["dm"]}, {"n": ["The siddhar", "சித்தர் சமாதி"], "x": ["The resting place of Kundalini Siddhar. People sit quietly here for a while.", "குண்டலினி சித்தரின் சமாதி. சற்று நேரம் அமைதியாக அமரலாம்."], "r": ["dm"]}]},
+"festlead":["On full-moon nights a lamp is shown to Kali at midnight; on new-moon days, at noon.", "பவுர்ணமியில் நள்ளிரவு பன்னிரண்டு மணிக்குக் காளிக்கு ஜோதி; அமாவாசையில் நண்பகல் பன்னிரண்டுக்கு."],
+"festr":["na"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["Chitra Pournami, when Vakrakali goes round the streets", "சித்ரா பவுர்ணமி; வக்கிர காளி வீதியுலா"], "r": ["dm"]},
+{"k": ["January", "தை"], "v": ["Kaanum Pongal", "காணும் பொங்கல்"], "r": ["dm"]},
+{"k": ["Every full moon", "ஒவ்வொரு பவுர்ணமி"], "v": ["The lamp at midnight", "நள்ளிரவில் ஜோதி தரிசனம்"], "r": ["na"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Wikipedia were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். விக்கிப்பீடியாவை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Trees that became stone", "கல்லாகிய மரங்கள்"], "x": ["A little over a kilometre away lie about 200 great trunks, buried by a flood and slowly turned to stone. They are about 20 million years old.", "ஒரு கி.மீ. தாண்டினால் சுமார் 200 பெரிய மரங்கள்; எல்லாம் கல்! வெள்ளத்தில் புதைந்து மெல்ல மெல்லக் கல்லானவை. வயது சுமார் இரண்டு கோடி ஆண்டு."], "r": ["fp"]},
+{"t": ["A queen’s building", "ஒரு ராணியின் திருப்பணி"], "x": ["Sembiyan Mahadevi, who rebuilt so many brick temples in stone, worked here too.", "செங்கல் கோயில்கள் பலவற்றைக் கல்லாக்கிய செம்பியன் மாதேவி இங்கும் திருப்பணி செய்தார்."], "r": ["wk"]}
+],
+"verse":{"ta": "ஏனவெண் கொம்பினொடும் இளஆமையும் பூண்டுஉகந்து\nகூனிள வெண்பிறையும் குளிர்மத்தமும் சூடிநல்ல\nமானன மென்விழி யாளொடும் வக்கரை மேவியவன்\nதானவர் முப்புரங்கள் எரிசெய்த தலைமகனே", "en": "He wears with joy the white tusk of a boar and the shell of a tortoise, and on his hair the thin bent moon and cool datura flowers. He lives at Vakkarai with her whose eyes are soft as a deer’s. He is the chief who burned the demons’ three cities.", "by": ["Sambandar, Tevaram 3.60. Translated for this guide.", "சம்பந்தர், தேவாரம் 3.60"], "r": ["dm"]},
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Vakra, and the sister who was with child", "வக்கிரனும் அவன் தங்கையும்"], "x": ["The demon Vakrasura prayed to Shiva here, grew strong, and turned on the gods. Vishnu killed him with his wheel. Then his sister Dunmukhi came to fight. Kali was sent, but the sister was carrying a child. So Kali first took out the child and hung it in her own ear as an earring, and only then killed the mother.", "வக்கிராசுரன் இங்கே சிவனை வணங்கி வரம் பெற்றான்; பிறகு தேவர்களையே வாட்டினான். சக்கரத்தால் அவனை அழித்தார் பெருமாள். அவன் தங்கை துன்முகி சண்டைக்கு வந்தாள். காளி எதிரே போனாள். ஆனால் துன்முகியின் வயிற்றில் ஒரு குழந்தை! குழந்தையை முதலில் எடுத்துத் தன் காதில் தோடாக அணிந்துகொண்டாள் காளி. அதன் பிறகே அவளை அழித்தாள்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Sankara and the calm of Kali", "ஆதிசங்கரரும் காளியின் சாந்தமும்"], "x": ["After the battle Kali’s anger would not leave her. It is said that Adi Sankara set a Sri Chakra at her left side, and she has been gentle ever since.", "போர் முடிந்தும் காளியின் கோபம் தணியவில்லை. அவளது இடப்பக்கத்தில் ஆதிசங்கரர் ஸ்ரீ சக்கரம் வைத்தார்; அன்று முதல் சாந்தமானாள் என்பார்கள்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“These trees grew here, where they lie.”", "“இந்த மரங்கள் இங்கேயே வளர்ந்தவை.”"], "v": ["Probably not", "அநேகமாக இல்லை"], "k": "no", "x": ["No roots or branches are found with them. Geologists think a great flood brought the trunks from somewhere else and buried them in sand.", "வேரும் கிளையும் எங்கும் காணவில்லை. பெருவெள்ளம் எங்கிருந்தோ அடித்துவந்து மணலில் புதைத்தது என்கிறார்கள் நிலவியல் அறிஞர்கள்."], "r": ["fp"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thillai-kali", "Another Kali whose anger was calmed.", "கோபம் தணிந்த இன்னொரு காளி.", "79"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvahindrapuram", "Vishnu by the river near Cuddalore.", "கடலூர் அருகே, ஆற்றங்கரைப் பெருமாள்.", "39"], ["melmalayanur", "Angalamman of the new-moon night.", "அமாவாசை இரவின் அங்காளம்மன்.", "62"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["Kali and the stone trees", "காளியும் கல்மரங்களும்"], "km": 1.3, "mode": "driving", "x": ["The temple first, before noon. The park is close by: trees that turned to stone long before there were people.", "நண்பகலுக்குள் கோயில். பூங்கா பக்கத்திலேயே: மனிதர் தோன்றும் முன்பே கல்லாகிப்போன மரங்கள்."], "s": [["thiruvakkarai", 0], [["The park of stone trees", "கல்மரப் பூங்கா", 12.01942, 79.65566], 1.3]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Villupuram Junction (VM), about 27 km by road", "விழுப்புரம் சந்திப்பு (VM), சாலை வழி சுமார் 27 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses are few. Come to Tindivanam, Villupuram or Puducherry, and take a taxi for the last part. Special buses run on full-moon nights.", "பேருந்து குறைவு. திண்டிவனம், விழுப்புரம் அல்லது புதுச்சேரி வந்து அங்கிருந்து வாடகைக் கார் எளிது. பவுர்ணமி இரவில் சிறப்புப் பேருந்துகள் உண்டு."], "r": ["dm", "na"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Puducherry", "புதுச்சேரி", 25, "Puducherry"], ["Tindivanam", "திண்டிவனம்", 26, "Tindivanam, Tamil Nadu"], ["Villupuram", "விழுப்புரம்", 28, "Villupuram, Tamil Nadu"], ["Chennai", "சென்னை", 150, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 132 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 132 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Thiruvakkarai Vakrakali temple", "திருவக்கரை வக்கிர காளி கோயில்"], "u": "https://www.youtube.com/watch?v=eM10_uq5-2M"},
+{"k": "watch", "t": ["Thiruvakkarai temple (in English)", "திருவக்கரை கோயில் (ஆங்கிலத்தில்)"], "u": "https://www.youtube.com/watch?v=n1Bud_6qc7Q"}
+],
+"refs":{
+"dm": ["Chandramouleeswarar Temple, Thiruvakkarai, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=239", "press"],
+"wk": ["Chandramouleeswar Temple, Thiruvakkarai, Wikipedia", "https://en.wikipedia.org/wiki/Chandramouleeswar_Temple,_Thiruvakkarai", "ency"],
+"na": ["The full-moon lamp at Thiruvakkarai, 16 May 2022, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=124281", "news"],
+"fp": ["National Fossil Wood Park, Tiruvakkarai, Wikipedia", "https://en.wikipedia.org/wiki/National_Fossil_Wood_Park,_Tiruvakkarai", "ency"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.0275/79.6527", "map"]
+}
+}

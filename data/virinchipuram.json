@@ -39,7 +39,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tiruvannamalai", "There Brahma lied about seeing his head.", "முடியைக் கண்டேன் என்று பிரம்மா பொய் சொன்ன இடம்.", "90"]], "r": ["dmv"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sripuram", "The golden temple.", "தங்கக் கோயில்.", "12"], ["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "13"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["sripuram", "The golden temple.", "தங்கக் கோயில்.", "12"], ["vellore", "Shiva in the water, inside the fort.", "கோட்டைக்குள் நீரில் நின்ற சிவன்.", "13"], ["vaniyambadi", "Where Sarasvati sang.", "சரஸ்வதி பாடிய இடம்.", "56"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["He who bent, and he who lives in water", "குனிந்த சிவன்; நீரில் நின்ற சிவன்"], "km": 13.4, "mode": "driving", "x": ["Virinchipuram shuts at eleven, so go there first. The fort temple stays open until one.", "விரிஞ்சிபுரம் பதினொன்றுக்குச் சாத்தும்; அதனால் முதலில் அங்கே. கோட்டைக் கோயில் ஒரு மணி வரை திறந்திருக்கும்."], "r": ["osm", "dmv", "dmj"], "s": [["virinchipuram", 0], ["vellore", 13.4]]}

@@ -1,0 +1,55 @@
+{
+"id":"melmalayanur",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[12.34463, 79.32404],
+"lead":["On every new-moon night, when other temples are dark, lakhs of people are awake at Melmalayanur. Near midnight Angalamman comes out of her temple and is set on a swing. She began here as an anthill.", "அமாவாசை இரவு. மற்ற ஊர்கள் தூங்குகின்றன. மேல்மலையனூரில் மட்டும் லட்சக்கணக்கானோர் விழித்திருக்கிறார்கள்! நள்ளிரவை நெருங்கும்போது அங்காளம்மன் வெளியே வந்து ஊஞ்சலில் அமர்கிறாள். முதலில் அவள் இங்கே ஒரு புற்றாகத்தான் இருந்தாள்."],
+"facts":[
+{"k": ["The goddess", "மூலவர்"], "v": ["Angala Parameswari, formed by herself, facing north", "அங்காள பரமேஸ்வரி; சுயம்பு, வடக்கு நோக்கி"], "r": ["dm"]},
+{"k": ["The offering you are given", "பிரசாதம்"], "v": ["Holy ash", "திருநீறு"], "r": ["dm"]},
+{"k": ["The tree", "தல மரம்"], "v": ["Bilva", "வில்வம்"], "r": ["dm"]}
+],
+"tips":[
+{"t": ["New moon, or not?", "அமாவாசையா, வேறு நாளா?"], "x": ["On the new-moon night the temple stays awake till morning and the crowd is very great. If you are old or not strong, come on another day; she is the same, and you can stand before her in peace.", "அமாவாசை இரவு முழுவதும் நடை திறந்திருக்கும்; கூட்டமோ மிக அதிகம். வயதானவர்கள் வேறு நாளில் வாருங்கள். அதே அம்மன்தான்; நிம்மதியாகப் பார்க்கலாம்."], "r": ["dm", "na"]},
+{"t": ["If you do come that night", "அந்த இரவில் வந்தால்"], "x": ["Agree first on a place to meet if you lose each other. Keep a phone number in every child’s pocket, and wear no jewels.", "பிரிந்துபோனால் எங்கே சந்திப்பது என்று முதலிலேயே பேசிவையுங்கள். குழந்தைகளின் பையில் ஒரு தொலைபேசி எண். நகை வேண்டாம்."], "r": ["na"]}
+],
+"rahas":{"pair":{"file": "photos/melmalayanur", "w": 800, "h": 580, "deep": [-15.2, 281.2, 1200, 870], "glow": [0.5, 0.483, 330]}, "nav": ["The anthill", "புற்றாக இருந்தவள்"], "t": ["There was only an anthill", "அங்கே இருந்தது ஒரு புற்று"], "x": ["Before the temple there was a mound made by white ants, and nobody knew who lived in it.", "கோயில் இல்லாத காலம். கறையான் கட்டிய ஒரு புற்று; உள்ளே யார் என்று யாருக்கும் தெரியாது."], "b": ["On a new-moon night", "ஒரு அமாவாசை இரவு"], "c": ["Back to the anthill", "மீண்டும் புற்று"], "n": ["It was Angalamman. Now she comes out each new moon and sits on a swing, to be seen by all.", "உள்ளே இருந்தது அங்காளம்மன்! இன்று ஒவ்வொரு அமாவாசையும் ஊஞ்சலில் அமர்ந்து எல்லோருக்கும் காட்சி தருகிறாள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["Half an hour on a plain day. On a new-moon night, the whole night.", "சாதாரண நாளில் அரை மணி நேரம்; அமாவாசை என்றால் இரவு முழுவதும்."], "r": ["dm"], "s": [{"n": ["The anthill", "புற்று"], "x": ["The story says she first took this shape here, by herself.", "அவள் முதலில் தோன்றியது இந்த வடிவில்தான் என்கிறது தல வரலாறு."], "r": ["dm"]}, {"n": ["The swing hall", "ஊஞ்சல் மண்டபம்"], "x": ["She is brought here on new-moon nights in her finest dress. Priests and people sing her hymns, and then lullabies.", "அமாவாசை இரவில் அலங்காரத்தோடு இங்கே வருவாள். பூசாரிகளும் பக்தர்களும் பாடுவார்கள்; முதலில் பக்திப் பாட்டு, பிறகு தாலாட்டு!"], "r": ["na"]}, {"n": ["The ash", "திருநீறு"], "x": ["It stands for Dakshayani, who threw herself into her father’s sacrificial fire and became ash.", "தந்தை தட்சனின் யாகத் தீயில் விழுந்து சாம்பலான தாட்சாயினியின் நினைவு."], "r": ["dm"]}]},
+"festlead":["The day after Sivaratri is Mayana Kollai. The goddess goes to the burning ground, and people scatter food, grain and coins for her.", "சிவராத்திரிக்கு மறுநாள் மயானக் கொள்ளை. அம்மன் மயானத்துக்குப் போகிறாள். சோறும் தானியமும் காசும் வாரி இறைக்கிறார்கள்."],
+"festr":["dt", "dm"],
+"year":[
+{"k": ["February – March", "மாசி"], "v": ["The great festival, 13 days from Sivaratri. In 2026 Mayana Kollai was on 16 February, the fire walk on the 19th and the car on the 21st", "பெருந்திருவிழா; சிவராத்திரியில் தொடங்கி 13 நாள். 2026-இல் மயானக் கொள்ளை பிப்ரவரி 16; தீமிதி 19; தேர் 21"], "r": ["dt"]},
+{"k": ["Every new moon", "ஒவ்வோர் அமாவாசை"], "v": ["The swing, near midnight", "ஊஞ்சல் உற்சவம், நள்ளிரவை ஒட்டி"], "r": ["na"]},
+{"k": ["July – August", "ஆடி"], "v": ["The Fridays", "ஆடி வெள்ளி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. The Daily Thanthi report were read through web search. Every other page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். தினத்தந்தி செய்தியை இணையத் தேடல் வழியாகப் படித்தோம். மற்ற ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["The fishermen’s goddess", "மீனவர்களின் அம்மன்"], "x": ["The priests are Sembadavars, people of a fishing caste.", "இங்கே பூசை செய்பவர்கள் செம்படவர், அதாவது மீனவர் குலத்தவர்."], "r": ["wk"]},
+{"t": ["A prayer for the home", "குடும்பத்துக்காக ஒரு வேண்டுதல்"], "x": ["Women parted from their husbands, or hurt by them, come to her. If you are being hurt at home, call 181, the women’s helpline, as well. It is free, day and night.", "கணவரைப் பிரிந்தவர்களும் கணவரால் துன்பப்படுபவர்களும் இவளிடம் வருகிறார்கள். வீட்டில் யாராவது உங்களை அடித்தால் 181 என்ற பெண்கள் உதவி எண்ணையும் அழையுங்கள். கட்டணம் இல்லை; இரவும் பகலும் உண்டு."], "r": ["dm", "wh"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["The fifth head", "ஐந்தாவது தலை"], "x": ["Shiva had five heads, and once so did Brahma. Parvati bowed to Brahma by mistake, thinking he was her husband. She asked Shiva to take one away, so that it should never happen again. He plucked it off, and the sin of it fell on him.", "சிவனுக்கு ஐந்து தலை; அப்போது பிரம்மாவுக்கும் ஐந்து! கணவர் என்று நினைத்துப் பிரம்மாவை வணங்கிவிட்டாள் பார்வதி. ‘இருவருக்கும் ஐந்து தலை இருப்பதால்தானே இந்தக் குழப்பம்? ஒன்றை எடுத்துவிடுங்கள்’ என்றாள். சிவனும் கிள்ளி எறிந்தார். அந்தப் பாவம் சிவனைப் பிடித்தது."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["The goddess who came back old", "முதியவளாக வந்தவள்"], "x": ["Sarasvati cursed Parvati for it. She turned wild, and sat here at Melmalayanur as Angalamman. She bathed in the Brahma tank at Tiruvannamalai, and came back to Malayanur as an old woman. The fishermen of the village built her a temple.", "அதற்காகச் சரஸ்வதி பார்வதியைச் சபித்தாள். கோர வடிவோடு மேல்மலையனூரில் அமர்ந்தாள். திருவண்ணாமலை பிரம்ம தீர்த்தத்தில் நீராடி, முதியவளாக மலையனூர் திரும்பினாள். ஊர் மீனவர்கள் அவளுக்குக் கோயில் கட்டினார்கள்."], "r": ["dm"], "go": ["tiruvannamalai"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["tiruvannamalai", "She bathed in the Brahma tank there.", "அங்குள்ள பிரம்ம தீர்த்தத்தில்தான் நீராடினாள்.", "35"]], "r": ["dm"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["thiruvakkarai", "Kali, and trees of stone.", "வக்கிர காளி; பக்கத்தில் கல்மரங்கள்.", "62"], ["thirukovilur", "Vishnu with one foot lifted over the world.", "உலகளந்த பெருமாள்.", "51"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The fire hill, the anthill and the fort", "நெருப்பு மலை, புற்று, கோட்டை"], "km": 52.3, "mode": "driving", "x": ["Arunachala early. Melmalayanur stays till noon. Look at Gingee fort from below; climbing it needs a morning of its own.", "காலையில் அருணாசலம். மேல்மலையனூர் நண்பகல் வரை. செஞ்சிக் கோட்டையைக் கீழிருந்து பாருங்கள்; ஏற ஒரு தனி நாள் வேண்டும்."], "s": [["tiruvannamalai", 0], ["melmalayanur", 34.7], [["Gingee, for the fort", "செஞ்சிக் கோட்டை", 12.2542, 79.4165], 17.6]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Tiruvannamalai (TNM), about 34 km by road", "திருவண்ணாமலை (TNM), சாலை வழி சுமார் 34 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses come from Gingee and Tiruvannamalai. Extra buses run on new-moon days.", "செஞ்சி, திருவண்ணாமலையிலிருந்து பேருந்து உண்டு. அமாவாசையன்று சிறப்புப் பேருந்துகள்."], "r": ["dm", "na"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Gingee", "செஞ்சி", 18, "Gingee, Tamil Nadu"], ["Tiruvannamalai", "திருவண்ணாமலை", 34, "Tiruvannamalai, Tamil Nadu"], ["Villupuram", "விழுப்புரம்", 57, "Villupuram, Tamil Nadu"], ["Chennai", "சென்னை", 153, "Chennai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 137 km to Chennai airport.", "சாலை வழி சென்னை விமான நிலையம் சுமார் 137 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["The swing festival of Angalamman", "அங்காளம்மன் ஊஞ்சல் உற்சவம்"], "u": "https://www.youtube.com/watch?v=f7pJQWoVK9w"},
+{"k": "watch", "t": ["Melmalayanur Angala Parameswari temple", "மேல்மலையனூர் அங்காள பரமேஸ்வரி கோயில்"], "u": "https://www.youtube.com/watch?v=mjbhS3XoBsA"}
+],
+"refs":{
+"dm": ["Angala Parameswari Temple, Melmalayanur, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=544", "press"],
+"wk": ["Angala Devi, Wikipedia", "https://en.wikipedia.org/wiki/Angala_Devi", "ency"],
+"na": ["The new-moon swing at Melmalayanur, 2015, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=41115", "news"],
+"dt": ["The Masi festival of Melmalayanur begins, Daily Thanthi, February 2026 (in Tamil)", "https://www.dailythanthi.com/devotional/melmalayanur-angala-parameswari-temple-masi-festival-begins-on-feb-15th", "news"],
+"wh": ["Women helpline 181, Ministry of Women and Child Development", "https://www.myscheme.gov.in/schemes/whl-181", "gov"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/12.34463/79.32404", "map"]
+}
+}

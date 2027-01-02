@@ -41,7 +41,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["thiruthanka", "Where Desika was born.", "தேசிகர் பிறந்த இடம்.", "136"], ["srimushnam", "The Varaha of this same country.", "இதே நாட்டு வராகர்.", "67"]], "r": ["nl", "dm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vadalur", "The lamp of Vallalar.", "வள்ளலாரின் அருட்பெருஞ்சோதி.", "34"], ["chidambaram", "Nataraja, and Govindaraja beside him.", "நடராஜரும் அருகே கோவிந்தராஜரும்.", "49"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["vadalur", "The lamp of Vallalar.", "வள்ளலாரின் அருட்பெருஞ்சோதி.", "34"], ["chidambaram", "Nataraja, and Govindaraja beside him.", "நடராஜரும் அருகே கோவிந்தராஜரும்.", "49"], ["thiruvakkarai", "A linga with three faces.", "மூன்று முக லிங்கம்.", "39"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The two of the middle country", "நடுநாட்டின் இரண்டு திவ்ய தேசம்"], "km": 65.9, "mode": "driving", "x": ["Between the Chola land and the Tondai land lay the Nadu Naadu, the middle country. Only two of the 108 are in it. See Devanathan in the morning, rest at noon, and be at Thirukovilur after four.", "சோழ நாட்டுக்கும் தொண்டை நாட்டுக்கும் நடுவே நடுநாடு. 108-இல் இரண்டுதான் இங்கே. காலையில் தேவநாதர்; மதியம் ஓய்வு; நான்கு மணிக்குப் பிறகு திருக்கோவிலூர்."], "s": [["thiruvahindrapuram", 0], ["thirukovilur", 65.9]], "r": ["osm"]},

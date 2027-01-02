@@ -1,0 +1,56 @@
+{
+"id":"veerapandi",
+"checked":"2027-01-02",
+"plan":true,
+"gate":[9.96479, 77.43571],
+"lead":["King Veerapandi had lost his sight. In a dream he was told to go to the Mullai river. One eye opened before Gowmari, the other before Shiva in the temple beside her. He built both temples, and the town has his name.", "பார்வை இழந்தார் வீரபாண்டி மன்னர். ‘முல்லை ஆற்றங்கரைக்குப் போ’ என்றது ஒரு கனவு. கவுமாரியம்மனை வணங்க ஒரு கண் திறந்தது; பக்கத்திலிருந்த கண்ணீஸ்வரரை வணங்க இன்னொரு கண்! இருவருக்கும் கோயில் கட்டினார். ஊருக்கே அவர் பெயர் வந்தது."],
+"facts":[
+{"k": ["The goddess", "மூலவர்"], "v": ["Gowmariamman, a young maiden, formed by herself", "கவுமாரியம்மன்; கன்னித் தெய்வம், சுயம்பு"], "r": ["dm"]},
+{"k": ["Shiva", "சிவன்"], "v": ["Kanneeswaramudaiyar, in his own temple close by", "கண்ணீஸ்வரமுடையார்; அருகே தனிக் கோயில்"], "r": ["dm"]},
+{"k": ["The river", "ஆறு"], "v": ["Mullai Periyar", "முல்லைப் பெரியாறு"], "r": ["dm", "na"]}
+],
+"tips":[
+{"t": ["See both", "இரண்டு கோயிலும்"], "x": ["The king’s story needs both temples, so see Kanneeswaramudaiyar too. It is a short walk.", "அரசர் கதைக்கு இரண்டு கோயிலும் வேண்டும். கண்ணீஸ்வரமுடையாரையும் பாருங்கள்; சிறு நடைதான்."], "r": ["dm"]},
+{"t": ["In the festival week", "திருவிழா வாரத்தில்"], "x": ["It goes on day and night for eight days. Come at another time if crowds are hard for you. Pots of fire are carried through the people, so give them room.", "எட்டு நாள், இரவும் பகலும். கூட்டம் ஒத்துக்கொள்ளாதவர்கள் வேறு நாளில் வாருங்கள். கூட்டத்தின் நடுவே அக்னிச் சட்டி வரும்; விலகி நில்லுங்கள்."], "r": ["dm", "na"]},
+{"t": ["If you mean to step in the river", "ஆற்றில் இறங்கும் முன்"], "x": ["People bathe here before they pray. Ask someone local how deep it is that day, and keep children beside you.", "வழிபடும் முன் முல்லையாற்றில் நீராடுவார்கள். அன்று ஆழம் எப்படி என்று அங்குள்ளவர்களைக் கேட்டு இறங்குங்கள்; குழந்தைகளைக் கையில் பிடித்துக்கொள்ளுங்கள்."], "r": ["dm"]}
+],
+"rahas":{"pair":{"file": "photos/veerapandi", "w": 800, "h": 580, "deep": [-14.5, 251.7, 1200, 870], "glow": [0.35, 0.483, 330]}, "nav": ["A blade of grass", "ஒரு அறுகம்புல்"], "t": ["Her only weapon was grass", "கையில் இருந்தது புல் மட்டுமே"], "x": ["The demon comes for Parvati while she prays. All she has beside her is arugam grass.", "தவம் செய்த பார்வதியைப் பிடிக்க வருகிறான் அசுரன். பக்கத்தில் இருப்பது அறுகம்புல்தான்."], "b": ["Throw the grass", "புல்லை எறியுங்கள்"], "c": ["Back to the start", "மீண்டும் முதல் படம்"], "n": ["The grass cut him down. The gods were so glad that they gave her a new name, Gowmari.", "அந்தப் புல்லே அவனை வீழ்த்தியது! மகிழ்ந்த தேவர்கள் அவளைக் கவுமாரி என்று அழைத்தார்கள்."], "r": ["dm"]},
+"walk":{"t": ["Things to look for", "பார்க்க வேண்டியவை"], "x": ["About half an hour for the two.", "இரண்டுக்கும் சேர்த்து அரை மணி நேரம்."], "r": ["dm"], "s": [{"n": ["The maiden", "கன்னி வடிவம்"], "x": ["Here she is not a mother but a girl doing penance.", "இங்கே அவள் தாய் வடிவில் இல்லை; தவம் செய்யும் கன்னி."], "r": ["dm"]}, {"n": ["The well", "கிணறு"], "x": ["Her bath water is drawn from the temple’s own well, and people are given it to drink.", "அபிஷேகத்துக்குக் கோயில் கிணற்று நீர். அதையே தீர்த்தமாகத் தருகிறார்கள்."], "r": ["dm"]}, {"n": ["The place of the post", "கம்பம் நடும் இடம்"], "x": ["Three weeks before the festival a post is set up. People pour river water over it until the festival ends.", "திருவிழாவுக்கு மூன்று வாரம் முன் கம்பம் நடுவார்கள். விழா முடியும் வரை ஆற்று நீர் கொண்டுவந்து ஊற்றுகிறார்கள்."], "r": ["na"]}]},
+"festlead":["Chithirai is her month: fire pots, pots of milk, kavadis, and a car pulled on the Friday.", "சித்திரைதான் அவளுக்கு: அக்னிச் சட்டி, பால்குடம், காவடி, மாவிளக்கு. வெள்ளிக்கிழமை தேர்."],
+"festr":["dm", "na"],
+"year":[
+{"k": ["April – May", "சித்திரை"], "v": ["The great festival, eight days and nights. In 2026 the post went up on 22 April, and the festival ran from 12 to 19 May", "பெருந்திருவிழா, எட்டு நாள் இரவும் பகலும். 2026-இல் கம்பம் நட்டது ஏப்ரல் 22; விழா மே 12 – 19"], "r": ["na"]},
+{"k": ["While the post stands", "கம்பம் நட்ட பின்"], "v": ["She is said to be fasting, so she is offered only sweet rice flour", "அம்மன் விரதம் இருப்பதால் தெள்ளு மாவு மட்டுமே படைப்பார்கள்"], "r": ["na"]},
+{"k": ["September – October", "புரட்டாசி"], "v": ["Navaratri", "நவராத்திரி"], "r": ["dm"]}
+],
+"festnote":["The dates were worked out for this guide from the star and moon calendar. The temple announces the final programme.", "இந்தத் தேதிகள் நட்சத்திரம், திதி கொண்டு இங்கே கணக்கிட்டவை. கோயில் அறிவிப்பே இறுதி."],
+"srcnote":["{n} sources, in the order they appear. Every page was opened and read in January 2027.", "{n} ஆதாரங்கள், பக்கத்தில் வரும் வரிசையில். ஒவ்வொரு பக்கத்தையும் 2027 ஜனவரியில் திறந்து படித்தோம்."],
+"special":[
+{"t": ["Who comes here", "யார் வருகிறார்கள்"], "x": ["People with trouble in the eyes, and families with the pox, in memory of the king. Pray, and see an eye doctor as well.", "அரசரின் கதையால் கண் நோய் உள்ளவர்களும் அம்மை கண்ட குடும்பத்தாரும் வருகிறார்கள். வேண்டிக்கொள்ளுங்கள்; கண் மருத்துவரையும் பாருங்கள்."], "r": ["dm"]}
+],
+"stories":[
+{"g": "legend", "k": "trad", "t": ["Gowmari of the Vaigai forest", "வைகைக் காட்டின் கவுமாரி"], "x": ["A demon gave the sages of the Vaigai forest no peace. Parvati came down as a girl, set up a linga, Kanneeswarar, and prayed. The demon saw her and wanted to carry her off. She picked up some arugam grass and threw it. He fell in two pieces.", "வைகைக் காட்டு முனிவர்களை ஓர் அசுரன் வாட்டினான். பார்வதி கன்னியாக வந்து கண்ணீஸ்வரர் என்ற லிங்கத்தை வைத்துத் தவம் இருந்தாள். அவளைத் தூக்கிச் செல்ல வந்தான் அசுரன். பக்கத்திலிருந்த அறுகம்புல்லை எடுத்து வீசினாள்; இரண்டு துண்டாக விழுந்தான்."], "r": ["dm"], "go": []},
+{"g": "legend", "k": "trad", "t": ["Two eyes, two temples", "இரு கண், இரு கோயில்"], "x": ["The Pandya king Veerapandi went blind and prayed to Shiva. ‘Go to Gowmari by the Vaigai,’ he was told in a dream. He did. She gave him back one eye, and Kanneeswarar the other.", "பாண்டிய மன்னர் வீரபாண்டிக்குப் பார்வை போனது. சிவனை வேண்டினார். ‘வைகைக் கரையில் கவுமாரியிடம் போ’ என்று கனவில் பதில் வந்தது. ஒரு கண் அவள் தந்தாள்; மறு கண் கண்ணீஸ்வரர் தந்தார்."], "r": ["dm"], "go": []}
+],
+"checks":[
+{"c": ["“The goddess can give back sight.”", "“அம்மன் பார்வையைத் திரும்பத் தருவாள்.”"], "v": ["A belief", "நம்பிக்கை"], "k": "trad", "x": ["That is the king’s legend. A cataract is the usual reason old people lose their sight, and a small operation puts it right. Do not wait.", "அது அரசரின் கதை. வயதானவர்களுக்குப் பார்வை குறையப் பெரும்பாலும் கண்புரையே காரணம்; சிறு அறுவை சிகிச்சையில் சரியாகும். தள்ளிப்போட வேண்டாம்."], "r": ["dm", "who"]}
+],
+"links":[
+{"id": "tale", "n": ["Tied by a story", "கதையால் இணைந்தவை"], "p": [["samayapuram", "The great Mariamman of the Kaveri country, who fasts for her people.", "காவிரிக் கரையின் பெரிய மாரியம்மன்; அவளும் பக்தர்களுக்காக விரதம் இருப்பவள்.", "196"]], "r": ["na"]},
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["kuchanur", "Saturn in a temple of his own.", "சனீஸ்வரருக்கே உரிய கோயில்.", "15"], ["madurai", "Meenakshi’s city.", "மீனாட்சியின் நகரம்.", "83"]], "r": ["osm"]}
+],
+"trips":[
+{"n": ["The Cumbum valley, in a morning", "கம்பம் பள்ளத்தாக்கில் ஒரு காலை"], "km": 21.1, "mode": "driving", "x": ["Gowmariamman at six, before the sun is hot. Then the big Shiva temple of Chinnamanur, and Saturn at Kuchanur before noon.", "ஆறு மணிக்குக் கவுமாரியம்மன். பிறகு சின்னமனூரின் பெரிய சிவன் கோயில். நண்பகலுக்குள் குச்சனூர்."], "s": [["veerapandi", 0], [["Poolanandeeswarar, Chinnamanur", "பூலாநந்தீஸ்வரர், சின்னமனூர்", 9.8471, 77.3752], 15.6], ["kuchanur", 5.5]], "r": ["osm"]}
+],
+"reach":{"rail": {"x": ["Theni (TENI), about 8 km by road", "தேனி (TENI), சாலை வழி சுமார் 8 கி.மீ."], "r": ["osm"]}, "bus": {"x": ["Buses between Theni and Cumbum or Kumily stop at Veerapandi.", "தேனியிலிருந்து கம்பம், குமுளி செல்லும் பேருந்துகள் வீரபாண்டியில் நிற்கும்."], "r": ["dm"]}, "car": {"x": ["About, by road:", "சாலை வழித் தூரம், சுமார்:"], "r": ["osm"], "d": [["Theni", "தேனி", 7, "Theni, Tamil Nadu"], ["Chinnamanur", "சின்னமனூர்", 15, "Chinnamanur, Tamil Nadu"], ["Dindigul", "திண்டுக்கல்", 81, "Dindigul, Tamil Nadu"], ["Madurai", "மதுரை", 84, "Madurai, Tamil Nadu"]]}, "air": {"x": ["By road it is about 90 km to Madurai airport.", "சாலை வழி மதுரை விமான நிலையம் சுமார் 90 கி.மீ."], "r": ["osm"]}},
+"more":[
+{"k": "watch", "t": ["Veerapandi Gowmariamman: the history", "வீரபாண்டி கவுமாரியம்மன்: வரலாறு"], "u": "https://www.youtube.com/watch?v=cD6t9vOYuAc"},
+{"k": "watch", "t": ["Gowmariamman and Kanneeswaramudaiyar", "கவுமாரியம்மனும் கண்ணீஸ்வரமுடையாரும்"], "u": "https://www.youtube.com/watch?v=hXz6bBpVyfY"}
+],
+"refs":{
+"dm": ["Gowmariamman Temple, Veerapandi, Dinamalar temple pages (in Tamil)", "https://temple.dinamalar.com/New.php?id=665", "press"],
+"na": ["The festival post of Veerapandi Gowmariamman, 23 April 2026, Dinamalar news (in Tamil)", "https://temple.dinamalar.com/news_detail.php?id=160235", "news"],
+"who": ["Blindness and vision impairment, World Health Organization", "https://www.who.int/news-room/fact-sheets/detail/blindness-and-visual-impairment", "gov"],
+"osm": ["Measured on OpenStreetMap and Overture Maps data, January 2027", "https://www.openstreetmap.org/#map=16/9.96479/77.43571", "map"]
+}
+}

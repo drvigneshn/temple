@@ -52,7 +52,7 @@
 ],
 "links":[
 {"id": "tale", "n": ["Tied by its stories", "கதையால் இணைந்தவை"], "p": [["srirangam", "Her image set out from there.", "அம்மன் சிலை புறப்பட்ட இடம்.", "9.9"], ["thiruvanaikaval", "Four shrines there were built by the king who had his capital here.", "இங்கே தலைநகர் கொண்ட மன்னர் நான்கு சந்நிதிகள் கட்டிய இடம்.", "9.1"]], "r": ["wt", "wpj", "osm"]},
-{"id": "near", "n": ["Nearby", "அருகே"], "p": [["uttamar", "Brahma, Vishnu and Shiva in one temple.", "மும்மூர்த்திகளும் ஒரே கோயிலில்.", "7"], ["thiruvellarai", "The lotus-eyed Vishnu on a white rock.", "வெள்ளைப் பாறைமேல் செந்தாமரைக் கண்ணன்.", "10"], ["thirupattur", "Where Brahma has a shrine of his own.", "பிரம்மாவுக்குத் தனிச் சந்நிதி.", "17"]], "r": ["osm"]}
+{"id": "near", "n": ["Nearby", "அருகே"], "p": [["uttamar", "Brahma, Vishnu and Shiva in one temple.", "மும்மூர்த்திகளும் ஒரே கோயிலில்.", "7"], ["thiruvellarai", "The lotus-eyed Vishnu on a white rock.", "வெள்ளைப் பாறைமேல் செந்தாமரைக் கண்ணன்.", "10"], ["thirupattur", "Where Brahma has a shrine of his own.", "பிரம்மாவுக்குத் தனிச் சந்நிதி.", "17"], ["siruvachur", "Kali, on Mondays and Fridays only.", "திங்கள், வெள்ளி மட்டும் காளி.", "35"]], "r": ["osm"]}
 ],
 "trips":[
 {"n": ["The goddess, the Lord, the water", "அம்மன், பெருமாள், நீர்த் தலம்"], "km": 12, "mode": "driving", "x": ["One morning, one way. Samayapuram opens at 5:30, and Srirangam opens its doors again at 9. Be at Thiruvanaikaval by 11, for the noon puja.", "ஒரே காலை, ஒரு வழி. சமயபுரம் 5:30-க்குத் திறக்கும்; திருவரங்கத்தில் 9 மணிக்கு மீண்டும் நடை திறக்கும். உச்சிக்காலப் பூஜைக்கு 11 மணிக்குள் திருவானைக்காவல் சேருங்கள்."], "r": ["hs", "hr", "hj", "osm"], "s": [["samayapuram", 0], ["srirangam", 10], ["thiruvanaikaval", 2]]},
